@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 8003,
+    "revision": 8005,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1827,7 +1827,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -7601,7 +7601,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -34148,7 +34148,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 10
+                "value": 20
               },
               {
                 "name": "Crusade Points",
@@ -34951,7 +34951,7 @@
             ]
           },
           {
-            "name": "Fârstryder Node",
+            "name": "Fârstrydr Node",
             "id": "0fee-7c71-5cba-f038",
             "collective": false,
             "comment": "Hearthfyre Arsenal",
@@ -35086,7 +35086,7 @@
             ],
             "profiles": [
               {
-                "name": "Fârstryder Node",
+                "name": "Fârstrydr Node",
                 "id": "f75b-09fb-c628-7542",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
@@ -35127,7 +35127,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 5
+                "value": 10
               },
               {
                 "name": "Crusade Points",
@@ -35258,7 +35258,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 10
+                "value": 15
               },
               {
                 "name": "Crusade Points",
@@ -35515,7 +35515,7 @@
             ]
           },
           {
-            "name": "Dêlvwerke Navigator",
+            "name": "Dêlvewerke Navigator",
             "id": "1b78-e427-3c50-e81d",
             "collective": false,
             "comment": "Dêlve Assault Shift",
@@ -35615,7 +35615,7 @@
             ],
             "profiles": [
               {
-                "name": "Dêlvwerke Navigator",
+                "name": "Dêlvewerke Navigator",
                 "id": "a0af-9ec1-2db8-413e",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
@@ -36110,7 +36110,7 @@
             ]
           },
           {
-            "name": "Trivârg Cyber Implant",
+            "name": "Trivärg Cyber Implant",
             "id": "3383-7b1a-0d06-7cf3",
             "collective": false,
             "comment": "Brandfast Oathband",
@@ -36210,7 +36210,7 @@
             ],
             "profiles": [
               {
-                "name": "Trivârg Cyber Implant",
+                "name": "Trivärg Cyber Implant",
                 "id": "6b6c-34d4-6ad1-b0ab",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
