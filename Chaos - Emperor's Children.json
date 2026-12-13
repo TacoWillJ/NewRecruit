@@ -7,7 +7,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 31,
     "library": false,
-    "revision": 14001,
+    "revision": 14007,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -884,6 +884,13 @@
             "hidden": false,
             "targetId": "a8a0-8fe7-898-e0f3",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "ebde-f83a-c451-6c70",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -973,7 +980,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this model makes an attack that targets a **^^Character, Monster^^** or **^^Walker^^** unit, you can re-roll the Hit roll and re-roll the Wound roll.",
+                "$text": "Each time this model makes an attack that targets a ^^**CHARACTER**^^, ^^**MONSTER**^^ or ^^**WALKER**^^ unit, you can re-roll the Hit roll and you can re-roll the Wound roll.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -1291,7 +1298,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 340
+            "value": 315
           },
           {
             "name": "Crusade Points",
@@ -1366,7 +1373,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time a model makes an attack that targets this unit, subtract 1 from the Hit roll.",
+                    "$text": "Each time a model makes an attack that targets this model, subtract 1 from the Hit roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -1430,6 +1437,13 @@
                 "value": "D6"
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "ff16-c377-d0cb-5d15",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -2165,6 +2179,13 @@
                 "value": "6\""
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "4283-b0ae-ce8a-45ad",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -2524,7 +2545,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per battle, at the start of the Fight phase, this model can use this ability. If it does so, until the end of the phase, add 3 to the Attacks characteristic of melee weapons equipped by this model and improve the Armour Penetration characteristic of those weapons by 1.",
+                "$text": "Once per battle, at the start of the Fight phase, this model can use this ability. If it does, until the end of the phase, add 3 to the Attacks characteristic of melee weapons equipped by this model and improve the Armour Penetration characteristic of those weapons by 1.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -4393,7 +4414,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While this model is leading a unit, ranged weapons equipped by that unit have the [SUSTAINED HITS 1] ability.",
+                "$text": "While this model is leading a unit, ranged weapons equipped by models in that unit have the [SUSTAINED HITS 1] ability.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -4407,7 +4428,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, after this model's unit has shot, select one enemy **^^Infantry^^** unit hit by one or more of those attacks and roll three D6: for each 4+, that enemy unit suffers 1 mortal wound. If an enemy suffers one or more mortal wounds as a result of this ability, it must take a Battle-shock test.",
+                "$text": "In your Shooting phase, after this model’s unit has shot, select one enemy ^^**INFANTRY**^^ unit hit by one or more of those attacks and roll three D6: for each 4+, that enemy unit suffers 1 mortal wound. If an enemy unit suffers one or more mortal wounds as a result of this ability, it must take a Battle-shock test.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -5952,6 +5973,13 @@
             "hidden": false,
             "targetId": "1674-23e6-eacf-9624",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "a5ca-eb81-72c0-0fd9",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -6267,7 +6295,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While this model is within 3\" of one or more friendly **^^Slaanesh Infantry^^**, this model has the Lone Operative ability.",
+                "$text": "While this model is within 3\" of one or more friendly Slaanesh Infantry units, this model has the Lone Operative ability.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -6281,7 +6309,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While a friendly **^^Slaanesh^^** unit is within 6\" of this model, if that unit made a Charge move this turn, improve the Armour Penetration characteristic of melee weapons equipped by that unit by 1.",
+                "$text": "While a friendly Slaanesh unit is within 6\" of this model, if that unit made a Charge move this turn, improve the Armour Penetration characteristic of melee weapons equipped by models in that unit by 1.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -6691,7 +6719,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 205
+            "value": 190
           },
           {
             "name": "Crusade Points",
@@ -6786,6 +6814,13 @@
             "id": "7f25-4c6d-39a4-2b3a",
             "hidden": false,
             "targetId": "7cb5-dd6b-dd87-ad3b",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "45c2-cea2-b79d-0d42",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
             "type": "rule"
           }
         ],
@@ -7102,7 +7137,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this model ends a Charge move, select one enemy unit within Engagement Range of this model and roll one D6 for each of this model's remaining wounds: for each 4+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds).",
+                "$text": "Each time this model ends a Charge move, select one enemy unit within Engagement Range of it and roll one D6 for each of this model’s remaining wounds: for each 4+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds).",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -8730,7 +8765,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -10287,7 +10322,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": " This unit has +2\" **M**.",
+                        "$text": "FLAWLESS BLADES unit only. This unit has +2\" **M**.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -10407,7 +10442,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Enemy units cannot target this unit with **snap shooting** attacks.",
+                        "$text": "FLAWLESS BLADES unit only. Enemy units cannot target this unit with snap shooting attacks.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -12515,7 +12550,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "This unit's attacks have [SUSTAINED HITS 1].",
+                        "$text": "EMPEROR’S CHILDREN TERMINATOR SQUAD unit only. This unit’s attacks have [SUSTAINED HITS 1].",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -14095,7 +14130,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a unit disembarks from this model after it has made a Normal move, that unit is still eligible to declare a charge this turn.",
+                "$text": "Each time a unit disembarks from this model after it has made a Normal move, that unit makes an assault disembark move (Core Rules, 18.06) for that disembarkation.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -14722,7 +14757,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 150
           },
           {
             "name": "Crusade Points",
@@ -16024,7 +16059,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 175
+            "value": 155
           },
           {
             "name": "Crusade Points",
@@ -17641,7 +17676,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -18040,7 +18075,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Units can disembark from this **^^Vehicle**^^ after it has Advanced. Units that do so count as having made a Normal move that phase, and cannot declare a charge in the same turn, but can otherwise act normally.",
+                "$text": "Units can disembark from this ^^**TRANSPORT**^^ after it has Advanced. Units that do so make a shock disembark move (Core Rules, 18.07) for that disembarkation.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -18467,7 +18502,7 @@
                   {
                     "name": "Internal Rivalries",
                     "id": "26e3-58c8-a7f2-9697",
-                    "description": "^^**Emperor's Children Character**^^ units from your army can ignore any or all modifiers to their Move characteristic and any or all modifiers to Advance and Charge rolls made for them.\n\nAt the start of the battle, your **^^Warlord^^**'s unit is your army's Favoured Champions. The first time in each player's turn that an **^^Emperor's Children Character**^^ unit from your army destroys an enemy unit, after resolving all of its attacks, that **^^Character**^^ unit becomes your army's Favoured Champions, replacing the old one.\n\nEach time a model in your army's Favoured Champions unit makes an attack, you can re-roll the Wound roll.",
+                    "description": "Emperor’s Children Character units from your army can ignore any or all modifiers to their Move characteristic and any or all modifiers to Advance and Charge rolls made for them.\n\nAt the start of the battle, your ^^**WARLORD**^^’s unit is your army’s Favoured Champions. The first time in each player’s turn that an ^^**EMPEROR’S CHILDREN CHARACTER**^^ unit from your army destroys an enemy unit, after resolving all of its attacks, that ^^**CHARACTER**^^ unit becomes your army’s new Favoured Champions, replacing the old one.\n\nEach time a model in your army’s Favoured Champions unit makes an attack, you can re-roll the Wound roll.",
                     "hidden": false
                   }
                 ]
@@ -18539,7 +18574,7 @@
                   {
                     "name": "Exquisite Swordsmanship",
                     "id": "39f0-3f81-55b0-5da6",
-                    "description": "Each time an ^^**Emperor's Children**^^ unit from your army is selected to fight, if it made a Charge move this turn, select one of the abilities below. While resolving those attacks, melee weapons equipped by models in that unit have the ability:\n- [^^Lethal Hits^^]\n- [^^Sustained Hits 1^^]",
+                    "description": "Each time an Emperor’s Children unit from your army is selected to fight, if it made a Charge move this turn, select one of the abilities below. While resolving those attacks, melee weapons equipped by models in that unit have that ability:\n\n▪ [LETHAL HITS]\n▪ [SUSTAINED HITS 1]",
                     "hidden": false
                   }
                 ]
@@ -18697,7 +18732,7 @@
                   {
                     "name": "Pledges to the Dark Prince",
                     "id": "2aec-b6cb-9185-ff51",
-                    "description": "At the start of the battle round, if your **^^Warlord^^** is on the battlefield, you must pledge a number to Slaanesh representing how many enemy units will be destroyed this battle round. At the end of the battle round, if the number of enemy units destroyed this battle round is greater than or equal to your pledge, you gain a number of Pact points equal to your pledge. Otherwise, you do not gain any Pact points this battle round and your **^^Warlord**^^ model suffers D3 mortal wounds.\n\n**^^Emperor's Children^^** units from your army gain a bonus depending on how many Pact points you have gained during the battle, as shown below (these are all cumulative).\n\n1+: Each time a model in this unit makes an attack, re-roll a Hit roll of 1.\n3+: Each time a model in this unit makes an attack, re-roll a Wound roll of 1.\n5+: Melee weapons equipped by models in this unit have the [^^Lethal Hits^^] and [^^Sustained Hits 1^^]] abilities.\n7+: Each time a model in this unit makes an attack, a Critical Hit is scored on an unmodified Hit roll of 5+.",
+                    "description": "At the start of the battle round, if your ^^**WARLORD**^^ is on the battlefield, you must pledge a number to Slaanesh representing how many enemy units will be destroyed this battle round. At the end of the battle round, if the number of enemy units destroyed this battle round is greater than or equal to your pledge, you gain a number of Pact points equal to your pledge. Otherwise, you do not gain any Pact points this battle round and your ^^**WARLORD**^^ model suffers D3 mortal wounds.\n\nEmperor’s Children units from your army gain a bonus depending on how many Pact points you have gained during the battle, as shown below (these are all cumulative).\n\n**PACT POINTS****BONUS****1+**Each time a model in this unit makes an attack, re-roll a **Hit roll** of 1.**3+**Each time a model in this unit makes an attack, re-roll a **Wound roll** of 1.**5+**Melee weapons equipped by models in this unit have the [LETHAL HITS] and [SUSTAINED HITS 1] abilities.**7+**Each time a model in this unit makes an attack, a Critical Hit is scored on an unmodified **Hit roll** of 5+.",
                     "hidden": false
                   }
                 ]
@@ -18860,7 +18895,7 @@
                   {
                     "name": "Daemonic Empowerment",
                     "id": "079a-b3a3-72ce-f4de",
-                    "description": "- While an ^^**Emperor's Children^^** unit from your army is within 6\" of one or more friendly ^^**Legions of Excess**^^ units, it is Empowered.\n- While a ^^**Legions of Excess**^^ unit from your army is within 6\" of one or more friendly  ^^**Emperor's Children^^** units, it is Empowered.\n\nWhile a unit from your army is Empowered, weapons equipped by models in that unit have the [^^Sustained Hits 1^^] ability. If such a weapon already has that ability, each time an attack is made with that weapon, an unmodified Hit roll of 5+ scores a Critical Hit.",
+                    "description": "▪ While an Emperor’s Children unit from your army is within 6\" of one or more friendly Legions of Excess units, it is Empowered.\n▪ While a ^^**LEGIONS OF EXCESS**^^ unit from your army is within 6\" of one or more friendly ^^**EMPEROR’S CHILDREN**^^ units, it is Empowered.\n\nWhile a unit from your army is Empowered, weapons equipped by models in that unit have the [sustained hits 1] ability. If such a weapon already has that ability, each time an attack is made with that weapon, an unmodified Hit roll of 5+ scores a Critical Hit.\n\nLEGIONS OF EXCESS\nYou can include Legions of Excess units in your army, even though they do not have the ^^**EMPEROR’S CHILDREN**^^ Faction keyword. The combined points cost of such units you can include in your army is:\n\n▪ **Incursion:** Up to 500 pts\n▪ **Strike Force:** Up to 1000 pts\n▪ **Onslaught:** Up to 1500 pts\nNo ^^**LEGIONS OF EXCESS**^^ models from your army can be your ^^**WARLORD**^^.",
                     "hidden": false
                   }
                 ]
@@ -20238,7 +20273,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While a friendly ^^**Legions of Excess**^^ unit is within 6\" of this model, improve the Armour Penetration of melee weapons in that unit by 1.",
+                "$text": "While a friendly Legions of Excess unit is within 6\" of this model, improve the Armour Penetration characteristic of melee weapons equipped by models in that unit by 1.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -20878,7 +20913,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -21057,7 +21092,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of the Fight phase, each enemy unit in Engagement Range of one or more units from your army with this ability must take a Battle-shock test, subtracting 1 from that test if that enemy unit is Below Half-strength.",
+                "$text": "At the start of the Fight phase, each enemy unit within Engagement Range of one or more units from your army with this ability must take a Battle-shock test, subtracting 1 from the result if that enemy unit is Below Half-strength.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -21542,7 +21577,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 190,
+            "value": 180,
             "conditions": [
               {
                 "childId": "model",
@@ -21615,7 +21650,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time an enemy unit (excluding ^^**Monsters**^^ and **^^Vehicles**^^) within Engagement Range of one or more units from your army with this ability Falls Back, models in that unit must take Desperate Escape tests. When doing so, if that enemy unit is also Battle-shocked, subtract 1 from each of those Desperate Escape tests.",
+                "$text": "Each time an enemy unit (excluding ^^**MONSTERS**^^ and ^^**VEHICLES**^^) within Engagement Range of one or more units from your army with this ability Falls Back, models in that enemy unit must take Desperate Escape tests. When doing so, if that enemy unit is also Battle-shocked, subtract 1 from each of those Desperate Escape tests.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -27981,7 +28016,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 15
+            "value": 10
           },
           {
             "name": "Crusade Points",
@@ -28213,7 +28248,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "You can re-roll Charge rolls made for the bearer's unit. While the bearer's unit is your army's Favoured Champions, add 2\" to the Move characteristic of models in that unit.",
+                    "$text": "Emperor’s Children model only. You can re-roll Charge rolls made for the bearer’s unit. While the bearer’s unit is your army’s Favoured Champions, add 2\" to the Move characteristic of models in that unit.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -28339,7 +28374,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time an enemy unit (excluding **^^Monster**^^ and ^^**Vehicle**^^ units) within Engagement Range of the bearer's unit Falls Back, models in that enemy unit must take Desperate Escape tests. When doing so, if the bearer's unit is your army's Favoured Champions, subtract 1 from each of those Desperate Escape tests.",
+                    "$text": "Emperor’s Children model only. Each time an enemy unit (excluding ^^**MONSTERS**^^ and ^^**VEHICLES**^^) within Engagement Range of the bearer’s unit Falls Back, models in that enemy unit must take Desperate Escape tests. When doing so, if the bearer’s unit is your army’s Favoured Champions, subtract 1 from each of those Desperate Escape tests.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -28465,7 +28500,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "You can re-roll Battle-shock and Leadership tests taken for the bearer's unit. While the bearer's unit is your army's Favoured Champions, add 1 to the Objective Control characteristics of models in that unit.",
+                    "$text": "Emperor’s Children model only. You can re-roll Battle-shock and Leadership tests taken for the bearer’s unit. While the bearer’s unit is your army’s Favoured Champions, add 1 to the Objective Control characteristic of models in that unit.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -28591,7 +28626,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "The bearer's melee weapons have the [^^Precision^^] ability, and each time the bearer makes a melee attack that targets a ^^**Character**^^ unit, improve the Strength and Armour Penetration characteristics of that attack by 1.",
+                    "$text": "Emperor’s Children model only. The bearer’s melee weapons have the [PRECISION] ability, and each time the bearer makes a melee attack that targets a ^^**CHARACTER**^^ unit, improve the Strength and Armour Penetration characteristics of that attack by 1.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -28717,7 +28752,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "You can target this unit with the **Heroic Intervention stratagem**, regardless of any other uses of that stratagem this phase. If you do: \n- That use is -1 CP. \n- That use does not prevent any uses of that **stratagem** on other units this phase.",
+                    "$text": "EMPEROR’S CHILDREN model only. You can target this unit with the Heroic Intervention stratagem, regardless of any other uses of that stratagem this phase. If you do:\n\n▪ That use is -1 CP.\n▪ That use does not prevent any uses of that stratagem on other units this phase.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -28843,7 +28878,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Once per battle, at the start of the Fight phase, the bearer can use this Enhancement. If it does so, until the end of the phase, models in the bearer's unit have the Fights First ability.",
+                    "$text": "Emperor’s Children model only. Once per battle, at the start of the Fight phase, the bearer can use this Enhancement. If it does, until the end of the phase, models in the bearer’s unit have the Fights First ability.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -29074,7 +29109,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Add 1 to the Attacks and Damage characteristics of melee weapons equipped by the bearer.",
+                    "$text": "Emperor’s Children model only. Add 1 to the Attacks and Damage characteristics of melee weapons equipped by the bearer.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -29216,7 +29251,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Once per battle, at the end of the Fight phase, if the bearer is within Engagement Range of three or more enemy models, it can use this Enhancement. If it does, the bearer can fight one additional time. When doing so, you can select one ability using the Exquisite Swordsmanship Detachment rule to apply to those attacks.",
+                    "$text": "Emperor’s Children Infantry model only. Once per battle, at the end of the Fight phase, if the bearer is within Engagement Range of three or more enemy models, it can use this Enhancement. If it does, the bearer can fight one additional time. When doing so, you can select one ability using the Exquisite Swordsmanship Detachment rule to apply to those attacks.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -29224,7 +29259,7 @@
             ]
           },
           {
-            "name": "Sublime Presence",
+            "name": "Sublime Prescience",
             "id": "336d-3ff2-42d5-e7d0",
             "comment": "Rapid Evisceration",
             "hidden": false,
@@ -29500,7 +29535,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time the bearer disembarks from a **^^Transport**^^, until the end of the turn, you can re-roll Charge rolls made for the bearer's unit and enemy units cannot use the Fire Overwatch Stratagem to shoot at the bearer's unit.",
+                    "$text": "Emperor’s Children Infantry model only. Each time the bearer disembarks from a Transport, until the end of the turn, you can re-roll Charge rolls made for the bearer’s unit and enemy units cannot use the Fire Overwatch Stratagem to shoot at the bearer’s unit.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -29627,7 +29662,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Once per turn, in your opponent's Shooting phase, just after an enemy unit has shot, you can select one friendly **^^Emperor's Children**^^ unit within 9\" of the bearer that was hit by one or more of those attacks, then select one friendly **^^Transport**^^ that unit is wholly within 6\" of and is able to embark within. That **^^Emperor's Children**^^ unit can embark in that **^^Transport**^^.",
+                    "$text": "Emperor’s Children Infantry model only. Once per turn, in your opponent’s Shooting phase, just after an enemy unit has shot, you can select one friendly Emperor’s Children unit within 9\" of the bearer that was hit by one or more of those attacks, then select one friendly Transport that unit is wholly within 6\" of and is able to embark within. That ^^**EMPEROR’S CHILDREN**^^ unit can embark within that Transport.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -29769,7 +29804,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Once per battle round, when a saving throw is failed for a friendly **^^Emperor's Children Vehicle**^^ model within 6\" of the bearer, you can change the Damage characteristic of that attack to 0.",
+                    "$text": "Emperor’s Children Infantry model only. Once per battle round, when a saving throw is failed for a friendly Emperor’s Children Vehicle model within 6\" of the bearer, you can change the Damage characteristic of that attack to 0.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -29895,7 +29930,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "The first time the bearer is destroyed, take a Leadership test for the bearer at the end of the phase. if that test is passed, set the bearer back up on the battlefield as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with D6 wounds remaining (up to its Wounds characteristic).",
+                    "$text": "Emperor’s Children model only. The first time the bearer is destroyed, take a Leadership test for the bearer at the end of the phase. If that test is passed, set the bearer back up on the battlefield, as close as possible to where it was destroyed and not within Engagement Range of one or more enemy units, with D6 wounds remaining (up to its Wounds characteristic).",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -30042,7 +30077,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "While the bearer is leading a unit, improve the Leadership and Objective Control characteristics of models in that unit by 1.",
+                    "$text": "Emperor’s Children model only. While the bearer is leading a unit, improve the Leadership and Objective Control characteristics of models in that unit by 1.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -30168,7 +30203,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the start of your Shooting phase, select one enemy unit within 12\" of and visible to the bearer. That unit must take a Leadership test, subtracting 2 from the result if it is Battle-shocked: if failed, that enemy unit suffers 3 mortal wounds.",
+                    "$text": "Emperor’s Children model only. At the start of your Shooting phase, select one enemy unit within 12\" of and visible to the bearer. That unit must take a Leadership test, subtracting 2 from the result if it is Battle-shocked: if failed, that enemy unit suffers 3 mortal wounds.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -30294,7 +30329,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Once per turn, after making a Hit roll, a Wound roll or a saving throw for a model in the bearer's unit, if the bearer is not Battle-shocked, it can use this Enhancement. If it does, treat the result as an unmodified roll of 6 instead.",
+                    "$text": "Emperor’s Children model only. Once per turn, just after making a Hit roll, a Wound roll or a saving throw for a model in the bearer’s unit, if the bearer is not Battle-shocked, it can use this Enhancement. If it does, treat the result as an unmodified roll of 6 instead.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -30420,7 +30455,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time a model in the bearer's unit makes an attack that targets an enemy unit below its Starting Strength, add 1 to the Hit roll. If that target is also Below Half-Strength, add 1 to the Wound roll as well.",
+                    "$text": "Emperor’s Children model only. Each time a model in the bearer’s unit makes an attack that targets an enemy unit below its Starting Strength, add 1 to the Hit roll. If that target is also Below Half-strength, add 1 to the Wound roll as well.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -30546,7 +30581,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time a melee attack targets the bearer's unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of that unit, subtract 1 from the Wound roll.",
+                    "$text": "Emperor’s Children model only. Each time a melee attack targets the bearer’s unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of that unit, subtract 1 from the Wound roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -30672,7 +30707,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "After both players have deployed their armies, select up to two **^^Emperor's Children**^^ units from your army and redeploy them. When doing so, you can set those units up in Strategic Reserves if you wish, regardless of how many units are already in Strategic Reserves.",
+                    "$text": "Emperor’s Children model only. After both players have deployed their armies, select up to two ^^**EMPEROR’S CHILDREN**^^ units from your army and redeploy them. When doing so, you can set those units up in Strategic Reserves if you wish, regardless of how many units are already in Strategic Reserves.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -30798,7 +30833,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time a model in the bearer's unit makes a Normal, Advance or Fall Back move, it can move through enemy models. When doing so, it can move within Engagement Range of such models, but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed.",
+                    "$text": "Emperor’s Children model only. Each time a model in the bearer’s unit makes a Normal, Advance or Fall Back move, it can move through enemy models. When doing so, it can move within Engagement Range of such models but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -30925,7 +30960,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "When you target this unit with the **Heroic Intervention stratagem**, that use is -1 CP.",
+                    "$text": "EMPEROR’S CHILDREN model only. When you target this unit with the Heroic Intervention stratagem, that use is -1 CP.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -31052,7 +31087,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Once per battle, just after an enemy unit has selected its targets, the bearer can use this Enhancement. If it does, until the end of the phase, the bearer has a 3+ invulnerable save.",
+                    "$text": "Emperor’s Children Infantry model only. Once per battle, just after an enemy unit has selected its targets, the bearer can use this Enhancement. If it does, until the end of the phase, the bearer has a 3+ invulnerable save.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -31179,7 +31214,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the start of the battle, select one melee weapon equipped by the bearer; add 1 to the Attacks characteristic of that weapon. In addition, each time the bearer is selected to fight, it can use this Enhancement. If it does, when resolving those attacks add 1 to the Damage characteristic of that weapon and that weapon has the [^^Devastating Wounds^^] and [^^Hazardous^^] abilities.",
+                    "$text": "Emperor’s Children model only. At the start of the battle, select one melee weapon equipped by the bearer; add 1 to the Attacks characteristic of that weapon. In addition, each time the bearer is selected to fight, it can use this Enhancement. If it does, while resolving those attacks, add 1 to the Damage characteristic of that weapon and that weapon has the [devastating wounds] and [hazardous] abilities.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -31290,7 +31325,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time the bearer's unit Advances, do not make an Advance roll. Instead, until the end of the phase, add 6\" to the Movement characteristic of models in that unit. Each time a model in the bearer's unit makes a Normal, Advance or Fall Back move, it can move through enemy models. When doing so, it can move within Engagement Range of such models, but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed.",
+                    "$text": "Emperor’s Children or Keeper of Secrets model only. Each time the bearer’s unit Advances, do not make an Advance roll. Instead, until the end of the phase, add 6\" to the Move characteristic of models in that unit. Each time a model in the bearer’s unit makes a Normal, Advance or Fall Back move, it can move through enemy models. When doing so, it can move within Engagement Range of such models but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -31416,7 +31451,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the start of the Fight phase, you can select one enemy unit within Engagement Range of the bearer; that unit must take a Battle‑shock test, subtracting 1 from the result.",
+                    "$text": "^^**EMPEROR’S CHILDREN**^^ model only. At the start of the Fight phase, you can select one enemy unit within Engagement Range of the bearer; that unit must take a Battle-shock test, subtracting 1 from the result.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -31549,7 +31584,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Add 1\" to the Move characteristic of the bearer.\n",
+                    "$text": "Lord Exultant model only. Add 1\" to the Move characteristic of the bearer.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -31704,7 +31739,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Add 1 to the Strength and Attacks characteristics of the bearer’s melee weapons.",
+                    "$text": "Emperor’s Children Daemon Prince model only. Add 1 to the Strength and Attacks characteristics of the bearer’s melee weapons.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -31830,7 +31865,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time a model in the bearer’s unit makes a melee attack, you can ignore any or all modifiers to that attack’s Weapon Skill characteristic and any or all modifiers to the Hit roll and Wound roll.",
+                    "$text": "^^**EMPEROR’S CHILDREN**^^ model only. Each time a model in the bearer’s unit makes a melee attack, you can ignore any or all modifiers to that attack’s Weapon Skill characteristic and any or all modifiers to the Hit roll and Wound roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -31983,7 +32018,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "- This model has Deep Strike. \n- This unit’s ranged attacks have [IGNORES COVER].",
+                    "$text": "LORD KAKOPHONIST model only.\n\n▪ This model has Deep Strike.\n▪ This unit’s ranged attacks have [IGNORES COVER]",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -32134,7 +32169,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "This unit’s ranged attacks have +1 AP.",
+                    "$text": "LORD EXULTANT model only. This unit’s ranged attacks have +1 **AP**.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -32285,7 +32320,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "This model’s melee attacks have +1 S.",
+                    "$text": "LORD EXULTANT model only. This model’s melee attacks have +1 **S**.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]

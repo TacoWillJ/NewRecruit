@@ -7,7 +7,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 14004,
+    "revision": 14006,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1700,7 +1700,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 150
+            "value": 170
           },
           {
             "name": "Crusade Points",
@@ -1889,7 +1889,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "(Once per battle round, per unit)\nIn your Movement phase, select up to one friendly ^^**Space Wolves**^^ unit in strategic reserves. If you do, when that unit makes an ingress move, treat the current battle round number as being one higher than it actually is.",
+                "$text": "In your Movement phase, select up to one friendly ^^**ADEPTUS ASTARTES**^^ unit in **strategic reserves**. If you do, when that unit makes an **ingress move**, treat the current battle round number as being one higher than it actually is.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -2990,7 +2990,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "This model has the psychic abilities listed in the Psychic Abilities section.",
+                "$text": "This model has the psychic abilities listed in the Runic Abilities section.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -15274,7 +15274,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 365,
+            "value": 385,
             "conditions": [
               {
                 "id": "f400-1fa2-8969-b370",
@@ -15356,7 +15356,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time an attack targets this unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of this unit, subtract 1 from the Wound roll.",
+                "$text": "Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to wound rolls.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -15808,7 +15808,7 @@
                           {
                             "name": "pts",
                             "typeId": "51b2-306e-1021-d207",
-                            "value": 5
+                            "value": 10
                           }
                         ]
                       },
@@ -19102,7 +19102,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In the Fight phase, each time an attack targets a friendly WULFEN unit within 6\" of In the Fight phase, when a friendly ^^**Wulfen**^^ model within 6\" of this unit is destroyed, if that model's unit has not been selected to fight this phase, roll one D6:\n\n\n- On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",
+                "$text": "In the Fight phase, when a friendly Wulfen model within 6\" of this unit is destroyed, if that model’s unit has not been selected to fight this phase, roll one D6:\n\n▪ On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -19607,7 +19607,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 230,
+            "value": 240,
             "conditions": [
               {
                 "id": "75dd-2178-4086-f46e",
@@ -20031,7 +20031,7 @@
                       {
                         "name": "pts",
                         "typeId": "51b2-306e-1021-d207",
-                        "value": 5
+                        "value": 10
                       }
                     ]
                   }
@@ -30713,7 +30713,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Movement phase, at the start or end of this unit's move, select up to one friendly Space Wolves Vehicle model within 3\" of this model:\n- That ^^**Vehicle**^^ model **heals** D3 wounds.\n- That ^^**Vehicle**^^ model’s attacks can ignore modifiers to **hit rolls** and **wound rolls** until the start of your next Movement phase.\n\nYou cannot select the same ^^**Vehicle**^^ model for this ability more than once per phase.",
+                "$text": "In your Movement phase, at the start or end of this unit’s move, select up to one friendly Adeptus Astartes Vehicle model within 3\" of this model:\n\n▪ That ^^**VEHICLE**^^ model **heals** D3 wounds.\n▪ That ^^**VEHICLE**^^ model’s attacks can ignore modifiers to **hit rolls** and **wound rolls** until the start of your next Movement phase.\nYou cannot select the same ^^**VEHICLE**^^ model for this ability more than once per phase.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -33744,7 +33744,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 140
           },
           {
             "name": "Crusade Points",
@@ -34131,7 +34131,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Friendly Space Wolves units within 6\" of this unit:\n- Have +1 to advance rolls.\n- Have +1 to charge rolls.",
+                "$text": "Friendly ^^**ADEPTUS ASTARTES**^^ units within 6\" of this unit:\n\n▪ Have +1 to **advance rolls**.\n▪ Have +1 to **charge rolls**.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -38133,7 +38133,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 125
+            "value": 130
           },
           {
             "name": "Crusade Points",
@@ -38416,7 +38416,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 250,
+            "value": 275,
             "conditions": [
               {
                 "id": "8078-7a71-8c1a-2887",
@@ -38450,7 +38450,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 20,
+            "value": 30,
             "conditionGroups": [
               {
                 "type": "and",

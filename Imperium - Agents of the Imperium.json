@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 20001,
+    "revision": 20005,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -4446,7 +4446,7 @@
       {
         "name": "Assigned Agents",
         "id": "58c1-ec7a-74f5-26b9",
-        "description": "If your army Faction is not AGENTS OF THE IMPERIUM, but every model in your army has the IMPERIUM keyword, you can include AGENTS OF THE IMPERIUM units in your army even if they do not have the Faction keyword you selected in the Select Army Faction step. In this case, the maximum number of AGENTS OF THE IMPERIUM units you can include in your army depends on the battle size, as shown below.\n\nIncursion: 1 RETINUE, 1 CHARACTER, 1 REQUISITIONED\nStrike Force: 2 RETINUE, 2 CHARACTER, 1 REQUISITIONED\nOnslaught: 3 RETINUE, 3 CHARACTER, 2 REQUISITIONED\n\n\nNote that you can include AGENTS OF THE IMPERIUM DEDICATED TRANSPORT units in such an army as normal, but each unit must start the battle with one or more units embarked within it, or it cannot be deployed for that battle and will count as having been destroyed during the first battle round.",
+        "description": "If your Army Faction is ^^**AGENTS OF THE IMPERIUM**^^, then in the Select Detachment Rules step, you can select one or more of the available Detachments as normal.\n\nIf your Army Faction is not ^^**AGENTS OF THE IMPERIUM**^^, but every model in your army has the ^^**IMPERIUM**^^ keyword, you can include ^^**AGENTS OF THE IMPERIUM**^^ units in your army even if they do not have the Faction keyword you selected in the Select Army Faction step. In this case, the maximum number of ^^**AGENTS OF THE IMPERIUM**^^ units you can include in your army depends on the battle size, as shown below.\n\nBATTLE SIZE**RETINUE UNITS****CHARACTER UNITS****REQUISITIONED UNITS**Incursion**1****1****1**Strike Force**2****2****1**Onslaught**3****3****2**\nNote that you can include AGENTS OF THE IMPERIUM DEDICATED TRANSPORT units in such an army as normal, but each unit must start the battle with one or more units embarked within it, or it cannot be deployed for that battle and will count as having been destroyed during the first battle round.",
         "hidden": false,
         "modifiers": [
           {
@@ -4536,7 +4536,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 100
           }
         ],
         "infoLinks": [
@@ -4610,7 +4610,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 15,
+            "value": 25,
             "conditions": [
               {
                 "childId": "b00-cd86-4b4c-97ba",
@@ -5055,7 +5055,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "This model’s exitus rifle has the [ANTI‑MONSTER 4+] and [ANTI‑VEHICLE 4+] abilities.",
+                    "$text": "Vindicare Assassin models only. This model’s exitus rifle has the [ANTI-MONSTER 4+] and [ANTI-VEHICLE 4+] abilities.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -5256,7 +5256,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -5345,6 +5345,22 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditions": [
+              {
+                "childId": "b00-cd86-4b4c-97ba",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
               }
             ]
           }
@@ -5745,7 +5761,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time this model is targeted with the Grenades Stratagem, 1 mortal wound is inflicted for each D6 roll of 3+ instead of for each 4+",
+                    "$text": "Culexus Assassin models only. Each time this model is targeted with the Explosives Stratagem, 1 mortal wound is inflicted for each D6 roll of 3+ instead of for each 4+.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -5833,7 +5849,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -5957,7 +5973,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 10,
+            "value": 20,
             "conditions": [
               {
                 "childId": "b00-cd86-4b4c-97ba",
@@ -6044,7 +6060,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per battle, in your Movement phase, this model can use this ability before it makes a Normal move. If it does, until the end of the turn, add 6\" to this model's Movement characteristic and add 3 to the Attacks characteristic of this model's melee weapons.",
+                "$text": "Once per battle, in your Movement phase, this model can use this ability before it makes a Normal move. If it does, until the end of the turn, add 6\" to this model’s Move characteristic and add 3 to the Attacks characteristic of this model’s melee weapons.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -6258,7 +6274,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "You can target this unit with the **Heroic Intervention stratagem**, regardless of any other uses of that **stratagem** this phase. If you do: \n- That use is -1 CP. \n- That use does not prevent any uses of that stratagem on other units this phase.",
+                    "$text": "EVERSOR ASSASSIN model only. You can target this unit with the Heroic Intervention **stratagem**, regardless of any other uses of that **stratagem** this phase. If you do:\n\n▪ That use is -1 CP.\n▪ That use does not prevent any uses of that **stratagem** on other units this phase.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -6434,7 +6450,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 90
           }
         ],
         "infoLinks": [
@@ -6510,6 +6526,22 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditions": [
+              {
+                "childId": "b00-cd86-4b4c-97ba",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
               }
             ]
           }
@@ -6700,7 +6732,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Twice per battle, in your Movement phase, you can select one other friendly INFANTRY model that is on the battlefield and not within Engagement Range of one or more enemy units. The selected model is destroyed (ignoring any rules that are triggered when a model is destroyed) and this model is removed from the battlefield and set up again as close as possible to where that destroyed model was and not within Engagement Range of one or more enemy units. This ability cannot be used more than once in the same battle round.",
+                    "$text": "Callidus Assassin models only. Twice per battle, in your Movement phase, you can select one other friendly Infantry model that is on the battlefield and not within Engagement Range of one or more enemy units. The selected model is destroyed (ignoring any rules that are triggered when a model is destroyed) and this model is removed from the battlefield and set up again as close as possible to where that destroyed model was and not within Engagement Range of one or more enemy units. This ability cannot be used more than once in the same battle round.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -7359,7 +7391,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "If your army contains one or more models with this ability, after both players have deployed their armies, select up to D3 IMPERIUM BATTLELINE units from your army and redeploy them. When doing so, you can set those units up in Strategic Reserve, regardless of how many units are already in Strategic Reserve.",
+                "$text": "If your army includes one or more units with this ability, after both players have deployed their armies, select upto D3 IMpERIUM BATTlElINE units from your army and redeploy them. When doing so, you can set those units up in Strategic Reserves, regardless of how many units are already in Strategic Reserves.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -9846,7 +9878,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 80
           }
         ],
         "entryLinks": [
@@ -10102,6 +10134,22 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditions": [
+              {
+                "childId": "b00-cd86-4b4c-97ba",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
           }
         ],
         "profiles": [
@@ -10114,7 +10162,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a model in this unit makes an attack, re-roll a Wound roll of 1. If the target of that attack is an enemy unit within range of an objective marker, you can re-roll the Wound roll instead.",
+                "$text": "Each time a model in this unit makes an attack, re-roll a Wound roll of 1. If the target is within range of an objective marker, you can re-roll the Wound roll instead.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -10128,7 +10176,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per battle, when you select this unit as the target of the Grenade Stratagem, you can target one enemy unit visible to and within 18\" of this unit that is not within Engagement Range of any units from your army, instead of one within 8\".",
+                "$text": "Once per battle, when you select this unit as the target of the Explosives Stratagem, you can target one enemy unit visible to and within 18\" of this unit that is not within Engagement Range of any units from your army, instead of one within 8\".",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -10142,7 +10190,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per battle, when this unit is selected to shoot, until the end of the phase, ranged weapons equipped by this unit gain the [Ignores Cover] ability.",
+                "$text": "Once per battle, when this unit is selected to shoot, until the end of the phase, ranged weapons equipped by models in this unit gain the [IGNORES COVER] ability.\n\n**Designer’s Note:** Place one Gheistskull and one CAT Unit token next to this unit, removing each token once the relevant ability has been used.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -12717,7 +12765,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 80
           }
         ],
         "entryLinks": [
@@ -12995,7 +13043,7 @@
           },
           {
             "field": "51b2-306e-1021-d207",
-            "type": "decrement",
+            "type": "increment",
             "value": 5,
             "conditions": [
               {
@@ -14575,7 +14623,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 75
           }
         ],
         "entryLinks": [
@@ -14866,6 +14914,22 @@
                 "scope": "force",
                 "shared": true,
                 "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditions": [
+              {
+                "childId": "b00-cd86-4b4c-97ba",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -15930,6 +15994,13 @@
             "hidden": false,
             "targetId": "730a-dcfd-f2aa-cdd6",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "dac8-db46-1ef2-410b",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -16582,6 +16653,13 @@
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "ee86-db81-50ac-df1e",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -16718,13 +16796,13 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While this model is leading a unit, models in that unit have a 6+ invulnerable save, and 4+ invulnerable save against Psychic Attacks and attacks made by DAEMON models.",
+                "$text": "While this model is leading a unit, models in that unit have a 6+ invulnerable save, and a 4+ invulnerable save against Psychic Attacks and attacks made by ^^**DAEMON**^^ models.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
           },
           {
-            "name": "Spy Network",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "id": "19cd-fd4e-a442-e532",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -16732,7 +16810,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time your opponent gains a CP as the result of an ability, roll one D6: on a 2+, you also gain 1CP.",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -17301,6 +17379,13 @@
             "id": "21ec-a2bd-f775-36ee",
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "7650-a31f-9da2-53c8",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
             "type": "rule"
           }
         ],
@@ -18495,6 +18580,13 @@
             "hidden": false,
             "targetId": "45a6-4631-f66e-3ca2",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "3a4a-ca70-5066-2642",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -18822,6 +18914,20 @@
                 "name": "Base",
                 "$text": "32mm",
                 "typeId": "nr-base-size"
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "1985-9ac3-8d63-e5bc",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
+                "typeId": "9b8f-694b-e5e-b573"
               }
             ]
           }
@@ -25163,7 +25269,7 @@
                   {
                     "name": "Deathwatch Mission Tactics",
                     "id": "e9d9-5b1a-3377-bf4f",
-                    "description": "At the start of your Command phase, you can select one of the Mission Tactics found below. Until the start of your next Command phase, that Mission Tactic is active and its effects apply to all ^^Deathwatch^^ units in your army. Each Mission Tactic can only be selected once per battle.\n\n\n**Furor Tactics**\nWhile this Mission Tactic is active, weapons equipped by ^^Deathwatch^^ units from your army have the [SUSTAINED HITS 1] ability.\n\n\n**Malleus Tactics**\nWhile this Mission Tactic is active, weapons equipped by ^^Deathwatch^^ units from your army have the [LETHAL HITS] ability.\n\n\n**Purgatus Tactics**\nWhile this Mission Tactic is active, each time a ^^Deathwatch^^ model from your army makes an attack, on a Critical Wound, that attack has the [PRECISION] ability.",
+                    "description": "At the start of your Command phase, you can select one of the Mission Tactics listed below. Until the start of your next Command phase, that Mission Tactic is active and its effects apply to all DEATHwATCH units from your army. Each Mission Tactic can only be selected once per battle.Furor TacticsThe warriors of the Deathwatch are often sorely outnumbered by swarming foes, yet by striking for maximum indiscriminate carnage they soon even the odds.While this Mission Tactic is active, weapons equipped by DEATHWATCH units from your army have the [SUSTAINED HITS 1] ability.Malleus TacticsEven the largest behemoth has a weak point, and the Deathwatch find them all.While this Mission Tactic is active, weapons equipped by DEATHWATCH units from your army have the [LETHAL HITS] ability.Purgatus TacticsAdopting Purgatus tactics, the Deathwatch focus their ire upon the commanders of the enemy host.While this Mission Tactic is active, each time a DEATHWATCH model from your army makes an attack, on a Critical Wound, that attack has the [PRECISION] ability.",
                     "hidden": false
                   }
                 ]
@@ -25317,7 +25423,7 @@
                   {
                     "name": "Destroy the Daemonic",
                     "id": "e6e1-7189-70a5-f53b",
-                    "description": "Each time an ^^Inquisitor, Inquisitorial Agents^^ or ^^Ordo Malleus^^ model from your army makes an attack, re-roll a Hit roll of 1 and, if the target is a ^^Daemon^^ unit, re-roll a Wound roll of 1 as well.",
+                    "description": "Each time an INqUISITOR, INqUISITORIAl AGENTS or ORDO MAllEUS model from your army makes an attack, re-roll a Hit roll of 1 and, if the target of that attack is a ^^**DAEMON**^^ unit, re-roll a Wound roll of 1 as well.",
                     "hidden": false
                   }
                 ]
@@ -25471,7 +25577,7 @@
                   {
                     "name": "Extremis Sanction",
                     "id": "1da6-2e09-b9c2-9504",
-                    "description": "^^Officio Assassinorum^^ units from your army can use the Overkill, Soulless Horror and Shieldbreaker abilities twice per battle, instead of once per battle (but cannot use such an ability more than once in the same battle round). \n\nWhen mustering your army, each ^^Officio Assassinorum^^ unit from your army has the relevant Extremis ability, and you must increase the points cost of each of those units by the amount shown. If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.",
+                    "description": "Officio Assassinorum units from your army can use the Overkill, Soulless Horror and Shieldbreaker abilities twice per battle, instead of once per battle (but cannot use such an ability more than once in the same battle round).\n\nWhen mustering your army, each ^^**OFFICIO ASSASSINORUM**^^ unit from your army has the relevant Extremis ability shown on the right, and you must increase the points cost of each of those units by the amount shown. If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.",
                     "hidden": false
                   }
                 ]
@@ -25984,7 +26090,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of your Shooting phase, select one enemy unit within 12\" of and visible to this model. That enemy unit must take a Battle-shock test, subtracting 2 from the result if it is an INFANTRY unit; if the test is failed, that enemy unit suffers 3 mortal wounds.",
+                "$text": "At the start of your Shooting phase, select one enemy unit within 12\" of and visible to this model. That unit must take a Battle-shock test, subtracting 2 from the result if it is an ^^**INFANTRY**^^ unit. If the test is failed, that enemy unit suffers 3 mortal wounds. ",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -26703,7 +26809,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While this model is leading a unit, melee weapons equipped by that unit have the [SUSTAINED HITS 1] ability.",
+                "$text": "While this model is leading a unit, melee weapons equipped by models in that unit have the [SUSTAINED HITS 1] ability.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -27485,6 +27591,23 @@
         "modifiers": [
           {
             "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditions": [
+              {
+                "childId": "b00-cd86-4b4c-97ba",
+                "childName": "Imperium - Agents of the Imperium",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
             "type": "multiply",
             "value": 2,
             "conditions": [
@@ -27542,23 +27665,6 @@
                 "scope": "force",
                 "shared": true,
                 "type": "atLeast",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "field": "51b2-306e-1021-d207",
-            "type": "set",
-            "value": 60,
-            "conditions": [
-              {
-                "childId": "b00-cd86-4b4c-97ba",
-                "childName": "Imperium - Agents of the Imperium",
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "primary-catalogue",
-                "shared": true,
-                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -27670,7 +27776,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While an INQUISITOR model is leading this unit, each time an attack targets this unit, subtract 1 from the Wound roll.",
+                "$text": "While an Inquisitor model is leading this unit, each time an attack is made against this unit, subtract 1 from the Wound roll.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -29697,7 +29803,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this unit makes a Charge move, until the end of the turn, melee weapons equipped by models in this unit have the [LETHAL HITS] ability.",
+                "$text": "Each time a model in this unit makes a Charge move, until the end of the turn, melee weapons equipped by models in this unit have the [LETHAL HITS] ability.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -31103,7 +31209,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Units can disembark from this TRANSPORT after it has Advanced. Units that do so count as having made a Normal move that phase, and cannot declare a charge in the same turn, but can otherwise act normally.",
+                "$text": "Units can disembark from this ^^**TRANSPORT**^^ after it has Advanced. Units that do so make a shock disembark move (Core Rules, 18.07) for that disembarkation.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -32704,7 +32810,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 90
           }
         ],
         "entryLinks": [
@@ -32917,7 +33023,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 10,
+            "value": 20,
             "conditions": [
               {
                 "childId": "b00-cd86-4b4c-97ba",
@@ -32989,7 +33095,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "If you control an objective marker at the end of your Command phase and this unit is within range of that objective marker, that objective marker remains under your control, even if you have no models in range of it, until your opponent controls it at the start or end of any turn.",
+                "$text": "At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -33003,7 +33109,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per battle, you can target this unit with the Command Re-roll Stratagem for 0CP and can do so if you have already targeted a different unit with that Stratagem this phase.",
+                "$text": "Once per battle, you can target this unit with the Command Re-roll Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.\n\n**Designer’s Note:** Place an Incensor Cherub token next to the unit, removing it once this ability has been used.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -35036,7 +35142,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -38170,7 +38276,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this model ends a Normal move, you can select one enemy unit it moved over during that move and roll six D6: for each 5+, that unit suffers 1 mortal wound.",
+                "$text": "In your Movement phase, when this unit ends a normal move, select up to one enemy unit this unit moved over during that move and roll six D6:\n\n▪ For each 4+, that unit suffers 1 mortal wound.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -38902,7 +39008,7 @@
                         "characteristics": [
                           {
                             "name": "Description",
-                            "$text": "Ranged weapons equipped by the bearer have the [IGNORES COVER] ability.",
+                            "$text": "This unit’s ranged attacks have [IGNORES COVER].",
                             "typeId": "9b8f-694b-e5e-b573"
                           }
                         ]
@@ -39417,7 +39523,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a model in this unit makes an attack, re-roll a Hit roll of 1. If the target of that attack does not have the IMPERIUM or CHAOS keywords, you can re-roll the Hit roll instead.",
+                "$text": "This unit’s attacks can:\n\n▪ Re-roll hit rolls of 1.\n▪ Or: If the target of those attacks does not have ^^**IMPERIUM/CHAOS**^^, re-roll **hit rolls**.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -57052,6 +57158,13 @@
                 "value": "6+"
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "beb6-f2d5-fcee-529b",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -57104,7 +57217,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While this model is leading a unit, weapons equipped by models in that unit have the [LETHAL HITS] ability.",
+                "$text": "This unit’s attacks have [Sustained Hits 1].",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -57171,7 +57284,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "The first time this model is destroyed, roll one D6 at the end of the phase. On a 2+, set this model back up on the battlefield, as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with 1 wound remaining.",
+                "$text": "At the end of a phase in which this model is destroyed, roll one D6:\n\n▪ On a 2+, set this model back up on the battlefield as close as possible to where it was destroyed, unengaged with 3 wounds remaining.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -57654,6 +57767,13 @@
             "id": "d899-ff9d-6071-010e",
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "5ef6-1a60-790d-b4fd",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
             "type": "rule"
           }
         ],
@@ -60405,7 +60525,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per battle, you can target this unit with the Command Re-roll Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.",
+                "$text": "Once per battle, you can target this unit with the Command Re-roll Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.\n\n**Designer’s Note:** Place a Cherub token next to the unit, removing it once this ability has been used.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -65628,7 +65748,7 @@
           {
             "name": "Kill Team",
             "id": "ed36-3471-e179-07f0",
-            "description": "Each time an attack targets this unit, if it contains models with different Toughness characteristics, until the attacking unit has finished making its attacks, use the Toughness characteristic of the majority of the models in that unit when determining what roll is required for that attack to successfully wound. If two or more Toughness characteristics are tied for majority, use the highest value. \nFor the purposes of determining which models in this unit can embark within a ^^**Transport^^**, Gravis Veteran models take up the space of 2 models, but can otherwise embark within any ^^**Transport^^** their unit can embark within, even though similar models in other units have the ^^**Gravis^^** keyword. \n**Designer’s Note**: *While the abstractions in the above rule cause some models to behave differently to similar models in other units, they are designed to minimise complicated Transport rules.*",
+            "description": "Each time an attack targets this unit, if it contains models with different Toughness characteristics, until the attacking unit has finished making its attacks, use the Toughness characteristic of the majority of the models in that unit when determining what roll is required for that attack to successfully wound. If two or more Toughness characteristics are tied for majority, use the highest value.\n\nFor the purposes of determining which models in this unit can embark within a Transport, Kill Team Terminator models, Kill Team Outrider models, Kill Team Biker models and models equipped with a jump pack each take up the space of 2 models, but can otherwise embark within any ^^**TRANSPORT**^^ their unit can embark within, even though similar models in other units have the Terminator, Mounted or Jump Pack keywords.\n\nFor the purposes of interacting with terrain features, all models in units with this ability are considered ^^**INFANTRY**^^ models, even though similar models in other units may have the ^^**MOUNTED**^^ or ^^**JUMP PACK**^^ keywords.\n\n**Designer’s Note:** While the abstractions in the above rule cause some models to behave differently to similar models in other units, they are designed to minimise complicated movement, ^^**TRANSPORT**^^ and Benefit of Cover rules.",
             "hidden": false
           }
         ],
@@ -68511,6 +68631,13 @@
             "hidden": false,
             "targetId": "58c1-ec7a-74f5-26b9",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "286b-7427-c9bf-8652",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -69347,7 +69474,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Melee weapons equipped by the bearer have the [ANTI-INFANTRY 2+] and [ANTI-MONSTER 4+] abilities",
+                    "$text": "AGENTS OF THE IMPERIUM model only. Melee weapons equipped by the bearer have the [ANTI-INFANTRy 2+] and [ANTI-MONSTER 4+] abilities.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -69447,7 +69574,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "The bearer has the Feel No Pain 4+ ability.",
+                    "$text": "^^**AGENTS OF THE IMPERIUM**^^ model only. The bearer has the Feel No Pain 4+ ability.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -69554,7 +69681,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Models in the bearer's unit have the Deep Strike ability. In addition, you can target the bearer's unit with the Rapid Ingress Stratagem for 0CP.",
+                    "$text": "WATCH MASTER model only. Models in the bearer’s unit have the Deep Strike ability. In addition, you can target the bearer’s unit with the Rapid Ingress Stratagem for 0CP.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -69654,7 +69781,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the start of your opponent's Shooting phase, select one enemy VEHICLE unit (excluding TITANIC units) within 12\" of and visible to the bearer. That unit must take a Leadership test. If that test is passed, until the end of the phase, each time a model in that unit makes an attack, subtract 1 from the Hit roll. If that test is failed, that unit is not eligible to shoot this phase.",
+                    "$text": "^^**WATCH MASTER**^^ model only. At the start of your opponents Shooting phase, select one enemy ^^**VEHICLE**^^ unit (excluding ^^**TITANIC**^^ units) within 12\" of and visible to the bearer. That unit must take a Leadership test. If that test is passed, until the end of the phase, each time a model in that unit makes an attack, subtract 1 from the Hit roll; if that test is failed, that unit is not eligible to shoot this phase.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -69764,7 +69891,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "After both players have deployed their armies, select up to 3 AGENTS OF THE IMPERIUM units from your army and redeploy them. When doing so, you can set those units up in Strategic Reserves if you wish, regardless of how many units are already in Strategic Reserves.",
+                    "$text": "INqUISITOR or MINISTORUM PRIEST model only. After both players have deployed their armies, select up to three AGENTS OF THE IMPERIUM units from your army and redeploy them. When doing so, you can set those units up in Strategic Reserves if you wish, regardless of how many units are already in Strategic Reserves.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -69863,7 +69990,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "While an enemy unit is within 6\" of the bearer, each time it is selected to Fall Back it must first take a Leadership test. If that test is failed, that unit must Remain Stationary this phase instead.",
+                    "$text": "INqUISITOR model only. While an enemy unit is within 6\" of the bearer, each time it is selected to Fall Back it must first take a Leadership test. If that test is failed, that unit must Remain Stationary this phase instead.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -69964,7 +70091,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "While the bearer is leading a unit, each time a model in that unit makes an attack that targets a PSYKER unit, you can re-roll the Hit roll.",
+                    "$text": "INqUISITOR or MINISTORUM PRIEST model only. While the bearer is leading a unit, each time a model in that unit makes an attack that targets a PSyKER unit, you can re-roll the Hit roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -70074,7 +70201,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "The bearer's ranged weapons have the [DEVASTATING WOUNDS], [MELTA 1] and [PRECISION] abilities.",
+                    "$text": "INqUISITOR or MINISTORUM PRIEST model only. The bearers ranged weapons have the [DEVASTATING WOUNDS], [MELTA 1] and [PRECISION] abilities.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -70202,7 +70329,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Improve the bearer's Leadership and Wounds characteristics by 1. Once per battle, at the start of any phase, you can select one friendly Battle-shocked unit within 12\" of the bearer. That unit is no longer Battle-shocked.",
+                    "$text": "INqUISITOR model only. Improve the bearer’s Leadership and Wounds characteristics by 1. Once per battle, at the start of any phase, you can select one friendly Battle-shocked unit within 12\" of the bearer. That unit is no longer Battle-shocked.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -70372,7 +70499,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Add 1 to the Attacks characteristic of the bearer's melee weapons, and those weapons have the **[ANTI-DAEMON 3+]** ability.",
+                    "$text": "INqUISITOR model only. Add 1 to the Attacks characteristic of the bearers melee weapons, and those weapons have the [ANTI-DAEMON 3+] ability.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -70471,7 +70598,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "While an enemy unit is within 9\" of the bearer, worsen the Leadership characteristic of models in that unit by 1. In addition, while an enemy DAEMON unit is within 9\" of the bearer, each time a model in that DAEMON unit makes an attack, subtract 1 from the Hit roll and subtract 1 from the Wound roll.",
+                    "$text": "INqUISITOR model only. While an enemy unit is within 9\" of the bearer, worsen the Leadership characteristic of models in that unit by 1. In addition, while an enemy ^^**DAEMON**^^ unit is within 9\" of the bearer, each time a model in that ^^**DAEMON**^^ unit makes an attack, subtract 1 from the Hit roll and subtract 1 from the Wound roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -70570,7 +70697,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Once per battle, if the bearer is on the battlefield, you can use the Rapid Ingress Stratagem for 0CP. When doing so, you must target a GREY KNIGHTS TERMINATOR SQUAD unit from your army, and when using the Stratagem, that unit can be set up on the battlefield anywhere that is more than 6\" from all enemy units.",
+                    "$text": "INqUISITOR model only. Once per battle, if the bearer is on the battlefield, you can use the Rapid Ingress Stratagem for 0CP. When doing so, you must target a GREy KNIGHTS TERMINATOR SqUAD unit from your army, and when using that Stratagem, that unit can be set up anywhere on the battlefield that is more than 6\" away from all enemy units.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -70654,7 +70781,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time the bearer is selected to fight, roll three D6; for each 4+, one enemy unit within Engagement Range of the bearer suffers 1 mortal wound. Mortal wounds inflicted by this Enhancement are allocated as if they have the [PRECISION] ability.",
+                    "$text": "AGENTS OF THE IMPERIUM model only. Each time the bearer is selected to fight, roll three D6: for each 4+, one enemy unit within Engagement Range of the bearer suffers 1 mortal wound. Mortal wounds inflicted by this Enhancement are allocated as if they had the [PRECISION] ability.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -70738,7 +70865,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the start of the Declare Battle Formations step, you can select up to three AGENTS OF THE IMPERIUM INFANTRY units from your army (excluding GREY KNIGHTS TERMINATOR SQUAD units) - those units gain the Infiltrators ability.",
+                    "$text": "AGENTS OF THE IMPERIUM model only. At the start of the Declare Battle Formations step, you can select up to three AGENTS OF THE IMPERIUM INFANTRy units from your army (excluding GREy KNIGHTS TERMINATOR SqUAD units) - those units gain the Infiltrators ability.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -70838,7 +70965,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Once per battle round, you can target the bearer's unit with the Violent Acquisition, Masters of the Void or Close-quarters Barrage Stratagems for 0CP.",
+                    "$text": "VOIDFARERS model only. Once per battle round, you can target the bearer’s unit with the Violent Acquisition, Masters of the Void or Close-quarters Barrage Stratagems for 0CP.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -70938,7 +71065,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the start of the Declare Battle Formations step, you can select up to three VOIDFARERS units from your army - those units gain the Deep Strike ability.",
+                    "$text": "VOIDFARERS model only. At the start of the Declare Battle Formations step, you can select up to three ^^**VOIDFARERS**^^ units from your army - those units gain the Deep Strike ability.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]

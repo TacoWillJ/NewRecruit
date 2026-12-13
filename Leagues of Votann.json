@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 8005,
+    "revision": 8007,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -821,7 +821,7 @@
       {
         "name": "Prioritised Efficiency",
         "id": "351a-a702-9080-7f08",
-        "description": "If your Army Faction is ^^**Leagues of Votann^^**, ^^**Leagues of Votann^^** units from your army have one of two abilities: Hostile Acquisition or Fortify Takeover (see below). During the battle, which ability those ^^**Leagues of Votann^^** units have will change depending on how many Yield points (YP) you currently have:\n- At the start of the battle, your units have Hostile Acquisition until the start of your next Command phase.\n\n- At the end of your Command phase, if you have fewer than 7YP, your units have Hostile Acquisition until the start of your next Command phase.\n\n- At the end of your Command phase, if you have 7YP or more, your units have Fortify Takeover until the start of your next Command phase.\n\n**Hostile Acquisition**\n- Each time a model in this unit makes an attack that targets an enemy unit within range of one or more objective markers, add 1 to the Hit roll.\n\n- You can re‑roll Advance and Charge rolls made for this unit.\n\n**Fortify Takeover**\n- Each time a model in this unit makes an attack that targets an enemy unit, if this unit is within range of one or more objective markers you control, add 1 to the Hit roll.\n\n- Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic and this unit is not a Vehicle, subtract 1 from the Wound roll.\n\n\n**Yield Points**\nAt the end of each player’s Command phase, you gain 1YP if you control one or more objective markers within your deployment zone, and, from the second battle round onwards, you gain 1 additional YP for each of the following conditions you satisfy:\nYou control one or more objective markers not within your deployment zone.\nYou control two or more objective markers not within your deployment zone.\nYou control more objective markers than your opponent.\n\n\nIn your turn, YP gained in this way are always gained before checking which ability ^^**Leagues of Votann**^^ units from your army have.\n\n\nWhenever a rule allows you to spend YP, reduce the number of YP you have by that amount (your YP cannot go below 0), otherwise you cannot use that rule.",
+        "description": "If your Army Faction is ^^**LEAGUES OF VOTANN**^^, Leagues of Votann units from your army have one of two abilities: Hostile Acquisition or Fortify Takeover (see below). During the battle, which ability those ^^**LEAGUES OF VOTANN**^^ units have will change depending on how many Yield points (YP) you currently have:\n\n▪ At the start of the battle, your units have Hostile Acquisition until the start of your next Command phase.\n▪ At the end of your Command phase, if you have fewer than 7YP, your units have Hostile Acquisition until the start of your next Command phase.\n▪ At the end of your Command phase, if you have 7YP or more, your units have Fortify Takeover until the start of your next Command phase.\n\nHostile Acquisition\n\n▪ Each time a model in this unit makes an attack that targets an enemy unit within range of one or more objective markers, add 1 to the Hit roll.\n▪ You can re-roll Advance and Charge rolls made for this unit.\n\nFortify Takeover\n\n▪ Each time a model in this unit makes an attack that targets an enemy unit, if this unit is within range of one or more objective markers you control, add 1 to the Hit roll.\n▪ Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic and this unit is not a ^^**VEHICLE**^^, subtract 1 from the Wound roll.\n\nYield Points\nAt the end of each player’s Command phase, you gain 1YP if you control one or more objective markers within your deployment zone, and, from the second battle round onwards, you gain 1 additional YP for each of the following conditions you satisfy:\n\n▪ You control one or more objective markers not within your deployment zone.\n▪ You control two or more objective markers not within your deployment zone.\n▪ You control more objective markers than your opponent.\n\nIn your turn, YP gained in this way are always gained before checking which ability ^^**LEAGUES OF VOTANN**^^ units from your army have.\n\nWhenever a rule allows you to spend YP, reduce the number of YP you have by that amount (your YP cannot go below 0), otherwise you cannot use that rule.\n\n**Designer’s Note:** This means you can use rules that let you gain or spend YP to influence which ability your units have - Hostile Acquisition or Fortify Takeover - depending on which will be most beneficial to you. Remember that your army only changes ability at the end of your Command phase, so you will - sometimes need to plan ahead if you want your army to stay in or change ability.\n\n**Example:** In her third turn, Freida’s units had the Hostile Acquisition ability, as she had 6YP at the end of her Command phase. In her fourth turn, at the end of her Command phase, she controls one objective marker within her deployment zone, and one objective marker not within her deployment zone, and her opponent controls two objective markers. Freida gains 2YP, so she now has 8YP, and her units now have the Fortify Takeover ability instead.\n\nDuring her turn, Freida uses a Stratagem that allows her to spend YP. She spends 2YP, bringing her total down to 6YP. However, units from her army still have Fortify Takeover - it will only change if, at the end of her next Command phase, she still has fewer than 7YP.",
         "hidden": false
       },
       {
@@ -1121,7 +1121,7 @@
                   {
                     "name": "Assailed From Every Angle",
                     "id": "bbb9-77f9-7c5f-a964",
-                    "description": "^^**Leagues of Votann^^** units from your army have the following ability:\n\n**Guerrilla Adepts:** In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
+                    "description": "Friendly HERNKYN units have the following ability:\n\n**Guerrilla Adepts:** In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. That enemy unit is **assailed**:\n\n▪ Friendly ^^**LEAGUES OF VOTANN**^^ units’ ranged attacks that target an **assailed** enemy unit have [IGNORES COVER].",
                     "hidden": false
                   }
                 ]
@@ -1265,7 +1265,7 @@
                   {
                     "name": "Optimal Application",
                     "id": "3557-568d-4745-af79",
-                    "description": "At the end of your Command phase, you gain 1YP for each objective marker you control that is not within your deployment zone and has one or more ^^**Iron-Master^^** and/or ^^**Memnyr Strategist^^** models from your army within range of it (to a maximum of 2YP gained from this Detachment rule per turn).\n\nIn your Shooting phase, each time a ^^**Brôkhyr, Ironkin Steeljacks^^** or ^^**Arkanyst Evaluator^^** unit from your army is selected to shoot, you can spend 1YP. If you do, until the end of the phase, each time a model in that unit makes an attack, re-roll a Hit roll of 1.",
+                    "description": "▪ At the end of your Command phase, you gain 1YP for each objective marker you control that is not within your deployment zone.\n▪ Friendly BRÔKHYR/IRONKIN STEELJACKS/ARKANYST EVALUATOR units’ attacks can re-roll hit rolls of 1.\n▪ In your Shooting phase, when a friendly LEAGUES OF VOTANN unit is selected to shoot, you can spend 1YP. If you do, that unit’s attacks can re-roll **hit rolls** of 1.",
                     "hidden": false
                   }
                 ]
@@ -1337,7 +1337,7 @@
                   {
                     "name": "Fury from the Dêlve",
                     "id": "87c9-7c05-103b-ebe6",
-                    "description": "^^**Cthonian Beserks^^** units from your army have the Deep Strike ability.",
+                    "description": "Cthonian Beserks units from your army have the Deep Strike ability.\n\nKEYWORDS\n^^**CTHONIAN BESERKS**^^ units from your army gain the ^^**BATTLELINE**^^ keyword.",
                     "hidden": false
                   }
                 ]
@@ -1711,7 +1711,7 @@
                   {
                     "name": "Avatars of the Ancestors",
                     "id": "87f0-92ab-be8a-4df1",
-                    "description": "Friendly **KÂHL/EINHYR CHAMPION/EINHYR HEARTHGUARD/ÛTHAR THE DESTINED** units’ ranged attacks that target a unit within 9\" can re‑roll **wound rolls** of 1.",
+                    "description": "Friendly KÂHL/EINHYR CHAMPION/EINHYR HEARTHGUARD/ÛTHAR THE DESTINED units’ ranged attacks that target a unit within 9\" can re-roll wound rolls of 1.\n\nThis detachment has the HEARTHGUARD tag and cannot be taken with another ^^**HEARTHGUARD**^^ **detachment**.",
                     "hidden": false
                   }
                 ]
@@ -1952,6 +1952,13 @@
             "hidden": false,
             "targetId": "3ec4-7c77-e372-884e",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "24ea-e52f-5636-58b4",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -2033,7 +2040,7 @@
             ]
           },
           {
-            "name": "Grim Efficiency",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "id": "d3b8-a9b6-d4ff-013e",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -2041,7 +2048,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per battle round, when a friendly ^^**Leagues of Votann**^^ unit within 12\" of this model is targeted with a Stratagem, this model can use this ability. If it does, reduce the CP cost of that Stratagem by 1CP.",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -2589,7 +2596,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control, until your opponent's Level of Control over that is greater than yours at the end of a phase.",
+                "$text": "At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent’s Level of Control over that objective markers greater than yours at the end of a phase.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -7681,6 +7688,13 @@
             "hidden": false,
             "targetId": "3ec4-7c77-e372-884e",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "a247-4d91-7acb-5d96",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -8022,7 +8036,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per phase, one model from your army with this ability can use it when its unit destroys an enemy unit. If it does, gain 1YP.",
+                "$text": "Once per phase, one model from your army with this ability can use it when its unit destroys an enemy unit. If it does, you gain 1YP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -10019,7 +10033,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While this model is leading a unit, models in that unit have the Feel No Pain 5+ ability.",
+                "$text": "While this unit is leading a unit, models in that unit have the Feel No Pain 5+ ability.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -11398,7 +11412,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the end of your Movement phase, this model can repair one friendly ^^**Leagues of Votann Vehicle, Exoframe^^** or ^^**Ironkin Steeljacks^^** unit within 3\" of it. One model in that unit regains up to D3 lost wounds, or up to 3 lost wounds if this unit contains an Ironkin Assistant model. Each unit can only be repaired once per turn.",
+                "$text": "At the end of your Movement phase, this unit can repair one friendly Leagues of Votann Vehicle, Exoframe or Ironkin Steeljacks unit within 3\" of it. One model in that unit regains up to D3 lost wounds, or up to 3 lost wounds instead if this unit contains an Ironkin Assistant model. Each unit can only be repaired once per turn.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -15299,7 +15313,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a model in this unit is destroyed by a melee attack, if that model has not fought this phase, roll one D6, adding one to the result if units from your army have Fortify Takeover: on a 4+, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+                "$text": "Each time a model in this unit is destroyed by a melee attack, if that model has not fought this phase, roll one D6, adding 1 to the result if units from your army have Fortify Takeover: on a 4+, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -15928,7 +15942,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "In your Shooting phase, after this unit has shot, select one enemy unit (excluding ^^**Monsters**^^ and ^^**Vehicles^^**) that was hit by one or more of those attacks made with a mole grenade launcher. Until the start of your next Shooting phase, that enemy unit cannot be targeted with the Fire Overwatch Stratagem.",
+                        "$text": "In your Shooting phase, after this unit has shot, select one enemy unit (excluding ^^**MONSTERS**^^ and ^^**VEHICLES**^^) hit by one or more of those attacks made with a mole grenade launcher. Until the start of your next Shooting phase, that enemy unit cannot be targeted with the Fire Overwatch Stratagem.\n\n**Designer’s Note:** We recommend placing a Mole Grenade token next to that enemy unit as a reminder.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -18120,7 +18134,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "In your Shooting phase, you can select one **visible** enemy unit within 12\" of this unit. That enemy unit is **spotted**: \n- While a unit is spotted, that unit has +3\" **detection range**.",
+                        "$text": "PIONEERS unit only. In your Shooting phase, you can select one visible enemy unit within 12\" of this unit. That enemy unit is **spotted**:\n\n▪ While a unit is **spotted**, that unit has +3\" detection range.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -19030,7 +19044,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Units can disembark from this ^^**Transport^^** after it has Advanced. Units that do so count as having made a Normal move that phase, and cannot declare a charge in the same turn, but can otherwise act normally in the remainder of the turn.",
+                "$text": "Units can disembark from this ^^**TRANSPORT**^^ after it has Advanced. Units that do so make a shock disembark move (Core Rules, 18.07) for that disembarkation.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -19677,7 +19691,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "This unit’s ranged attacks have [IGNORES COVER].",
+                        "$text": "SAGITAUR unit only. This unit’s ranged attacks have [IGNORES COVER].",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -19811,7 +19825,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "This unit has MOBILE.",
+                        "$text": "SAGITAUR unit only. This unit has MOBILE.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -23952,7 +23966,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "This unit has -3\" **detection range**.",
+                        "$text": "YAEGIRS unit only. This unit has -3\" detection range",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -24107,6 +24121,13 @@
             "hidden": false,
             "targetId": "3ec4-7c77-e372-884e",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "a2d7-6d68-010b-83d9",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -24867,7 +24888,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the end of your Command phase, before you determine if units from your army have Hostile Acquisition or Fortify Takeover, for each objective marker you control that has one or more models with this ability in range of it, you can spend 1YP or gain 1YP.",
+                "$text": "At the end of your Command phase, before you determine if units from your army have Hostile Acquisition or Fortify Takeover, for each objective marker you control that has one or more models with this ability within range of it, you can spend 1YP or gain 1YP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -25584,7 +25605,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per turn, in your Shooting phase, one model with this ability can choose to use it when it is selected to shoot. If it does, you must spend 1YP and, until the end of the phase, ranged weapons equipped by that model have the [^^**Sustained Hits 1**^^] ability and, after that model has shot this phase, if one or more enemy units were destroyed by those attacks, you can gain up to 2YP.",
+                "$text": "Once per turn, in your Shooting phase, one model with this ability can use it when it is selected to shoot. If it does, you must spend 1YP and, until the end of the phase, ranged weapons equipped by that model have the [SUSTAINED HITS 1] ability and, after that model has shot this phase, if one or more enemy units were destroyed by those attacks, you can gain up to 2YP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -30398,7 +30419,7 @@
                         "characteristics": [
                           {
                             "name": "Description",
-                            "$text": "Up to twice per battle, in your Shooting phase, when this unit is selected to shoot, it can use this ability. If it does, until the end of the phase, each time a model in this unit makes an attack with its breacher ordnance, you can re-roll the Wound roll.",
+                            "$text": "Up to twice per battle, in your Shooting phase, when this unit is selected to shoot, it can use this ability. If it does, until the end of the phase, each time a model in this unit makes an attack with its breacher ordnance, you can re-roll the Wound roll.\n\n**Designer’s Note:** Place two breacher ordnance tokens next to the unit, removing one each time this unit uses this ability.",
                             "typeId": "9b8f-694b-e5e-b573"
                           }
                         ]
@@ -33020,6 +33041,13 @@
                 "value": "4+"
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "55a5-ebec-2073-24fa",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -33090,7 +33118,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Melee weapons equipped by models in this unit have the [^^Sustained Hits 1^^] ability.",
+                "$text": "Melee weapons equipped by models in this model’s unit have the [SUSTAINED HITS 1] ability.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -33104,7 +33132,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "You can target this model's unit with the Heroic Intervention Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.",
+                "$text": "You can target this unit with the Heroic Intervention stratagem, regardless of any other uses of that **stratagem** this phase. If you do:\n\n▪ That use is -1 CP.\n▪ That use does not prevent any uses of that **stratagem** on other units this phase.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -33623,7 +33651,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time a ranged attack targets the bearer’s unit, if the attacking model is within 12\" of the bearer’s unit, worsen the Armour Penetration characteristic of that attack by 1. If you spend 1YP, until the end of the phase, if the attacking model is within 18\" of the bearer’s unit, worsen the Armour Penetration characteristic of that attack by 1 instead.",
+                    "$text": "^^**LEAGUES OF VOTANN**^^ model only. Each time a ranged attack targets the bearer’s unit, if the attacking model is within 12\" of the bearer’s unit, worsen the Armour Penetration characteristic of that attack by 1. If you spend 1YP, until the end of the phase, if the attacking model is within 18\" of the bearer’s unit, worsen the Armour Penetration characteristic of that attack by 1 instead.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -33999,7 +34027,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "In your Shooting phase, after the bearer has shot, select one enemy unit (excluding TITANIC units) hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
+                    "$text": "Kâhl model only. In your Shooting phase, after the bearer has shot, select one enemy unit (excluding ^^**TITANIC**^^ units) hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -34115,7 +34143,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time a model in the bearer's unit makes an attack, re-roll a Wound roll of 1. Each time the bearer's unit is selected to shoot or fight, you can spend 3YP. If you do, until the end of the phase, each time a model in the bearer's unit makes an attack, add 1 to the Wound roll.",
+                    "$text": "^^**LEAGUES OF VOTANN**^^ model only. Each time a model in the bearer’s unit makes an attack, re-roll a Wound roll of 1. Each time the bearer’s unit is selected to shoot or fight, you can spend 3YP. If you do, until the end of the phase, each time a model in the bearer’s unit makes an attack, add 1 to the Wound roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -34231,7 +34259,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "In your Shooting phase, after the bearer's unit has shot, you gain 1YP for each assailed unit hit by one or more of those attacks (to a maximum of 3YP).",
+                    "$text": "^^**LEAGUES OF VOTANN**^^ model only. While your army is in Hostile Acquisition, this unit’s ranged attacks have [ASSAULT].",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -34347,7 +34375,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "In your Shooting phase, after this model has shot, select one ^^**Monster^^** or ^^**Vehicle^^** unit hit by one or more of those attacks; until the start of your next Shooting phase, that model is pinned.",
+                    "$text": "^^**LEAGUES OF VOTANN**^^ model only. In your Shooting phase, after the bearer’s unit has shot, select one enemy unit hit by those attacks. That enemy unit is **assailed**.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -34463,7 +34491,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Once per battle, at the end of your opponent's Fight phase, if the bearer is on the battlefield, it can use this Enhancement. If it does, select one ^^**Hernkyn^^** unit from your army, and, for every 2YP you just spent, select up to one additional ^^**Hernkyn^^** unit from your army. You can remove those units from the battlefield and place them into Strategic Reserves. You cannot select a unit that is within Engagement Range of one or more enemy units (excluding assailed units).",
+                    "$text": "^^**LEAGUES OF VOTANN**^^ model only. Once per battle, at the end of your opponent’s Fight phase, if the bearer is on the battlefield, it can use this Enhancement. If it does, you can spend up to 4YP. Select one Hernkyn unit from your army, and, for every 2YP you just spent, select up to one additional ^^**HERNKYN**^^ unit from your army. You can remove those units from the battlefield and place them into Strategic Reserves. You cannot select a unit that is within Engagement Range of one or more enemy units (excluding assailed units).",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -34579,7 +34607,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time a model in the bearer's unit makes an attack that targets an assailed unit, add 1 to the Wound roll.",
+                    "$text": "^^**LEAGUES OF VOTANN**^^ model only. Each time a model in the bearer’s unit makes an attack that targets an assailed unit, add 1 to the Wound roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -34695,7 +34723,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "**^^Leagues of Votann^^** model only. At the end of the turn, if the bearer is on the battlefield and you spent no YP in that turn, you gain 1YP.",
+                    "$text": "^^**LEAGUES OF VOTANN**^^ model only. At the end of the turn, if the bearer is on the battlefield and you spent no YP in that turn, you can gain 1YP.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -34943,7 +34971,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Once per turn, when you target the bearer's unit with the Command Re-roll Stratagem, the bearer can use this Enhancement. If it does, spend 1YP and reduces the CP cost of that Stratagem by 1CP.",
+                    "$text": "^^**LEAGUES OF VOTANN**^^ model only. Once per turn, when you target the bearer’s unit with the Command Re-roll Stratagem, the bearer can use this Enhancement. If it does, spend 1YP and reduce the CP cost of that use of that Stratagem by 1CP.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -35094,7 +35122,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Models in the bearer's unit have the Deep Strike abilty.",
+                    "$text": "Iron-master or Memnyr Strategist model only. Models in the bearer’s unit have the Deep Strike ability.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -35225,7 +35253,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "In your Shooting phase, after the bearer has shot, and in the Fight phase, after the bearer has fought, select one enemy ^^**Monster^^** or ^^**Vehicle**^^ unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
+                    "$text": "^^**LEAGUES OF VOTANN**^^ model only. In any phase, when this unit has attacked, you can select one enemy unit hit by those attacks. That enemy unit is **suppressed** until the start of your next Command phase:\n\n▪ While a unit is **suppressed**, that unit has -1 to hit rolls.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -35356,7 +35384,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time the bearer's unit is selected to shoot, if you spend YP using the Optimal Application Detachment rule when doing so, you can roll one D6: on a 2+, you gain 1YP.",
+                    "$text": "IRON-MASTER/MEMNYR STRATEGIST model only. This unit’s ranged attacks have [IGNORES COVER].",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -35507,7 +35535,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "While the bearer is leading a unit, add 1 to the Objective Control characteristic of models in that unit.",
+                    "$text": "Iron-master or Memnyr Strategist model only. While the bearer is leading a unit, add 1 to the Objective Control characteristic of models in that unit.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -35739,7 +35767,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "While the bearer is within 3\" of one or more friendly ^^**Leagues of Votann Artillery^^** units, the bearer has the Lone Operative ability, and each time one of those ^^**Artillery^^** units makes a ranged attack that targets an enemy unit visible to the bearer, add 1 to the Hit roll.",
+                    "$text": "^^**LEAGUES OF VOTANN**^^ model only. While the bearer is within 3\" of one or more friendly Leagues of Votann Artillery units, the bearer has the Lone Operative ability, and each time one of those ^^**ARTILLERY**^^ units makes a ranged attack that targets an enemy unit visible to the bearer, add 1 to the Hit roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -35855,7 +35883,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time the bearer's unit is selected to fight, the bearer can use this Enhancement. If it does, spend up to 2YP and, until the end of the phase, add the number of YP you just spent to the Damage characteristic of the bearer's melee weapons.",
+                    "$text": "^^**LEAGUES OF VOTANN**^^ model only. Each time the bearer’s unit is selected to fight, the bearer can use this Enhancement. If it does, spend up to 2YP and, until the end of the phase, add the number of YP you just spent to the Damage characteristic of the bearer’s melee weapons.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -35971,7 +35999,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Once per battle, in your Movement phase, if the bearer is on the battlefield, it can use this Enhancement. If it does, select one friendly ^^**Cthonian^^** unit that is in Reserves. Until the end of the phase, for the purposes of setting up that unit on the battlefield, treat the current battle round number as one higher than it actually is.",
+                    "$text": "^^**LEAGUES OF VOTANN**^^ model only. Once per battle, in your Movement phase, if the bearer is on the battlefield, it can use this Enhancement. If it does, select one friendly Cthonian unit that is in Reserves. Until the end of the phase, for the purposes of setting up that unit on the battlefield, treat the current battle round number as being one higher than it actually is.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -36102,7 +36130,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "In your Command phase, if the bearer's unit is in range of one or more objective markers you control that are not in your deployment zone, you can spend 1YP. If you do, roll one D6: on a 4+, you gain 1CP.",
+                    "$text": "Kâhl model only. In your Command phase, if the bearer’s unit is within range of one or more objective markers you control that are not within your deployment zone, you can spend 1YP. If you do, roll one D6: on a 4+, you gain 1CP.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -36218,7 +36246,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "In your Shooting phase, each time the bearer's unit is selected to shoot, if it disembarked from a ^^**Transport^^** this turn, or if you spend 2YP, until the end of the phase, ranged weapons equipped by model in that unit have the [**^^Sustained Hits 2^^**] ability.",
+                    "$text": "^^**LEAGUES OF VOTANN**^^ model only. In your Shooting phase, each time the bearer’s unit is selected to shoot, if it disembarked from a Transport this turn, or if you spend 2YP, until the end of the phase, ranged weapons equipped by models in that unit have the [sustained HITS 2] ability.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -36349,7 +36377,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "While the bearer's unit is wholly within 6\" of one or more friendly ^^**Leagues of Votann Transport^^** units, you can target the bearer's unit with the Fire Overwatch Stratagem for 0CP and hits are scored on an unmodified Hit roll of 5+ while resolving that Stratagem.",
+                    "$text": "Kâhl model only. While the bearer’s unit is wholly within 6\" of one or more friendly Leagues of Votann Transport units, you can target the bearer’s unit with the Fire Overwatch Stratagem for 0CP and hits are scored on unmodified Hit rolls of 5+ while resolving that Stratagem.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -36480,7 +36508,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time a friendly ^^**Leagues of Votann^^** model is repaired using the bearer's Forgewrought Expertise ability, that model regains one additional lost wound.",
+                    "$text": "Iron-master model only. Each time a friendly ^^**LEAGUES OF VOTANN**^^ model is repaired using the bearer’s Forgewrought Expertise ability, that model regains 1 additional lost wound.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -36611,7 +36639,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time an enemy unit is destroyed by the bearer’s unit, gain 2YP.",
+                    "$text": "Kâhl model only. Each time an enemy unit is destroyed by the bearer’s unit, gain 2YP.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -36742,7 +36770,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the end of your turn, if the bearer is on the battlefield and you gained fewer than 3YP this turn, you gain an amount of YP equal to the difference.",
+                    "$text": "Memnyr Strategist model only. At the end of your turn, if the bearer is on the battlefield and you gained fewer than 3YP this turn, you gain an amount of YP equal to the difference.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -36858,7 +36886,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time a model in the bearer’s unit makes an attack, re‑roll a Hit roll of 1. Each time the bearer’s unit is selected to shoot or fight, you can spend 3YP. If you do, until the end of the phase, each time a model in the bearer’s unit makes an attack, that attack has the [SUSTAINED HITS 1] ability.",
+                    "$text": "^^**LEAGUES OF VOTANN**^^ model only. Each time a model in the bearer’s unit makes an attack, re-roll a Hit roll of 1. Each time the bearer’s unit is selected to shoot or fight, you can spend 3YP. If you do, until the end of the phase, each time a model in the bearer’s unit makes an attack, that attack has the [SUSTAINED HITS 1] ability.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -36974,7 +37002,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the start of the Command phase, you can spend 3YP. If you do, until the end of the turn, while an enemy unit is within 3” of the bearer, subtract 1 from the Objective Control characteristic of models in that enemy unit.",
+                    "$text": "^^**LEAGUES OF VOTANN**^^ model only. At the start of the Command phase, you can spend 3YP. If you do, until the end of the turn, while an enemy unit is within 3\" of the bearer, subtract 1 from the Objective Control characteristic of models in that enemy unit.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -45876,7 +45904,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Each time the bearer is selected to shoot, for each ranged weapon equipped by the bearer (excluding Psychic weapons), if that weapon has an Armour Penetration characteristic of 0 or -1, it is improved to -2.",
+                        "$text": "^^**LEAGUES OF VOTANN**^^ model equipped with an Autoch-pattern combi-bolter only. Once per battle, when the bearer’s unit is selected to shoot, the bearer can use this Enhancement. If it does, spend up to 3YP and, until the end of the phase, add the number of YP you just spent to the Damage characteristic of the bearer’s ranged weapons.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]

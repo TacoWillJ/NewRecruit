@@ -7,7 +7,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 7003,
+    "revision": 7007,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -934,7 +934,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 145
           },
           {
             "name": "Crusade Points",
@@ -3495,7 +3495,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 175
+            "value": 160
           },
           {
             "name": "Crusade Points",
@@ -3690,7 +3690,7 @@
             "characteristics": [
               {
                 "name": "Descriptions",
-                "$text": "Start of your opponent's Movement phase, if this unit is not battle-shocked, you can make a psychic roll for this unit by rolling one D6. If you do:\n\n\n- On a 1, this unit is battle-shocked.\n- When an enemy unit within 6\" makes a fall-back move, that enemy unit must take a leadership roll. If that test is failed, that enemy unit must Remain Stationary.",
+                "$text": "Start of your opponent’s Movement phase, if this unit is not battle-shocked, you can make a **psychic roll** for this unit by rolling one D6. If you do:\n\n▪ On a 1, this unit is **battle-shocked**.\n▪ When an enemy unit within 6\" makes a fall-back move, that enemy unit must take a leadership roll. If that test is failed, that enemy unit must **Remain Stationary** (Core Rules, 09.04).",
                 "typeId": "1917-301f-5d49-2f76"
               }
             ]
@@ -4245,7 +4245,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 130
           },
           {
             "name": "Crusade Points",
@@ -4418,7 +4418,7 @@
             ]
           },
           {
-            "name": "Lord Regent of the Imperium Nihilus",
+            "name": "Warden of the Imperium Nihilus",
             "id": "56e5-d5ec-38c6-e113",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -7604,7 +7604,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 120
           },
           {
             "name": "Crusade Points",
@@ -7908,7 +7908,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 260,
+            "value": 240,
             "conditions": [
               {
                 "id": "4a95-a7bd-d401-9728",
@@ -12202,7 +12202,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 275,
+            "value": 290,
             "conditions": [
               {
                 "id": "91f1-bb67-e1ee-4bad",
@@ -12236,7 +12236,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 15,
+            "value": 20,
             "conditionGroups": [
               {
                 "type": "and",
@@ -13541,7 +13541,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 120
+            "value": 110
           },
           {
             "name": "Crusade Points",
@@ -13714,7 +13714,7 @@
             ]
           },
           {
-            "name": "Miraculous Savior",
+            "name": "Miraculous Saviour (Once per battle, per army)",
             "id": "9c8e-d8c0-5604-60f0",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -13722,7 +13722,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "(Once per battle, per army) At the end of your opponent's Charge phase (excluding the first battle round), you can select one enemy unit that made a charge move this phase. This unit can make an ingress move and must be set up engaged with that enemy unit. That move does not prevent this unit from being eligible to move",
+                "$text": "At the end of your opponent’s Charge phase (excluding the first battle round), select up to one enemy unit that made a charge move this phase. This unit can make an ingress move and must be set up engaged with that enemy unit. That move does not prevent this unit from being eligible to move.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -17053,6 +17053,20 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "Death Visions of Sanguinius",
+            "id": "e62e-20b0-5e20-59ee",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "In the Fight phase, when an enemy unit has fought, if this model was destroyed by those attacks, you can use this ability. If you do, roll one D6, with +2 to that roll if this model was engaged with an enemy ^^**WARLORD**^^ unit:\n\n▪ On a 2-3, that enemy unit suffers D3 mortal wounds.\n▪ On a 4-5, that enemy unit suffers 3 **mortal wounds**.\n▪ On a 6+, that enemy unit suffers D3+3 **mortal wounds**.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -17922,6 +17936,20 @@
               {
                 "name": "Description",
                 "$text": "This model can be attached to the following units:\nDeath Company Marines with Jump Packs",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Death Visions of Sanguinius",
+            "id": "d22c-7b81-e121-ece4",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "In the Fight phase, when an enemy unit has fought, if this model was destroyed by those attacks, you can use this ability. If you do, roll one D6, with +2 to that roll if this model was engaged with an enemy ^^**WARLORD**^^ unit:\n\n▪ On a 2-3, that enemy unit suffers D3 mortal wounds.\n▪ On a 4-5, that enemy unit suffers 3 **mortal wounds**.\n▪ On a 6+, that enemy unit suffers D3+3 **mortal wounds**.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]

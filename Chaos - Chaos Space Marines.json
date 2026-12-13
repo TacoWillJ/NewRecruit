@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 26004,
+    "revision": 26010,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -11120,7 +11120,7 @@
       {
         "name": "Dark Pacts",
         "id": "fd69-68cc-5d63-c84d",
-        "description": "If your Army Faction is ^^**Heretic Astartes**^^, each time a unit with this ability is selected to shoot or fight, it can make a Dark Pact. If it does, it must first take a Leadership test before any effects of the Dark Pact are resolved; if that test is failed, that unit suffers D3 mortal wounds. Then, select one of the following abilities for that unit’s weapons to gain until the end of the phase:\n■ [LETHAL HITS]\n■ [SUSTAINED HITS 1]",
+        "description": "If your Army Faction is ^^**HERETIC ASTARTES**^^, each time a unit with this ability is selected to shoot or fight, it can make a Dark Pact. If it does, it must first take a Leadership test before any effects of that Dark Pact are resolved; if that test is failed, that unit suffers D3 mortal wounds. Then, select one of the following abilities for that unit’s weapons to gain until the end of the phase:\n\n▪ [LETHAL HITS]\n▪ [SUSTAINED HITS 1]",
         "hidden": false,
         "modifiers": [
           {
@@ -11427,7 +11427,7 @@
                   {
                     "name": "Marks of Chaos",
                     "id": "009d-9d09-08c7-82e5",
-                    "description": "When mustering your army, when you select a ^^Heretic Astartes^^ unit to include in your army, if that unit is not an ^^Epic Hero^^ and does not already have one of the following keywords, you must select one for that unit to gain and note it on your Army Roster: ^^Khorne, Tzeentch, Nurgle, Slaanesh, Chaos Undivided^^.\n\n\nEach time a unit with one of these keywords gains a weapon ability as the result of a Dark Pact and does not fail the resulting Leadership test, until the end of the phase, that unit gains the associated ability below.\n\n\nRESTRICTIONS\n- You cannot select the ^^Khorne^^ keyword for a ^^Psyker^^ unit.\n- A **CHARACTER/EPIC HERO** unit can only be attached to a unit if both units share the same keyword from the list above.\n- A unit can only embark within (or start the battle embarked within) a ^^Transport^^ if both of those units share the same keyword from the list above.’",
+                    "description": "When mustering your army, when you select a ^^**HERETIC ASTARTES**^^ unit to include in your army, if that unit is not an EPIC HERO and does not already have one of the following keywords, you must select one for that unit and note it on your Army Roster: KHORNE. TZEENTCH, NURGLE, SLAANESH, CHAOS UNDIVIDED. Each time a unit with one of these keywords gains a weapon ability as the result of a Dark Pact and does not fail the resulting Leadership test, until the end of the phase, that unit gains the associated ability below.\n\nUNITS THAT GAINED [LETHAL HITS]\n\n▪ ^^**KHORNE:**^^ Each time a model in this unit makes a melee attack, an unmodified Hit roll of 5+ scores a Critical Hit.\n▪ ^^**TZEENTCH:**^^ Each time a model in this unit makes a ranged attack, an unmodified Hit roll of 5+ scores a Critical Hit.\n▪ ^^**CHAOS UNDIVIDED:**^^ Each time a model in this unit makes an attack, re-roll a Hit roll of 1.\n\nUNITS THAT GAINED [SUSTAINED HITS 1]\n\n▪ ^^**NURGLE:**^^ Each time a model in this unit makes a ranged attack, an unmodified Hit roll of 5+ scores a Critical Hit.\n▪ ^^**SLAANESH:**^^ Each time a model in this unit makes a melee attack, an unmodified Hit roll of 5+ scores a Critical Hit.\n▪ ^^**CHAOS UNDIVIDED:**^^ Each time a model in this unit makes an attack, re-roll a Hit roll of 1.\n\nRESTRICTIONS\n\n▪ You cannot select the ^^**KHORNE**^^ keyword for a Psyker unit.\n▪ A Character/EPIC HERO unit can only be attached to a unit if both units share the same keyword from the list above.\n▪ A unit can only embark within (or start the battle embarked within) a ^^**TRANSPORT**^^ if both of those units share the same keyword from the list above.",
                     "hidden": false
                   }
                 ]
@@ -11571,7 +11571,7 @@
                   {
                     "name": "Masters of Misdirection",
                     "id": "ea79-5d28-1dc3-b123",
-                    "description": "In the Declare Battle Formations step, you can select a number of ^^**Legionaries**^^ and ^^**Cultist Mob**^^ units from your army; until the end of the battle, those units, and any ^^**Character**^^ units attached to them (excluding ^^**Epic Heroes**^^), have the Infiltrator ability. The maximum number of units you can select in this way depends on the battle size, as shown below.\n\n\n**Battle Size | Legionaries | Cultist Mobs**\nIncursion | Up to 2 units | Up to 2 units\nStrike Force | Up to 3 units | Up to 3 units\nOnslaught | Up to 4 units | Up to 4 units",
+                    "description": "In the Declare Battle Formations step, you can select a number of LEGIONARIES and CULTIST MOB units from your army:\nuntil the end of the battle, those units, and any CHARACTER units attached to them (excluding EPIC HEROES), have the Infiltrators ability. The maximum number of units you can select in this way depends on the battle size, as shown below.\n**BATTLE SIZE****NUMBER OF UNITS****LEGIONARIES****CULTIST MOBS**Incursion **Up to 2 units ****Up to 2 units **Strike Force**Up to 3 units ****Up to 3 units **Onslaught**Up to 4 units ****Up to 4 units **",
                     "hidden": false
                   }
                 ]
@@ -11873,7 +11873,7 @@
                   {
                     "name": "Desperate Devotion",
                     "id": "bb86-b97c-b67c-a1b9",
-                    "description": "Each time a ^^**Damned**^^ unit from your army with the Dark Pacts ability is selected to make a Normal or Advance move or declare a charge (excluding units that arrived from Reserves this turn) it can make a Desperate Pact. If it does, until the end of the phase, add 2\" to the Move characteristic of models in that unit and add 2 to Charge rolls made for that unit.\n\n\nDesperate Pacts\nEach time a unit makes a Desperate Pact, it must first take a Leadership test; if that test is failed, the unit suffers D3 mortal wounds before any effects of the Desperate Pact are resolved.",
+                    "description": "Each time a DAMNED unit from your army with the Dark Pacts ability is selected to make a Normal or Advance move or declare a charge (excluding units that arrived from Reserves this turn), it can make a Desperate Pact (see below). If it does, until the end of the phase, add 2 to the Move characteristic of models in that unit and add 2 to Charge rolls made for that unit.\n\nDesperate Pacts\nEach time a unit makes a Desperate Pact, it must first take a Leadership test; if that test is failed, that unit suffers D3 mortal wounds before any effects of that Desperate Pact are resolved.",
                     "hidden": false
                   }
                 ]
@@ -11945,7 +11945,7 @@
                   {
                     "name": "Debt to the Soulforge",
                     "id": "2f24-2a2c-c245-fc6a",
-                    "description": "Each time a ^^**Heretic Astartes Daemon Vehicle**^^ model from your army makes a Dark Pact, it can invoke its contract. If it does, subtract 1 from the resulting Leadership test when making that Dark Pact and, until the end of the phase:\n- Each time a model in that unit makes a ranged attack, add 1 to the Wound roll.\n- Add 2 to the Attacks characteristic of melee weapons equipped by models in that unit.",
+                    "description": "Each time a HERETIC ASTARTES DAEMON VEHICLE unit from your army makes a Dark Pact, it can invoke its contract. If it does, subtract 1 from the resulting Leadership test when making that Dark Pact, and until the end of the phase:\n\n▪ Each time a model in that unit makes a ranged attack, add 1 to the Wound roll.\n▪ Add 2 to the Attacks characteristic of melee weapons equipped by models in that unit.",
                     "hidden": false
                   }
                 ]
@@ -12268,7 +12268,7 @@
                   {
                     "name": "Tyrannical Motivation",
                     "id": "bc4d-c9cb-320d-97ac",
-                    "description": "In your Command phase, select one of the following abilities. Until the start of your next Command phase, each ^^**Heretic Astartes Infantry**^^ unit from your army has that ability. At the start of each phase, if such a unit is visible to a friendly **^^Huron Blackheart**^^ model, until the end of the phase, it has both of the following abilities.\n\n\n**Huron's Elite**\nEach time a model in this unit makes an attack, add 1 to the Hit roll.\n\n\n**Mobile Marauders**\nThis unit is eligible to shoot and declare a charge in a turn in which it Fell Back. \n***Designer’s Note:** If a unit is gaining eligibility to shoot and declare a charge in a turn in which it Fell Back as a result of being visible to Huron Blackheart, but after making a Fall Back move it is no longer visible to Huron Blackheart, that unit will not be eligible to shoot in your Shooting phase or to declare a charge in your Charge phase unless it is visible again at the start of the respective phase.*",
+                    "description": "In your Command phase, select one of the following abilities. Until the start of your next Command phase, each Heretic Astartes Infantry unit from your army has that ability. At the start of each phase, if such a unit is visible to a friendly Huron Blackheart model, until the end of the phase, it has both of the following abilities.Huron’s EliteHand-picked by Huron Blackheart himself, these warriors strive to retain his favour with feats of arms.Each time a model in this unit makes an attack, add 1 to the **Hit roll**.Mobile MaraudersThe Red Corsairs utilise a highly mobile form of warfare and, under Huron’s watch, are relentless in their aggression.This unit is eligible to shoot and declare a charge in a turn in which it Fell Back.\n\n**Designer’s Note:** If a unit is gaining eligibility to shoot and declare a charge in a turn in which it Fell Back as a result of being **visible** to Huron Blackheart, but after making a **Fall Back move** it is no longer visible to Huron Blackheart, that unit will not be eligible to shoot in your Shooting phase or to declare a charge in your Charge phase unless it is visible again at the start of the respective phase.",
                     "hidden": false
                   }
                 ]
@@ -12424,7 +12424,7 @@
                   {
                     "name": "Warp Portals",
                     "id": "7cf3-44ec-95d2-564e",
-                    "description": "At the end of your opponent’s turn, you can select a number of ^^**Heretic Astartes Terminator, Obliterators**^^ and ^^**Mutilators^^** units from your army (excluding units that are within Engagement Range of one or more enemy units). The maximum number of units you can select depends on the battle size, as follows:\n\n\nIncursion - Up to 1 unit\nStrike Force - Up to 2 units\nOnslaught - Up to 3 units\n\n\nOnce you have made your selections, remove those units from the battlefield and place them into Strategic Reserves.",
+                    "description": "At the end of your opponent’s turn, you can select a number of Heretic Astartes Terminator, Obliterators and Mutilators units from your army (excluding units that are within Engagement Range of one or more enemy units). The maximum number of units you can select depends on the battle size, as follows:\n\n**BATTLE SIZE****NUMBER OF UNITS**IncursionUp to 1 unitStrike ForceUp to 2 unitsOnslaughtUp to 3 units\nOnce you have made your selections, remove those units from the battlefield and place them into Strategic Reserves.",
                     "hidden": false
                   }
                 ]
@@ -12702,7 +12702,7 @@
                   {
                     "name": "Prey on the Weak",
                     "id": "42b1-57e1-df1b-ea7e",
-                    "description": "- Friendly **HERETIC ASTARTES INFANTRY FLY** units’ attacks that target a **battle-shocked** unit or a unit at or below **half-strength** can re‑roll **hit rolls** of 1. \n- When an enemy unit’s attacks target a friendly **HERETIC ASTARTES INFANTRY FLY** unit, if that enemy unit is **battle-shocked** or at or below **half-strength**, those attacks have ‑1 to **hit rolls**. \nThis detachment has the NIGHTMARE tag and cannot be taken with another NIGHTMARE detachment.",
+                    "description": "▪ Friendly HERETIC ASTARTES INFANTRY FLY units’ attacks that target a battle-shocked unit or a unit at or below **half-strength** can re-roll hit rolls of 1.\n▪ When an enemy unit’s attacks target a friendly ^^**HERETIC ASTARTES INFANTRY FLY**^^ unit, if that enemy unit is **battle-shocked** or at or below **half-strength**, those attacks have -1 to **hit rolls**.\n\nThis detachment has the NIGHTMARE tag and cannot be taken with another ^^**NIGHTMARE**^^ **detachment**.",
                     "hidden": false
                   }
                 ]
@@ -13124,6 +13124,13 @@
             "hidden": false,
             "targetId": "fd69-68cc-5d63-c84d",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "2443-9c23-c23f-ff24",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -13185,13 +13192,13 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Command phase, select one Warmaster ability. Until the start of your next Command phase, this model has that ability.",
+                "$text": "In your Command phase, select one Warmaster ability (see left). Until the start of your next Command phase, this model has that ability.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
           },
           {
-            "name": "Dark Destiny",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "id": "c6c6-4956-b0e4-8e3c",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -13199,7 +13206,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this model makes a Dark Pact and does not fail the resulting **leadership roll**, if the result of that roll was 7+, you gain 1CP.",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -13213,7 +13220,7 @@
             "characteristics": [
               {
                 "name": "Ability",
-                "$text": "While a friendly HERETIC ASTARTES unit (excluding DAMNED units) is within 6\" of this model, each time a model in that unit makes an attack, you can re-roll the Hit roll.",
+                "$text": "While a friendly ^^**HERETIC ASTARTES**^^ unit is within 6\" (excluding DAMNED units) of this model, each time a model in that unit makes an attack, you can re-roll the Hit roll.",
                 "typeId": "2008-312b-5ac0-60ee"
               }
             ]
@@ -13862,7 +13869,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -13931,6 +13938,13 @@
             "id": "2500-242-d99d-42cf",
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "e0ed-c555-e279-b262",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
             "type": "rule"
           }
         ],
@@ -14007,7 +14021,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While this model is leading a unit, each time this model’s unit ends a Charge move, select one enemy unit within Engagement Range of this model’s unit and roll one D6 for each model in this model’s unit which is within Engagement Range of that enemy unit: for each 4+, that enemy unit suffers 1 mortal wound.",
+                "$text": "While this model is leading a unit, each time this model’s unit ends a Charge move, select one enemy unit within Engagement Range of this model’s unit and roll one D6 for each model in this models unit that is within Engagement Range of that enemy unit: for each 4+, that enemy unit suffers 1 mortal wound.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -14730,6 +14744,13 @@
                 "value": "5+"
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "fdc7-e591-e33a-a742",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -15234,6 +15255,13 @@
             "hidden": false,
             "targetId": "fd69-68cc-5d63-c84d",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "c7bc-deac-f854-3cf8",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -15594,7 +15622,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While this model is within 3\" of a friendly ^^**Heretic Astartes Infantry^^** unit, this model has **Lone Operative**.",
+                "$text": "While this model is within 3\" of one or more friendly Heretic Astartes Infantry units, this model has the Lone Operative ability.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -16178,6 +16206,13 @@
             "id": "4e78-3632-b3c9-b05d",
             "hidden": false,
             "targetId": "fd69-68cc-5d63-c84d",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "bc98-8a3c-3720-a548",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
             "type": "rule"
           }
         ],
@@ -18084,7 +18119,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -18173,7 +18208,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per turn, in your opponent's Shooting phase, when an enemy unit makes a ranged attacks that targets a friendly HERETIC ASTARTES unit within 3\" of this model, after that enemy unit has shot, this model can shoot as if it were your Shooting phase, but it must target only that enemy unit when doing so and can only do so if that enemy unit is an eligible target.",
+                "$text": "Once per turn, in your opponent's Shooting phase, when an enemy unit makes a ranged attack that targets a friendly ^^**HERETIC ASTARTES**^^ unit within 3\" of this model, after that enemy unit has shot, this model can shoot as if it were your Shooting phase, but it must target only that enemy unit when doing so, and can only do so if that enemy unit is an eligible target.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -20300,6 +20335,13 @@
             "hidden": false,
             "targetId": "73e9-284e-fd62-4056",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "47a1-643f-eaa7-b95b",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -20609,6 +20651,20 @@
               {
                 "name": "Description",
                 "$text": "Once per battle, at the start of the Fight phase, this model can use this ability. If it does, until the end of the phase, improve the Strength, Attacks, Armour Penetration and Damage characteristics of melee weapons equipped by this model by 1.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "08e7-a17e-4a99-60b5",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -21518,6 +21574,13 @@
             "hidden": false,
             "targetId": "7cb5-dd6b-dd87-ad3b",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "2b7a-bfca-36a6-c4fa",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -21827,6 +21890,20 @@
               {
                 "name": "Description",
                 "$text": "Each time an attack is allocated to this model, halve the Damage characteristic of that attack.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "8a29-f508-cb05-83e1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -24884,6 +24961,13 @@
             "id": "db3-926b-d725-9966",
             "hidden": false,
             "targetId": "fd69-68cc-5d63-c84d",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "35e9-185b-6a29-cae4",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
             "type": "rule"
           }
         ],
@@ -31929,7 +32013,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -32235,7 +32319,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 180,
+            "value": 165,
             "conditions": [
               {
                 "childId": "model",
@@ -35159,7 +35243,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent's level of Control over that objective marker is greater than yours at the start or end of any phase.",
+                "$text": "At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -36969,7 +37053,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 370,
+            "value": 390,
             "conditions": [
               {
                 "childId": "model",
@@ -37004,7 +37088,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 30,
+            "value": 40,
             "conditionGroups": [
               {
                 "type": "and",
@@ -39218,7 +39302,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -39944,7 +40028,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 120
           },
           {
             "name": "Crusade Points",
@@ -40675,7 +40759,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 130
           },
           {
             "name": "Crusade Points",
@@ -40973,7 +41057,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 280,
+            "value": 260,
             "conditions": [
               {
                 "childId": "model",
@@ -43160,7 +43244,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the end of the Fight phase, if one or more attacks made by this model that phase destroyed one or more enemy units, until the end of the battle, add 1 to the Attacks characteristic of this model’s weapons.",
+                "$text": "At the end of the Fight phase, if one or more attacks made by this model this phase destroyed one or more enemy units, until the end of the battle, add 1 to the Attacks characteristic of this model’s weapons.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -43486,7 +43570,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -45570,7 +45654,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -45861,7 +45945,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 225,
+            "value": 210,
             "conditions": [
               {
                 "childId": "model",
@@ -47581,7 +47665,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 115
           },
           {
             "name": "Crusade Points",
@@ -48513,7 +48597,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 125
           },
           {
             "name": "Crusade Points",
@@ -50276,7 +50360,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 150
           },
           {
             "name": "Crusade Points",
@@ -51563,6 +51647,13 @@
             "id": "f69b-415b-dd7a-336c",
             "hidden": false,
             "targetId": "7cb5-dd6b-dd87-ad3b",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "c28c-90f7-42be-3469",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
             "type": "rule"
           }
         ],
@@ -55450,7 +55541,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "If this unit begins the game in Strategic Reserves, it can be set up in the Reinforcements step of your first, second or third Movement phase, regardless of any mission rules. If this unit is in Strategic Reserves, for the purposes of setting it up on the battlefield, treat the current battle round number as being one higher than it actually is.",
+                "$text": "If this unit starts the game in Strategic Reserves, it can be set up in the Reinforcements step of your first, second or third Movement phase, regardless of any mission rules. If this unit is in Strategic Reserves, for the purposes of setting up this unit on the battlefield, treat the current battle round number as being one higher than it actually is.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -57223,7 +57314,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per turn, while this unit is leading a unit and contains a TRAITOR ENFORCER model, you can target that unit with the Fire Overwatch Stratagem for 0CP, and can do so even if you have already targeted a different unit from your army with that Stratagem this phase. Each time you use this ability, one Bodyguard model in that unit is destroyed.",
+                "$text": "Once per turn, while this unit is leading a unit and contains a ^^**TRAITOR ENFORCER**^^ model, you can target that unit with the Fire Overwatch Stratagem for 0CP, and can do so even if you have already targeted a different unit from your army with that Stratagem this turn. Each time you use this ability, one Bodyguard model in that unit is destroyed.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -58300,7 +58391,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a unit disembarks from this model after it has made a Normal move, that unit is still eligible to declare a charge this turn.",
+                "$text": "Each time a unit disembarks from this model after it has made a Normal move, that unit makes an assault disembark move (Core Rules, 18.06) for that disembarkation.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -58909,7 +59000,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 130
           },
           {
             "name": "Crusade Points",
@@ -60002,7 +60093,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 145
+            "value": 135
           },
           {
             "name": "Crusade Points",
@@ -60881,7 +60972,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 180
+            "value": 170
           },
           {
             "name": "Crusade Points",
@@ -63291,7 +63382,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While a friendly HERETIC ASTARTES unit is within 6\" of this model, each time that unit makes a Dark Pact, until the end of the phase, its weapons gain both abilities conferred by that pact (instead of only one).",
+                "$text": "While a friendly ^^**HERETIC ASTARTES**^^ unit is within 6\" of this model, each time that unit makes a Dark Pact, until the end of the phase, weapons equipped by models in that unit gain both abilities conferred by that pact (instead of only one).",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -63305,7 +63396,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "If this model is equipped with 2 melee weapons in addition to its close combat weapon, add 2 to the Attacks characteristics of those 2 weapons.",
+                "$text": "If this model is equipped with two melee weapons in addition to its close combat weapon, add 2 to the Attacks characteristic of those two weapons.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -64599,7 +64690,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 175
+            "value": 155
           },
           {
             "name": "Crusade Points",
@@ -66167,7 +66258,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -68346,7 +68437,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While an enemy unit (excluding VEHICLES) is within 3\" of this unit, subtract 1 from the Objective Control characteristic of models in that enemy unit.",
+                "$text": "While an enemy unit (excluding ^^**VEHICLE**^^ units) is within 3\" of this unit, subtract 1 from the Objective Control characteristic of models in that enemy unit.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -68593,7 +68684,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 170
+            "value": 180
           },
           {
             "name": "Crusade Points",
@@ -68878,7 +68969,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 330,
+            "value": 340,
             "conditions": [
               {
                 "childId": "model",
@@ -68983,7 +69074,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your opponent's Shooting phase, each time an enemy unit has shot, if any models from this unit were destroyed as a result of those attacks, this unit can make a Blood Surge move. To do so, roll one D6 and add 2 to the roll: models in this unit move a number of inches up to this result, but this unit must finish that move as close as possible to the closest enemy unit (excluding ^^**Aircraft^^**). When doing so, those models can be moved within Engagement Range of that enemy unit. This unit cannot make a Blood Surge move while it is Battle-shocked or within Engagement Range of one or more enemy units, and can only make one Blood Surge move per phase.",
+                "$text": "In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit was destroyed as a result of those attacks, this unit can make a surge move of up to D6+2\".",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -69996,7 +70087,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -70261,7 +70352,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 210,
+            "value": 190,
             "conditions": [
               {
                 "childId": "model",
@@ -70406,7 +70497,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a model in this unit makes a ranged attack, re-roll a Wound roll of 1. If the target of that attack is within range of an objective marker you do not control, you can re-roll the Wound roll instead.",
+                "$text": "Each time a model in this unit makes a ranged attack, re-roll a Wound roll of 1. If that attack targets a unit within range of an objective marker you do not control, you can re-roll the Wound roll instead.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -71950,7 +72041,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -72233,7 +72324,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 175,
+            "value": 190,
             "conditions": [
               {
                 "childId": "model",
@@ -72387,7 +72478,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, each time this unit is selected to shoot, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the start of your next turn, that unit is Afflicted.",
+                "$text": "In your Shooting phase, each time this unit is selected to shoot, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is Afflicted.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -100231,7 +100322,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -100334,6 +100425,13 @@
             "id": "cfd3-2a58-ef1a-f1ba",
             "hidden": false,
             "targetId": "fd69-68cc-5d63-c84d",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "8ce9-5d0c-7059-898d",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
             "type": "rule"
           }
         ],
@@ -100681,6 +100779,20 @@
               {
                 "name": "Description",
                 "$text": "While this model is leading a unit, each time that unit Piles In or Consolidates, each model in that unit can move up to 6\" instead of up to 3\".",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "6b46-e442-bab8-108b",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -101879,7 +101991,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, after this model has shot, select one enemy INFANTRY unit hit by one or more of those attacks. That unit must make a Battle-shock test.",
+                "$text": "In your Shooting phase, after this model has shot, select one enemy ^^**INFANTRY**^^ unit hit by one or more of those attacks. That unit must take a Battle-shock test.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -106247,7 +106359,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 150
           },
           {
             "name": "Crusade Points",
@@ -108566,7 +108678,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 150
+            "value": 140
           },
           {
             "name": "Crusade Points",
@@ -108752,7 +108864,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "While this unit's Garreon the Corpsemaster model is on the battlefield, in your Command phase, select one of the following: you can return one destroyed model (excluding ^^**Character**^^ models) to this unit, or, if one or more ^^**Heretic Astartes Infantry**^^ units from your army are below Starting Strength and within 3\" of this unit, you gain 1CP.",
+                    "$text": "While this unit’s Garreon the Corpsemaster is on the battlefield, in your Command phase, select one of the following: you can return 1 destroyed model (excluding ^^**CHARACTER**^^ models) to this unit, or, if one or more Heretic Astartes Infantry units from your army are below Starting Strength and within 3\" of this unit, you gain 1CP.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -110059,7 +110171,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 120
+            "value": 110
           },
           {
             "name": "Crusade Points",
@@ -110349,7 +110461,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 220,
+            "value": 200,
             "conditions": [
               {
                 "childId": "model",
@@ -111864,6 +111976,13 @@
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "1367-a863-7779-294d",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -112158,7 +112277,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this model's unit ends a Charge move, until the end of the turn, add 1 to the Strength characteristic of melee weapons equipped by this model and improve the Armour Penetration characteristic of those weapons by 1.",
+                "$text": "Each time this model’s unit ends a Charge move, until the end of the turn, add 1 to the Strength characteristic of melee weapons equipped by this model and improve the Armour Penetration characteristics of those weapons by 1.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -112172,7 +112291,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this unit declares a Charge that targets one or more units that are within range of one or more objective markers, you can re-roll the Charge roll.",
+                "$text": "When this unit declares a charge, If an enemy unit within range of an objective is within 12\" of this unit, you can use this ability. If you do:\n\n▪ This unit can re-roll that charge roll.\n▪ This unit must end that charge move engaged with one or more of those enemy units.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -117355,7 +117474,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 15
+            "value": 10
           },
           {
             "name": "Crusade Points",
@@ -117971,6 +118090,13 @@
             "id": "a457-e11e-deda-c9bc",
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "7dcf-a0d0-c152-6c2a",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
             "type": "rule"
           }
         ],
@@ -121566,7 +121692,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Add 1 to the Attacks and Strength characteristics of the bearer’s melee weapons. Each time the bearer’s unit makes a Dark Pact and does not fail the resulting Leadership test, roll one D3; until the end of the phase, add the result to the Attacks and Strength characteristics of the bearer’s melee weapons instead.",
+                    "$text": "Heretic Astartes Khorne model only. Add 1 to the Attacks and Strength characteristics of the bearer’s melee weapons. Each time the bearer’s unit makes a Dark Pact and does not fail the resulting Leadership test, roll one D3: until the end of the phase, add the result to the Attacks and Strength characteristics of the bearers melee weapons instead.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -121723,7 +121849,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time the bearer’s unit makes a Dark Pact and does not fail the resulting Leadership test, if the result of that test was 8 or more, you gain 1CP.",
+                    "$text": "Heretic Astartes Tzeentch model only. Each time the bearer’s unit makes a Dark Pact and does not fail the resulting Leadership test, if the result of that test was 8 or more, you gain 1CP.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -121880,7 +122006,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the end of the Fight phase, roll one D6 for every enemy unit within 3\" of the bearer, adding 1 to the result if the bearer’s unit made a Dark Pact that phase and did not fail the resulting Leadership test: on a 4+, that enemy unit suffers D3 mortal wounds.",
+                    "$text": "Heretic Astartes Nurgle model only. At the end of the Fight phase, roll one D6 for every enemy unit within 3\" of the bearer, adding 1 to the result if the bearer’s unit made a Dark Pact that phase and did not fail the resulting Leadership test: on a 4+, that enemy unit suffers D3 mortal wounds.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -122053,7 +122179,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "The bearer has the Feel No Pain 5+ ability. Each time the bearer shoots or fights, if the bearer’s unit made a Dark Pact this phase and did not fail the resulting Leadership test, after the bearer has resolved those attacks, select one enemy unit that was hit by one or more of those attacks; that enemy unit must take a Battle-shock test.",
+                    "$text": "Heretic Astartes Slaanesh model only. The bearer has the Feel No Pain 5+ ability. Each time the bearer shoots or fights, if the bearer’s unit made a Dark Pact this phase and did not fail the resulting Leadership test, after the bearer has resolved those attacks, select one enemy unit that was hit by one or more of those attacks; that enemy unit must take a Battle-shock test.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -122182,7 +122308,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time the bearer makes an attack that targets your focus of hatred, an unmodified successful wound roll of 5+ scores a Critical Wound.",
+                    "$text": "CHAOS LORD model only. Each time the bearer makes an attack that targets your focus of hatred, an unmodified successful Wound roll of 5+ scores a Critical Wound.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -122311,7 +122437,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "The bearer’s unit is eligible to shoot and declare a charge in a turn in which it Fell Back. Each time a model in the bearer’s unit makes an attack that targets your focus of hatred, if the bearer’s unit Fell Back this turn, add 1 to the Hit roll, and each time you select your focus of hatred as a target of that unit’s charge, add 1 to the Charge roll.",
+                    "$text": "HERETIC ASTARTES model only (excluding DAMNED models). The bearer’s unit is eligible to shoot and declare a charge in a turn in which it Fell Back. Each time a model in the bearer’s unit makes an attack that targets your focus of hatred, if the bearer’s unit Fell Back this turn, add 1 to the Hit roll, and each time you select your focus of hatred as a target of that unit’s charge, add 1 to the Charge roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -122440,7 +122566,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "While the bearer is on the battlefield, each time your focus of hatred is destroyed, roll one D6; on a 4+, you gain 1CP.",
+                    "$text": "HERETIC ASTARTES model only (excluding DAMNED models). While the bearer is on the battlefield, each time your focus of hatred is destroyed, roll one D6: on a 4+, you gain 1CP.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -122569,7 +122695,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Once per turn, you can re-roll one Hit roll, one Wound roll or one saving throw made for the bearer.",
+                    "$text": "HERETIC ASTARTES model only (excluding DAMNED models). Once per turn, you can re-roll one Hit roll, one Wound roll or one saving throw made for the bearer.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -122714,7 +122840,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "In the Declare Battle Formations step, you can set up the bearer in Reserves instead of setting it up on the battlefield. If you do, in one of your Movement phases, you can select one model in a friendly **LEGIONARIES** or **CHOSEN** unit that has two or more models remaining and is on the battlefield (excluding Attached units).. The selected model is destroyed (ignoring any rules that are triggered when a model is destroyed) and the bearer is set up as close as possible to where that model was destroyed and only within Engagement Range of any units if the destroyed model was in Engagement Range of those units. The bearer now attaches to that unit as its Leader.",
+                    "$text": "CHAOS LORD model only (excluding TERMINATOR and JUMP PACK models). In the Declare Battle Formations step, you can set the bearer up in Reserves instead of setting it up on the battlefield. If you do, in one of your Movement phases, you can select one model in a friendly LEGIONARIES or CHOSEN unit that has two or more models remaining and is on the battlefield (excluding Attached units). The selected model is destroyed (ignoring any rules that are triggered when a model is destroyed) and the bearer is set up as close as possible to where that model was destroyed and only within Engagement Range of any enemy units if the destroyed model was within Engagement Range of those units. The bearer now attaches to that unit as its Leader.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -122867,7 +122993,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Improve the Armour Penetration characteristic of the bearer's melee weapons by 1, and the bearer's melee weapons have the [PRECISION] ability.",
+                    "$text": "HERETIC ASTARTES INFANTRY model only. Improve the Armour Penetration characteristic of the bearer’s melee weapons by 1, and the bearer’s melee weapons have the [PRECISION] ability.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -123012,7 +123138,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "The bearer has the Stealth and Lone Operative abilities.",
+                    "$text": "HERETIC ASTARTES INFANTRY model only. The bearer has the Stealth and Lone Operative abilities.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -123141,7 +123267,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the start of your Command phase, you can select one other HERETIC ASTARTES INFANTRY CHARACTER model from your army (excluding EPIC HEROES). Until the start of your next Command phase, the bearer gains the PSYKER keyword, and replace the bearer's datasheet abilities with the datasheet abilities of the CHARACTER you selected.",
+                    "$text": "HERETIC ASTARTES INFANTRY model only. (Once per battle, per army) At the start of the first battle round, you can use this ability. If you do, select one other friendly HERETIC ASTARTES CHARACTER model: that model is **soul-linked** until the end of the battle. When this model is destroyed, if a friendly **soul-linked** model is on the battlefield, at the end of the phase, set this model back up on the battlefield as close as possible to where it was **destroyed**, unengaged, with 3 wounds remaining, and that friendly model is no longer **soul-linked**.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -123254,7 +123380,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the start of your Command phase, if the bearer is on the battlefield, roll one D6, adding one to the result if the bearer is wholly within 12\" of your opponent's deployment zone; on a 5+, you gain 1CP.",
+                    "$text": "^^**HERETIC ASTARTES**^^ model only. At the start of your Command phase, if the bearer is on the battlefield, roll one D6, adding 1 to the result if the bearer is wholly within 12\" of your opponent’s deployment zone: on a 5+, you gain 1 CP.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -123367,7 +123493,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time the bearer makes a melee attack, if the bearer is wholly within 12\" of your opponent's deployment zone, you can re-roll the Hit roll and you can re-roll the Wound roll.",
+                    "$text": "^^**HERETIC ASTARTES**^^ model only. Each time the bearer makes a melee attack, if the bearer is wholly within 12\" of your opponent’s deployment zone, you can re-roll the Hit roll and you can re-roll the Wound roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -123487,7 +123613,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Models in the bearer's unit have the Scouts 6\" ability.",
+                    "$text": "^^**HERETIC ASTARTES**^^ model only. Models in the bearers unit have the Scouts 6\" ability.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -123600,7 +123726,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "You can re-roll Advance rolls made for the bearer's unit, and the bearer's unit is eligible to shoot in a turn in which it Fell Back.",
+                    "$text": "^^**HERETIC ASTARTES**^^ model only. You can re-roll Advance rolls made for the bearer’s unit, and the bearer’s unit is eligible to shoot in a turn in which it Fell Back.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -123713,7 +123839,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "In the Fight phase, after the bearer has made its attacks, select one enemy unit hit by one or more of those attacks. That unit must take a Battle-shock test.",
+                    "$text": "^^**HERETIC ASTARTES**^^ model only. In the Fight phase, after the bearer has made its attacks, select one enemy unit hit by one or more of those attacks. That unit must take a Battle-shock test.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -123857,7 +123983,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Models in the bearer's unit have the Stealth ability.",
+                    "$text": "CHAOS LORD model only (excluding TERMINATOR models). Models in the bearer’s unit have the Stealth ability.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -123970,7 +124096,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "In your Command phase, select one friendly HERETIC ASTARTES VEHICLE unit within 12\" of the bearer. Until the start of your next Command phase, that unit has the Feel No Pain 6+ ability.",
+                    "$text": "^^**HERETIC ASTARTES**^^ model only. In your Command phase, select one friendly HERETIC ASTARTES VEHICLE unit within 12\" of the bearer. Until the start of your next Command phase, that unit has the Feel No Pain 6+ ability.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -124083,7 +124209,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the start of your Command phase, if the bearer is on the battlefield, roll one D6, adding 1 to the result for each Battle-shocked enemy unit that is on the battlefield: on a 5+, you gain 1CP.",
+                    "$text": "^^**HERETIC ASTARTES**^^ model only. At the start of your Command phase, if the bearer is on the battlefield, roll one D6, adding 1 to the result for each Battle-shocked enemy unit that is on the battlefield: on a 5+, you gain 1CP.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -124220,7 +124346,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Once per battle round, when a saving throw is failed for the bearer's unit, you can change the Damage characteristic of that attack to 0.",
+                    "$text": "CHAOS LORD model only (excluding JUMP PACK models). Once per battle round, when a saving throw is failed for the bearer’s unit, you can change the Damage characteristic of that attack to 0.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -124334,7 +124460,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time the bearer makes an attack while within range of an objective marker, add 1 to the Wound roll.",
+                    "$text": "^^**HERETIC ASTARTES**^^ model only. Each time the bearer makes an attack while within range of an objective marker, add 1 to the Wound roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -124447,7 +124573,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "In your Shooting phase, after the bearer has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, that enemy unit cannot have the Benefit of Cover.",
+                    "$text": "^^**HERETIC ASTARTES**^^ model only. In your Shooting phase, after the bearer has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, that enemy unit cannot have the Benefit of Cover.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -124592,7 +124718,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "The bearer's weapons have the [ANTI-VEHICLE 4+] and [ANTI-FORTIFICATION 4+] abilities.",
+                    "$text": "HERETIC ASTARTES INFANTRY model only. The bearers weapons have the [ANTI-VEHICLE 4+] and [ANTI-FORTIFICATION 4+] abilities.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -124721,7 +124847,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "In your Command phase, you can return up to D3 destroyed DAMNED models (excluding CHARACTER models) to the bearer's unit.",
+                    "$text": "DARK APOSTLE model only. In your Command phase, you can return up to D3 destroyed DAMNED models (excluding ^^**CHARACTER**^^ models) to the bearer’s unit.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -124861,7 +124987,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "While the bearer's unit is below its Starting Strength, add 1 to the Strength characteristic of melee weapons equipped by DAMNED models in that unit, and while that unit is Below Half-Strength, add 1 to the Attacks characteristic of those weapons as well.",
+                    "$text": "DARK APOSTLE or DAMNED model only. While the bearer’s unit is below its Starting Strength, add 1 to the Strength characteristic of melee weapons equipped by ^^**DAMNED**^^ models in that unit, and while that unit is Below Half-strength, add 1 to the Attacks characteristic of those weapons as well.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -125001,7 +125127,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "If every other model in the bearer's unit (excluding Dark Disciples) is DAMNED, you can re-roll Advance and Charge rolls made for the bearer's unit.",
+                    "$text": "DARK APOSTLE or DAMNED model only. If every other model in the bearer’s unit (excluding Dark Disciples) is ^^**DAMNED**^^, you can re-roll Advance and Charge rolls made for the bearer’s unit.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -125141,7 +125267,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "While the bearer is leading a unit with the Scouts 6” ability, every model in the bearer’s unit has the Scouts 6” ability.",
+                    "$text": "DARK APOSTLE or DAMNED model only. While the bearer is leading a unit with the Scouts 6\" ability, every model in the bearer’s unit has the Scouts 6\" ability.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -125406,7 +125532,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Add 4\" to the bearer's Move characteristic.",
+                    "$text": "WARPSMITH model only. Add 4\" to the bearer’s Move characteristic.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -125519,7 +125645,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "While the bearer is on the battlefield, each time an enemy unit within 12\" of the bearer is destroyed, roll one D6; on a 5+, you gain 1CP.",
+                    "$text": "^^**HERETIC ASTARTES**^^ model only. While the bearer is on the battlefield, each time an enemy unit within 12\" of the bearer is destroyed, roll one D6: on a 5+, you gain 1CP.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -125632,7 +125758,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time a HERETIC ASTARTES DAEMON VEHICLE from your army invokes its contract while within 3\" of the bearer:\n- If it suffers one or more mortal wounds as a result of that Dark Pact, add 1 to the number of mortal wounds it suffers.\n- Until the end of the phase, each time a model in that unit makes an attack, you can re-roll the Hit roll.",
+                    "$text": "HERETIC ASTARTES model only. Each time a HERETIC ASTARTES DAEMON VEHICLE unit from your army invokes its contract while within 3\" of the bearer:\n\n▪ If it suffers one or more mortal wounds as a result of that Dark Pact, add 1 to the number of mortal wounds it suffers.\n▪ Until the end of the phase, each time a model in that unit makes an attack, you can re-roll the Hit roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -126418,7 +126544,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "- This model has PSYKER. \n- This model’s weapons have [PSYCHIC].",
+                    "$text": "HERETIC ASTARTES model only (excluding ^^**KHORNE**^^ models).\n\n▪ This model has ^^**PSYKER**^^.\n▪ This model’s weapons have [PSYCHIC].",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -126579,7 +126705,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "This model’s melee attacks have [LANCE].",
+                    "$text": "HERETIC ASTARTES DAEMON model only (excluding ^^**KHORNE**^^ models). This model’s melee attacks have [LANCE].",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -126715,7 +126841,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Models in the bearer's unit have the Stealth ability.\n\nWhile the bearer’s unit is within range of one or more objective markers you control, that unit can only be selected as the target of a ranged attack if the attacking model is within 18\".",
+                    "$text": "Chaos Lord model only. Models in the bearer’s unit have the Stealth ability.\n\nWhile the bearer’s unit is within range of one or more objective markers you control, that unit can only be selected as the target of a ranged attack if the attacking model is within 18\".",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -126980,7 +127106,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Models in the bearer’s unit have the Scouts 6\" ability.\n",
+                    "$text": "Chaos Lord Jump Pack model only. Models in the bearer’s unit have the Scouts 6\" ability. In the Declare Battle Formations step, the bearer can be attached to a Warp Talons unit.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -127094,7 +127220,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the start of the Fight phase, each enemy unit within Engagement Range of the bearer must take a Battle‑shock test, subtracting 1 from the result.",
+                    "$text": "^^**HERETIC ASTARTES**^^ model only. At the start of the Fight phase, each enemy unit within Engagement Range of the bearer must take a Battle-shock test, subtracting 1 from the result.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -127222,7 +127348,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "The bearer’s unit has both abilities from the Tyrannical Motivation Detachment rule.",
+                    "$text": "^^**HERETIC ASTARTES**^^ model only (excluding Damned models). The bearer’s unit has both abilities from the Tyrannical Motivation Detachment rule.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -127350,7 +127476,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time the bearer’s unit is set up after disembarking from a ^^**Transport**^^ that has made a Normal move this turn, the bearer’s unit is still eligible to declare a charge.",
+                    "$text": "^^**HERETIC ASTARTES**^^ model only (excluding Damned models). Each time the bearer’s unit is set up after disembarking from a Transport that has made a Normal move this turn, the bearer’s unit makes an assault disembark move (Core Rules, 18.06) for that disembarkation.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -127478,7 +127604,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time the bearer’s unit is set up on the battlefield, each enemy unit within 6” of the bearer’s unit (or within 12” if the bearer’s unit was set up using the Deep Strike ability) takes a Battle‑shock test.",
+                    "$text": "^^**HERETIC ASTARTES**^^ model only (excluding Damned models). Each time the bearer’s unit is set up on the battlefield, each enemy unit within 6\" of the bearer’s unit (or within 12\" if the bearer’s unit was set up using the Deep Strike ability) takes a Battle-shock test.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -127600,7 +127726,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "The bearer has the Infiltrators ability.",
+                    "$text": "^^**HERETIC ASTARTES**^^ model only. The bearer has the Infiltrators ability.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -127713,7 +127839,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Once per battle round, after your Vendetta target is destroyed, if the bearer is on the battlefield, you can select one enemy unit visible to the bearer. That enemy unit becomes your Vendetta target until you select a new one.",
+                    "$text": "^^**HERETIC ASTARTES**^^ model only. Once per battle round, after your Vendetta target is destroyed, if the bearer is on the battlefield, you can select one enemy unit visible to the bearer. That enemy unit becomes your Vendetta target until you select a new one.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -127835,7 +127961,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Ranged weapons equipped by models in the bearer’s unit have the [IGNORES COVER] ability.",
+                    "$text": "^^**HERETIC ASTARTES**^^ model only. Ranged weapons equipped by models in the bearer’s unit have the [IGNORES COVER] ability.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -127963,7 +128089,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "In a turn in which the bearer’s unit chose to Default to Doctrine, until the end of the turn, each time a model in this unit makes an attack, you can re‑roll the Hit roll.",
+                    "$text": "Heretic Astartes Terminator model only. In a turn in which the bearer’s unit chose to Default to Doctrine, until the end of the turn, each time a model in this unit makes an attack, you can re-roll the Hit roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -128076,7 +128202,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Add 1 to Advance and Charge rolls made for the bearer’s unit.",
+                    "$text": "^^**HERETIC ASTARTES**^^ model only. Add 1 to Advance and Charge rolls made for the bearer’s unit.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -128205,7 +128331,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Once per battle, you can target the bearer’s unit with the Rapid Ingress Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.",
+                    "$text": "^^**HERETIC ASTARTES**^^ model only (excluding Damned models). Once per battle, you can target the bearer’s unit with the Rapid Ingress Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -128355,7 +128481,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time the bearer’s unit is set up on the battlefield, until the end of the turn, you can re‑roll Charge rolls made for that unit.",
+                    "$text": "^^**HERETIC ASTARTES**^^ model with the Deep Strike ability only. Each time the bearer’s unit is set up on the battlefield, until the end of the turn, you can re-roll Charge rolls made for that unit.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -128505,7 +128631,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "The bearer’s unit can be set up using the Deep Strike ability in the Reinforcements step of your first, second or third Movement phase, regardless of any mission rules.",
+                    "$text": "^^**HERETIC ASTARTES**^^ model with the Deep Strike ability only. The bearer’s unit can be set up using the Deep Strike ability in the Reinforcements step of your first, second or third Movement phase, regardless of any mission rules.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -128732,7 +128858,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Improve the Attacks, Strength and Armour Penetration characteristics of the bearer’s weapons by 1. In addition, each time the bearer’s unit is set up on the battlefield from Reserves, until the end of the turn, improve the Damage characteristic of the bearer’s weapons by 1.",
+                    "$text": "^^**HERETIC ASTARTES**^^ model with the Deep Strike ability only. Improve the Attacks, Strength and Armour Penetration characteristics of the bearer’s weapons by 1. In addition, each time the bearer’s unit is set up on the battlefield from Reserves, until the end of the turn, improve the Damage characteristic of the bearer’s weapons by 1.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -128859,7 +128985,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the start of your Command phase, if the bearer is on the battlefield, roll one D6, adding 1 to the result if the bearer is within range of an objective marker you control: on a 4+, you gain 1CP.",
+                    "$text": "^^**HERETIC ASTARTES**^^ model only (excluding Damned models). At the start of your Command phase, if the bearer is on the battlefield, roll one D6, adding 1 to the result if the bearer is within range of an objective marker you control: on a 4+, you gain 1CP.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -129061,7 +129187,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Models in the bearer’s unit have the ^^**Soul Forge**^^ keyword.",
+                    "$text": "^^**HERETIC ASTARTES**^^ model only (excluding Damned models). Models in the bearer’s unit have the Soul Forge keyword.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -129188,7 +129314,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time the bearer makes an attack, an unmodified Hit roll of 5+ scores a Critical Hit.",
+                    "$text": "^^**HERETIC ASTARTES**^^ model only (excluding Damned models). Each time the bearer makes an attack, an unmodified Hit roll of 5+ scores a Critical Hit.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -129315,7 +129441,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Add 3” to the range of the bearer’s Warpsmith, Master of Mechanisms and Enrage Machine Spirits abilities.",
+                    "$text": "Warpsmith model only. Add 3\" to the range of the bearer’s Warpsmith, Master of Mechanisms and Enrage Machine Spirits abilities.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -129459,7 +129585,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "- This model has DAEMON. \n- This model’s melee attacks have +1 A.",
+                    "$text": "CHAOS LORD WITH JUMP PACK model only.\n\n▪ This model has ^^**DAEMON**^^.\n▪ This model’s melee attacks have +1 **A**.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -129590,7 +129716,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "- When this unit uses its **Dark Pacts** ability, this unit can re‑roll **Leadership rolls**.\n- In your Shooting phase, when this unit has shot, if this unit used its **Dark Pacts** ability and if those attacks **destroyed** an enemy model, this unit **heals** 3 wounds.",
+                    "$text": "WARPSMITH model only.\n\n▪ When this unit uses its Dark Pacts ability, this unit can re-roll Leadership rolls.\n▪ In your Shooting phase, when this unit has shot, if this unit used its **Dark Pacts** ability and if those attacks destroyed an enemy model, this unit heals 3 wounds",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -129721,7 +129847,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "When this unit is **selected to shoot**, select one enemy unit within 24\" of this unit. That enemy unit has +6\" **detection range** until this unit has shot.",
+                    "$text": "WARPSMITH model only. When this unit is selected to shoot, select one enemy unit within 24\" of this unit. That enemy unit has +6\" detection range until this unit has shot.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -129859,7 +129985,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "This unit has 5+ InSv.",
+                    "$text": "CHAOS LORD WITH JUMP PACK model only. This unit has 5+ InSv.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]

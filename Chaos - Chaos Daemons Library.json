@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 21001,
+    "revision": 21005,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1902,7 +1902,7 @@
         "characteristics": [
           {
             "name": "Description",
-            "$text": "Each time this unit ends a Charge move, you can declare it will perform a Seductive Gambit. If you do, until the end of the turn, this unit does not have the Fights First ability, but instead, each time a model in this unit makes an attack, you can re‑roll the Hit roll and you can re‑roll a Wound roll of 1.",
+            "$text": "Legiones Daemonica Slaanesh units from your army have the following ability:\n\n**Seductive Gambit:** Each time this unit ends a Charge move, you can declare it will perform a Seductive Gambit. If you do, until the end of the turn, this unit does not have the Fights First ability, but instead, each time a model in this unit makes an attack, you can re-roll the Hit roll and you can re-roll a Wound roll of 1.",
             "typeId": "9b8f-694b-e5e-b573"
           }
         ],
@@ -2755,7 +2755,7 @@
                   {
                     "name": "First Prince of Chaos",
                     "id": "78ed-576b-c0bf-0182",
-                    "description": "Abilities for this Detachment are linked to the relevant units.",
+                    "description": "Units from your army have the relevant abilities presented below.\n\nMURDERER’S COWLThe most murderous seek not to hide in the Dark Master’s pall. The shadows extend before them, offering a rapid route to slaughter.SHADOW LEGION KHORNE units only. This unit is eligible to shoot and declare a charge in a turn in which it Advanced.PENUMBRAL PUPPETRYMutative agents of change, touched by the Dark Master’s umbral aura, summon illusory magicks to confound and confuse their desperate foes.SHADOW LEGION TZEENTCH units only.\n\n▪ In your opponent’s Shooting phase, when an enemy unit is **selected to shoot**, friendly ^^**SHADOW LEGION TZEENTCH**^^ units more than 12\" from that enemy unit have **Stealth** until that unit has shot.\n▪ Melee attacks that target this unit have -1 to **hit rolls**.\nGLOAM ROTBorne upon the gloaming wisp of Be’lakor’s shadow, this debilitating curse atrophies muscle and withers flesh, greatly weakening its victims.SHADOW LEGION NURGLE units only. Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the **Wound roll**.SHADOW’S CARESSThe Dark Master’s shadow falls across his thralls, masking their approach.SHADOW LEGION SLAANESH units only. Enemy units cannot target this unit with **snap shooting** attacks.DISCIPLES OF BE’LAKORBe’lakor’s immortal ego draws into his orbit those as yet unclaimed by any one Chaos God. Their hate-filled pacts are made to the entire fell pantheon, and the dangerous boons they receive see them plunged along paths of perpetual night straight into the enemy’s midst.SHADOW LEGION UNDIVIDED units only.\n\n▪ This unit has the **Dark Pacts** army rule, and can use it as described in Codex: Chaos Space Marines, even though your Army Faction is not ^^**HERETIC ASTARTES**^^. If this unit is BE’LAKOR, it automatically passes the **Leadership test** required for Dark Pacts.\n▪ SHADOW LEGION HERETIC ASTARTES models in this unit have the **Deep Strike** ability.",
                     "hidden": false
                   }
                 ]
@@ -3239,6 +3239,13 @@
             "hidden": false,
             "targetId": "9d61-cb44-2518-f584",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "141d-7f46-bca0-0a7c",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -3768,7 +3775,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 320
+            "value": 310
           },
           {
             "name": "Crusade Points",
@@ -3893,6 +3900,13 @@
             "hidden": false,
             "targetId": "b864-9b7d-e224-f6be",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "9f3a-2121-26c0-d24e",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -5627,7 +5641,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 55
           }
         ],
         "entryLinks": [
@@ -8441,7 +8455,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -12188,6 +12202,13 @@
             "hidden": false,
             "targetId": "d4db-ebd5-8c2f-3616",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "c1aa-b1b8-b5a1-fa0d",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -12324,7 +12345,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "The area of the battlefield within 6\" of this model is considered to be within your army’s Shadow of Chaos.",
+                "$text": "The area of the battlefield within 6\" of this model is within your army’s Shadow of Chaos.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -15479,7 +15500,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 165
+            "value": 190
           },
           {
             "name": "Crusade Points",
@@ -15970,7 +15991,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While a friendly LEGIONES DAEMONICA unit is within 6\" of this model, models in that unit have the Stealth ability.",
+                "$text": "While a friendly LEGIONES DAEMONICA unit is within 6\" of this unit, that unit is **shrouded**:\n\n▪ While a unit is **shrouded**, when an enemy unit is selected to shoot, friendly **shrouded** units more than 12\" from that enemy unit have Stealth until that unit has shot.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -15999,6 +16020,62 @@
               {
                 "name": "Description",
                 "$text": "While this model is within 3\" of one or more friendly ^^**Legiones Daemonica^^** Infantry units, this model has the Lone Operative ability.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Daemon Prince of Khorne",
+            "id": "23c5-1813-ed43-00ad",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "If this model has the ^^**KHORNE**^^ keyword, add 2 to the Strength characteristic of this model’s hellforged weapons.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Daemon Prince of Tzeentch",
+            "id": "17e9-904f-a00b-c75d",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "If this model has the ^^**TZEENTCH**^^ keyword, add 3 to the Attacks characteristic of this model’s infernal cannon.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Daemon Prince of Nurgle",
+            "id": "afb8-d5da-70a6-20a3",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "If this model has the ^^**NURGLE**^^ keyword, add 1 to this model’s Toughness characteristic.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Daemon Prince of Slaanesh",
+            "id": "22ce-14f6-a41c-882a",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "If this model has the ^^**SLAANESH**^^ keyword, add 2\" to this model’s Move characteristic.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -16743,7 +16820,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 190
+            "value": 175
           },
           {
             "name": "Crusade Points",
@@ -17249,6 +17326,62 @@
               {
                 "name": "Description",
                 "$text": "Each time this model is selected to fight, select one of the following abilities. Until the end of the phase, this model’s hellforged weapons have that ability:\n■ [LETHAL HITS]\n■ [PRECISION]\n■ [SUSTAINED HITS 1]",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Daemon Prince of Khorne",
+            "id": "437a-de10-7117-136b",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "If this model has the ^^**KHORNE**^^ keyword, add 2 to the Strength characteristic of this model’s hellforged weapons.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Daemon Prince of Tzeentch",
+            "id": "dc05-848c-5e38-1b5a",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "If this model has the ^^**TZEENTCH**^^ keyword, add 3 to the Attacks characteristic of this model’s infernal cannon.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Daemon Prince of Nurgle",
+            "id": "0ec2-025d-c20e-7a29",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "If this model has the ^^**NURGLE**^^ keyword, add 1 to this model’s Toughness characteristic.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Daemon Prince of Slaanesh",
+            "id": "5d06-d017-b3a1-3795",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "If this model has the ^^**SLAANESH**^^ keyword, add 2\" to this model’s Move characteristic.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -17991,7 +18124,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 305
+            "value": 285
           },
           {
             "name": "Crusade Points",
@@ -18089,6 +18222,13 @@
             "hidden": false,
             "targetId": "7213-ada6-8b04-e001",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "78f5-772d-e244-df11",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -18196,7 +18336,7 @@
             ]
           },
           {
-            "name": "One Head Looks Forward",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "id": "7b59-bde5-96c3-d746",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -18204,7 +18344,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the end of your Command phase, if this model is on the battlefield, take a Leadership test for this model; if that test is passed, you gain 1CP.",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -18218,7 +18358,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per turn, when your opponent targets a unit from their army within 12\" of this model with a stratagem, you can use this ability. If you do, increase the CP cost of that use of that stratagem by 1CP.",
+                "$text": "Once per turn, when your opponent targets a unit from their army within 12\" of this model with a stratagem, you can use this ability. If you do, increase the CP cost of the use of that stratagem by 1CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -18659,7 +18799,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 320
+            "value": 310
           },
           {
             "name": "Crusade Points",
@@ -18809,6 +18949,13 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "98b4-de95-492f-c5f6",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -19868,7 +20015,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 105
+            "value": 95
           },
           {
             "name": "Crusade Points",
@@ -21832,7 +21979,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per battle round, after a Hit roll, a Wound roll or a saving throw is made for this model, you can change the result of that roll to a 6.",
+                "$text": "Once per battle round, after a Hit roll, a Wound roll, or a saving throw is made for this model, you can change the result of that roll to an unmodified 6.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -23401,7 +23548,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 125
+            "value": 115
           }
         ],
         "entryLinks": [
@@ -27906,7 +28053,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           }
         ],
         "entryLinks": [
@@ -28817,7 +28964,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 280
+            "value": 270
           },
           {
             "name": "Crusade Points",
@@ -28929,6 +29076,13 @@
                 "value": "6+"
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "fda1-d9fc-2a0d-16a1",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -29044,7 +29198,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of the Fight phase, you can select one enemy unit within 24\" of and visible to this model. Until the end of the phase, each time an attack made by a NURGLE LEGIONES DAEMONICA model is allocated to a model in that unit, add 1 to the Damage characteristic of that attack.",
+                "$text": "At the start of the Fight phase, you can select one enemy unit within 24\" and visible to this model. Until the end of the phase, each time an attack made by a Nurgle Legiones Daemonica model is allocated to a model in that unit, add 1 to the Damage characteristic of that attack.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -29469,7 +29623,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 265
+            "value": 255
           },
           {
             "name": "Crusade Points",
@@ -29608,6 +29762,13 @@
                 "value": "6+"
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "8fa1-16a4-794b-1652",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -34159,7 +34320,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -34546,7 +34707,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "If you control an objective marker at the end of your Command phase and this unit is within range of that objective marker, that objective marker remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of any turn.",
+                "$text": "At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -34997,7 +35158,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 45
+            "value": 40
           },
           {
             "name": "Crusade Points",
@@ -36434,7 +36595,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 100
           }
         ],
         "entryLinks": [
@@ -36726,7 +36887,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 220,
+            "value": 200,
             "conditions": [
               {
                 "childId": "model",
@@ -38044,6 +38205,13 @@
             "hidden": false,
             "targetId": "25c8-c84a-4f3d-7b60",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "5720-fb16-1176-5a59",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -38915,6 +39083,13 @@
             "hidden": false,
             "targetId": "1d4c-b5d1-2e67-43f6",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "3add-cc7e-5202-33ec",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -40983,7 +41158,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -42223,7 +42398,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -43593,7 +43768,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While a friendly **^^Slaanesh Legions Daemonica**^^ unit is within 6\" of this model, melee weapons in that unit have the [^^SUSTAINED HITS 1^^] ability.",
+                "$text": "While a friendly Slaanesh Legiones Daemonica unit is within 6\" of this model, melee weapons in that unit have the [SUSTAINED HITS 1] ability.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -44946,7 +45121,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -45413,7 +45588,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of the Fight phase, each enemy unit within Engagement Range of one of more units from your army with this ability must take a Battle-shock test, subtracting 1 from the result if that enemy unit is Below Half-strength.",
+                "$text": "At the start of the Fight phase, each enemy unit within Engagement Range of one or more units from your army with this ability must take a Battle-shock test, subtracting 1 from the result if that enemy unit is Below Half-strength.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -46093,7 +46268,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 190,
+            "value": 180,
             "conditions": [
               {
                 "childId": "model",
@@ -64328,7 +64503,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Models in the bearer's unit have the Scouts 9\" ability.",
+                    "$text": "Shadow Legion model only. Models in the bearer’s unit have the Scouts 9\" ability.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -64458,7 +64633,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "While an enemy unit is within Engagement Range of the bearer’s unit, subtract 1 from the Objective Control characteristic of models in that enemy unit.",
+                    "$text": "Shadow Legion model only. While an enemy unit is within Engagement Range of the bearer’s unit, subtract 1 from the Objective Control characteristic of models in that enemy unit.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -64588,7 +64763,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the end of the Fight phase, if the bearer’s unit destroyed one or more enemy units this phase and is not within Engagement Range of one or more enemy units, you can remove the bearer’s unit from the battlefield and place it into Strategic Reserves.",
+                    "$text": "Shadow Legion model only. At the end of the Fight phase, if the bearer’s unit destroyed one or more enemy units this phase and is not within Engagement Range of one or more enemy units, you can remove the bearer’s unit from the battlefield and place it into Strategic Reserves.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -64718,7 +64893,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the start of the Fight phase, select one enemy unit within Engagement Range of the bearer’s unit and roll one D6: on a 2‑5, that enemy unit suffers D3 mortal wounds; on a 6, that enemy unit suffers 3 mortal wounds.",
+                    "$text": "Shadow Legion model only. At the start of the Fight phase, select one enemy unit within Engagement Range of the bearer’s unit and roll one D6: on a 2-5, that enemy unit suffers D3 mortal wounds; on a 6, that enemy unit suffers 3 mortal wounds.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -64899,7 +65074,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "When this unit is **selected to fight**, if this unit made a **charge move** this turn, you can use this ability. If you do, when determining which models in this unit can fight, friendly models that are within 3\" of enemy units **engaged** with this unit can target those enemy units,",
+                    "$text": "LEGIONES DAEMONICA MOUNTED unit only. When this unit is selected to fight, if this unit made a charge move this turn, you can use this ability. If you do, when determining which models in this unit can fight, friendly models that are within 3\" of enemy units engaged with this unit can target those enemy units.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -65087,7 +65262,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "This model has +2 W.",
+                    "$text": "LEGIONES DAEMONICA CHARACTER model only (excluding MONSTER units). This model has +2 **W**.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -65275,7 +65450,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "This unit has +1\" M.",
+                    "$text": "LEGIONES DAEMONICA MOUNTED unit only. This unit has +1\" **M**.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -71705,7 +71880,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "This unit’s attacks have +1 S.",
+                    "$text": "LEGIONES DAEMONICA BATTLELINE unit only. This unit’s attacks have +1 **S**.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -71824,7 +71999,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "When you target this unit with the Heroic Intervention/Fire Overwatch stratagem, that use is -1 CP.",
+                    "$text": "LEGIONES DAEMONICA BATTLELINE unit only. When you target this unit with the Heroic Intervention/Fire Overwatch **stratagem**, that use is -1 CP.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]

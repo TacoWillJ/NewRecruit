@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 3002,
+    "revision": 3008,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1269,6 +1269,13 @@
             "hidden": false,
             "targetId": "384f-e5ff-31a2-1295",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "0c78-aa68-c651-943d",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -1550,7 +1557,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Command phase, you can select one friendly TERMAGANTS unit within 6\" of this model and return up to D3+3 destroyed TERMAGANT models to that unit. A TERMAGANTS unit cannot be selected for this ability more than once per phase.",
+                "$text": "In your Command phase, you can select one friendly Termagants unit within 6\" of this model and return up to D3+3 destroyed models to that unit. A ^^**TERMAGANTS**^^ unit cannot be selected for this ability more than once per phase.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -2138,6 +2145,13 @@
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "5472-04ed-b3da-ede6",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -2215,7 +2229,7 @@
             ]
           },
           {
-            "name": "Hive Commander",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "id": "ba65-9542-51dd-8200",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -2223,7 +2237,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of your Command phase, if this model is on the battlefield, you gain 1CP",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -2237,7 +2251,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per turn, when your opponent targets a unit from their army within 12\" of this model with a **stratagem**, you can use this ability. If you do increase the CP cost of that use of that **stratagem** by 1CP.",
+                "$text": "If this model is your ^^**WARLORD**^^, each time your opponent targets a unit from their army with a Stratagem, if that unit is within 12\" of this model, increase the cost of that use of that Stratagem by 1CP.\n\n**Designer’s Note:** This ability takes precedence over the Lord of Deceit ability presented in the Balance Dataslate June 2024.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -2628,7 +2642,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 85
           }
         ],
         "entryLinks": [
@@ -3322,7 +3336,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 140
           },
           {
             "name": "Crusade Points",
@@ -10531,6 +10545,13 @@
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "440b-007b-fb59-8a0d",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -10826,7 +10847,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "If one or more Neurotyrants from your army are on the battlefield when you unleash the Shadow in the Warp, subtract 1 from the Battle-shock test each enemy unit on the battlefield must take as a result.",
+                "$text": "If one or more models from your army with this ability are on the battlefield when you unleash the Shadow in the Warp, subtract 1 from the Battle-shock test each enemy unit on the battlefield must take as a result.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -10840,7 +10861,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Command phase, you can select up to two friendly **^^Tyranids^^** units within 18\" of this model’s unit. Until the start of your next Command phase, the selected units are always considered to be within Synapse Range of your army.\n\n**Designer's Note:** *Place a Neuroloid token next to each select unit to remind you.*",
+                "$text": "In your Command phase, you can select up to two friendly ^^**TYRANIDS**^^ units within 18\" of this model’s unit. Until the start of your next Command phase, the selected units are always considered to be within Synapse Range of your army.\n\n**Designer’s Note:** Place a Neuroloid token next to each selected unit to remind you.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -13242,7 +13263,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 55
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -13528,7 +13549,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 110,
+            "value": 140,
             "conditions": [
               {
                 "childId": "model",
@@ -13569,7 +13590,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Friendly **TYRANIDS** units within 6\" of this unit have **Stealth**.",
+                "$text": "While a friendly ^^**TYRANIDS**^^ unit is within 6\" of this unit, that unit is **shrouded**:\n\n▪ While a unit is **shrouded**, when an enemy unit is selected to shoot, friendly **shrouded** units more than 12\" from that enemy unit have Stealth until that unit has shot.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -14283,7 +14304,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While this unit is within Synapse Range of your friendly **^^Tyranids^^** unit (excluding **^^Neurogaunt^^** units), it has the **^^Synapse^^** keyword.",
+                "$text": "While this unit is within Synapse Range of a friendly ^^**TYRANIDS**^^ unit (excluding ^^**NEUROGAUNT**^^ units), it has the Synapse keyword.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -15091,7 +15112,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While an enemy unit is within 6\" of this unit, if it contains a Neurothrope, each time that enemy unit fails a Battle-shock test, it suffers D3 mortal wounds and one model in this unit regains up to D3 lost wounds.",
+                "$text": "While an enemy unit is within 6\" of this unit, if this unit contains a Neurothrope, each time that enemy unit fails a Battle-shock test, it suffers D3 mortal wounds and one model in this unit regains up to D3 lost wounds.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -15749,7 +15770,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 145
           },
           {
             "name": "Crusade Points",
@@ -17194,6 +17215,15 @@
             "import": true,
             "sortIndex": 1,
             "targetId": "2fa5-0a8d-013e-fc12",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Enhancements - Upgrades",
+            "id": "4546-9ddc-41ff-9f40",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "9208-f62b-e38e-721e",
             "type": "selectionEntryGroup"
           }
         ],
@@ -21842,7 +21872,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 185
+            "value": 175
           },
           {
             "name": "Crusade Points",
@@ -22970,7 +23000,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per turn, in your shooting phase, when selected to shoot, one unit with this ability can use it instead of making any attacks with it's ranged weapons. If it does, you can add one new **MUCOLID SPORES** containing 1 model to your army and set it up anywhere on the battlefield that is wholly within 18\" of this model and more than 8\" horizontally away from all enemy units.",
+                "$text": "Once per turn, in your Shooting phase, when selected to shoot, one unit with this ability can use it instead of making any attacks with its ranged weapons. If it does, you can add one new Mucolid Spores unit containing 1 model to your army and set it up anywhere on the battlefield that is wholly within 18\" of this model and more than 8\" horizontally away from all enemy units.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -27489,7 +27519,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 80
           }
         ],
         "entryLinks": [
@@ -27850,7 +27880,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 140,
+            "value": 150,
             "conditions": [
               {
                 "id": "52ff-9693-18ed-8ce1",
@@ -27932,7 +27962,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a model in this unit makes an attack, re-roll a Hit roll of 1. If the target is within range of one or more objective markers, re-roll a Wound roll 1 as well.",
+                "$text": "Each time a model in this unit makes an attack, re-roll a Hit roll of 1. If the target is within range of one or more objective markers, re-roll a Wound roll of 1 as well.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -30295,7 +30325,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 20,
+            "value": 40,
             "conditionGroups": [
               {
                 "type": "and",
@@ -30409,7 +30439,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per turn, when an enemy unit within Engagement Range of this unit is chosen to Fall Back, roll one D6; on a 2+, that unit suffers D6 mortal wounds.",
+                "$text": "Once per turn, when an enemy unit within Engagement Range of this model is selected to Fall Back, roll one D6: on a 2+, that unit suffers D6 mortal wounds.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -30809,7 +30839,7 @@
             ],
             "profiles": [
               {
-                "name": "Unnatural Resistance",
+                "name": "Unnatural Resilience",
                 "id": "365e-a0cc-81f6-c188",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
@@ -30817,7 +30847,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "This model has the Feel No Pain 4+ ability against Mortal Wounds.",
+                    "$text": "This model has the Feel No Pain 4+ ability against mortal wounds.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -31116,7 +31146,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 20,
+            "value": 30,
             "conditionGroups": [
               {
                 "type": "and",
@@ -32706,6 +32736,13 @@
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "e154-c46c-2766-60cf",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -33035,6 +33072,20 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "be64-45ab-9c58-c68b",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -33162,6 +33213,13 @@
                             "value": 1
                           }
                         ]
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 10
                       }
                     ]
                   },
@@ -33431,6 +33489,13 @@
                             "value": 1
                           }
                         ]
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 10
                       }
                     ]
                   }

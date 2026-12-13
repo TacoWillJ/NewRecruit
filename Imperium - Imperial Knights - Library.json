@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 5001,
+    "revision": 5007,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "categoryEntries": [
@@ -352,7 +352,7 @@
       {
         "name": "Code Chivalric",
         "id": "cbd-943-bc7b-20ec",
-        "description": "If your Army Faction is **^^Imperial Knights^^**, at the end of the Read Mission Objectives step, you must determine your army's Oath for the coming battle. An Oath consists of two parts - one Deed and one Quality. There are three options for each part.\n\nTo determine your army's Deed, you can either select one Deed or you can randomly select one Deed by rolling a D6 and consulting the relevant table. The selected Deed will describe what needs to be achieved in order to complete that Deed.\n\nTo determine your army's Quality, you can either select one Quality or you can randomly select one Quality by rolling a D6 and consulting the relevant table. Until the end of the battle, the ability described in the Quality selected applies to all models in your army with this ability.\n\nThe first time your selected Deed is completed your Oath is fulfilled and, until the end of the battle, your army becomes Honoured and you gain 2CP, or 3CP if you randomly selected your Deed and/or Quality (CP gained in this way are an exemption to the Core Rules that limit the maximum number of CP you can gain per battle round to 1).",
+        "description": "If your Army Faction is ^^**IMPERIAL KNIGHTS**^^, at the end of the Read Mission Objectives step, you must determine your army’s Oath for the coming battle. An Oath consists of two parts - one Deed and one Quality. There are three options for each part, shown below.\n\nTo determine your army’s Deed, you can either select one Deed or you can randomly select one Deed by rolling a D6 and consulting the relevant table below. The selected Deed will describe what needs to be achieved in order to complete that Deed.\n\nTo determine your army’s Quality, you can either select one Quality or you can randomly select one Quality by rolling a D6 and consulting the relevant table below. Until the end of the battle, the ability described in the Quality selected applies to all models in your army with this ability.\n\nThe first time your selected Deed is completed your Oath is fulfilled and, until the end of the battle, your army becomes Honoured and you gain 1CP, or 2CP if you randomly selected your Deed and/or Quality (CP gained in this way are an exemption to the Core Rules that limit the maximum number of CP you can gain per battle round to 1).\n Deed**D6**We vow to lay low the tyrant...At the start of the battle, select one ^^**CHARACTER**^^ model in your opponent’s army. This Deed is completed at the end of a turn if that ^^**CHARACTER**^^ is destroyed.** **We swear to reclaim the realm...This deed is completed at the end of your opponent’s turn if you control more objective markers than your opponent.** **We pledge to reap a great tally...This deed is completed at the end of the battle round if the number of enemy units destroyed this battle round is greater than the battle round number even if those units are subsequently returned to the battlefield (for example, two destroyed enemy units in the first battle round).** ** Quality**D6**...with our martial valour risen over all.Each time this model is selected to shoot or fight, you can re-roll one **Hit roll** and you can re-roll one **Wound roll**.** **...and we are eager for the challenge.Add 2\" to this model’s Move characteristic and add 1 to **Advance** and **Charge rolls** made for this model.** **...yet shall our legacy be unsullied.Improve this model’s Objective Control characteristic by 2 and its Leadership characteristic by 1.** **",
         "modifiers": [
           {
             "field": "hidden",
@@ -756,7 +756,7 @@
                 ]
               },
               {
-                "name": "Legendary Freeblade",
+                "name": "Tactical Leader (Once per battle round, per army)",
                 "id": "b927-9dc2-5b23-19dd",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
@@ -764,7 +764,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Once per turn, when you target this model with a stratagem, you may reduce the CP cost of that use of that stratagem by 1CP.",
+                    "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -1353,6 +1353,15 @@
                 "type": "selectionEntryGroup"
               }
             ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Strategic Commander",
+            "id": "6691-8150-588a-b617",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ]
       },
@@ -3022,7 +3031,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, after this model has shot, select one enemy unit (excluding **^^Monsters^^** and **^^Vehicles^^**) hit by one or more of those attacks made with an Armiger autocannon. Until the start of your next turn, that enemy unit is suppressed. While that unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
+                "$text": "In your Shooting phase, after this model has shot, select one enemy unit (excluding ^^**MONSTERS**^^ and ^^**VEHICLES**^^) hit by one or more of those attacks made with an Armiger autocannon. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -3398,6 +3407,13 @@
             "id": "b70d-1c34-bdd5-e690",
             "hidden": false,
             "targetId": "cbd-943-bc7b-20ec",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "ec70-82ed-238c-01cb",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
             "type": "rule"
           }
         ],
@@ -4229,6 +4245,13 @@
             "hidden": false,
             "targetId": "cbd-943-bc7b-20ec",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "af13-b322-b533-889d",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -4891,6 +4914,13 @@
             "id": "ac09-99c0-0e11-0c3d",
             "hidden": false,
             "targetId": "cbd-943-bc7b-20ec",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "1bcd-c7fb-e903-0d05",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
             "type": "rule"
           }
         ],
@@ -5862,6 +5892,13 @@
             "hidden": false,
             "targetId": "be1e-ac8e-1e2c-3528",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "f538-339d-aa00-30d2",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -6594,6 +6631,13 @@
             "hidden": false,
             "targetId": "1897-c22c-9597-12b1",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "75bb-1266-2c0b-cb45",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -6939,6 +6983,20 @@
               {
                 "name": "Description",
                 "$text": "In your Movement phase, if this model Remains Stationary, until the end of the turn, ranged weapons equipped by this model have the **[SUSTAINED HITS 1]** ability.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Crusader’s Duty (Bondsman)",
+            "id": "ab12-40f1-f6ac-d984",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "While a model is affected by this ability, each time that model makes a ranged attack, add 1 to the Hit roll.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -7573,6 +7631,13 @@
             "id": "0311-3aba-a244-3505",
             "hidden": false,
             "targetId": "cbd-943-bc7b-20ec",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "f514-a451-c6d6-15d5",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
             "type": "rule"
           }
         ],
@@ -8450,7 +8515,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 425
+            "value": 435
           },
           {
             "name": "Crusade Points",
@@ -8560,6 +8625,13 @@
             "hidden": false,
             "targetId": "0cc9-e726-c0fa-c4f3",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "c448-1a36-14f3-737f",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -9444,7 +9516,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 390
+            "value": 400
           },
           {
             "name": "Crusade Points",
@@ -9554,6 +9626,13 @@
             "hidden": false,
             "targetId": "0cc9-e726-c0fa-c4f3",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "0f1d-9a56-30ba-6f5f",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -11225,6 +11304,12 @@
             "targetId": "d666-e2c9-b6cc-5716"
           },
           {
+            "name": "Character",
+            "id": "390c-8362-695a-63a5",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
             "name": "Imperium",
             "id": "84a9-c82d-9bbc-bb63",
             "primary": false,
@@ -11388,6 +11473,13 @@
             "id": "6ff1-83ac-2934-cce8",
             "hidden": false,
             "targetId": "cbd-943-bc7b-20ec",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "4bc5-957b-8eec-cf64",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
             "type": "rule"
           }
         ],
@@ -11750,6 +11842,20 @@
               {
                 "name": "Description",
                 "$text": "Each time this model makes an attack that targets a VEHICLE, improve the Strength and Damage characteristics of that attack by 1. If that attack targets a FORTIFICATION, improve the Strength and Damage characteristics of that attack by 2 instead.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "A Class of Their Own",
+            "id": "ef1e-d6ed-9db7-6c52",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "This unit cannot be given an enhancement, unless otherwise stated.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -12143,6 +12249,12 @@
             "targetId": "d666-e2c9-b6cc-5716"
           },
           {
+            "name": "Character",
+            "id": "32b9-42f1-e4d9-1bc7",
+            "primary": false,
+            "targetId": "9cfd-1c32-585f-7d5c"
+          },
+          {
             "name": "Imperium",
             "id": "7e58-8ee0-29ad-97a1",
             "primary": false,
@@ -12338,6 +12450,13 @@
             "id": "7788-1df9-f8fd-55e",
             "hidden": false,
             "targetId": "cbd-943-bc7b-20ec",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "a518-4a61-4cba-c69a",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
             "type": "rule"
           }
         ],
@@ -12687,6 +12806,20 @@
                 "name": "Base",
                 "$text": "Hull",
                 "typeId": "nr-base-size"
+              }
+            ]
+          },
+          {
+            "name": "A Class of Their Own",
+            "id": "41c5-f1b5-2fe2-bf50",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "This unit cannot be given an enhancement, unless otherwise stated.",
+                "typeId": "9b8f-694b-e5e-b573"
               }
             ]
           }
@@ -13647,6 +13780,13 @@
             "hidden": false,
             "targetId": "1934-9c67-78e2-4fd9",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "b7a7-e6aa-e10a-8bea",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -13991,7 +14131,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "You can target this model with the Tank Shock Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.",
+                "$text": "You can target this model with the Crushing Impact Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -14484,6 +14624,13 @@
             "hidden": false,
             "targetId": "8552-862d-6a49-4879",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "043f-05d8-5fad-2ca3",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -15355,6 +15502,13 @@
             "hidden": false,
             "targetId": "8552-862d-6a49-4879",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "59e9-694a-3a98-7306",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -16565,6 +16719,13 @@
             "hidden": false,
             "targetId": "5e13-1624-d280-418d",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "839e-31e5-c3ec-155c",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -17623,6 +17784,13 @@
             "id": "9789-fe34-e915-2548",
             "targetId": "a274-b647-186a-54ee",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "ad23-a56b-35fa-cc2b",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -18631,6 +18799,13 @@
             "id": "4956-c695-a318-9c82",
             "targetId": "a274-b647-186a-54ee",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "bd01-2ebe-0605-c3e4",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -21568,7 +21743,7 @@
             ],
             "profiles": [
               {
-                "name": "Warden's Duty (Bondsman)",
+                "name": "Defender’s Duty (Bondsman)",
                 "id": "de60-7982-8376-9db9",
                 "hidden": false,
                 "typeId": "9cc3-6d83-4dd3-9b64",
@@ -21622,6 +21797,13 @@
             "id": "21bf-1b57-e287-b231",
             "hidden": false,
             "targetId": "cbd-943-bc7b-20ec",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "be2c-6dfd-cf97-9974",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
             "type": "rule"
           }
         ],
@@ -25615,7 +25797,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**^^Imperial Knights^^** model only. Once per turn, you can target the bearer with the Tank Shock Stratagem for 0CP.",
+                        "$text": "^^**IMPERIAL KNIGHTS**^^ model only. Once per turn, you can target the bearer with the Crushing Impact Stratagem for 0CP.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -26147,7 +26329,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**^^Imperial Knights^^** model only. When the bearer ends a Charge move, it can use this Enhancement. If it does, this Enhancement is expended, the each enemy unit within Engagement Range of the bearer must take a Battle-shock test, subtracting 1 from the result.",
+                        "$text": "^^**IMPERIAL KNIGHTS**^^ model only. When the bearer ends a Charge move, it can use this Enhancement. If it does, this Enhancement is expended, then each enemy unit within Engagement Range of the bearer must take a Battle-shock test, subtracting 1 from the result.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -26344,7 +26526,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**^^Imperial Knights^^** model only. When the bearer is selected to fight, it can use this Enhancement. If it does, this Enhancement is expended, then until the end of the phase, melee equipped by the bearer have the **[SUSTAINED HITS 2]** ability.",
+                        "$text": "^^**IMPERIAL KNIGHTS**^^ model only. When the bearer is selected to fight, it can use this Enhancement. If it does, this Enhancement is expended, then until the end of the phase, melee weapons equipped by the bearer have the [sustained hits 2] ability.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -26491,7 +26673,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**^^Imperial Knights^^** model only. While two or more **^^Armiger^^** models are under the effects of the bearer's Bondsman ability, once per turn, you can target one of those **^^Armiger^^** models with the Counter-offensive Stratagem for 0CP.",
+                        "$text": "^^**IMPERIAL KNIGHTS**^^ model only. While two or more Armiger models arc under the effects of the bearer’s Bondsman ability, once per turn, you can target one of those ^^**ARMIGER**^^ models with the Counter-offensive Stratagem for 0CP.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -27799,7 +27981,7 @@
               {
                 "name": "Cogbound Alliance",
                 "id": "8558-649f-07a3-13ee",
-                "description": "Friendly **IMPERIAL KNIGHTS** models have the **Assisted Targeting (Aura)** ability.\n\nFriendly **TECH-PRIEST** models have the **Sacristan Pledge** ability:",
+                "description": "Friendly IMPERIAL KNIGHTS models have the following ability:\n**Assisted Targeting (Aura):** While a friendly ADEPTUS MECHANICUS unit is within 6\" of this model, that ^^**ADEPTUS MECHANICUS**^^ unit’s ranged attacks have:\n\n▪ +1 **BS**.\n▪ [HEAVY].\n\nFriendly Tech-Priest models have the following ability:\n**Sacristan Pledge:** In your Command phase, you can select one friendly ^^**IMPERIAL KNIGHTS**^^ model within 3\" of this model that has not been selected by this ability this phase. If you do, that model heals D3 wounds.\n**Mechanicus Allies:** You can include Tech-Priest Dominus/Tech-Priest Manipulus/MARSHAL/RANGERS/VANGUARD units in your army. The combined points value of such units cannot exceed 500 points. ",
                 "hidden": false
               },
               {
@@ -27906,7 +28088,7 @@
               {
                 "name": "Dauntless Defenders",
                 "id": "f5bc-534b-8e6d-53fb",
-                "description": "At the start of the first battle round, select two objectives to be your foundations. Place a circular 40mm foundation marker in each one. When you draw a line from any part of one your foundation markers to any part of the other, if any part of a model’s base (or any part of a model’s hull, for a model without a base) crosses that line, that model’s unit is said to be on your defensive line.\n\nWhile an **IMPERIAL KNIGHTS** unit from your army is on your defensive line, that unit has the Against the Horde ability.\n",
+                "description": "At the start of the first battle round, select two objectives to be your foundations. Place a circular 40mm foundation marker in each one. When you draw a line from any part of one your foundation markers to any part of the other, if any part of a model’s base (or any part of a model’s hull, for a model without a base) crosses that line, that model’s unit is said to be on your defensive line.\n\nWhile an IMPERIAL KNIGHTS unit from your army is on your defensive line, that unit has the following ability:\n\n**Against the Horde:** Each time a model in this unit makes an attack that targets a visible enemy unit, you can ignore any or all modifiers to the Hit roll, and weapons equipped by models in this unit have the [SUSTAINED HITS 1] ability.",
                 "hidden": false
               }
             ]
@@ -27996,13 +28178,13 @@
               {
                 "name": "Heroes of Legend",
                 "id": "310a-eb31-9066-259b",
-                "description": "At the start of your turn, if your current Oath is fulfilled, determine an additional Oath, with the exception that you cannot select a Deed or Quality you have already selected (if you are randomly selecting the Deed and/or Quality and roll any result that you have already selected, select a Deed or Quality you have not already selected instead). If you cannot determine an additional Oath because you have already selected each Deed and each Quality, do not determine an additional Oath.\n\nThe Qualities from Oaths you have fulfilled continue to apply to all models in your army with the Code Chivalric ability. When the Deed for an additional Oath is completed, you instead gain 1CP, regardless of how you selected the Deed or Quality.",
+                "description": "At the start of your turn, if your current Oath is fulfilled, determine an additional Oath as described here, with the exception that you cannot select a Deed or Quality you have already selected (if you are randomly selecting the Deed and/or Quality and roll any result that you have already selected, select a Deed or Quality you have not already selected instead). If you cannot determine an additional Oath because you have already selected each Deed and each Quality, do not determine an additional Oath.\n\nThe Qualities from Oaths you have fulfilled continue to apply to all models in your army with the Code Chivalric ability. When the Deed for an additional Oath is completed, you instead gain 1CP, regardless of how you selected the Deed or Quality.",
                 "hidden": false
               },
               {
                 "name": "Valour's Reward",
                 "id": "84b5-0b13-f5e8-9202",
-                "description": "The Enhancements for this detachment can become expended. You cannot use such Enhancements while they are expended. Each time you fulfil your Oath, each expended Enhancement is no longer expended.",
+                "description": "The Enhancements shown below can become expended. You cannot use such Enhancements while they are expended. Each time you fulfil your Oath, each expended Enhancement is no longer expended.",
                 "hidden": false
               }
             ]
@@ -28085,7 +28267,7 @@
               {
                 "name": "Knightly Teachings",
                 "id": "cbdf-f7c7-5729-419a",
-                "description": "Each time a model from your army uses its Bondsman ability, if no other model from your army has used that Bondsman ability that turn, you can select up to three friendly **^^Armiger^^** models (instead of one) within 12\" of that model, or within 15\" of that model while your army is Honoured (you still cannot select a model that is already being affected by a Bondsman ability). Until the start of your next Command phase, those models are affected by that Bondsman ability.",
+                "description": "Each time a model from your army uses its Bondsman ability, if no other model from your army has used that Bondsman ability that turn, you can select up to three friendly Armiger models (instead of one) within 12\" of that model, or within 15\" of that model while your army is Honoured (you still cannot select a model that is already being affected by a Bondsman ability). Until the start of your next Command phase, those models are affected by that Bondsman ability.\n\nKEYWORDS\n^^**ARMIGER**^^ models from your army gain the ^^**BATTLELINE**^^ keyword.",
                 "hidden": false
               },
               {
@@ -28357,7 +28539,7 @@
               {
                 "name": "Driven From Their Lairs",
                 "id": "13a0-e056-4856-cc9c",
-                "description": "While a friendly **ARMIGER** unit is affected by a **Bondsman** ability, that unit’s ranged attacks have **[IGNORES COVER]**.\n\nThis **detachment** has the **ARMIGERS** tag and cannot be taken with another **ARMIGERS detachment**.",
+                "description": "While a friendly ARMIGER unit is affected by a Bondsman ability, that unit’s ranged attacks have [IGNORES COVER].\n\nThis detachment has the ARMIGERS tag and cannot be taken with another ^^**ARMIGERS**^^ **detachment**.",
                 "hidden": false
               }
             ]

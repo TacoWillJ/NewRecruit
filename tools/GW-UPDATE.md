@@ -1,0 +1,44 @@
+# GW update checklist (balance slates and codexes)
+
+BSData is gone, so this repo is the master 11e data. Sources of truth, in order:
+GW's rules site (40k-rules.warhammer-community.com), then Wahapedia's 11e CSVs, then the GW app as tie-breaker.
+Run everything from the repo root. Every script is a dry run unless you pass `--write`.
+
+## 0. Back up and refresh the cache
+- Copy all `*.json` somewhere safe first.
+- Refresh `.wahapedia/` (gitignored). Check `Last_update.csv`, then download from `https://wahapedia.ru/wh40k11ed/<Name>.csv`:
+  Datasheets, Datasheets_models, Datasheets_models_cost, Datasheets_unit_composition, Datasheets_wargear,
+  Datasheets_abilities, Abilities, Enhancements, Stratagems, Detachment_abilities, Detachments, Factions, Source, Last_update.
+
+## 1. Points (day one, no need to wait for Wahapedia)
+- From GW's site: write lines `U|PAGE|UNIT|cost label|N models|pts` and `W|PAGE|UNIT|per X|pts` into a text file,
+  then `node tools/apply-wahapedia-points.js --gw=C:/path/file.txt` (use C:/ paths, not /c/).
+- From Wahapedia: `node tools/compare-wahapedia.js FAC...`, then `node tools/apply-wahapedia-points.js FAC... [--write]`.
+- Check: `node tools/check-surcharges.js FAC...` (Nth-unit surcharges) and `node tools/dump-pricing.js "<file>.json" "Unit"`.
+- Gotchas: copies of a unit exist per chapter or god legion (the updater prefers the copy with the fewest Faction tags);
+  Black Templars have their own Gladiator/Impulsor/Repulsor prices; when cloning a surcharge from another unit,
+  reset its `instanceOf` childId to the unit's own id; read the NOT CHECKED list it prints.
+
+## 2. Enhancements
+- `node tools/compare-enhancements.js FAC...` (add `--write` only when no name repeats across detachments).
+- Swapped or renamed enhancements: GW's `/en/<faction>/updates` page lists them. Keep the old entry id when renaming.
+
+## 3. Rules text (after Wahapedia catches up)
+- `node tools/compare-abilities.js . --json=.wahapedia/abil-cmp.json`
+- `node tools/apply-abilities.js . .wahapedia/abil-cmp.json [--write]` updates wording, Tactical Leader,
+  Strategic Commander links and A Class of Their Own. It skips text that came from another faction's datasheet.
+  Read the TEXTDIFF list first: a same-named profile can be a different thing (e.g. Cawl's single Canticle).
+- `node tools/plan-abilities.js .wahapedia/abil-cmp.json` suggests missing abilities (add / swap / manual). Review by hand:
+  repo primarch "see left" abilities use their own profile types, so check for duplicates before adding.
+- `node tools/sync-rules-text.js . [--write]` updates detachment rules, enhancement text and army rules.
+  It keeps "This detachment has the X tag" sentences and skips same-named enhancements it can't place.
+  The report goes to `.wahapedia/rules-sync-report.txt`. A few entries always show (formatting noise).
+
+## 4. Codexes (the slow part)
+- New units must be built: models, weapons, options, points, abilities (Wahapedia tables have all of them; verify in the app).
+- Recheck NFLB units, NFLB-L Legends copies and Combat Patrols for the faction.
+
+## 5. Release
+- Every changed catalogue needs `revision` +1 (the scripts do this).
+- Confirm every `*.json` parses, commit, push, then `bash tools/publish-release.sh release.json` (plain ASCII only).
+- New Recruit reads the latest GitHub release, not main.

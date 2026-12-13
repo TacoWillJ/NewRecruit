@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 8002,
+    "revision": 8008,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1454,7 +1454,7 @@
       {
         "name": "Waaagh!",
         "id": "37c-6ef9-277-9091",
-        "description": "Friendly **ORKS** with this ability can:\n- Re-roll **advance rolls**.\n- Become **riled up**, as stated in other rules.\nWhile a unit is **riled up**:\n    - That unit has 5+ **InSv**.\n    - That unit's ranged attacks have **[ASSAULT]**.\n    - When that unit is selected to make an **advance move**, that **advance move** does not prevent that unit from being **eligible to declare a charge**.",
+        "description": "Friendly ^^**ORKS**^^ units with this ability can:\n\n▪ Re-roll **advance rolls.**\n▪ Become **riled up**, as stated in other rules.\nWhile a unit is **riled up**:\n\n▪ That unit has 5+ **InSv**.\n▪ That unit’s ranged attacks have [ASSAULT].\n▪ When that unit is selected to make an **advance move**, that **advance move** does not prevent that unit from being **eligible to declare a charge**.\n\n**War Cry (Once per battle, per army):** At the start of the Command phase, you can use this ability. If you do, friendly ^^**ORKS**^^ units with the **Waaagh!** ability are **riled up** until the end of the next turn.",
         "hidden": false
       },
       {
@@ -2304,7 +2304,7 @@
       {
         "name": "Unstable Energies",
         "id": "c9f4-4f72-11e9-1fa4",
-        "description": "**ORKS PSYKER** units with this ability have a **psyker level** of 1 or higher, specified in that unit's abilities. Each **psychic ability** has a **psychic level** of 1 or higher, specified in that ability's name.\nIn a battle round, a friendly **ORKS PSYKER** unit can use a number of **psychic abilities** whose total **psychic level** does not exceed that **PSYKER** unit's **psyker level**.",
+        "description": "Orks Psyker units with this ability have a **psyker level** of 1 or higher, specified in that unit’s abilities. Each **psychic ability** has a **psychic level** of 1 or higher, specified in that ability’s name.\n\nIn a battle round, a friendly ^^**ORKS PSYKER**^^ unit can use a number of **psychic abilities** whose total **psychic level** does not exceed that ^^**PSYKER**^^ unit’s **psyker level**.\n\n**Example:** In a battle round, a **psyker level 3** ^^**PSYKER**^^ unit could use three **psychic level 1**abilities, or one **psychic level 1** ability and one **psychic level 2** ability, or one **psychic level 3** ability.",
         "hidden": false
       }
     ],
@@ -2439,7 +2439,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 170
           },
           {
             "name": "Crusade Points",
@@ -8513,7 +8513,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While an enemy unit is **engaged** with only **FORTIFICATION** units:\n- That enemy unit can be selected as a target of ranged attacks.\n- When shooting that enemy unit, those ranged attacks have -1 to **hit rolls** (excluding **[CLOSE-QUARTERS** attacks).\n- When that enemy unit is selected to make a **fall-back move**, if that enemy unit if only **engaged** with **FORTIFICATION** units, and that enemy unit is not **battle-shocked**, **hazard rolls** made for that enemy unit are automatically passed.",
+                "$text": "While an enemy unit is engaged with only ^^**FORTIFICATION**^^ units:\n\n▪ That enemy unit can be selected as a target of ranged attacks.\n▪ When shooting that enemy unit, those ranged attacks have -1 to hit rolls (excluding [Close-quarters] attacks).\n▪ When that enemy unit is selected to make a fall-back move, if that enemy unit is only engaged with ^^**FORTIFICATION**^^ units, and that enemy unit is not battle-shocked, hazard rolls made for that enemy unit are automatically passed.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -11070,7 +11070,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, when this unit is **selected to shoot**, you can use this ability. If you do, this unit's ranged attacks have +1 to **hit rolls**.\n*Place any number of Ammo Runts tokens next to the unit, removing them when this ability is used.*",
+                "$text": "In your Shooting phase, when this unit is selected to shoot, you can use this ability. If you do, this unit’s ranged attacks have +1 to hit rolls.\n\nPlace any number of Ammo Runt tokens next to the unit, removing them when this ability is used.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -13595,7 +13595,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the end of your opponent’s Fight phase, you can select one **visible** enemy unit (excluding **Lone Operative** and **MONSTER/VEHICLE** units) within 36\" of this unit, and roll one D6 for that units. On a 2+:\n- That enemy unit suffers D3 **mortal wounds**.\n- That enemy unit cannot be **hidden** until the end of your next turn.\n- Ranged attacks that target that enemy unit have **[IGNORES COVER]** until the end of your next turn.",
+                "$text": "At the end of your opponent’s Fight phase, select one visible enemy unit (excluding Lone Operative and ^^**MONSTER**^^/^^**VEHICLE**^^ units) within 36\" of this unit, and roll one D6 for that unit. On a 2+:\n\n▪ That enemy unit suffers D3 mortal wounds.\n▪ That enemy unit cannot be hidden until the end of your next turn.\n▪ Ranged attacks that target that enemy unit have [IGNORES COVER] until the end of your next turn.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -14898,7 +14898,7 @@
             ]
           },
           {
-            "name": "Dead 'Ard",
+            "name": "Dread ’Ard",
             "id": "6ae-e6e3-8715-618f",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -18601,7 +18601,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 325
+            "value": 305
           },
           {
             "name": "Crusade Points",
@@ -20002,7 +20002,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 80,
+            "value": 90,
             "conditions": [
               {
                 "childId": "model",
@@ -21871,7 +21871,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 175
+            "value": 185
           },
           {
             "name": "Crusade Points",
@@ -23166,7 +23166,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 275,
+            "value": 285,
             "conditions": [
               {
                 "childId": "model",
@@ -23746,7 +23746,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 125
+            "value": 115
           },
           {
             "name": "Crusade Points",
@@ -28041,7 +28041,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 55
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -29179,7 +29179,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, when this unit has shot, if all ranged weapons equipped by each Mek Gunz model in this unit are the same, select one enemy unit hit by those attacks. That enemy unit has the ability below that matches that weapon's name until the start of your next turn:\n- **Bubblechukka:** This unit is **wobbled**. While a **wobbled** unit is attacking, its targets have the **benefit of cover** against those attacks.\n- **Kustom Mega-kannon:** This unit is zapped. While a unit is **zapped**, that unit has -1 **Ld**.\n- **Smash Gun:** This unit is **smashed**. While a unit is **smashed**, that unit has -2\" **M**.\n- **Tracktor Kannon:** This unit is **grounded**. While a unit is **grounded**, it cannot **take to the skies**.\n*Place five Grot Crew tokens next to each Mek Gun model, removing one each time its Mek Gun model loses a wound (a Mek Gun model itself is considered to represent its final wound).*",
+                "$text": "In your Shooting phase, when this unit has shot, if all ranged weapons equipped by each Mek Gunz model in this unit are the same, select one enemy unit hit by those attacks. That enemy unit has the ability below that matches that weapon’s name until the start of your next turn:\n\n▪ **Bubblechukka:** This unit is wobbled. While a wobbled unit is attacking, its targets have the benefit of cover against those attacks.\n▪ **Kustom Mega-kannon:** This unit is zapped. While a unit is zapped, that unit has -1 **Ld**.\n▪ **Smasha Gun:** This unit is smashed. While a unit is smashed, that unit has -2\" **M**.\n▪ **Traktor Kannon:** This unit is **grounded**. While a unit is **grounded**, it cannot take to the skies.\nPlace five Grot Crew tokens next to each Mek Gun model, removing one each time its Mek Gun model loses a wound (a Mek Gun model itself is considered to represent its final wound).",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -30202,7 +30202,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 345
+            "value": 325
           },
           {
             "name": "Crusade Points",
@@ -31258,7 +31258,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "This unit's melee attacks that target a **MONSTER/VEHICLE** unit can re-roll **wounds rolls**.",
+                "$text": "This unit’s melee attacks that target a ^^**MONSTER**^^/^^**VEHICLE**^^ unit can re-roll wound rolls.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -31609,7 +31609,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 30
+            "value": 25
           },
           {
             "name": "Crusade Points",
@@ -32266,7 +32266,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 110
           },
           {
             "name": "Crusade Points",
@@ -32643,7 +32643,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 230,
+            "value": 220,
             "conditions": [
               {
                 "childId": "model",
@@ -32658,7 +32658,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 30,
+            "value": 20,
             "conditionGroups": [
               {
                 "type": "and",
@@ -36129,7 +36129,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 120
           },
           {
             "name": "Crusade Points",
@@ -36415,7 +36415,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 260,
+            "value": 240,
             "conditions": [
               {
                 "childId": "model",
@@ -38230,7 +38230,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -38685,7 +38685,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 140,
+            "value": 130,
             "conditions": [
               {
                 "childId": "model",
@@ -39385,7 +39385,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 170
           },
           {
             "name": "Crusade Points",
@@ -40308,7 +40308,7 @@
                     ],
                     "profiles": [
                       {
-                        "name": "Pulsa Rokkit (Once per battle, per unit)",
+                        "name": "Bomb Squigs (Once per turn, twice per battle, per unit)",
                         "id": "8aeb-68be-7ef8-92e7",
                         "hidden": false,
                         "typeId": "9cc3-6d83-4dd3-9b64",
@@ -40316,7 +40316,7 @@
                         "characteristics": [
                           {
                             "name": "Description",
-                            "$text": "In your Shooting phase, when this unit is **selected to shoot**, you can select one enemy **MONSTER/VEHICLE** unit within 24\" of this unit. If you do, this unit's attacks that target that unit have:\n- +1 **AP**.\n- **[LETHAL HITS]**.",
+                            "$text": "In your Movement phase, when this unit ends a normal move, you can select one visible enemy unit within 12\" of this unit and roll one D6:\n\n▪ On a 3+, that enemy unit suffers D3 mortal wounds.\n\nPlace two Bomb Squig tokens next to the unit, removing one each time this ability is used.",
                             "typeId": "9b8f-694b-e5e-b573"
                           }
                         ]
@@ -40423,7 +40423,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 60
+            "value": 70
           },
           {
             "name": "Crusade Points",
@@ -45450,7 +45450,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "This model has the **psychic abilities** listed in the Psychic Abilities section.",
+                "$text": "This model has the psychic abilities listed in the Psychic Abilities section (see above).",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -53123,7 +53123,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. That enemy unit is **busted** until the end of the turn:\n- Friendly **SPEED FREEKS** units' attacks that target a **busted** unit have **[LETHAL HITS]**.",
+                "$text": "In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. That unit is **busted** until the end of the turn:\n\n▪ Friendly Speed Freeks units’ attacks that target a **busted** unit have [Lethal Hits].",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -58234,7 +58234,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 120
+            "value": 110
           },
           {
             "name": "Crusade Points",
@@ -58607,6 +58607,20 @@
               {
                 "name": "Description",
                 "$text": "This unit has +1 to **charge rolls**.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Bomb Squigs (Once per turn, twice per battle, per unit)",
+            "id": "f064-e5d7-a431-3758",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "In your Movement phase, when this unit ends a normal move, you can select one visible enemy unit within 12\" of this unit and roll one D6:\n\n▪ On a 3+, that enemy unit suffers D3 mortal wounds.\n\nPlace two Bomb Squig tokens next to the unit, removing one each time this ability is used.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -65807,7 +65821,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Command phase, select one Throttlerokkit Shokka Engine ability. This unit has that ability until the start of your next Command phase.",
+                "$text": "In your Command phase, select one Throttlerokkit Shokka Engine ability (see above). This unit has that ability until the start of your next Command phase.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -67113,7 +67127,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 165
           },
           {
             "name": "Crusade Points",
@@ -67435,7 +67449,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 20,
+            "value": 25,
             "conditionGroups": [
               {
                 "type": "and",
@@ -68214,7 +68228,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 165
+            "value": 175
           },
           {
             "name": "Crusade Points",
@@ -70009,7 +70023,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this unit becomes **battle-shocked**, if this unit contains 4+ Gretchin models, you can roll one D3:\n- That number of Gretchin models in this unit are **destroyed**.\n- That unit is no longer **battle-shocked**.",
+                "$text": "When this unit becomes battle-shocked, if this unit contains 4+ Gretchin models, you can roll one D3:\n\n▪ That number of Gretchin models in this unit are destroyed.\n▪ This unit is no longer **battle-shocked**.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -74589,7 +74603,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "This model has a psyker level of 1. Each battle round, it can use psychic abilities whose total psychic level does not exceed 1 — pick one of the two below."
+                "$text": "Orks Psyker units with this ability have a **psyker level** of 1 or higher, specified in that unit’s abilities. Each **psychic ability** has a **psychic level** of 1 or higher, specified in that ability’s name.\n\nIn a battle round, a friendly ^^**ORKS PSYKER**^^ unit can use a number of **psychic abilities** whose total **psychic level** does not exceed that ^^**PSYKER**^^ unit’s **psyker level**.\n\n**Example:** In a battle round, a **psyker level 3** ^^**PSYKER**^^ unit could use three **psychic level 1**abilities, or one **psychic level 1** ability and one **psychic level 2** ability, or one **psychic level 3** ability."
               }
             ]
           },
@@ -77081,7 +77095,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "At the start of the battle round, if this model is your Warlord, gain 1CP."
+                "$text": "At the start of the battle round, if a model with this ability is your ^^**WARLORD**^^, gain 1CP."
               }
             ]
           },
@@ -88356,7 +88370,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**BIG MEK/WARBOSS INFANTRY** model only. While this unit is part of an attached unit, this model has:\n- **Infiltrators**.\n- **Stealth**.",
+                        "$text": "Big Mek/Warboss Infantry model only. While this model is part of an attached unit, this model has:\n\n▪ Infiltrators.\n▪ Stealth.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -89177,7 +89191,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**ORKS INFANTRY** model only (excluding **WEIRDBOY** models). This model’s ranged attacks have:\n- **[ANTI-INFANTRY 4+}**\n\n- **[DEVASTATING WOUNDS]**.\n- **[SUPA-HAZARDOUS]**.",
+                        "$text": "Orks Infantry model only (excluding Weirdboy models). This model’s ranged attacks have:\n\n▪ [Anti-Infantry 4+].\n▪ [Devastating Wounds].\n▪ ^^**[SUPA-HAZARDOUS]**^^.\n\n^^**[SUPA-HAZARDOUS]**^^: Each time a unit is selected to shoot, after that unit has resolved all of its attacks, make two hazard rolls for that unit for each ^^**[SUPA-HAZARDOUS]**^^ weapon you selected in the Select Weapons step.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -89455,7 +89469,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 25
+                    "value": 35
                   },
                   {
                     "name": "Crusade Points",
@@ -90038,7 +90052,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**INFANTRY WARBOSS** model only. (Once per battle, per army) At the end of phase in which this model is **destroyed**, roll one D6:\n- On a 2+, set this model back up on the battlefield as close as possible to where it was **destroyed**, **unengaged**, with 3 wounds remaining.",
+                        "$text": "Infantry Warboss model only. (Once per battle, per army) At the end of a phase in which this model is destroyed, roll one D6:\n\n▪ On a 2+, set this model back up on the battlefield as close as possible to where it was **destroyed**, unengaged, with 3 wounds remaining.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -91279,7 +91293,7 @@
               {
                 "name": "Da Hunt Is On",
                 "id": "b82f-6b0d-7564-87df",
-                "description": "Friendly **BEAST SNAGGA** units' attacks that targets a **MONSTER/VEHICLE** unit have +1 **AP**.",
+                "description": "Friendly Beast Snagga units’ attacks that target a ^^**MONSTER**^^/^^**VEHICLE**^^ unit have +1 **AP**.",
                 "hidden": false
               }
             ]
@@ -91418,7 +91432,7 @@
               {
                 "name": "Try Dat Button!",
                 "id": "3664-2bb3-64e4-e684",
-                "description": "In your Shooting phase or the Fight phase, when a friendly **ORKS WALKER** unit (excluding **TITANIC** units) is **selected to attack**, you can use this ability. If you do, roll either one D6 or two D6 (keep re-rolling duplicate results). This unit's attacks have the relevant rule(s).\n\nIf you rolled two D6, when this unit has attacked, this unit makes one **hazard roll**.",
+                "description": "In your Shooting phase or the Fight phase, when a friendly Orks Walker unit (excluding Titanic units) is selected to attack, you can use this ability. If you do, roll either one D6 or two D6 (keep re-rolling duplicate results). This unit’s attacks have the relevant rule(s):\n\n**^^**TRY DAT BUTTON!**^^**^^**D6**^^^^**RESULT**^^**1-2**+1 **A****3-4**+2 **S****5-6**+1 **AP**\nIf you rolled two D6, when this unit has attacked, this unit makes one hazard roll.",
                 "hidden": false
               }
             ]
@@ -91798,7 +91812,7 @@
               {
                 "name": "Suspiciously Well Organised",
                 "id": "8e19-56b8-b90a-ae8d",
-                "description": "Friendly **STORMBOYZ** units have **BATTLELINE**.\n- When a friendly **BOYZ/KOMMANDOS/STORMBOYZ** unit is selected to make an **fall‑back move**, that **fall-back move** does not prevent that unit from being **eligible to declare a charge**.",
+                "description": "▪ Friendly Stormboyz units have ^^**BATTLELINE**^^.\n▪ When a friendly Boyz/Kommandos/Stormboyz unit is selected to make a fall-back move, that **fall-back move** does not prevent that unit from being eligible to declare a charge.",
                 "hidden": false
               }
             ]
@@ -92483,7 +92497,7 @@
               {
                 "name": "Unpredictable Genius",
                 "id": "4afb-6846-8095-5107",
-                "description": "In your Shooting phase, when all of a friendly **BIG MEK/MEK GUNS/MORKANAUT/WAZBOM BLASTAJET** unit's ranged attacks target a single enemy unit: roll one D6:\n\n",
+                "description": "In your Shooting phase, when all of a friendly Big Mek/Mek Gunz/Morkanaut/Wazbom Blastajet unit’s ranged attacks target a single enemy unit, roll one D6:\n\n**^^**UNPREDICTABLE GENIUS**^^**^^**D6**^^^^**RESULT**^^**1****Dat’s Weird:** The target unit has 4+ **InSv** until your unit has shot.**2-3****Hop Splat:** Select one other enemy unit within 3\" of the target. That unit suffers D3 **mortal wounds**.**4****Seekerz:** Those attacks have +1 to **hit rolls**.**5****Lifted:** The target unit has FLY, and cannot have the **benefit of cover**, until your unit has shot.**6****Runtified:** The target unit has -1 **T** until your unit has shot.",
                 "hidden": false
               }
             ]
@@ -92578,7 +92592,7 @@
               {
                 "name": "Skyborne Loons",
                 "id": "7974-f931-6a81-8b1f",
-                "description": "- Friendly **ORKS AIRCRAFT** do not count towards the combined points value of your **strategic reserves** units.\n- While a friendly **ORKS AIRCRAFT/DEFFKOPTAS** unit is **riled up**, this unit's ranged attacks have +1 to **hit rolls**.",
+                "description": "▪ Friendly Orks Aircraft units do not count towards the combined points value of your strategic reserves units.\n▪ While a friendly Orks Aircraft/Deffkoptas unit is riled up, this unit’s ranged attacks have +1 to hit rolls.",
                 "hidden": false
               }
             ]
@@ -92784,7 +92798,7 @@
               {
                 "name": "Powers of Da Waaagh!",
                 "id": "340c-eebd-4abd-7d46",
-                "description": "Friendly **ORKS PSYKER** models' **[PSYCHIC]** attacks have:\n- +1 **S**.\n- +1 **S** for every 5 models in this unit (or embarked within this model).\n\nFriendly **ORKS PSYKER** models have the **Roar of Mork** and **Visions of Violence psychic abilities** ",
+                "description": "Friendly Orks Psyker models’ [Psychic] attacks have:\n\n▪ +1 **S**.\n▪ +1 **S** for every 5 models in this unit (or embarked within this model).\n\nFriendly ^^**ORKS PSYKER**^^ models have the following psychic abilities:\n\n**Roar of Mork (psychic level 1):** In your Movement phase, if this unit is not battle-shocked, you can make a **psychic roll** for this unit by rolling one D6. If you do:\n\n▪ On a 1, this unit is **battle-shocked**.\n▪ Select one enemy unit (excluding ^^**MONSTER**^^/^^**VEHICLE**^^ units) within 12\" of this unit. That enemy unit makes a battle-shock roll, with -1 from that **battle-shock roll** for every 10 models in this unit.\n\n**Visions of Violence (psychic level 1):** At the start of the Fight phase, if this unit is not battle-shocked, you can make a **psychic roll** for this unit by rolling one D6. If you do:\n\n▪ On a 1, this unit is **battle-shocked**.\n▪ This unit has Fights First.",
                 "hidden": false
               }
             ]
@@ -101874,7 +101888,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**BIG MEK WITH SHOKK ATTACK GUN** model only. In your Shooting phase, when this unit is **selected to shoot**, you can roll one D6:\n- On a 1, this model's Shokk Attack Gun weapon has **[TORRENT]**, and when this unit has shot, this model is **destroyed**.\n- On a 2-5, this model's Shokk Attack Gun weapon has +1 **A**.\n- One a 6, this model's Shokk Attack Gun wepon has **SUSTAINED HITS 2]**.",
+                        "$text": "Big Mek with Shokk Attack Gun model only. In your Shooting phase, when this unit is selected to shoot, you can roll one D6:\n\n▪ On a 1, this model’s Shokk Attack Gun weapon has [Torrent], and when this unit has shot, this model is destroyed.\n▪ On a 2-5, this model’s Shokk Attack Gun weapon has +1 **A**.\n▪ On a 6, this model’s Shokk Attack Gun weapon has [Sustained Hits 2].",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -101964,7 +101978,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 25
+                    "value": 35
                   },
                   {
                     "name": "Crusade Points",

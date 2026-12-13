@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 19002,
+    "revision": 19011,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -7563,7 +7563,7 @@
       {
         "name": "Nurgle's Gift (Aura)",
         "id": "ea42-7d15-fd81-73d6",
-        "description": "If your Army Faction is DEATH GUARD, while an enemy unit is within Contagion Range of one or more ^^**Death Guard^^** units from your army, it is Afflicted.\n\nCONTAGION RANGE\n1st Battle Round: Contagion Range = 3\"\n2nd Battle Round: Contagion Range = 6\"\n3rd Battle Round Onwards: Contagion Range = 9\"\n\nContagion Range cannot be greater than 12\" after modifiers.\n\n**AFFLICTED**\n\nDuring the Declare Battle Formations step, select one of the Plagues below. Until the end of the battle, while an enemy unit is Afflicted, subtract 1 from the Toughness characteristic of models in that unit, and that unit has the effect of your chosen Plague.\n\n**Skullsquirm Blight**\n- Each time a model in this unit makes a ranged attack, enemy units have the benefit of cover against that attack.\n- Each time a model in this unit makes a melee attack, subtract 1 from the Hit roll.\n\n**Rattlejoint Ague**\nWorsen the Save characteristic of models in this unit by 1.\n\n**Scabrous Soulrot**\nWorsen the Move, Leadership and Objective Control characteristics of models in this unit by 1 (this rule can only worsen a model's Objective Control characteristic to a minimum of 1).",
+        "description": "If your Army Faction is ^^**DEATH GUARD**^^, while an enemy unit is within Contagion Range of one or more Death Guard models from your army, it is Afflicted (see below).\n\nCONTAGION RANGE\nContagion Range changes over the course of the battle:\n\nContagion Range cannot be greater than 12\" after modifiers.\n\nAFFLICTED\nDuring the Declare Battle Formations step, select one of the Plagues below. Until the end of the battle, while an enemy unit is Afflicted, subtract 1 from the Toughness characteristic of models in that unit, and that unit has the effect of your chosen Plague.Skullsquirm BlightThis horrifying affliction sees the minds and senses of the victim gnawed gradually away from within.\n\n▪ Each time a model in this unit makes a ranged attack, enemy units have the **benefit of cover** against that attack.\n▪ Each time a model in this unit makes a melee attack, subtract 1 from the **Hit roll**.\nRattlejoint AgueLimbs shuddering with fever palsy, bones turned brittle as glass, these warriors can barely act to defend themselves.Worsen the Save characteristic of models in this unit by 1.Scabrous SoulrotVictims of this insidious ailment become glassy eyed and morose as their very animus and essence decay.Worsen the Move, Leadership, and Objective Control characteristics of models in this unit by 1 (this rule can only worsen a model’s Objective Control characteristic to a minimum of 1).",
         "hidden": false,
         "page": 1,
         "publicationId": "6bb4-8611-986f-58fa"
@@ -7750,7 +7750,7 @@
                   {
                     "name": "Verminous Haze",
                     "id": "adba-7d95-8104-80da",
-                    "description": "In the **Declare Battle Formations** step, you can select up to two friendly **PLAGUE MARINES** units. Those units have **Infiltrators**. \n",
+                    "description": "In the Declare Battle Formations step, you can select up to two friendly PLAGUE MARINES units. Those units have Infiltrators.\n\nThis detachment has the FLYBLOWN tag and cannot be taken with another ^^**FLYBLOWN**^^ **detachment**.",
                     "hidden": false
                   }
                 ]
@@ -7908,7 +7908,7 @@
                   {
                     "name": "Numberless Horde",
                     "id": "0f02-f07b-0ef7-7df4",
-                    "description": "In your Command phase in each of the following battle rounds, depending on your chosen battle size, add a new ^^**Poxwalkers**^^ unit with a Starting Strength of 10 to your army, in Strategic Reserves.\n\nIncursion - Battle Rounds 2,3\nStrike Force - Battle Rounds 2,3,4\nOnslaught - Battle Round 2,3,4,5\n\n^^**Poxwalkers**^^ unit from your army gain the ^^**Battleline**^^ keyword.",
+                    "description": "In your Command phase in each of the following battle rounds, depending on your chosen battle size, add a new Poxwalkers unit with a Starting Strength of 10 to your army, in Strategic Reserves.\n\n**BATTLE SIZE****BATTLE ROUNDS**Incursion**2,3**Strike Force**2, 3, 4**Onslaught**2, 3, 4, 5**\nKEYWORDS\n^^**POXWALKERS**^^ units from your army gain the ^^**BATTLELINE**^^ keyword.",
                     "hidden": false
                   }
                 ]
@@ -8052,7 +8052,7 @@
                   {
                     "name": "Miasmic Bombardment",
                     "id": "bdb7-fa1a-4ee8-a078",
-                    "description": "At the start of the battle round, select a number of enemy units more than 12\" away from every model in your army that is on the battle field. Until the end of the battle round, those enemy units are Afflicted. The maximum number of units you can select in this way depends on the battle size, as shown below.\n\nIncursion - 1 Unit\nStrike Force - 2 Units\nOnslaught - 3 Units",
+                    "description": "At the start of the battle round, select a number of enemy units more than 12\" away from every model from your army that is on the battlefield. Until the end of the battle round, those enemy units are Afflicted. The maximum number of units you can select in this way depends on the battle size, as shown below.\n\n**BATTLE SIZE****UNITS**Incursion**1**Strike Force**2**Onslaught**3**",
                     "hidden": false
                   }
                 ]
@@ -8196,7 +8196,7 @@
                   {
                     "name": "Reverberant Rancidity",
                     "id": "54f8-e273-c8e4-03e2",
-                    "description": "While a ^^**Plague Legions^^** unit from your army is within 7\" of one or more ^^**Death Guard^^** units from your army, that ^^**Plague Legions^^** unit has the Nurgle's Gift ability.\n\nWhile a ^^**Death Guard^^** unit from your army is within 7\" of one or more ^^**Plague Legions^^** units from your army, add 3\" to that ^^**Death Guard^^** unit's Contagion Range.",
+                    "description": "While a Plague Legions unit from your army is within 7\" of one or more ^^**DEATH GUARD**^^ units from your army, that ^^**PLAGUE LEGIONS**^^ unit has the Nurgle’s Gift ability.\n\nWhile a Death Guard unit from your army is within 7\" of one or more ^^**PLAGUE LEGIONS**^^ units from your army, add 3\" to that ^^**DEATH GUARD**^^ units Contagion Range.\n\nPLAGUE LEGIONS\nYou can include Plague Legions units in your army, even though they do not have the ^^**DEATH GUARD**^^ Faction keyword. The combined points cost of such units you can include in your army is:\n\n▪ **Incursion:** Up to 500 pts\n▪ **Strike Force:** Up to 1000 pts\n▪ **Onslaught:** Up to 1500 pts\n\nNo ^^**PLAGUE LEGIONS**^^ models from your army can be your ^^**WARLORD**^^.",
                     "hidden": false
                   }
                 ]
@@ -8268,7 +8268,7 @@
                   {
                     "name": "Warped and Rusted Animus",
                     "id": "128c-110a-7ad0-bd7c",
-                    "description": "Friendly FOETID BLOAT‑DRONE/FOETID BLOAT‑DRONE WITH HEAVY BLIGHT LAUNCHER/HELBRUTE/MYPHITIC BLIGHT‑HAULER units have CONTAGION ENGINE. \n- Friendly CONTAGION ENGINE units’ ranged attacks have [ASSAULT]. \n",
+                    "description": "▪ Friendly FOETID BLOAT-DRONE/FOETID BLOAT-DRONE WITH HEAVY BLIGHT LAUNCHER/HELBRUTE/MYPHITIC BLIGHT-HAULER units have CONTAGION ENGINE.\n▪ Friendly ^^**CONTAGION ENGINE**^^ units’ ranged attacks have [ASSAULT].\n\nThis detachment has the ENGINES tag and cannot be taken with another ^^**ENGINES**^^ **detachment**.",
                     "hidden": false
                   }
                 ]
@@ -8441,7 +8441,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 185
+            "value": 170
           },
           {
             "name": "Crusade Points",
@@ -8538,6 +8538,13 @@
             "id": "8a8-9010-3dbb-9c5b",
             "hidden": false,
             "targetId": "ea42-7d15-fd81-73d6",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "16a0-541e-2f92-c95b",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
             "type": "rule"
           }
         ],
@@ -8804,7 +8811,7 @@
             ]
           },
           {
-            "name": "Fevered Strategist",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "id": "0f8a-2008-862e-8af6",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -8812,7 +8819,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per Battle Round, one model from your army with this ability can use it when a friendly ^^**Death Guard^^** unit within 12\" of that model is targeted with a Stratagem. If it does, reduce the CP cost of that Stratagem by 1CP.",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -9139,6 +9146,13 @@
             "id": "96e0-a037-7586-63c9",
             "hidden": false,
             "targetId": "7cb5-dd6b-dd87-ad3b",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "23f8-283c-3c00-a966",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
             "type": "rule"
           }
         ],
@@ -9691,7 +9705,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -9759,6 +9773,13 @@
             "id": "fab3-4597-8608-e9d4",
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "0a14-9621-3b8e-8e23",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
             "type": "rule"
           }
         ],
@@ -13048,6 +13069,13 @@
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "e5e9-becb-c8e7-aede",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -13304,7 +13332,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of your Shooting phase, select one enemy unit within 30\" of and visible to this model. Until the end of the phase, each time a friendly ^^**Death Guard^^** unit makes a ranged attack that targets that unit, re-roll a Hit roll of 1 (if that attack is made with a Blast weapon, you can re-roll the Hit roll instead).",
+                "$text": "At the start of your Shooting phase, select one enemy unit within 30\" of and visible to this model. Until the end of the phase, each time a friendly Death Guard model makes a ranged attack that targets that unit, re-roll a Hit roll of 1 (if that attack is made with a Blast weapon, you can re-roll the Hit roll instead).",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -13876,6 +13904,13 @@
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "f63f-5d43-88cf-7857",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -14149,7 +14184,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While this model is leading a unit, melee weapons equipped by models in that unit have the **[Sustained Hits 1]** and **[Lance]** abilties.",
+                "$text": "While this model is leading a unit, melee weapons equipped by models in that unit have the [SUSTAINED HITS 1] and [LANCE] abilities.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -14163,7 +14198,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "The first time a model with this ability is destroyed in a battle round, roll one D6 at the end of the phase. On a 2+, set that model back up on the battlefield, as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with 3 wounds remaining. Each model can only be set up in this way once per battle.",
+                "$text": "When a friendly model with this ability is destroyed, roll one D6 at the end of the phase. On a 2+, set that model back up on the battlefield, as close as possible to where it was **destroyed**, unengaged, with 3 wounds remaining.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -15785,7 +15820,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 60
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -16081,6 +16116,46 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "9900-77d7-10e3-5c91",
+                        "childName": "Malignant Plaguecaster",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ],
         "profiles": [
@@ -16093,7 +16168,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While this model is leading a unit, each time a model in that unit makes an attack which targets a unit which is Afflicted, that attack has the [Sustained Hits 1] ability.",
+                "$text": "While this model is leading a unit, each time a model in that unit makes an attack that targets a unit that is Afflicted, that attack has the [SUSTAINED HITS 1] ability.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -16781,7 +16856,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -17056,7 +17131,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 175,
+            "value": 190,
             "conditions": [
               {
                 "childId": "model",
@@ -17214,7 +17289,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, each time this unit is selected to shoot, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the start of your next turn, that unit is Afflicted.",
+                "$text": "In your Shooting phase, each time this unit is selected to shoot, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is Afflicted.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -18650,7 +18725,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "When this unit’s attacks target a unit within **Contagion Range** of a friendly unit, those attacks can re‑roll **wound rolls** of 1.",
+                        "$text": "PLAGUE MARINES unit only. When this unit’s attacks target a unit within Contagion Range of a friendly unit, those attacks can re-roll wound rolls of 1.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -18769,7 +18844,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "This unit has ‑3\" **detection range**.",
+                        "$text": "PLAGUE MARINES unit only. This unit has -3\" detection range.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -20867,7 +20942,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 130,
+            "value": 140,
             "conditions": [
               {
                 "id": "f3c9-f1b2-86e0-341f",
@@ -22478,7 +22553,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In the Fight phase, you can select one model from your army with this ability to use this ability. If you do, until the end of that phase, that model's unit has the Fights First ability. Each model can only be selected for this ability once per battle.",
+                "$text": "In the Fight phase, you can select one model from your army with this ability to use this ability. If you do, until the end of the phase, that model’s unit has the Fights First ability. Each model can only be selected for this ability once per battle.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -23226,7 +23301,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "The first time this model's unit destroys an enemy unit as a result of a melee attack, until the end of the battle, add 6 to the Objective Control characteristic of this model.",
+                "$text": "The first time this model’s unit destroys an enemy unit as the result of a melee attack, until the end of the battle, add 6 to the Objective Control characteristic of this model.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -23240,7 +23315,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While this model is leading a unit, weapons equipped by models in that unit have the [Lethal Hits] ability. In addition, each time a model in that unit makes an attack, a Critical Hit is scored on an unmodified Hit roll of 5+, instead of only on a 6.",
+                "$text": "While this model is leading a unit, weapons equipped by models in that unit have the [LETHAL HITS] ability. In addition, each time a model in that unit makes an attack, a Critical Hit is scored on an unmodified Hit roll of 5+, instead of only a 6.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -25437,7 +25512,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Movement phase, when this unit is set up on the battlefield using the Deep Strike ability, it can be set up anywhere on the battlefield that is more than 6\" horizontally away from all Afflicted enemy units, and more than 8\" horizontally away from any other enemy units.",
+                "$text": "In your movement phase, each time this unit is set up on the battlefield using the Deep Strike ability, it can be set up anywhere on the battlefield that is more than 6\" horizontally away from all Afflicted enemy units, and more than 8\" horizontally away from all other enemy units.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -28299,7 +28374,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 370,
+            "value": 390,
             "conditions": [
               {
                 "id": "995e-4eaa-5f0c-fe61",
@@ -30609,6 +30684,62 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 190,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "greaterThan",
+                "value": 1,
+                "field": "selections",
+                "scope": "35b2-7490-1a7b-cd99",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "35b2-7490-1a7b-cd99",
+                        "childName": "Myphitic Blight-hauler",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ],
         "profiles": [
@@ -30621,7 +30752,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, each time a model in this unit makes a attack that targets a ^^**Monster^^** or ^^**Vehicle^^** unit, add 1 to the Hit roll and add 1 to the Wound roll.",
+                "$text": "In your Shooting phase, each time a model in this unit makes an attack that targets a ^^**MONSTER**^^ or ^^**VEHICLE**^^ unit, add 1 to the Hit roll and add 1 to the Wound roll.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -30657,7 +30788,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 95
+                "value": 0
               },
               {
                 "name": "Crusade Points",
@@ -31303,6 +31434,13 @@
                 ]
               }
             ]
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 105
           }
         ]
       },
@@ -33892,7 +34030,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a unit disembarks from this model after it has made a Normal move, that unit is still eligible to declare a charge this turn.",
+                "$text": "Each time a unit disembarks from this model after it has made a Normal move, that unit makes an assault disembark move (Core Rules, 18.06) for that disembarkation.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -35655,7 +35793,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, after this model has shot, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**) hit by one or more of those attacks. Until the end of the phase, each time a friending ^^**Death Guard^^** unit makes a ranged attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1. The same enemy unit can only be affected by this ability once per phase.",
+                "$text": "In your Shooting phase, after this model has shot, select one enemy unit (excluding ^^**MONSTERS**^^ and ^^**VEHICLES**^^) hit by one or more of those attacks. Until the end of the phase, each time a friendly Death Guard unit makes a ranged attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1. The same enemy unit can only be affected by this ability once per phase.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -36313,7 +36451,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -36712,7 +36850,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time a friendly model that disembarked from this ^^**Transport**^^ this turn makes an attack that targets that unit, you can re-roll the Wound roll.",
+                "$text": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time a friendly model that disembarked from this ^^**TRANSPORT**^^ this turn makes an attack that targets that enemy unit, you can re-roll the Wound roll.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -36977,7 +37115,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 375
+            "value": 390
           },
           {
             "name": "Crusade Points",
@@ -37077,6 +37215,13 @@
             "hidden": false,
             "targetId": "7cb5-dd6b-dd87-ad3b",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "3949-08d8-0ece-d5e2",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -37138,7 +37283,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the end of your Movement phase, roll one D6 for each enemy unit within 6\" of this model, adding 1 to the result if that unit is Afflicted; on a 3+, that enemy unit suffers D3 mortal wounds.",
+                "$text": "At the end of your Movement phase, roll one D6 for each enemy unit within 6\" of this model, adding 1 to the result if that enemy unit is Afflicted: on a 3+, that enemy unit suffers D3 mortal wounds.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -37152,7 +37297,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per turn, this model can use one of the Lord of the Death Guard abilties.",
+                "$text": "Once per turn, this model can use one of the Lord of the Death Guard abilities (see left).",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -37180,7 +37325,7 @@
             "characteristics": [
               {
                 "name": "Effect",
-                "$text": "Just after an enemy unit ends a Normal, Advance or Fall Back move within 8\" of a friendly ^^**Death Guard**^^ unit that is within 6\" of this model, if that ^^**Death Guard**^^ unit is not within Engagement Range of one or more enemy unit, it can make a Normal move of up to 5\".",
+                "$text": "Just after an enemy unit ends a Normal, Advance or Fall Back move within 8\" of a friendly Death Guard unit that is within 6\" of this model, if that ^^**DEATH GUARD**^^ unit is not within Engagement Range of one or more enemy units, it can make a Normal move of up to 5\".",
                 "typeId": "298e-f7c1-1edd-76f1"
               }
             ]
@@ -37194,7 +37339,7 @@
             "characteristics": [
               {
                 "name": "Effect",
-                "$text": "In the Fight phase, when a friendly ^^**Death Guard**^^ unit within 6\" of this model is selected as the target of an attack, this model can use this ability. If it does, until the end of the phase, each time a model in that ^^**Death Guard**^^ unit is destroyed by a melee attack, if that model has not fought this phase, roll one D6. On a 2+, do not remove it from play; that destroyed model can fight after the attacking unit has finished its attacks, and it is then removed from play.",
+                "$text": "In the Fight phase, when a friendly ^^**DEATH GUARD**^^ unit within 6\" of this model is selected as the target of an attack, this model can use this ability. If it does, until the end of the phase, each time a model in that ^^**DEATH GUARD**^^ unit is destroyed by a melee attack, if that model has not fought this phase, roll one D6. On a 2+, do not remove it from play; that destroyed model can fight after the attacking unit has finished making its attacks, and it is then removed from play.",
                 "typeId": "298e-f7c1-1edd-76f1"
               }
             ]
@@ -38954,7 +39099,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of your Command phase, this model regains up to D3 lost wounds.",
+                "$text": "^^**DEATH GUARD**^^ model only. The bearer has the Feel No Pain 5+ ability.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -45577,6 +45722,13 @@
             "hidden": false,
             "targetId": "ea42-7d15-fd81-73d6",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "a27f-1b08-f551-375a",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -45864,7 +46016,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While this model is leading a unit, that unit cannot be targeted by ranged attacks unless the attacking unit is within 18\".",
+                "$text": "While this model is leading a unit, that unit cannot be targeted by ranged attacks unless the attacking model is within 18\".",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -46709,7 +46861,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 265
+            "value": 255
           },
           {
             "name": "Crusade Points",
@@ -47580,7 +47732,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 280
+            "value": 270
           },
           {
             "name": "Crusade Points",
@@ -47746,7 +47898,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of the Fight phase, you can select one enemy unit within 24\" of and visible to this model. Until the end of the phase, each time an attack made by a ^^**Plague Legions^^** model is allocated to a model in that unit, add 1 to the Damage characteristic of that attack.",
+                "$text": "At the start of the Fight phase, you can select one enemy unit within 24\" and visible to this model. Until the end of the phase, each time an attack made by a Plague Legions model is allocated to a model in that unit, add 1 to the Damage characteristic of that attack.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -48136,7 +48288,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -48284,7 +48436,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "If you control an objective marker at the end of your Command phase and this unit is within range of that objective marker, that objective marker remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of any turn.",
+                "$text": "At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -48787,7 +48939,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -48882,7 +49034,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 220,
+            "value": 200,
             "conditions": [
               {
                 "childId": "model",
@@ -49004,7 +49156,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the end of the turn, each time a friendly NURGLE LEGIONES DAEMONICA unit makes an attack that targets that unit, you can re-roll the Wound roll.",
+                "$text": "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the end of the turn, each time a friendly Plague Legions unit makes an attack that targets that unit, you can re-roll the Wound roll.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -50180,7 +50332,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 45
+            "value": 40
           },
           {
             "name": "Crusade Points",
@@ -55044,7 +55196,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 15
+            "value": 10
           },
           {
             "name": "Crusade Points",
@@ -57443,7 +57595,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 40
+                "value": 25
               },
               {
                 "name": "Crusade Points",
@@ -57542,7 +57694,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "(Once per battle, per army) In your Command phase, you can use this ability. If you do, select one of the **Plagues** listed in **Nurgle’s Gift** (see Codex: Death Guard). Enemy units within **Contagion Range** of this unit also have the effect of that **Plague** in addition to your army’s chosen **Plague** until the end of the battle.",
+                    "$text": "DEATH GUARD INFANTRY model only. (Once per battle, per army) In your Command phase, you can use this ability. If you do, select one of the **Plague** listed in Nurgle’s Gift. Enemy units within Contagion Range of this unit also have the effect of that **Plague** in addition to your army’s chosen **Plague** until the end of the battle.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -57580,7 +57732,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 20
+                "value": 30
               },
               {
                 "name": "Crusade Points",
@@ -57694,7 +57846,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Attacks that target this unit with a **S** greater than this unit’s **T** have ‑1 to **wound rolls**.",
+                    "$text": "DEATH GUARD INFANTRY model only (excluding TERMINATOR models). Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to wound rolls.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -57821,7 +57973,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time the bearer makes a melee attack, an unmodified Hit roll of 5+ scores a Critical Hit.",
+                    "$text": "^^**DEATH GUARD**^^ model only. Each time the bearer makes a melee attack, an unmodified Hit roll of 5+ scores a Critical Hit.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -58037,7 +58189,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Add 1 to the Strength and Attacks characteristics of the bearer's melee weapons, and the bearer's melee weapons have the Devastating Wounds abilty.",
+                    "$text": "^^**DEATH GUARD**^^ model only. Add 1 to the Strength and Attacks characteristics of the bearers melee weapons, and the bearer’s melee weapons have the [DEVASTATING WOUNDS] ability.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -58164,7 +58316,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "If the bearer is leading a ^^**Poxwalkers**^^ unit, and is in Strategic Reserves, for the purposes of setting up that unit on the battlefield, treat the current battle round as the third battle round.",
+                    "$text": "^^**DEATH GUARD**^^ model only. If the bearer is leading a Poxwalker unit, and is in Strategic Reserves, for the purposes of setting up that unit on the battlefield, treat the current battle round as the third battle round.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -58307,7 +58459,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "The bearer has the Feel No Pain 5+ ability.",
+                    "$text": "^^**DEATH GUARD**^^ model only. The bearer has the Feel No Pain 5+ ability.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -58434,7 +58586,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Ranged weapons equipped by model's in the bearer's unit have the [Ignores Cover] ability while targeting an Afflicted enemy unit.",
+                    "$text": "^^**DEATH GUARD**^^ model only. Ranged weapons equipped by models in the bearer’s unit have the [ignores cover] ability while targeting an Afflicted enemy unit.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -58561,7 +58713,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "While the bearer is leading a ^^**Poxwalkers**^^ unit, add 1 to the Toughness characteristic of ^^**Poxwalkers**^^ models in that unit.",
+                    "$text": "^^**DEATH GUARD**^^ model only. While the bearer is leading a unit, add 1 to the Toughness characteristic of Poxwalkers models in that unit.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -58690,7 +58842,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "While the bearer is leading a ^^**Poxwalkers**^^ unit, add 1 to the Objective Control characteristic of models in that unit, and each time that unit takes a Battle-shock or Leadership test, add 1 to that test.",
+                    "$text": "Noxious Blightbringer only. While the bearer is leading a Poxwalkers unit, add 1 to the Objective Control characteristic of models in that unit, and each time that unit takes a Battle-shock or Leadership test, add 1 to that test.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -58819,7 +58971,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "While the bearer is leading a ^^**Poxwalkers**^^ unit, add 1 to the Damage characteristic of the bearer's Plague Wind weapon. Each time the bearer makes one or more attacks with a Plague Wind weapon, after the bearer's unit has resolved its attacks, D3 Bodyguard models from the bearer's unit are destroyed.",
+                    "$text": "Malignant Plaguecaster only. While the bearer is leading a Poxwalkers unit, add 1 to the Damage characteristic of the bearer’s Plague Wind weapon. Each time the bearer makes one or more attacks with a Plague Wind weapon, after the bearer’s unit has resolved its attacks, D3 Bodyguard models from the bearer’s unit are destroyed.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -58946,7 +59098,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the start of the Fight phase, each enemy unit within Engagement Range of the bearer's unit must take a Battle-shock test.",
+                    "$text": "Terminator model only. At the start of the Fight phase, each enemy unit within Engagement Range of the bearer’s unit must take a Battle-shock test.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -59075,7 +59227,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "While the bearer is leading a unit, add 1\" to the Movement characteristics of models in that unit and you can re-roll Advance rolls made for that unit.",
+                    "$text": "Terminator model only. While the bearer is leading a unit, add 1\" to the Movement characteristic of models in that unit and you can re-roll Advance rolls made for that unit.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -59204,7 +59356,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Once per battle, at the end of your opponent's turn, if the bearer's unit is not within Engagement Range of one or more enemy units, you can remove it from the battle field and place it into Strategic Reserves.",
+                    "$text": "Terminator model only. Once per battle, at the end of your opponent’s turn, if the bearer’s unit is not within Engagement Range of one or more enemy units, you can remove it from the battlefield and place it into Strategic Reserves.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -59333,7 +59485,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "While the bearer is leading a unit, models in that unit cannot be targeted by ranged attacks unless the attacking model is within 18\".",
+                    "$text": "Terminator model only. While the bearer is leading a unit, models in that unit cannot be targeted by ranged attacks unless the attacking model is within 18\".",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -59460,7 +59612,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "While the bearer's unit is within range of an objective marker you control, each time a model in the bearer's unit makes an attack, you can re-roll the Wound roll.",
+                    "$text": "^^**DEATH GUARD**^^ model only. While the bearer’s unit is within range of an objective marker you control, each time a model in the bearer’s unit makes an attack, you can re-roll the Wound roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -59589,7 +59741,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "At the start of your Shooting phase, until the end of the phase, add 12\" to the Range characteristics of the bearer's Plague Wind weapon.",
+                    "$text": "Malignant Plaguecaster only. At the start of your Shooting phase, until the end of the phase, add 12\" to the Range characteristics of the bearer’s Plague Wind weapon.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -59716,7 +59868,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Once per battle round, you can target the bearer's unit with the Fire Overwatch Stratagem for 0CP.",
+                    "$text": "^^**DEATH GUARD**^^ model only. Once per battle round, you can target the bearer’s unit with the Fire Overwatch Stratagem for 0CP.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -59845,7 +59997,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "While the bearer is within 3\" of one or more friendly ^^**Death Guard Vehicle**^^ units, the bearer has the Lone Operative ability, and each time one of those ^^**Vehicle**^^ units makes a ranged attack that targets an enemy unit visible to the bearer, re-roll a Wound roll of 1.",
+                    "$text": "Lord of Virulence only. While the bearer is within 3\" of one or more friendly Death Guard Vehicle units, the bearer has the Lone Operative ability, and each time one of those ^^**VEHICLE**^^ units makes a ranged attack that targets an enemy unit visible to the bearer, re-roll a Wound roll of 1.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -59974,7 +60126,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Once per battle, after the bearer's unit has fought, if one or more ^^**Character**^^ models were destroyed by those attacks, select one Plague. Until the end of the battle, if an enemy unit is Afflicted, that unit has the effect of the selected Plague in addition to any other.",
+                    "$text": "Biologus Putrifier only. Once per battle, after the bearers unit has fought, if one or more ^^**CHARACTER**^^ models were destroyed as a result of those attacks, select one Plague. Until the end of the battle, while an enemy unit is Afflicted, that unit has the effect of the selected Plague in addition to any other.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -60103,7 +60255,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "While an enemy unit is enfeebled by the bearer's Pestilent Fallout ability, that unit is also Afflicted.",
+                    "$text": "Malignant Plaguecaster only. While an enemy unit is enfeebled by the bearer’s Pestilent Fallout ability, that unit is also Afflicted.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -60232,7 +60384,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time the bearer uses its Tainted Narthecium ability, you can return up to D3 destroyed models to the bearer's unit (instead of 1).",
+                    "$text": "Plague Surgeon only. Each time the bearer uses its Tainted Narthecium ability, you can return up to D3 destroyed models to the bearer’s unit (instead of 1).",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -60262,7 +60414,7 @@
               {
                 "name": "pts",
                 "typeId": "51b2-306e-1021-d207",
-                "value": 35
+                "value": 20
               },
               {
                 "name": "Crusade Points",
@@ -60361,7 +60513,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "In the Declare Battle Formations step, select one Plague. Until the end of the battle, while an enemy is within Contagion Range of the bearer, that enemy unit has the effect of that Plague in addition to any other.",
+                    "$text": "Lord of Poxes only. In the Declare Battle Formations step select one Plague. Until the end of the battle, while an enemy unit is within Contagion Range of the bearer, that enemy unit has the effect of that Plague in addition to any other.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -60490,7 +60642,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time a ^^**Plague Legions^^** unit from your army is set up on the battle field using the Deep Strike ability, if it is set up wholly within 12\" of the bearer, it can be set up anywhere that is more than 6\" horizontally away from any enemy models, instead of more than 8\".",
+                    "$text": "Death Guard model only. Each time a Plague Legions unit from your army is set up on the battlefield using the Deep Strike ability, if it is set up wholly within 12\" of the bearer, it can be set up anywhere that is more than 6\" horizontally away from all enemy models, instead of more than 8\".",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -60682,7 +60834,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Add 2 to the Attacks characteristic of the bearer's melee weapons.",
+                    "$text": "Death Guard model only. Add 2 to the Attacks characteristic of the bearer’s melee weapons.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -60811,7 +60963,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "In the Battle-shock step of your opponent's Command phase, each enemy unit within 6\" of the bearer that is below its Starting Strength must take a Battle-shock test, subtracting 1 from that test.",
+                    "$text": "Great Unclean One only. In the Battle-shock step of your opponent’s Command phase, each enemy unit within 6\" of the bearer that is below its Starting Strength must take a Battle-shock test, subtracting 1 from that test.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -60940,7 +61092,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time a ^^**Plague Legions^^** unit within 12\" of the bearer takes a Battle-shock test, add 1 to that test and, if that test is passed, one model in that unit regains up to D3 lost wounds (if that unit is a ^^**Battleline^^** unit and that test is passed, up to D3 destroyed models can be returned to that unit instead).",
+                    "$text": "Malignant Plaguecaster only. Each time a Plague Legions unit within 12\" of the bearer takes a Battle-shock test, add 1 to that test and, if that test is passed, one model in that unit regains up to D3 lost wounds (if that unit is a Battleline unit and that test is passed, up to D3 destroyed models can be returned to that unit instead).",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -69429,7 +69581,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "This unit has **MOBILE**.",
+                    "$text": "Friendly HELBRUTE/MYPHITIC BLIGHT-HAULER unit only. This unit has MOBILE.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -69558,7 +69710,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "When this unit has fought, one model in this unit **heals** D3 wounds.",
+                    "$text": "CONTAGION ENGINE unit only. When this unit has fought, one model in this unit heals D3 wounds. ",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]

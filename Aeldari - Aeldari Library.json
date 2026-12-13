@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 5001,
+    "revision": 5010,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1165,7 +1165,7 @@
       {
         "name": "Power from Pain",
         "id": "5e02-2ddc-f55-e6dd",
-        "description": "All **^^Drukhari^^** units have a Pain ability, tagged with the word 'Pain'. Pain abilities only apply to a unit while it is Empowered. If your Army Faction is **^^Drukhari^^**, you can Empower units from your army with Pain abilities by spending Pain tokens (see below).\n\n**GAINING PAIN TOKENS**\n\nIf your Army Faction is **^^Drukhari^^**, you gain Pain tokens as follows:\n■ 1 Pain token at the start of your Command phase.\n■ 1 Pain token each time an enemy unit is destroyed.\n■ 1 Pain token each time an enemy unit fails a Battle-shock test.\n\nEach time you gain a Pain token, keep it to one side – this is your Pain token pool. Each time you spend a Pain token, reduce your Pain token pool by the same amount.\n\n**EMPOWERED THROUGH PAIN**\n\nEach Pain ability will state when you can spend Pain tokens to Empower that unit. When you do, until the end of the phase, that unit is Empowered and all Pain abilities it has take effect. While an Attached unit is Empowered, the Pain abilities of all Leader and Bodyguard units in that unit take effect - you do not need to spend additional Pain tokens to activate each of those Pain abilities.",
+        "description": "Pain Abilities\nAll Drukhari units have a Pain ability, tagged with the word ‘Pain’. Pain abilities only apply to a unit while it is Empowered. If your Army Faction is ^^**DRUKHARI**^^, you can Empower units from your army with Pain abilities by spending Pain tokens (see below).\n\n**Designer’s Note:** You can also spend Pain tokens to activate additional effects in certain other rules such as Enhancements and Stratagems.\n\nGaining Pain Tokens\nIf your Army Faction is ^^**DRUKHARI**^^, you gain Pain tokens as follows:\n\n▪ **2 Pain tokens** at the start of the battle.\n▪ **1 Pain token** at the start of your Command phase.\n▪ **1 Pain token** each time an enemy unit is destroyed.\n▪ **1 Pain token** each time an enemy unit fails a Battle-shock test.\nEach time you gain a Pain token, keep it to one side - this is your Pain token pool. Each time you spend a Pain token, reduce your Pain token pool by the same amount.\n\nEmpowered Through Pain\nEach Pain ability will state when you can spend Pain tokens to Empower that unit. When you do, until the end of the phase, that unit is Empowered and all Pain abilities it has take effect. While an Attached unit is Empowered, the Pain abilities of all Leader and Bodyguard units in that unit take effect - you do not need to spend additional Pain tokens to activate each of those Pain abilities.\n\n**Example:** At the start of your Charge phase, you spend 1 Pain token to Empower a unit of Wyches. The unit becomes Empowered, and so its Acrobatic Gladiators ability takes effect until the end of the phase. A Succubus is leading the unit, and so its Lithe Agility ability also takes effect until the end of the phase (no additional Pain token is required to activate that ability as well).",
         "hidden": false,
         "modifiers": [
           {
@@ -1189,7 +1189,7 @@
       {
         "name": "Battle Focus",
         "id": "c324-e193-e23c-7d2e",
-        "description": "If your Army Faction is **^^Asuryani^^**, at the start of the battle round, you receive a number of Battle Focus tokens based on the battle size, as shown below:\n\n■ Incursion - 2\n■ Strike Force - 4\n■ Onslaught - 6\n\nEach time one of the triggers shown in the Agile Manoeuvres section of your codex occurs, you can spend one Battle focus token to enable the relevant eligible unit to perform that Agile Manoeuvre. A unit is eligible to perform an Agile Manoeuvre if it has this ability and has not already performed an Agile Manoeuvre in the same phase. Unless otherwise stated, you cannot trigger the same Agile Manoeuvre more than once per phase. At the end of the battle round, all unspent Battle Focus tokens are lost.",
+        "description": "If your Army Faction is Asuryani, at the start of the battle round, you receive a number of Battle Focus tokens based on the battle size, as shown in the table below.\n\n**BATTLE SIZE****BATTLE FOCUS TOKENS**Incursion**2**Strike Force**4**Onslaught**6**\nEach time one of the triggers shown in the Agile Manoeuvres section below occurs, you can spend one Battle Focus token to enable the relevant eligible unit to perform that Agile Manoeuvre. A unit is eligible to perform an Agile Manoeuvre if it has this ability and has not already performed an Agile Manoeuvre in the same phase. Unless otherwise stated, you cannot trigger the same Agile Manoeuvre more than once per phase. At the end of the battle round, all unspent Battle Focus tokens are lost.\nAGILE MANOEUVRESSWIFT AS THE WINDTRIGGER: When an eligible unit from your army is selected to make a **Normal**, **Advance** or **Fall Back move**. You can trigger this Agile Manoeuvre more than once per phase (provided a different unit performs it each time).\n\nEFFECT: Until the end of the phase, add 2\" to the Move characteristic of models in that unit.FLITTING SHADOWSTRIGGER: When an eligible unit from your army is selected to make a **Normal**, **Advance** or **Fall Back move**, is set up on the battlefield, or **declares a charge**.\n\nEFFECT: Until the end of the turn, enemy units cannot use the **Fire Overwatch** Stratagem to shoot at that unit.STAR ENGINESTRIGGER: When an eligible VEHICLE unit from your army is selected to make an Normal move.\n\nEFFECT: Until the end of the phase, add D6+1\" to the Move characteristic of models in that unit.SUDDEN STRIKETRIGGER: When an eligible unit from your army ends a charge move.\n\nEFFECT: Until the end of the turn, each time a model in that unit makes a Pile-in or **Consolidation move**, it can move up to 6\" instead of up to 3\".OPPORTUNITY SEIZEDTRIGGER: When an enemy unit ends a **Fall Back move**.\n\nEFFECT: One eligible unit from your army (excluding TITANIC units) that started the phase within **Engagement Range** of that enemy unit can make a **Normal move** of up to D6+1\".FADE BACKTRIGGER: In your opponent’s Shooting phase, just after an enemy unit has shot.\n\nEFFECT: One eligible unit from your army (excluding TITANIC units) that was hit by one or more of those attacks can make a **Normal move** of up to D6+1\".",
         "hidden": false,
         "modifiers": [
           {
@@ -1237,7 +1237,7 @@
       {
         "name": "Disparate Paths",
         "id": "10d8-3547-47ae-baab",
-        "description": "When mustering you army, you can include Harlequins units in your army, even though they do not have the Asuryani Faction keyword. Unless otherwise stated, you cannot select Harlequins or Ynnari as your Army Faction.",
+        "description": "When mustering your army, you can include Harlequins units in your army, even though they do not have the Asuryani Faction keyword. Unless otherwise stated, you cannot select ^^**HARLEQUINS**^^ or Ynnari as your Army Faction.",
         "hidden": false,
         "modifiers": [
           {
@@ -2852,7 +2852,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 125
           },
           {
             "name": "Crusade Points",
@@ -3919,7 +3919,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While this model is leading a unit, each time that unit Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in that unit",
+                "$text": "In the Declare Battle Formations step you can set up Asuryani Mounted and Vyper units from your army in Reserves. During the battle, such units can be set up on the battlefield as if they were arriving from Strategic Reserves. For the purposes of setting up ^^**ASURYANI MOUNTED**^^ or ^^**VYPER**^^ units from your army on the battlefield, treat the current battle round number as being one higher than it actually is.\n\nIn addition, at the end of your opponent’s turn, you can select a number of ^^**ASURYANI MOUNTED**^^ or ^^**VYPER**^^ units from your army (excluding units within Engagement Range of one or more enemy units), then remove those units from the battlefield and place them into Strategic Reserves. The maximum number of units you can select depends on the battle size, as shown below.\n\n**BATTLE SIZE****NUMBER OF UNITS**Incursion**1**Strike Force**2**Onslaught**3**\nKEYWORDS\nWindriders units from your army gain the ^^**BATTLELINE**^^ keyword.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -4966,6 +4966,13 @@
                 "value": "7\""
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "7ec8-b5b3-045c-6309",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -5394,7 +5401,7 @@
             ]
           },
           {
-            "name": "Path of Command",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "id": "ef73-7885-790f-2bea",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -5402,7 +5409,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per battle round, one model from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that usage of that stratagem by 1CP.",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -6572,6 +6579,13 @@
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "6f2b-38eb-3814-76ba",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -6937,7 +6951,7 @@
         ],
         "profiles": [
           {
-            "name": "Path of Command",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "id": "e4c4-6600-236a-29c7",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -6945,7 +6959,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per battle round, one model from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that usage of that stratagem by 1CP.",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -9847,7 +9861,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a model in this unit makes an attack, re-roll a Hit roll of 1. If the target of that attack is an enemy unit within range of an objective marker, you can re-roll the Hit roll instead.",
+                "$text": "Each time a model in this unit makes an attack, re-roll a Hit roll of 1. If the target of that attack is within range of an objective marker, you can re-roll the Hit roll instead.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -11683,7 +11697,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 140,
+            "value": 125,
             "conditions": [
               {
                 "childId": "model",
@@ -14618,7 +14632,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 145
           }
         ],
         "entryLinks": [
@@ -17027,7 +17041,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 60
           },
           {
             "name": "Crusade Points",
@@ -19499,7 +19513,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 120
+            "value": 110
           },
           {
             "name": "Crusade Points",
@@ -19561,6 +19575,13 @@
             "id": "5bf9-26b6-35d9-4ebe",
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "7d06-6db7-261c-7bd6",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
             "type": "rule"
           }
         ],
@@ -19838,7 +19859,7 @@
             ]
           },
           {
-            "name": "Diviner of the Futures",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "id": "c1d3-7a60-1ab-7cce",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -19846,7 +19867,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of your Command phase, if this model is on the battlefield, you gain 1CP.",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
@@ -25067,7 +25088,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 150
+            "value": 140
           },
           {
             "name": "Crusade Points",
@@ -25383,6 +25404,46 @@
                 "shared": true,
                 "type": "atLeast",
                 "value": 1
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "9940-a69b-682e-ccf4",
+                        "childName": "Fire Prism",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -27630,7 +27691,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 155
+            "value": 140
           }
         ],
         "entryLinks": [
@@ -32053,7 +32114,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -32663,7 +32724,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 165
+            "value": 155
           },
           {
             "name": "Crusade Points",
@@ -37070,7 +37131,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -37861,7 +37922,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -38132,7 +38193,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 180,
+            "value": 160,
             "conditions": [
               {
                 "childId": "model",
@@ -38726,7 +38787,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 105
+            "value": 95
           },
           {
             "name": "Crusade Points",
@@ -40791,6 +40852,20 @@
                 "typeId": "30f2-be70-861d-1b84"
               }
             ]
+          },
+          {
+            "name": "Acrobatic Escape",
+            "id": "32a3-2f0b-dd91-496c",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When a unit embarked within this unit is selected to make an emergency disembark move, +1 to those hazard rolls.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -42320,7 +42395,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 70
           },
           {
             "name": "Crusade Points",
@@ -42615,7 +42690,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 145,
+            "value": 130,
             "conditions": [
               {
                 "childId": "model",
@@ -44535,7 +44610,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -44962,7 +45037,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per turn, in your Movement phase, when this unit is set-up on the battlefield or ends a Normal, Advance or Fall Back move, it can use this ability. If it does, select one enemy unit within 8\" of and visible to this unit and roll one D6 for each ^^Swooping Hawks^^ model in this unit. For each 4+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds). Each time this unit uses this ability , until the end of the turn, you cannot target this unit with the Grenades Stratagem.",
+                "$text": "Once per turn, in your Movement phase, when this unit is set up on the battlefield or ends a Normal, Advance or Fall Back move, it can use this ability. If it does, select one enemy unit within 8\" of and visible to this unit and roll one D6 for each Swooping Hawks model in this unit: for each 4+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds). Each time this unit uses this ability, until the end of the turn, you cannot target this unit with the Explosives Stratagem.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -46344,7 +46419,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While this model is leading a unit, models in that unit have the Fights First ability.",
+                "$text": "While this model is leadings unit, models in that unit have the Fights First ability.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -47367,7 +47442,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -48289,6 +48364,54 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 90,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "greaterThan",
+                "value": 5,
+                "field": "selections",
+                "scope": "dac1-6a7f-a06a-82cf",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 175,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "greaterThan",
+                "value": 6,
+                "field": "selections",
+                "scope": "dac1-6a7f-a06a-82cf",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 180,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "greaterThan",
+                "value": 11,
+                "field": "selections",
+                "scope": "dac1-6a7f-a06a-82cf",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -50357,7 +50480,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While this model is leading a unit, each time a model in that unit makes a Pile In or Consolidate move, it can move up to 6\" instead of 3\". In addition, it does not need to end that move closer to the closest enemy model, provided it ends as close as possible to the closest enemy unit.",
+                "$text": "While this model is leading a unit, each time a model in that unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\". In addition, it does not need to end that move closer to the closest enemy model, provided it ends it as close as possible to the closest enemy unit.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -51049,7 +51172,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -51449,7 +51572,7 @@
             ]
           },
           {
-            "name": "Polychromatic Camoflage",
+            "name": "Polychromatic Camouflage",
             "id": "d493-68aa-bd6-98e8",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -52337,7 +52460,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time an enemy unit declares a charge, if one or more units with this ability are selected as a target of that charge, subtract 2 from the Charge roll.",
+                "$text": "Each time an enemy unit declares a charge, if one or more units with this ability are selected as a target of that charge, subtract 1 from the Charge roll.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -53236,7 +53359,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this unit is selected to shoot, for each ^^Warlock^^ model in this unit, until the end of the phase, add 1 to the Attacks and Strength characteristics of that model's Destructor weapon for each other friendly ^^Aeldari Psyker^^ model within 6\" of this model (to a maximum of +2).",
+                "$text": "Each time this unit is selected to shoot, for each Warlock model in this unit, until the end of the phase, add 1 to the Attacks and Strength characteristics of that model’s Destructor weapon for each other friendly Aeldari Psyker model within 6\" of that model (to a maximum of +2).",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -53820,7 +53943,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 105
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -54093,7 +54216,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 200,
+            "value": 190,
             "conditions": [
               {
                 "childId": "model",
@@ -58654,7 +58777,7 @@
             ]
           },
           {
-            "name": "Point-blank Devastation",
+            "name": "Relentless Fusillade",
             "id": "8e48-8384-7195-84e5",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -58662,7 +58785,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this model's Heavy Wraithcannon or Suncannon targets a unit within half range, you can re-roll the dice to determine the number of attacks made.",
+                "$text": "When this unit is selected to make a fall-back move, that **fall-back move** does not prevent this unit from being eligible to shoot.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -62378,7 +62501,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of the Fight phase, select one enemy unit within Engagement Range of this model. Until the end of the phase, each time a friendly **AELDARI** model makes an attack that targets that unit, you can re‑roll a Wound roll of 1.",
+                "$text": "At the start of the Fight phase, select one enemy unit within Engagement Range of this model. Until the end of the phase, each time a friendly ^^**AELDARI**^^ model makes an attack that targets that unit, that model’s attacks can:\n\n▪ Re‑roll hit rolls of 1.\n▪ Re‑roll wound rolls of 1.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -63200,7 +63323,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a model in this unit is destroyed by a melee attack, if that model has not fought this phase, roll one D6. On a 3+, do not remove it from play; that destroyed model can fight after the attacking model’s unit has finished making its attacks, and is then removed from play.",
+                "$text": "Each time a model in this unit is destroyed by a melee attack, if that model has not fought this phase, roll one D6. On a 3+, do not remove it from play; that destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -63825,6 +63948,13 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "9b9e-39a5-8139-b231",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -64191,7 +64321,7 @@
             ]
           },
           {
-            "name": "Devious Mastermind",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "id": "e713-b966-c181-4cc7",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -64199,7 +64329,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per battle round, one model from your army with this ability can use it when its unit is targeted with a stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP.",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -64213,7 +64343,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting or the Fight phase, when you select this model's unit to shoot or fight, you can spend 1 Pain token to Empower that unit. While that unit is Empowered, each time a model in that unit makes an attack, you can re-roll the Hit roll.",
+                "$text": "In your Shooting phase or the Fight phase, when you select this model’s unit to shoot or fight, you can spend 1 Pain token to Empower that unit. While that unit is Empowered, each time a model in that unit makes an attack, you can re-roll the Hit roll.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -68532,7 +68662,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -68721,7 +68851,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this model make an attack that targets a unit that is below its Starting Strength, you can re-roll the Hit roll. If that target is Below Half-Strength, you can re-roll the Wound roll as well.",
+                "$text": "Each time this model makes an attack that targets a unit that is below its Starting Strength, you can re-roll the Hit roll. If that target is Below Half-strength, you can re-roll the Wound roll as well.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -73392,7 +73522,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -73710,7 +73840,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under you control, until your opponent's Level of Control over that objective marker is greater than yours at the end of a phase.",
+                "$text": "At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -75883,7 +76013,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -76197,7 +76327,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 160,
+            "value": 150,
             "conditions": [
               {
                 "childId": "model",
@@ -77359,7 +77489,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of your Command phase, select one of the abilities in the Vanguard of the Dark City section for this model. Until the start of your next Command phase, this model has that ability.",
+                "$text": "At the start of your Command phase, select one of the abilities in the Vanguard of the Dark City section (see above) for this model. Until the start of your next Command phase, this model has that ability.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -78571,7 +78701,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 170
+            "value": 155
           }
         ],
         "entryLinks": [
@@ -80165,7 +80295,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this unit ends a Normal or Advance move, you can select one enemy unit (excluding ^^**Monster **^^and ^^**Vehicle**^^ units) that it moved over during that move, then roll one D6 for each model in this unit: for each 4+, that enemy unit suffers 1 mortal wound.",
+                "$text": "Each time this unit ends a Normal or Advance move, you can select one enemy unit (excluding ^^**MONSTERS**^^ and ^^**VEHICLES**^^) that it moved over during that move, then roll one D6 for each model in this unit: for each 4+, that enemy unit suffers 1 mortal wound.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -82372,7 +82502,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, after this unit has shot, if it is not within Engagement Range of any enemy units, it can make a Normal move of up to 6\". If it does, until the end of the turn, this unit is not eligible to declare a charge.",
+                "$text": "In your Shooting phase, after this unit has shot, if it is not within Engagement Range of one or more enemy units, it can make a Normal move of up to 6\". If it does, until the end of the turn, this unit is not eligible to declare a charge.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -82386,7 +82516,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, when you select this unit to shoot, you can spend 1 Pain token to Empower this unit. While Empowered, each time a model in this unit makes a range attack, you can re-roll the Hit roll.",
+                "$text": "In your Shooting phase, when you select this unit to shoot, you can spend 1 Pain token to Empower this unit. While Empowered, each time a model in this unit makes a ranged attack, you can re-roll the Hit roll.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -87018,7 +87148,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Movement phase, when you select this model to Advance, you can spend 1 Pain token to Empower this model. While Empowered, units can disembark from this model after it has Advanced. Units that do so count as having made a Normal move that phase, and cannot declare a charge in the same turn, but can otherwise act normally in the remainder of the turn.",
+                "$text": "In your Movement phase, when you select this model to Advance, you can spend 1 Pain token to Empower this model. While Empowered, units can disembark from this model after it has Advanced. Units that do so make a shock disembark move (Core Rules, 18.07) for that disembarkation.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -87519,7 +87649,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 245
+            "value": 225
           },
           {
             "name": "Crusade Points",
@@ -87841,7 +87971,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the end of your opponent’s Fight phase, select one **visible** enemy model (excluding **Lone Operative** units) within 24\" of this unit, and roll one D6 for each enemy unit within D6\" of that model:\n- For each 4+, that enemy unit suffers D6 **mortal wounds**.",
+                "$text": "At the end of your opponent’s Fight phase, select one visible enemy model (excluding Lone Operative units) within 24\" of this unit, and roll one D6 for each enemy unit within D6\" of that model: For each 4+, that unit suffers D6 mortal wounds.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -88863,7 +88993,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase and the Fight phase, after this unit has shot or fought, select one enemy unit (excluding ^^**Vehicles**^^) hit by one or more of those attacks. That units must take a Battle-shock test.",
+                "$text": "In your Shooting phase and the Fight phase, after this unit has shot or fought, select one enemy unit (excluding ^^**VEHICLES**^^) hit by one or more of those attacks. That unit must take a Battle-shock test.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -90242,7 +90372,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time an enemy unit (excluding ^^**Monsters**^^ and ^^**Vehicles**^^) within Engagement Range of one or more units from your army with this ability Falls Back, all models in that enemy unit must take Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, subtract 1 from each of those tests.",
+                "$text": "Each time an enemy unit (excluding ^^**MONSTERS**^^ and ^^**VEHICLES**^^) within Engagement Range of one or more units from your army with this ability Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, subtract 1 from each of those tests.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -105288,6 +105418,54 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "type": "set",
+            "value": 150,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "greaterThan",
+                "value": 3,
+                "field": "selections",
+                "scope": "790d-9fdf-b359-62ba",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 210,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "greaterThan",
+                "value": 4,
+                "field": "selections",
+                "scope": "790d-9fdf-b359-62ba",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 245,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "greaterThan",
+                "value": 6,
+                "field": "selections",
+                "scope": "790d-9fdf-b359-62ba",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
           }
         ],
         "profiles": [
@@ -107020,6 +107198,54 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 150,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "greaterThan",
+                "value": 5,
+                "field": "selections",
+                "scope": "758b-bfd2-96ed-52b",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 250,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "greaterThan",
+                "value": 6,
+                "field": "selections",
+                "scope": "758b-bfd2-96ed-52b",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "type": "set",
+            "value": 275,
+            "field": "51b2-306e-1021-d207",
+            "conditions": [
+              {
+                "type": "greaterThan",
+                "value": 10,
+                "field": "selections",
+                "scope": "758b-bfd2-96ed-52b",
+                "childId": "model",
+                "shared": true,
+                "includeChildSelections": true
               }
             ]
           }
@@ -116133,7 +116359,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this unit is selected to shoot, for each ^^Warlock^^ model in this unit, until the end of the phase, add 1 to the Attacks and Strength characteristics of that model's Destructor weapon for each other friendly ^^Aeldari Psyker^^ model within 6\" of this model (to a maximum of +2).",
+                "$text": "Each time this unit is selected to shoot, for each Warlock model in this unit, until the end of the phase, add 1 to the Attacks and Strength characteristics of that model’s Destructor weapon for each other friendly Aeldari Psyker model within 6\" of that model (to a maximum of +2).",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -117590,7 +117816,7 @@
             ]
           },
           {
-            "name": "Reborn Mastermind",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "id": "d2f3-7c56-0952-564e",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -117598,7 +117824,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per battle round, one model from your army with this ability can use it when its unit is targeted with a Stratagem. If it does, reduce the CP cost of that usage of that Stratagem by 1CP.",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -119345,7 +119571,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time a friendly ^^Aeldari^^ unit makes an attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1. Each unit can only be selected for that ability once per turn.",
+                    "$text": "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time a friendly ^^**AELDARI**^^ unit makes an attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1. Each unit can only be selected for this ability once per turn.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -120033,7 +120259,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks made with its Shadow Weaver. Until the start of your next turn, that enemy unit it snared. While a unit is snared, each time that unit makes a Normal, Advance or Fall Back move, roll one D6 for each model in that unit: for each 1, that unit suffers 1 mortal wound.",
+                "$text": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks made with its shadow weaver. Until the start of your next turn, that enemy unit is snared. While a unit is snared, each time that unit makes a Normal, Advance or Fall Back move, roll one D6 for each model in that unit: for each 1, that unit suffers 1 mortal wound.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -121387,7 +121613,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
+                "$text": "In your Shooting phase, when this unit has shot, if this unit is unengaged, you can use this ability. If you do:\n\n▪ This unit can make a normal move of up to D6\".\n▪ This unit is not eligible to declare a charge until the end of the turn.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -123757,7 +123983,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of the Fight phase, if this model's unit is below its Starting Strength, models in that unit have the Fights First ability.",
+                "$text": "At the start of the Fight phase, if this model’s unit is below its Starting Strength, until the end of the phase, models in that unit have the Fights First ability.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -124566,7 +124792,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the end of your Command phase, if you control an objective marker that this unit (or a Transport it is embarked within) is within range of, that objective marker remains under your control until your opponent's Level of Control  over that objective marker is greater than yours at the end of any phase.",
+                "$text": "At the end of your Command phase, if you control an objective marker that this unit (or a Transport it is embarked within) is within range of, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -127348,7 +127574,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of the Fight phase, each enemy unit within Engagement Range of one or more units with this ability must take a Battle-shock test.",
+                "$text": "At the start of the Fight phase, each enemy unit within Engagement Range of one or more units from your army with this ability must take a Battle-shock test.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -128249,7 +128475,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this unit ends a Normal move, you can select one enemy unit (excluding Monster and Vehicle units) that it moved over during that move. If you do, roll one D6 for each model in this unit: for each 4+, that enemy unit suffers 1 mortal wound.",
+                "$text": "Each time this unit ends a Normal move, you can select one enemy unit (excluding ^^**MONSTERS**^^ and ^^**VEHICLES**^^) that it moved over during that move. If you do, roll one D6 for each model in this unit: for each 4+, that enemy unit suffers 1 mortal wound.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -133336,6 +133562,13 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "95c8-eaf9-7e63-4401",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -133463,7 +133696,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "If you army includes this model, after both players have deployed their armies, select up to three ^^**Drukhari**^^ units from your army and redeploy them. When doing so, you can set those units up in Strategic Reserves if you wish, regardless of how many units are already in Strategic Reserves.",
+                "$text": "If your army includes this model, after both players have deployed their armies, select up to three Drukhari units from your army and redeploy them. When doing so, you can set those units up in Strategic Reserves if you wish, regardless of how many units are already in Strategic Reserves.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -133773,7 +134006,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 110
           },
           {
             "name": "Crusade Points",
@@ -136424,7 +136657,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 70
           },
           {
             "name": "Crusade Points",
@@ -138777,6 +139010,13 @@
                 "value": "7\""
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "fc8d-1b4e-13e6-b66b",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -139165,7 +139405,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "After both players have deployed their armies, if this model is on the battlefield (or any ^^**Transport**^^ it is embarked within is on the battlefield), select up to three ^^**Aeldari**^^ units from your army and redeploy them. When doing so, you can set those units up in Strategic Reserves, regardless of how many units are already in Strategic Reserves.",
+                "$text": "After both players have deployed their armies, if this unit is on the battlefield (or any Transport it is embarked within is on the battlefield), select up to three ^^**AELDARI**^^ units from your army and redeploy them. When doing so, you can set those units up in Strategic Reserves, regardless of how many units are already in Strategic Reserves. ",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
@@ -140518,7 +140758,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of your opponent’s Shooting phase, this unit can use this ability. If it does, select one ^^**Aeldari**^^ Infantry unit from your army visible to and within 36\" of this unit: until the end of the phase, that unit has the Stealth ability.",
+                "$text": "In your Shooting phase, when this unit has shot, select up to one enemy unit (excluding ^^**MONSTER**^^/^^**VEHICLE**^^ units) hit by those Starfang Grenade Launcher attacks. That enemy unit is **hallucinating** until the start of your next turn:\n\n▪ While a unit is **hallucinating**, that unit’s ranged attacks have -6\" **R** (to a minimum of 6\" **R**).",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -141070,7 +141310,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 70
           },
           {
             "name": "Crusade Points",
@@ -147664,6 +147904,20 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "Drakolithe (Once per battle, per token)",
+            "id": "f257-4465-35b9-5212",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When an enemy unit ends a move within 8\" of this unit, if this unit is unengaged or if that enemy unit ended that move **engaged** with this unit, you can use this ability. If you do, roll one D6:\n\n▪ On a 3+, that enemy unit suffers 1 mortal wound.\n\nPlace one Drakolithe token next to the unit for each Drakolithe the unit is equipped with, removing one each time this ability is used.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -148934,6 +149188,20 @@
               {
                 "name": "Description",
                 "$text": "In your Shooting phase, when this unit has shot, select one enemy unit (excluding **MONSTER/VEHICLE** units) hit by those attacks. That enemy unit makes a **battle‑shock roll**, with ‑1 to that **battle‑shock roll**.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Drakolithe (Once per battle, per token)",
+            "id": "a73c-fbf3-df5e-cb7b",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When an enemy unit ends a move within 8\" of this unit, if this unit is unengaged or if that enemy unit ended that move **engaged** with this unit, you can use this ability. If you do, roll one D6:\n\n▪ On a 3+, that enemy unit suffers 1 mortal wound.\n\nPlace one Drakolithe token next to the unit for each Drakolithe the unit is equipped with, removing one each time this ability is used.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -152136,7 +152404,7 @@
               {
                 "name": "Rain of Cruelty",
                 "id": "c662-6c60-3e77-889e",
-                "description": "Each time a ^^**Drukhari**^^ unit from your army disembarks from a ^^**Transport**^^, until the end of the turn:\nRanged weapons equipped by models in that disembarking units have the ^^**[Ignores Cover]**^^ ability.\nMelee weapons equipped by models in that disembarking unit have the ^^**[Lance]**^^ ability.",
+                "description": "Each time a Drukhari unit from your army disembarks from a Transport, until the end of the turn:\n\n▪ Ranged weapons equipped by models in that disembarking unit have the [ignores cover] ability.\n▪ Melee weapons equipped by models in that disembarking unit have the [lance] ability.",
                 "hidden": false
               }
             ]
@@ -152244,7 +152512,7 @@
               {
                 "name": "Callous Competition",
                 "id": "134d-1e4d-5f9c-2905",
-                "description": "At the start of the battle, Drukhari units from your army are winning the wager.\nEach time a Drukhari unit from your army destroys an enemy unit, Drukhari units from your army are winning the wager.\nEach time a Harlequins unit from your army destroys an enemy unit, Harlequin units from your army are winning the wager.\nWhile Drukhari units from your army are winning the wager, Harlequin units from your army are losing the wager, and vice versa.\nEach time a Drukhari or Harlequins model from your army makes an attack, if that model’s unit is winning the wager, re-roll a Hit roll of 1. If that model's unit is losing the wager, re‑roll a Hit roll of 1 and re‑roll a Wound roll of 1 instead.",
+                "description": "At the start of the battle, Drukhari units from your army are winning the wager.\n\nEach time a ^^**DRUKHARI**^^ unit from your army destroys an enemy unit, ^^**DRUKHARI**^^ units from your army are winning the wager.\n\nEach time a Harlequins unit from your army destroys an enemy unit, ^^**HARLEQUIN**^^ units from your army are winning the wager.\n\nWhile ^^**DRUKHARI**^^ units from your army are winning the wager, ^^**HARLEQUIN**^^ units from your army are losing the wager, and vice versa.\n\nEach time a ^^**DRUKHARI**^^ or ^^**HARLEQUINS**^^ model from your army makes an attack, if that model’s unit is winning the wager, re-roll a Hit roll of 1. If that model’s unit is losing the wager, re-roll a Hit roll of 1 and re-roll a Wound roll of 1 instead.\n\nHARLEQUINS\nYou can include Harlequins units in your army (see Codex: Aeldari). The combined points cost of such units depends on your battle size:\n\n▪ **Incursion:** Up to 500 pts\n▪ **Strike Force:** Up to 1000 pts\n▪ **Onslaught:** Up to 1500 pts\n\nNo ^^**HARLEQUINS**^^ models from your army can be your ^^**WARLORD**^^. If you select this Detachment, you cannot use the Corsairs and Travelling Players army rule.",
                 "hidden": false
               }
             ]
@@ -152441,7 +152709,7 @@
               {
                 "name": "Ride the Wind",
                 "id": "00f2-44cb-95e5-5143",
-                "description": "In the Declare Battle Formations step you can set up ^^Asuryani Mounted^^ and ^^Vyper^^ units in Reserves.\nDuring the battle, such units can be set up on the battlefield as if they were arriving from Strategic Reserves. For the purposes of setting up ^^Asuyani Mounted^^ or ^^Vyper^^ units from your army on the battlefield, treat the current battle round number as being one higher than it actually is.\n\nIn addition, at the end of your opponent's turn, you can select a number of ^^Asuryani Mounted^^ or ^^Vyper^^ units from your army (excluding units within Engagement Range of one or more enemy units), then remove those units from the battlefield and place them into Strategic Reserves. The maximum number of units you can select depends on the battle size, as shown below:\n\n■ Incursion - 1\n■ Strike Force - 2\n■ Onslaught - 3\n\n\n^^Windriders^^ units from your army gain the ^^Battleline^^ keyword.",
+                "description": "In the Declare Battle Formations step you can set up Asuryani Mounted and Vyper units from your army in Reserves. During the battle, such units can be set up on the battlefield as if they were arriving from Strategic Reserves. For the purposes of setting up ^^**ASURYANI MOUNTED**^^ or ^^**VYPER**^^ units from your army on the battlefield, treat the current battle round number as being one higher than it actually is.\n\nIn addition, at the end of your opponent’s turn, you can select a number of ^^**ASURYANI MOUNTED**^^ or ^^**VYPER**^^ units from your army (excluding units within Engagement Range of one or more enemy units), then remove those units from the battlefield and place them into Strategic Reserves. The maximum number of units you can select depends on the battle size, as shown below.\n\n**BATTLE SIZE****NUMBER OF UNITS**Incursion**1**Strike Force**2**Onslaught**3**\nKEYWORDS\nWindriders units from your army gain the ^^**BATTLELINE**^^ keyword.",
                 "hidden": false
               }
             ]
@@ -152535,7 +152803,7 @@
               {
                 "name": "Shepherds of the Dead",
                 "id": "050c-5c05-99bc-905a",
-                "description": "Each time an Asuryani Psyker model from your army is destroyed by an enemy unit, that unit gains a Vengeful Dead token. Each time a Wraith Construct model from your army makes an attack that targets a unit with one or more Vengeful Dead tokens, add 1 to the Hit roll and add 1 to the Wound roll.\nAsuryani Psyker models from your army have the following ability:\nSpirit Guides (Aura): while a Wraithblades, Wraithguard or Wraithlord unit from your army is within 12\" of this model, that unit has the Battle Focus ability.\n\n\nWraithblades and Wraithguard units from your army gains the Battleline keyword.",
+                "description": "Each time an Asuryani Psyker model from your army is destroyed by an enemy unit, that enemy unit gains a Vengeful Dead token. Each time a Wraith Construct model from your army makes an attack that targets a unit with one or more Vengeful Dead tokens, add 1 to the Hit roll and add 1 to the Wound roll.\n\n^^**ASURYANI PSYKER**^^ models from your army have the following ability:\n\n**Spirit Guides (Aura):** While a Wraithblades, Wraithguard or Wraithlord unit from your army is within 12\" of this model, that unit has the Battle Focus ability.\n\nKEYWORDS\n^^**WRAITHBLADES**^^ and ^^**WRAITHGUARD**^^ units from your army gain the ^^**BATTLELINE**^^ keyword.",
                 "hidden": false
               }
             ]
@@ -152865,7 +153133,7 @@
               {
                 "name": "Strength From Death",
                 "id": "8d75-16ba-0739-1355",
-                "description": "**Lethal Intent**\nAt the end of your opponent’s Shooting phase, if one or more **YNNARI** units from your army were destroyed this phase, select one **YNNARI INFANTRY** or **YNNARI MOUNTED** unit from your army that was within 6\" of your destroyed unit. That unit can make a **normal move** of up to D6+1.\n\n**Lethal Surge**\nOnce per turn, when a **YNNARI** unit from your army performs the Fade Back Agile Manouvre, it can make a **surge move** of up to D6+1\" instead of a **normal move**.\n\n**Lethal Reprisal**\nAt the start of the Fight phase, select one Ynnari unit from your army (excluding Titanic units) that is below its Starting Strength. Until the end of the phase, that unit has the Fights First ability.",
+                "description": "You can use the following rules:\n\nLethal IntentAt the end of your opponent’s Shooting phase, if one or more YNNARI units from your army were **destroyed** this phase, select one YNNARI INFANTRY or YNNARI MOUNTED unit from your army that was within 6\" of your destroyed unit. That unit can make a **normal move** of up to 7\".Lethal SurgeOnce per turn, when a YNNARI unit from your army performs the Fade Back Agile Manouvre, it can make a **surge move** of up to D6+1\" instead of a **normal move**.Lethal ReprisalAt the start of the Fight phase, select one YNNARI unit from your army (excluding ^^**TITANIC**^^ units) that is below its Starting Strength. Until the end of the phase, that unit has the **Fights First** ability.\nSERVANTS OF THE WHISPERING GOD\n\n▪ You can include Ynnari units in your army, even though they do not have the ^^**ASURYANI**^^ Faction keyword.\n▪ Asuryani units (excluding Epic Heroes) from your army gain the ^^**YNNARI**^^ keyword.\n▪ You must include Yvraine and/or The Yncarne in your army, and one of those models must be your ^^**WARLORD**^^.",
                 "hidden": false
               },
               {
@@ -153279,7 +153547,7 @@
               {
                 "name": "Murderous Agenda",
                 "id": "7b1d-a695-6077-3173",
-                "description": "At the start of the first battle round, select one of the Contracts from below, then select one unit from your opponent's army that matches the 'Contract' description in the Contract. Until that Contract is completed, that unit is your Contract unit and ^^**Kabal**^^ and ^^**Blades For Hire**^^ units from your army have the ability stated in that Contract. At the start of your Command phase, if your Contract unit is destroyed, that Contract is completed and you gain 3 Pain tokens.\n\n**Trophy Hunters**\n**Contract:** One ^^**Character**^^ unit.\n**Ability:** Each time a ^^**Kabal**^^ or ^^**Blades for Hire**^^ model in this unit makes an attack that targets the Contract unit, that attack has the ^^**[Precision]**^^ ability.\n\n**Sow Fear and Terror**\n**Contract:** One ^^**Infantry**^^ or ^^**Mounted**^^ unit (excluding units containing only ^^**Character**^^ models). At the start of Your Command phase, this Contract is completed if all non-^^**Character**^^ models in that unit are destroyed.\n**Ability:** Each time a ^^**Kabal**^^ or ^^**Blades for Hire**^^ model in this unit makes an attack that targets an ^^**Infantry**^^ or ^^**Mounted**^^ unit, that attack has the ^^**[Sustained Hits 1]**^^ ability.\n\n**Show of Strength**\n**Contract:** One ^^**Monster**^^ or ^^**Vehicle**^^ unit.\n**Ability:** Each time a ^^**Kabal**^^ or ^^**Blades for Hire**^^ model in this unit makes an attack that targets a ^^**Monster**^^ or ^^**Vehicle**^^ unit, that attack has the ^^**[Lethal Hits]**^^ ability.",
+                "description": "At the start of the first battle round, select one of the Contracts below, then select one unit from your opponent’s army that matches the ‘Contract’ description in that Contract. Until that Contract is completed, that unit is your Contract unit and Kabal and Blades for Hire units from your army have the ability stated in that Contract. At the start of your Command phase, if your Contract unit is destroyed, that Contract is completed and you gain 3 Pain tokens.\n\nTrophy Hunters\n**Contract:** One ^^**CHARACTER**^^ unit.\n**Ability:** Each time a ^^**KABAL**^^ or ^^**BLADES FOR HIRE**^^ model in this unit makes an attack that targets the Contract unit, that attack has the [precision] ability.\n\nSow Fear and Terror\n**Contract:** One ^^**INFANTRY**^^ or ^^**MOUNTED**^^ unit (excluding units containing only ^^**CHARACTER**^^ models). At the start of your Command phase, this Contract is completed if all non-^^**CHARACTER**^^ models in that unit are destroyed.\n**Ability:** Each time a ^^**KABAL**^^ or ^^**BLADES FOR HIRE**^^ model in this unit makes an attack that targets an ^^**INFANTRY**^^ or ^^**MOUNTED**^^ unit, that attack has the [sustained hits 1] ability.\n\nShow of Strength\n**Contract:** One ^^**MONSTER**^^ or ^^**VEHICLE**^^ unit.\n**Ability:** Each time a ^^**KABAL**^^ or ^^**BLADES FOR HIRE**^^ model in this unit makes an attack that targets a ^^**MONSTER**^^ or ^^**VEHICLE**^^ unit, that attack has the [lethal hits] ability.",
                 "hidden": false
               }
             ]
@@ -153476,7 +153744,7 @@
               {
                 "name": "Boons of the Brood",
                 "id": "f364-f7a6-30b8-8181",
-                "description": "Weapons equipped by ^^**Harlequins Mounted**^^ and ^^**Harlequins Vehicle**^^ models from your army have the [^^**SUSTAINED HITS 1**^^] ability. Each time a Harlequins unit from your army disembarks from a Transport, until the end of the turn, that unit’s weapons have the [^^**SUSTAINED HITS 1**^^] ability.",
+                "description": "Weapons equipped by Harlequins Mounted and Harlequins Vehicle models from your army have the [SUSTAINED HITS 1] ability.\n\nEach time a Harlequins unit from your army disembarks from a Transport, until the end of the turn, that unit’s weapons have the [SUSTAINED HITS 1] ability.\n\nTRAVELLING PLAYERS\n\n▪ Troupe units from your army gain the ^^**BATTLELINE**^^ keyword, and ^^**TROUPE**^^ models in those units have an Objective Control characteristic of 2.\n▪ You can include up to three of each of the following models in your army: Death Jester, Shadowseer, Troupe Master.\n▪ When mustering your army, you can select a friendly HARLEQUINS CHARACTER model to be your ^^**WARLORD**^^.",
                 "hidden": false
               },
               {
@@ -153582,7 +153850,7 @@
               {
                 "name": "Veterans of the Void",
                 "id": "a2a3-0f67-58ac-5575",
-                "description": "Each time you add an ^^**Anhrathe**^^ unit to your army, it can be given up to one Corsair Enhancement (see right). Each Corsair Enhancement included in your army must be unique. If a unit is given a Corsair Enhancement, you must increase the points cost of that unit by the amount shown (see Munitorum Field Manual). If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.",
+                "description": "Each time you add an Anhrathe unit to your army, it can be given up to one Corsair Enhancement. Each Corsair Enhancement included in your army must be unique. If a unit is given a Corsair Enhancement, you must increase the points cost of that unit by the amount shown. If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.",
                 "hidden": false
               }
             ]
@@ -153682,7 +153950,7 @@
               {
                 "name": "Veterans of the Void",
                 "id": "e0d9-917c-35a0-3539",
-                "description": "Each time you add an ^^**Anhrathe**^^ unit to your army, it can be given up to one Corsair Enhancement (see right). Each Corsair Enhancement included in your army must be unique. If a unit is given a Corsair Enhancement, you must increase the points cost of that unit by the amount shown (see Munitorum Field Manual). If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.",
+                "description": "Each time you add an Anhrathe unit to your army, it can be given up to one Corsair Enhancement. Each Corsair Enhancement included in your army must be unique. If a unit is given a Corsair Enhancement, you must increase the points cost of that unit by the amount shown. If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.",
                 "hidden": false
               }
             ]
@@ -153973,7 +154241,7 @@
               {
                 "name": "Dance of Distortion",
                 "id": "f3d1-ba6d-b818-e0b4",
-                "description": "Friendly **HARLEQUINS** units have **Stealth**.\n\nThis **detachment** has the **ACROBATIC** tag and cannot be taken with another **ACROBATIC detachment**.",
+                "description": "Friendly HARLEQUINS units have Stealth.\n\nThis detachment has the ACROBATIC tag and cannot be taken with another ^^**ACROBATIC**^^ **detachment**.",
                 "hidden": false
               }
             ]
@@ -154076,7 +154344,7 @@
               {
                 "name": "Exacting Cruelty",
                 "id": "4075-171a-38ab-65d5",
-                "description": "Friendly **WYCH CULT** units' melee attacks have **[LETHAL HITS: non-MONSTER/VEHICLE]**.\n\nThis **detachment** has the **WYCH CULT** tag and cannot be taken with another **WYCH CULT detachment**.",
+                "description": "▪ Friendly WYCH CULT units’ melee attacks have [LETHAL HITS: non-MONSTER/VEHICLE].\n▪ If a friendly ^^**WYCH CULT**^^ unit made a charge move this turn, that unit’s melee attacks have +1 **S**.\n\nThis **detachment** has the **WYCH CULT** tag and cannot be taken with another **WYCH CULT detachment**.",
                 "hidden": false
               }
             ]
@@ -154179,7 +154447,7 @@
               {
                 "name": "Contracted Harvest",
                 "id": "c164-a394-c3c9-75ca",
-                "description": "Friendly **BLADES FOR HIRE/KABAL** units’ ranged attacks have **[SUSTAINED HITS 1: non-MONSTER/VEHICLE]**.\n\nThis **detachment** has the **KABAL** tag and cannot be taken with another **KABAL detachment**.",
+                "description": "▪ Friendly BLADES FOR HIRE/KABAL units’ ranged attacks have [SUSTAINED HITS 1: non-MONSTER/VEHICLE].\n▪ If a friendly ^^**BLADES FOR HIRE**^^/^^**KABAL**^^ unit made a charge move this turn, that unit’s melee attacks have +1 **S**.\n\nThis **detachment** has the **KABAL** tag and cannot be taken with another **KABAL detachment**.",
                 "hidden": false
               }
             ]
@@ -154282,7 +154550,7 @@
               {
                 "name": "Darkest Artifice",
                 "id": "f006-88d9-7920-5932",
-                "description": "Attacks that target friendly **CRONOS/TALOS** units with a **S** greater than that unit’s **T** have ‑1 to **wound rolls**.\n\n\nThis **detachment** has the **COVENS** tag and cannot be taken with another **COVENS detachment**.",
+                "description": "▪ Friendly CRONOS/TALOS units have +2 **T**.\n▪ If a friendly HAEMONCULUS COVENS unit made a charge move this turn, that unit’s melee attacks have +1 **S**.\n\nThis **detachment** has the **COVENS** tag and cannot be taken with another **COVENS detachment**.",
                 "hidden": false
               }
             ]
@@ -158981,7 +159249,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**^^Autarch^^** or **^^Autarch Wayleaper^^** model only. Add 1 to the Damage characteristics of melee weapons equipped by the bearer, and those weapons have the **[PRECISION]** ability.",
+                        "$text": "Autarch or Autarch Wayleaper model only. Add 1 to the Damage characteristic of melee weapons equipped by the bearer, and those weapons have the [precision] ability.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -159994,7 +160262,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Troupe Master model only. Each time the bearer's unit ends a Charge move, select one enemy unit within Engagement Range of the bearer's unit, then roll one D6 for each model in the bearer's unit that is within Engagment Range of that enemy unit: for each 4+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds).",
+                        "$text": "Troupe Master model only. Each time the bearer’s unit ends a Charge move, select one enemy unit within Engagement Range of the bearer’s unit, then roll one D6 for each model in the bearer’s unit that is within Engagement Range of that enemy unit: for each 4+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds).",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -160180,7 +160448,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Death Jester model only. Each time the bearer makes an attack that targets a unit that is below Half-strength, each successful Hit scores a Critical Hit.",
+                        "$text": "Death Jester model only. Each time the bearer makes an attack that targets a unit that is Below Half-strength, each successful Hit roll scores a Critical Hit.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -161180,7 +161448,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**^^Archon^^** model only. At the start of your Command phase, if the bearer is on the battlefield, you can do one of the following:\nSpend 1 Pain token and gain 1CP.\nRoll one D6: on a 4+, you gain 1CP.",
+                        "$text": "ARCHON model only.\n\n▪ This unit’s ranged attacks have [ASSAULT].\n▪ When this unit is selected to make an advance/fall-back move, that **advance**/**fall-back move** does not prevent this unit from being:\n\n▪ Eligible to shoot.\n▪ Eligible to declare a charge.\n▪ Eligible to start an action.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -162804,7 +163072,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Spiritseer model only. In your Command phase, select one friendly Wraith Construct unit within 12\" of the bearer. Until the start of your next Command phase, add 1 to the Objective Control characteristic of Infanty models in that unit and add 3 to the Objective Control characteristic of Monster models in that unit.",
+                        "$text": "Spiritseer model only. In your Command phase, select one friendly Wraith Construct unit within 12\" of the bearer. Until the start of your next Command phase, add 1 to the Objective Control characteristic of ^^**INFANTRY**^^ models in that unit and add 3 to the Objective Control characteristic of ^^**MONSTER**^^ models in that unit.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -162990,7 +163258,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Spiritseer model only. In your Command phase, select one friendly Wraith Construct unit within 12\" of the bearer. Until the start of your next Command phase, each time a ranged attack targets that unit, unless the attacking model is within 18, models in that unit have the Benefit of Cover against that attack.",
+                        "$text": "Spiritseer model only. In your Command phase, select one friendly Wraith Construct unit within 12\" of the bearer. Until the start of your next Command phase, each time a ranged attack targets that unit, unless the attacking model is within 18\", models in that unit have the Benefit of Cover against that attack.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -163427,7 +163695,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "^^Asuryani^^ model only. The first time the bearer is destroyed, remove it from play, then, at the end of the phase, roll one D6: on a 2+, set the bearer back up on the battlefield as close as possible to where it was destroyed and not within Engagement Range of one of more enemy units, with its full wounds remaining.",
+                        "$text": "Asuryani model only. The first time the bearer is destroyed, remove it from play, then, at the end of the phase, roll one D6: on a 2+, set the bearer back up on the battlefield as close as possible to where it was destroyed and not within Engagement Range of one or more enemy units, with its full wounds remaining.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -165149,7 +165417,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "^^**Archon**^^ models only. While the bearer is leading a unit, improve the Leadership and Objective Control characteristics of models in that unit by 1.",
+                        "$text": "Archon model only. While the bearer is leading a unit, improve the Leadership and Objective Control characteristics of models in that unit by 1.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -167686,7 +167954,7 @@
                 ]
               },
               {
-                "name": "Periapt of Torments",
+                "name": "Prelude Performer",
                 "id": "c8af-ef33-9ff2-d116",
                 "hidden": false,
                 "import": true,
@@ -167773,7 +168041,7 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Periapt of Torments",
+                    "name": "Prelude Performer",
                     "id": "74fe-f8ab-c1a8-b0ac",
                     "hidden": false,
                     "typeId": "9cc3-6d83-4dd3-9b64",
@@ -167781,7 +168049,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**SUCCUBUS** model only. Enemy units cannot target this unit with **snap shooting** attacks.",
+                        "$text": "**SUCCUBUS** model only. This unit has Scouts 8\".",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]

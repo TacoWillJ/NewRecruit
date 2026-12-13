@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 6001,
+    "revision": 6006,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "categoryEntries": [
@@ -2362,7 +2362,7 @@
       {
         "name": "Voice Of Command",
         "id": "53c9-34f6-2443-a95e",
-        "description": "If your Army Faction is **^^Astra Militarum^^**, **^^Officer^^** models with this ability can issue Orders. Each **^^Officer^^**'s datasheet will specify how many Orders it can issue and which units are eligible to receive those Orders. Each time an **^^Officer^^** model issues an Order, select one of the Orders below, then select one eligible friendly unit within 6\" of that **^^Officer^^** model to issue it to. **^^Officer^^** models can issue Orders in your Command phase and at the end of a phase in which they disembarked from a **^^Transport^^** or were set up on the battlefield.\n\nUntil the start of your next Command phase, the unit you selected is affected by that Order. Unless otherwise stated, a unit can only be affected by one Order at a time (any Order subsequently issued to that unit replaces the current one). Orders cannot be issued to Battle-shocked units, and if a unit being affected by an Order becomes Battle-shocked, that Order ceases to affect that unit.\n\n\nOnly **^^Astra Militarum^^** models gain the benefit of an Order issued to their unit.\n\n**MOVE! MOVE! MOVE!**\nAdd 3\" to the Move characteristic of models in this unit.\n\n**FIX BAYONETS!**\nImprove the Weapon Skill characteristic of melee weapons equipped by models in this unit by 1.\n\n**TAKE AIM!**\nImprove the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1.\n\n**FIRST RANK, FIRE! SECOND RANK, FIRE!**\nImprove the Attacks characteristic of Rapid Fire weapons equipped by models in this unit by 1.\n\n**TAKE COVER!**\nImprove the Save characteristic of models in this unit by 1 (this cannot improve a model’s Save to better than 3+).\n\n**DUTY AND HONOUR!**\nImprove the Leadership and Objective Control characteristics of models in this unit by 1.",
+        "description": "If your Army Faction is ^^**ASTRA MILITARUM**^^, Officer models with this ability can issue Orders. Each ^^**OFFICER**^^’s datasheet will specify how many Orders it can issue in a battle round and which units are eligible to receive those Orders. Each time an Officer model issues an Order, select one of the Orders below, then select one eligible friendly unit within 6\" of that Officer model to issue it to.\n\n^^**OFFICER**^^ models can issue Orders in your Command phase and at the end of a phase in which they disembarked from a Transport or were set up on the battlefield.\n\nUntil the start of your next Command phase, the unit you selected is affected by that Order. Unless otherwise stated, a unit can only be affected by one Order at a time (any Order subsequently issued to that unit replaces the current one). Orders cannot be issued to Battle-shocked units.\n\nOnly ^^**ASTRA MILITARUM**^^ models gain the benefit of an Order issued to their unit.\n\nMove! Move! Move!M+3\"Add 3\" to the Move characteristic of models in this unit.Fix Bayonets!WS+1Improve the Weapon Skill characteristic of melee weapons equipped by models in this unit by 1.Take Aim!BS+1Improve the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1.First Rank, Fire! Second Rank, Fire!A+1Improve the Attacks characteristic of Rapid Fire weapons equipped by models in this unit by 1.Take Cover!SV+1Improve the Save characteristic of models in this unit by 1 (this cannot improve a model’s Save to better than 3+).Duty and Honour!LD+1OC+1Improve the Leadership and Objective Control characteristics of models in this unit by 1.",
         "hidden": false,
         "modifiers": [
           {
@@ -2573,7 +2573,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While an **^^Astra Militarum Infantry^^** model has the Benefit of Cover as a result of this terrain feature, that model has a 4+ invulnerable save",
+                "$text": "While an ASTRA MILITARUM INFANTRY model has the Benefit of Cover as a result of this terrain feature (see above), that model has a 4+ invulnerable save.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -9272,6 +9272,13 @@
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "1e28-41f8-4969-5d47",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -12197,7 +12204,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -12599,7 +12606,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 145,
+            "value": 130,
             "conditions": [
               {
                 "childId": "model",
@@ -12656,7 +12663,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of any turn.",
+                "$text": "At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
@@ -13141,7 +13148,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -13557,7 +13564,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 135,
+            "value": 120,
             "conditions": [
               {
                 "childId": "model",
@@ -16640,7 +16647,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -17042,7 +17049,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 135,
+            "value": 130,
             "conditions": [
               {
                 "childId": "model",
@@ -21078,7 +21085,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, each time this model is selected to shoot, if it has not shot with its  Deathstrike missile this battle, you can do one of the following in addition to resolving this model’s ranged attacks:\n\n- **Designate Target:** If this model does not have a Deathstrike Target marker on the battlefield, place a Deathstrike Target marker for this model anywhere on the battlefield.\n\n- **Adjust Target:** If this model has a Deathstrike Target marker on the battlefield, move that marker to anywhere else on the battlefield.",
+                "$text": "In your Shooting phase, each time this model is selected to shoot, if it has not shot with its Deathstrike missile this battle, you can do one of the following in addition to resolving this model’s ranged attacks:\n\n▪ **Designate Target:** If this model does not have a Deathstrike Target marker on the battlefield, place a unique Deathstrike Target marker for this model anywhere on the battlefield.\n▪ **Adjust Target:** If this model has a Deathstrike Target marker on the battlefield, move that marker to anywhere else on the battlefield.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -21126,14 +21133,6 @@
                     "type": "selectionEntryGroup"
                   }
                 ]
-              },
-              {
-                "name": "Wargear Options",
-                "id": "6642-d2e0-4201-57ba",
-                "hidden": false,
-                "import": true,
-                "targetId": "0605-ba19-1769-0a44",
-                "type": "selectionEntryGroup"
               }
             ],
             "selectionEntries": [
@@ -21248,6 +21247,170 @@
                     "id": "181d-7b68-8d7f-a62b",
                     "description": "The bearer can only shoot with this weapon in your Shooting phase, and only if it Remained Stationary this turn and you did not use its Deathstrike Missile ability to Designate Target or Adjust Target this phase. When the bearer shoots with this weapon, do not select a target. Instead, resolve this weapon’s attacks, rolling for each unit within 6\" of the centre of its Deathstrike Target marker individually",
                     "hidden": false
+                  }
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Wargear Options",
+                "id": "a001-29f2-b81e-8774",
+                "comment": "Chimera chassis artillery",
+                "hidden": false,
+                "selectionEntryGroups": [
+                  {
+                    "name": "Heavy Bolter",
+                    "id": "df5b-f04b-3000-ef79",
+                    "defaultSelectionEntryId": "26ab-fd5e-f1ff-fb2a",
+                    "hidden": false,
+                    "sortIndex": 2,
+                    "constraints": [
+                      {
+                        "id": "8aff-2ed6-41a3-fbd0",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "efeb-e1a8-ce5c-5d16",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Heavy bolter",
+                        "id": "b91c-7924-34b0-c69c",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "51a8-ffe2-928f-3f50",
+                        "type": "selectionEntry",
+                        "entryLinks": [
+                          {
+                            "name": "Weapon Upgrades",
+                            "id": "3f8a-418e-06b8-3d63",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "7c41-04ac-762f-878c",
+                            "type": "selectionEntryGroup"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Heavy flamer",
+                        "id": "2a9d-c46b-cf40-ba8a",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "6fef-cbbd-be33-44a4",
+                        "type": "selectionEntry",
+                        "entryLinks": [
+                          {
+                            "name": "Weapon Upgrades",
+                            "id": "eb22-d5f9-2628-7502",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "7c41-04ac-762f-878c",
+                            "type": "selectionEntryGroup"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Hunter-killer missile",
+                    "id": "933b-e598-a998-cd3f",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "categoryLinks": [
+                      {
+                        "name": "Ranged Weapon",
+                        "id": "a626-9e88-317e-ec3f",
+                        "hidden": false,
+                        "primary": false,
+                        "targetId": "eeda-8544-a2f3-3fab"
+                      },
+                      {
+                        "name": "Damage Dx Weapon",
+                        "id": "71e9-e9de-06b6-981b",
+                        "hidden": false,
+                        "primary": false,
+                        "targetId": "4986-bf86-beb4-13ac"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "One Shot",
+                        "id": "e12b-4aa3-8370-a0b0",
+                        "hidden": false,
+                        "targetId": "cd26-1611-860a-91e4",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Hunter-killer missile",
+                        "id": "3002-2d5d-ab48-3135",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "48\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "1",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "14",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-3",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "D6",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "One Shot",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "985c-75b3-bbf2-cd41",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "sortIndex": 1
                   }
                 ]
               }
@@ -27043,7 +27206,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           },
           {
             "name": "Crusade Points",
@@ -29886,7 +30049,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per battle round, at the start of any phase, you can select one Order to affect this unit until the start of your next Command phase, in addition to any other Orders issued to this unit by an **^^Officer^^** model this turn.",
+                "$text": "Once per battle round, at the start of any phase, you can select one Order to affect this unit until the start of your next Command phase, in addition to any other Orders issued to this unit by an Officer model this battle round.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -35545,6 +35708,13 @@
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "17ed-facd-992d-0274",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifiers": [
@@ -35629,7 +35799,7 @@
             ]
           },
           {
-            "name": "The Lord Solar",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "id": "ea84-ea61-c0c8-2dd6",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -35637,7 +35807,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of your Command phase, If this model is on the battlefield, you gain 1CP.",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -36787,7 +36957,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -37227,7 +37397,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 10,
+            "value": 20,
             "conditionGroups": [
               {
                 "type": "and",
@@ -40852,24 +41022,6 @@
                 ],
                 "entryLinks": [
                   {
-                    "name": "Ripper gun",
-                    "id": "de24-e966-f355-6359",
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "e383-791c-b4cf-e0be",
-                    "type": "selectionEntry",
-                    "entryLinks": [
-                      {
-                        "name": "Weapon Upgrades",
-                        "id": "8256-37b6-bbde-6cfb",
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "7c41-04ac-762f-878c",
-                        "type": "selectionEntryGroup"
-                      }
-                    ]
-                  },
-                  {
                     "name": "Grenadier gauntlet",
                     "id": "e326-d368-9bed-1c1d",
                     "hidden": false,
@@ -40950,6 +41102,130 @@
                           {
                             "name": "D",
                             "$text": "2",
+                            "typeId": "3254-9fe6-d824-513e"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "",
+                            "typeId": "893f-9000-ccf7-648e"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Ripper gun",
+                    "id": "f1d4-9c3a-1115-f15e",
+                    "collective": true,
+                    "comment": "BS4+",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "categoryLinks": [
+                      {
+                        "name": "Ranged Weapon",
+                        "id": "7607-87f9-4973-725c",
+                        "hidden": false,
+                        "primary": false,
+                        "targetId": "eeda-8544-a2f3-3fab"
+                      },
+                      {
+                        "name": "Melee Weapon",
+                        "id": "190f-4876-4093-2332",
+                        "hidden": false,
+                        "primary": false,
+                        "targetId": "ccdd-3987-11ed-90cd"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Rapid Fire",
+                        "id": "1d76-3f7c-6b07-0304",
+                        "hidden": false,
+                        "targetId": "c5c8-8b58-b8b6-7786",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Ripper gun",
+                        "id": "fde5-c7d3-0cc7-8fd2",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "18\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "3",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "4+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "2",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Rapid Fire 3",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Ripper gun",
+                        "id": "4dd4-d2fe-eef9-b2b4",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "Melee",
+                            "typeId": "914c-b413-91e3-a132"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "5",
+                            "typeId": "2337-daa1-6682-b110"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "3+",
+                            "typeId": "95d1-95f-45b4-11d6"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "6",
+                            "typeId": "ab33-d393-96ce-ccba"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1",
+                            "typeId": "41a0-1301-112a-e2f2"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
                             "typeId": "3254-9fe6-d824-513e"
                           },
                           {
@@ -44677,7 +44953,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 260
+            "value": 245
           },
           {
             "name": "Crusade Points",
@@ -50738,7 +51014,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 195
+            "value": 180
           },
           {
             "name": "Crusade Points",
@@ -50851,6 +51127,13 @@
             "hidden": false,
             "targetId": "a626-b90a-cf43-68b4",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "6d43-58e4-5e6c-85ea",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -52369,7 +52652,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Units can disembark from this **^^Transport^^** after it has Advanced. Units that do so count as having made a Normal move that phase, and cannot declare a charge in the same turn, but can otherwise act normally.",
+                "$text": "Units can disembark from this ^^**TRANSPORT**^^ after it has Advanced. Units that do so make a shock disembark move (Core Rules, 18.07) for that disembarkation.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -53001,7 +53284,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, after this model has shot, select one enemy unit that was hit by one or more of those attacks. Until the end of the phase, each time a friendly model that disembarked from this **^^Transport^^** this turn makes an attack that targets that enemy unit, you can re-roll the Hit roll.",
+                "$text": "In your Shooting phase, after this model has shot, select one enemy unit that was hit by one or more of those attacks. Until the end of the phase, each time a model that disembarked from this ^^**TRANSPORT**^^ this turn makes an attack that targets that enemy unit, you can re-roll the Hit roll.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -53874,7 +54157,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 70
           },
           {
             "name": "Crusade Points",
@@ -54486,46 +54769,6 @@
                 "shared": true,
                 "type": "notInstanceOf",
                 "value": 1
-              }
-            ]
-          },
-          {
-            "field": "51b2-306e-1021-d207",
-            "type": "increment",
-            "value": 10,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "localConditionGroups": [
-                  {
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "repeats": 1,
-                    "scope": "parent",
-                    "type": "atLeast",
-                    "value": 2,
-                    "conditions": [
-                      {
-                        "childId": "any",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "before",
-                        "value": 1
-                      },
-                      {
-                        "childId": "679b-f37f-2388-748",
-                        "childName": "Tempestus Scions",
-                        "field": "selections",
-                        "scope": "self",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
               }
             ]
           },
@@ -55699,7 +55942,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 70
           },
           {
             "name": "Crusade Points",
@@ -55783,6 +56026,13 @@
             "id": "fe0b-b38b-cfaa-bace",
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "49f4-6ebc-dfec-863d",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
             "type": "rule"
           }
         ],
@@ -55963,7 +56213,7 @@
             ]
           },
           {
-            "name": "Tactical Genius",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "id": "bb4d-65d3-bef6-db21",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -55971,7 +56221,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per battle round, one unit from your army with this ability can use it when a friendly **^^Regiment^^** unit within 12\" of that model is targeted with a Stratagem. If it does, reduce the CP cost of that usage of that Stratagem by 1 CP.",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
@@ -57490,7 +57740,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, after this model has shot, select one enemy unit (excluding **^^Monsters^^** and **^^Vehicles^^**) that was hit by one or more attacks made with this model’s Wyvern quad stormshard mortar. Unit the start of your next Shooting phase, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
+                "$text": "In your Shooting phase, after this model has shot, select one enemy unit (excluding ^^**MONSTERS**^^ and ^^**VEHICLES**^^) that was hit by one or more of those attacks made with this model’s Wyvern quad stormshard mortar. Until the start of your next Shooting phase, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -106781,7 +107031,7 @@
                             "characteristics": [
                               {
                                 "name": "Range",
-                                "$text": "48\"",
+                                "$text": "36\"",
                                 "typeId": "9896-9419-16a1-92fc"
                               },
                               {
@@ -107487,7 +107737,7 @@
               },
               {
                 "name": "Keywords",
-                "$text": "Anti-fly 2",
+                "$text": "Anti-Fly 2+",
                 "typeId": "7f1b-8591-2fcf-d01c"
               }
             ]
@@ -110045,7 +110295,7 @@
                 ],
                 "selectionEntries": [
                   {
-                    "name": "Hot-shot long las",
+                    "name": "Hot-shot long-las",
                     "id": "f46c-03a7-d272-453e",
                     "hidden": false,
                     "import": true,
@@ -110088,7 +110338,7 @@
                     ],
                     "profiles": [
                       {
-                        "name": "Hot-shot long las",
+                        "name": "Hot-shot long-las",
                         "id": "8e31-1868-a72d-e6ba",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
@@ -114226,14 +114476,6 @@
                     ],
                     "entryLinks": [
                       {
-                        "name": "Chainsword",
-                        "id": "4075-8391-f4ce-dc56",
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "7934-5223-153f-104e",
-                        "type": "selectionEntry"
-                      },
-                      {
                         "name": "Power weapon",
                         "id": "2bba-8612-e2df-faf7",
                         "hidden": false,
@@ -114275,6 +114517,60 @@
                               {
                                 "name": "S",
                                 "$text": "4",
+                                "typeId": "ab33-d393-96ce-ccba"
+                              },
+                              {
+                                "name": "AP",
+                                "$text": "0",
+                                "typeId": "41a0-1301-112a-e2f2"
+                              },
+                              {
+                                "name": "D",
+                                "$text": "1",
+                                "typeId": "3254-9fe6-d824-513e"
+                              },
+                              {
+                                "name": "Keywords",
+                                "$text": "",
+                                "typeId": "893f-9000-ccf7-648e"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Chainsword",
+                        "id": "27c5-9779-d3e2-e307",
+                        "comment": "A3 WS4+",
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "profiles": [
+                          {
+                            "name": "Chainsword",
+                            "id": "6e79-03ca-6be2-71fb",
+                            "hidden": false,
+                            "typeId": "8a40-4aaa-c780-9046",
+                            "typeName": "Melee Weapons",
+                            "characteristics": [
+                              {
+                                "name": "Range",
+                                "$text": "Melee",
+                                "typeId": "914c-b413-91e3-a132"
+                              },
+                              {
+                                "name": "A",
+                                "$text": "4",
+                                "typeId": "2337-daa1-6682-b110"
+                              },
+                              {
+                                "name": "WS",
+                                "$text": "4+",
+                                "typeId": "95d1-95f-45b4-11d6"
+                              },
+                              {
+                                "name": "S",
+                                "$text": "3",
                                 "typeId": "ab33-d393-96ce-ccba"
                               },
                               {
@@ -114873,6 +115169,13 @@
             "id": "e9b7-476f-01b8-e7a3",
             "hidden": false,
             "targetId": "be1e-ac8e-1e2c-3528",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "2d7e-2b35-01d1-622e",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
             "type": "rule"
           }
         ],
@@ -117782,7 +118085,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 290
+            "value": 275
           },
           {
             "name": "Crusade Points",
@@ -117876,6 +118179,13 @@
             "id": "c253-a4cf-7699-a072",
             "hidden": false,
             "targetId": "53c9-34f6-2443-a95e",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "987c-0388-93c2-1e67",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
             "type": "rule"
           }
         ],
@@ -119410,7 +119720,7 @@
                 ],
                 "selectionEntries": [
                   {
-                    "name": "Zealot's vindicator",
+                    "name": "Zealot's vindictor",
                     "id": "eb1c-f031-ae2b-7653",
                     "hidden": false,
                     "import": true,
@@ -119459,7 +119769,7 @@
                     ],
                     "profiles": [
                       {
-                        "name": "Zealot's vindicator",
+                        "name": "Zealot's vindictor",
                         "id": "4eb4-8c21-f679-6168",
                         "hidden": false,
                         "typeId": "8a40-4aaa-c780-9046",
@@ -119503,7 +119813,7 @@
                         ]
                       },
                       {
-                        "name": "Zealot's vindicator",
+                        "name": "Zealot's vindictor",
                         "id": "793f-2dc2-35bc-74ef",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
@@ -120524,7 +120834,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per turn, you can target this unit with the Grenade Stratagem for 0CP.",
+                "$text": "Once per turn, you can target this unit with the Explosives Stratagem for 0CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -122045,7 +122355,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a model in this unit makes a ranged attack that targets a **^^Monster^^** or **^^Vehicle^^** unit, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.",
+                "$text": "Each time a model in this unit makes a ranged attack that targets a ^^**MONSTER**^^ of ^^**VEHICLE**^^ unit, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -125341,7 +125651,7 @@
               },
               {
                 "name": "A",
-                "$text": "3",
+                "$text": "2",
                 "typeId": "2337-daa1-6682-b110"
               },
               {
@@ -130774,7 +131084,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 130
           },
           {
             "name": "Crusade Points",
@@ -130846,6 +131156,13 @@
             "id": "e6be-159b-8a3f-aac8",
             "hidden": false,
             "targetId": "b4dd-3e1f-41cb-218f",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "dbc3-62bd-4449-e515",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
             "type": "rule"
           }
         ],
@@ -130986,26 +131303,12 @@
             "name": "Inspiring Hero (Aura)",
             "id": "6fce-0499-96be-a4f9",
             "hidden": false,
-            "typeId": "aecc-a2a4-54d6-841b",
-            "typeName": "Hero of Hades Hive",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "While a friendly **^^Astra Militarum^^** unit is within 6\" of this model, you can re‑roll Battle‑shock and Leadership tests taken for that unit.",
-                "typeId": "8c8a-dbca-6a03-6124"
-              }
-            ]
-          },
-          {
-            "name": "Hero of Hades Hive",
-            "id": "1f34-424e-d574-12f6",
-            "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Command phase, you can select one of the abilities in the Hero of Hades Hive section. Until the start of your next Command phase, this model has that ability.",
+                "$text": "Friendly ^^**ASTRA MILITARUM**^^ units within 6\" of this model can re-roll leadership rolls.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -131014,13 +131317,13 @@
             "name": "Counterstrategist",
             "id": "6cdd-cc41-84bf-2873",
             "hidden": false,
-            "typeId": "aecc-a2a4-54d6-841b",
-            "typeName": "Hero of Hades Hive",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the end of your opponent’s Movement phase, you can select one enemy unit that was set up or ended a move within 8\" of this model, and one friendly **^^Regiment^^** unit within 6\" of and visible to this model that has not made a Normal move or been targeted with the Fire Overwatch Stratagem this phase. That **^^Regiment^^**unit can then either:\n- Make a Normal move of up to D6\".\n- Shoot at that enemy unit, but only if it is an eligible target. Until the end of the phase, each time a model in that unit makes a ranged attack, an unmodified Hit roll of 6 is required to score a hit, irrespective of the attacking weapon’s Ballistic Skill or any modifiers.\n- Make a Surge move. To do so, roll one D6: models in that unit move a number of inches up to the result, but that unit must end that move as close as possible to the closest enemy unit (excluding **^^Aircraft^^**). When doing so, those models can be moved within Engagement Range of that enemy unit. That unit cannot make a Surge move while it is Battle‑shocked or within Engagement Range of one or more enemy units, and can only make one Surge move per phase.",
-                "typeId": "8c8a-dbca-6a03-6124"
+                "$text": "In your opponent’s Movement phase, if this unit is unengaged, when an enemy unit ends a move within 8\" of this unit, you can use this ability. If you do, this unit can:\n\n▪ Make a normal move of up to D3+3\".\n▪ Or: Make a surge move of up to D6\".\n▪ Or: Shoot at that enemy unit using snap shooting.",
+                "typeId": "9b8f-694b-e5e-b573"
               }
             ]
           },
@@ -131028,13 +131331,13 @@
             "name": "Decisive Command",
             "id": "198f-5dab-db07-14e3",
             "hidden": false,
-            "typeId": "aecc-a2a4-54d6-841b",
-            "typeName": "Hero of Hades Hive",
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "The next Order issued by this model can be issued to one eligible friendly unit within 12\" of this model; if this is the first Order issued by a unit from your army this Command phase, that Order affects not only that eligible unit, but every other eligible friendly unit within 6\" of that eligible unit.",
-                "typeId": "8c8a-dbca-6a03-6124"
+                "$text": "When this model issues an Order to a friendly unit, you can use this ability. If you do, that Order is also issued to each eligible unit within 6\" of that friendly unit.",
+                "typeId": "9b8f-694b-e5e-b573"
               }
             ]
           }
@@ -131759,7 +132062,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Movement phase, each time a friendly **^^Astra Militarum Regiment^^** unit disembarks from a **^^Transport^^** that is within 6\" of this model, after that unit has been set up, this model can issue 1 Order to that **^^Regiment^^** unit, regardless of how many Orders this model has already issued this turn.",
+                "$text": "In your Movement phase, each time a friendly Astra Militarum Regiment unit disembarks from a Transport that is within 12\" of this model, after that unit has been set up, this model can issue 1 Order to that ^^**REGIMENT**^^ unit, regardless of how many Orders this model has already issued this turn.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -131774,6 +132077,34 @@
               {
                 "name": "Description",
                 "$text": "Each time this unit ends a Charge move, you can select one enemy unit within Engagement Range of it, then roll one D6: on a 2‑3, that enemy unit suffers D3 mortal wounds; on a 4‑5, that enemy unit suffers 3 mortal wounds; on a 6, that enemy unit suffers D3+3 mortal wounds.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Rush Them!",
+            "id": "45b9-bfdd-9b15-05ca",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "In your Movement phase, select up to one visible friendly REGIMENT unit within 9\" of this model. That unit has +1 to advance/charge rolls until the end of the turn.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Vox-net",
+            "id": "c38e-eb7a-e86f-9a30",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Each time this model issues an Order, it can issue that Order to an eligible unit up to 12\" away.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -132619,6 +132950,20 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "Rush Them!",
+            "id": "5f61-fe42-195c-3e90",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "In your Movement phase, select up to one visible friendly REGIMENT unit within 9\" of this model. That unit has +1 to advance/charge rolls until the end of the turn.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -132919,6 +133264,11 @@
             "name": "Commendation Points",
             "typeId": "e969-59de-fdb7-7c4e",
             "value": 0
+          },
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 70
           }
         ],
         "entryLinks": [
@@ -133184,6 +133534,23 @@
         ],
         "modifiers": [
           {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 130,
+            "conditions": [
+              {
+                "childId": "model",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "b566-8903-3a36-62f1",
+                "shared": true,
+                "type": "greaterThan",
+                "value": 1
+              }
+            ]
+          },
+          {
             "field": "category",
             "type": "set-primary",
             "value": "8247-35f6-ec2a-7caa",
@@ -133270,7 +133637,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 70
+                    "value": 0
                   },
                   {
                     "name": "Crusade Points",
@@ -137620,7 +137987,7 @@
               {
                 "name": "Fire Zone Purge",
                 "id": "c0cb-43e7-e7e6-11ea",
-                "description": "- If a friendly **MILITARUM TEMPESTUS OFFICER** model is your **WARLORD**, friendly **TEMPESTUS SCIONS** units have:\n-- **BATTLELINE**.\n-- +1 **OC**.\n- When a friendly **MILITARUM TEMPESTUS** unit is **selected to shoot**, if that unit was set up this turn, that unit’s ranged attacks have +1 to **hit rolls**.",
+                "description": "▪ If a friendly 000043265MILITARUM TEMPESTUS OFFICER% model is your ^^**WARLORD**^^, friendly TEMPESTUS SCIONS units have:\n\n▪ ^^**BATTLELINE**^^.\n▪ +1 **OC**.\n\n▪ When a friendly MILITARUM TEMPESTUS unit is selected to shoot, if that unit was set up this turn, that unit’s ranged attacks have +1 to hit rolls.\n▪ Friendly MILITARUM TEMPESTUS COMMAND SQUAD units have the following ability:\n\n**Enemy Position Identified (Once per phase, per army):** In your Shooting phase, you can select one visible enemy unit within 18\" of this unit. Friendly ^^**ASTRA MILITARUM**^^ units’ ranged attacks that target that enemy unit have [IGNORES COVER].",
                 "hidden": false
               }
             ]
@@ -137734,7 +138101,7 @@
               {
                 "name": "Artillery Support",
                 "id": "faf3-6fc0-6682-dfa9",
-                "description": "At the start of the battle round, select one of the following types of artillery support.\n\n- **Creeping Barrage:** Roll one D6 for each enemy unit that is more than 12\" from every model from your army that is on the battlefield: On a 5+, until the end of the battle round, that unit is shaken. While a unit is shaken, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it. The maximum number of units that can be shaken by this rule in each battle round depends on the battle size, as shown below.\n\n- **Incendiary Bombardment:** Select a number of enemy units more than 12\" from every model from your army that is on the battlefield. Until the end of the battle round, those enemy units are scattered. While a unit is scattered, it cannot have the Benefit of Cover. The maximum number of units you can select this way depends on the battle size, as shown below.\n\n- **Smoke Shells:** Select a number of units from your army. Until the end of the battle round, those units have the Stealth ability. The maximum number of units you can select in this way depends on the battle size, as shown below.\n\n**Battle Size - Maximum Number of Units**\nIncursion - 2\nStrike Force - 3\nOnslaught - 4",
+                "description": "At the start of the battle round, select one of the following types of artillery support.\n\n▪ **Creeping Barrage:** Roll one D6 for each enemy unit that is more than 12\" from every model from your army that is on the battlefield: On a 5+, until the end of the battle round, that unit is shaken. While a unit is shaken, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it. The maximum number of units that can be shaken by this rule in each battle round depends on the battle size, as shown below.\n▪ **Incendiary Bombardment:** Select a number of enemy units more than 12\" from every model from your army that is on the battlefield. Until the end of the battle round, those enemy units are scattered. While a unit is scattered, it cannot have the Benefit of Cover. The maximum number of units you can select in this way depends on the battle size, as shown below.\n▪ **Smoke Shells:** Select a number of units from your army. Until the end of the battle round, those units have the Stealth ability. The maximum number of units you can select in this way depends on the battle size, as shown below.\n\n**BATTLE SIZE****MAXIMUM NUMBER OF UNITS**Incursion2Strike Force3Onslaught4",
                 "hidden": false
               }
             ]
@@ -137944,7 +138311,7 @@
               {
                 "name": "Iron Tread",
                 "id": "4f39-4662-ab91-2be4",
-                "description": "Each time a **^^Squadron^^** unit from your army Advances, do not make an Advance roll for it; until the end of the phase, add 6\" to the Move characteristics of models in that unit, and when making that Advance move, that unit can move within Engagement Range of enemy models but cannot end that move within Engagement Range of enemy models.",
+                "description": "Each time a Squadron unit from your army Advances, do not make an Advance roll for it; until the end of the phase, add 6\" to the Move characteristic of models in that unit, and when making that Advance move, that unit can move within Engagement Range of enemy models but cannot end that move within Engagement Range of enemy models.",
                 "hidden": false
               }
             ]
@@ -138056,7 +138423,7 @@
               {
                 "name": "Masters of Camouflage",
                 "id": "9878-8c91-dee3-c0a1",
-                "description": "Friendly **ASTRA MILITARUM** units (excluding **TITANIC** units) have **Stealth**.",
+                "description": "In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly ^^**ASTRA MILITARUM**^^ units (excluding TITANIC units) more than 12\" from that enemy unit have Stealth until that unit has shot.",
                 "hidden": false
               }
             ]
@@ -138425,7 +138792,7 @@
               {
                 "name": "Ceaseless Cannonade",
                 "id": "c324-bc40-8caa-5e2d",
-                "description": "Each time an **^^Astra Militarum Titanic^^** or **^^Astra Militarum Squadron^^** unit from your army is selected to shoot, models in that unit can target enemy units within Engagement Range of that unit (including with Blast weapons), provided no other friendly units are also within Engagement Range of that enemy unit. When doing so, such models do not suffer the penalty to their Hit rolls for being within Engagement Range of one or more enemy units (excluding attacks made with Indirect Fire weapons).",
+                "description": "Each time an Astra Militarum Titanic or Astra Militarum Squadron unit from your army is selected to shoot, models in that unit can target enemy units within Engagement Range of that unit (including with Blast weapons), provided no other friendly units are also within Engagement Range of that enemy unit. When doing so, such models do not suffer the penalty to their Hit rolls for being within Engagement Range of one or more enemy units (excluding attacks made with Indirect Fire weapons).\n\nKEYWORDS\nIn the Muster Armies step, you can select one or more ^^**ASTRA MILITARUM TITANIC**^^ units from your army to gain the ^^**CHARACTER**^^ keyword.\n\n**Designer’s Note:** This means that the selected units can be given Enhancements, and one of them can be selected as your ^^**WARLORD**^^.",
                 "hidden": false
               },
               {
@@ -138552,7 +138919,7 @@
               {
                 "name": "Squadron Command",
                 "id": "6ed3-5540-0f8d-a27c",
-                "description": "Add **^^Squadron^^** to the list of units each **^^Officer^^** unit from your army can issue Orders to. Add the Order below to those listed in the Voice of Command ability.",
+                "description": "Add Squadron to the list of units each Officer unit from your army can issue Orders to. Add the Order below to those listed in the Voice of Command ability.\n\nON MY SIGNAL\nThe most effective commanders know how and when to make use of their armoured fighting vehicles’ speed.This Order can only be issued to Armoured Skirmisher units (see below). Each time an enemy unit ends a Normal or Advance move within 8\" of this unit, this unit can make a Normal move of up to D6\". Each unit can only move in this way once per turn.\n\nKEYWORDS\nAstra Militarum Squadron units from your army have the ^^**ARMOURED SKIRMISHER**^^ keyword (excluding Artillery units and units containing one or more models with a Wounds characteristic of 13 or higher).",
                 "hidden": false
               },
               {
@@ -138670,7 +139037,7 @@
               {
                 "name": "Absolutist Principles",
                 "id": "6abe-1ad7-db07-37df",
-                "description": "Friendly **BULLGRYN SQUAD/OGRYN SQUAD/RATLINGS** units have **ABHUMAN**.\n- Friendly **COMMISSAR** models can:\n-- Issue the Take Aim! Order.\n-- Issue 1 Order to a friendly **ABHUMAN** unit.\nThis **detachment** has the **ABHUMAN** tag and cannot be taken with another **ABHUMAN detachment**.",
+                "description": "▪ Friendly BULLGRYN SQUAD/OGRYN SQUAD/RATLINGS units have ABHUMAN.\n▪ Friendly COMMISSAR models can:\n\n▪ Issue the Take Aim! Order.\n▪ Issue 1 Order to a friendly ^^**ABHUMAN**^^ unit.\n\n▪ Friendly COMMISSAR/RATLINGS units have the following ability:\n\n**Enemy Position Identified (Once per phase, per army):** In your Shooting phase, you can select one visible enemy unit within 18\" of this unit. Friendly ^^**ASTRA MILITARUM**^^ units’ ranged attacks that target that enemy unit have [IGNORES COVER].\n\nThis detachment has the ABHUMAN tag and cannot be taken with another ^^**ABHUMAN**^^ **detachment**.",
                 "hidden": false
               }
             ]
@@ -138791,7 +139158,7 @@
               {
                 "name": "Designated Targets",
                 "id": "0887-d27e-6238-e2b7",
-                "description": "Friendly **SCOUT SENTINEL/ASTRA MILITARUM INFANTRY SMOKE** units have the Signal Flares ability.\n\nThis **detachment** has the **RECON** tag and cannot be taken with another **RECON detachment**.",
+                "description": "Friendly SCOUT SENTINEL/ASTRA MILITARUM INFANTRY SMOKE units have the following abilities:\n\n**Signal Flares:** In your Shooting phase, this unit can select one visible enemy unit within 24\". That enemy unit is **designated**:\n\n▪ While a unit is **designated**, that unit has +3\" detection range.\n\n**Enemy Position Identified (Once per phase, per army):** In your Shooting phase, you can select one visible enemy unit within 18\" of this unit. Friendly ^^**ASTRA MILITARUM**^^ units’ ranged attacks that target that enemy unit have [IGNORES COVER].\n\nThis **detachment** has the **RECON** tag and cannot be taken with another **RECON detachment**.",
                 "hidden": false
               }
             ]
@@ -139183,7 +139550,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**^^Officer^^** model only. While the bearer is leading a unit, each time a model in that unit makes a ranged attack, if that unit Remained Stationary this turn, a Critical Hit is scored on a successful unmodified Hit roll of 5+.",
+                        "$text": "OFFICER model only. Add 1 to the number of Orders this ^^**OFFICER**^^ can issue and this ^^**OFFICER**^^ can issue Orders to:\n\n▪ REGIMENT units.\n▪ SQUADRON units.\n▪ TITANIC units.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -139295,7 +139662,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**^^Officer^^** model only. Each time an enemy unit is set up within 8\" of the bearer's unit, the bearer can issue one Order. This is not counted towards the number of Orders the bearer can issue each battle round.",
+                        "$text": "Officer model only. Each time an enemy unit is set up within 8\" of the bearer’s unit, the bearer can issue one Order. This is not counted towards the number of Orders the bearer can issue in a battle round.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -140502,7 +140869,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**^^Infantry Officer^^** model only. If you control an objective marker at the end of your Command phase, and the bearer's unit (or any **^^Transport^^** it is embarked within) is within range of that objective marker, that objective marker remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of any turn.",
+                        "$text": "Infantry Officer model only. If you control an objective marker at the end of your Command phase, and the bearer’s unit (or any Transport it is embarked within) is within range of that objective marker, that objective marker remains under you control, even if you have no models within range of it, until your opponent controls it at the start or end of any turn.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -140741,7 +141108,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**^^Infantry Officer^^** model only. The bearer's unit can disembark from a **^^Transport^^** after it has Advanced. If it does, it counts as having made a Normal move that phase, and cannot declare a charge in the same turn, but can otherwise act normally in the remainder of the turn.",
+                        "$text": "Infantry Officer model only. The bearer’s unit can disembark from a Transport after it has Advanced. If it does, it makes a shock disembark move (Core Rules, 18.07) for that disembarkation.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -141891,7 +142258,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**^^Astra Militarum Infantry^^** model only. Each time an enemy **^^Infantry^^** or **^^Mounted^^** unit ends a Normal, Advance, Charge, or Fall Back move within 8\" of the bearer's unit, roll a D6; on a 4+, until the start of your next turn, that enemy unit is stunned. While a unit is stunned, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
+                        "$text": "Astra Militarum Infantry model only. Each time an enemy ^^**INFANTRY**^^ or ^^**MOUNTED**^^ unit ends a Normal, Advance, Charge or Fall Back move within 8\" of the bearer’s unit, roll one D6: on a 4+, until the start of your next turn, that enemy unit is stunned. While a unit is stunned, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -143603,7 +143970,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "**^^Astra Militarum Titanic Character Transport^^** model only. Each time a unit disembarks from the bearer after it has made a Normal move, that unit is still eligible to declare a charge this turn.",
+                        "$text": "Astra Militarum Titanic Character Transport model only. Each time a unit disembarks from the bearer after it has made a Normal move, that unit makes an assault disembark move (Core Rules, 18.06) for that disembarkation.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -154043,7 +154410,7 @@
                 ]
               },
               {
-                "name": "Zealot's vindicator",
+                "name": "Zealot's vindictor",
                 "id": "3873-79af-c67d-b2c7",
                 "comment": "Crucible variant",
                 "hidden": false,
@@ -154097,7 +154464,7 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Zealot's vindicator",
+                    "name": "Zealot's vindictor",
                     "id": "0099-8e44-31e8-c283",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
@@ -155158,7 +155525,7 @@
                 ]
               },
               {
-                "name": "Zealot's vindicator",
+                "name": "Zealot's vindictor",
                 "id": "138b-4bcf-1d7c-d4fe",
                 "comment": "Crucible variant",
                 "hidden": false,
@@ -155219,7 +155586,7 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Zealot's vindicator",
+                    "name": "Zealot's vindictor",
                     "id": "436f-7984-7099-50b4",
                     "hidden": false,
                     "typeId": "8a40-4aaa-c780-9046",

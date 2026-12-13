@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 27001,
+    "revision": 27006,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -2863,13 +2863,13 @@
       {
         "name": "Reanimation Protocols",
         "id": "a511-d9ca-17d0-42c5",
-        "description": "If your Army Faction is NECRONS, at the end of your Command phase, each friendly unit with this ability that is on the battlefield activates its Reanimation Protocols: \n- When a unit’s Reanimation Protocols activate, that unit heals D3 wounds.",
+        "description": "If your Army Faction is ^^**NECRONS**^^, in your Command phase, each friendly unit with this ability that is on the battlefield activates its **Reanimation Protocols**:\n\n▪ When a unit’s **Reanimation Protocols** activate, that unit heals D3 wounds.\n\n**Example:** A unit of Lokhust Destroyers (which have a Wounds characteristic of 3) activates its Reanimation Protocols. The unit had a Starting Strength of 3, but currently contains 2 models, and one of those models has lost 1 wound. A 3 is rolled to see how many wounds are reanimated. The first of these reanimated wounds restores the wounded Lokhust Destroyer back to 3 wounds. The second of these reanimated wounds returns the destroyed Lokhust Destroyer to the battlefield with 1 wound remaining. The third of these reanimated wounds restores one of the remaining lost wounds to the same Lokhust Destroyer that was just returned. The unit now contains 3 models, two of which have 3 wounds remaining and one of which has 2 wounds remaining.",
         "hidden": false
       },
       {
         "name": "Annihilation Protocol",
         "id": "cb2f-c68b-f66e-93ae",
-        "description": "Each time a DESTROYER CULT or FLAYED ONES unit from your army declares a charge, you can re-roll the Charge roll. If one or more targets of that charge are Below Half-strength, add 1 to the charge roll as well.\nEach time a DESTROYER CULT unit from your army makes a ranged attack that targets the closest eligible target, add 1 to the Armour Penetration characteristic of that attack.",
+        "description": "▪ Each time a DESTROYER CULT or FLAYED ONES unit from your army declares a charge, you can re-roll the Charge roll. If one or more targets of that charge are Below Half-strength, add 1 to the Charge roll as well.\n▪ Friendly NEKROSOR AMMENTAR models have Strategic Commander.\n▪ Each time a ^^**DESTROYER CULT**^^ unit from your army makes a ranged attack that targets the closest eligible target, add 1 to the Armour Penetration characteristic of that attack.",
         "hidden": false
       },
       {
@@ -2881,19 +2881,19 @@
       {
         "name": "Hyperphasing",
         "id": "bf08-bb20-d69d-1063",
-        "description": "At the end of your opponent's turn, you can select a number of NECRONS units from your army (excluding units that are within Engagement Range of one or more enemy units). The maximum number of units you can select depends on the battle size, as follows:\nIncursion - Up to 1 unit.\nStrike Force - Up to 2 units\nOnslaught - Up to 3 units\nOnce you have made your selection, remove those units from the battlefield and place them into Strategic Reserves.",
+        "description": "At the end of your opponent’s turn, you can select a number of ^^**NECRONS**^^ units from your army (excluding units that are within Engagement Range of one or more enemy units). The maximum number of units you can select depends on the battle size, as follows:\n\n**BATTLE SIZE****NUMBER OF UNITS**Incursion**Up to 1 units **Strike Force**Up to 2 units **Onslaught**Up to 3 units **\nOnce you have made your selections, remove those units from the battlefield and place them into Strategic Reserves.",
         "hidden": false
       },
       {
         "name": "Power Matrix",
         "id": "5aff-abb1-f06d-23a5",
-        "description": "Certain areas of the battlefield are considered to be within your army's Power Matrix, as follows:\n- Your deployment zone is always within your army's Power Matrix.\n- At the start of any phase, if you control at least half of the objective markers within No Man's Land, until the end of that phase, No Man's Land is within your army's Power Matrix.\n- At the start of any phase, if you control at least half of the objective markers within your opponent's deployment zone, until the end of that phase, your opponent's deployment zone is within your army's Power Matrix.\nEach time a model in a CRYPTEK or CANOPTEK unit from your army makes an attack, re-roll a Hit roll of 1. If such a unit is wholly within your Power Matrix, you can re-roll the Hit roll instead.",
+        "description": "Certain areas of the battlefield are considered to be within your army’s Power Matrix, as follows:\n\n▪ Your deployment zone is always within your army’s Power Matrix.\n▪ At the start of any phase, if you control at least half of the objective markers within No Man’s Land, until the end of that phase, No Man’s Land is within your army’s Power Matrix.\n▪ At the start of any phase, if you control at least half of the objective markers within your opponent’s deployment zone, until the end of that phase, your opponent’s deployment zone is within your army’s Power Matrix.\nEach time a model in a CRYPTEK or CANOPTEK unit from your army makes an attack, re-roll a Hit roll of 1. If such a unit is wholly within your army’s Power Matrix, you can re-roll the Hit roll instead.",
         "hidden": false
       },
       {
         "name": "Worthy Foes",
         "id": "a0f8-2836-4418-50a4",
-        "description": "In your Command phase, select one enemy unit. Until the start of your next Command phase, each time an NOBLE, LYCHGUARD or TRIARCH unit from your army makes an attack against that unit, add 1 to the Wound roll.",
+        "description": "In your Command phase, select one enemy unit. Until the start of your next Command phase, each time a Noble, Lychguard or Triarch unit from your army makes an attack that targets that unit, add 1 to the Wound roll.",
         "hidden": false
       },
       {
@@ -2911,13 +2911,13 @@
       {
         "name": "Cold Fervour",
         "id": "6033-8abb-9299-a5dc",
-        "description": "- Add 2 to the Strength characteristic of weapons equipped by ^^**Destroyer Cult^^** models from your army. \n- The first time each turn that a ^^**Destroyer Cult^^** unit from your army makes attacks that destroy a unit or cause it to become Below Half‑strength, after that unit has finished resolving its attacks, until the end of the turn, add 2 to the Strength characteristic of weapons equipped by friendly ^^**Necrons^^** models (excluding ^^**Destroyer Cult, Monster^^** and ^^**Titanic^^** models).",
+        "description": "▪ Add 2 to the Strength characteristic of weapons equipped by Destroyer Cult models from your army.\n▪ The first time each turn that a ^^**DESTROYER CULT**^^ unit from your army makes attacks that destroy a unit or cause it to become Below Half-strength, after that unit has finished resolving its attacks, until the end of the turn, add 2 to the Strength characteristic of weapons equipped by friendly ^^**NECRONS**^^ models (excluding ^^**DESTROYER CULT**^^, Monster and Titanic models).\n▪ Friendly NEKROSOR AMMENTAR models have Strategic Commander.",
         "hidden": false
       },
       {
         "name": "Cosmic Distortion",
         "id": "9f16-c77e-568e-a88a",
-        "description": "^^**Necrons Monster^^** units from your army have the following ability: \n\nDistortion Fields (Aura): While an enemy unit is within 6\" of this unit, it is unravelling. While an enemy unit is unravelling, each time an attack targets that unit, improve the Armour Penetration characteristic of that attack by 1. \nAt the start of each phase, for each ^^**Necrons Monster^^** unit from your army, that unit can suffer 3 mortal wounds. If it does, until the end of the phase, the range of that unit’s Distortion Fields Aura ability is increased to 9\".\n\nRestrictions\n\nWhen mustering your army, each ^^**Necrons Monster^^** unit from your army has the relevant Necrodermal Binding ability shown on the right, and you must increase the points cost of each of those units by the amount shown in the Munitorum Field Manual. If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.",
+        "description": "Necrons Monster units from your army have the following ability:\n\n**Distortion Fields (Aura):** While an enemy unit is within 6\" of this unit, it is unravelling. While an enemy unit is unravelling, each time an attack targets that unit, improve the Armour Penetration characteristic of that attack by 1.\n\nAt the start of each phase, for each ^^**NECRONS MONSTER**^^ unit from your army, that unit can suffer 3 mortal wounds. If it does, until the end of the phase, the range of that unit’s Distortion Fields Aura ability is increased to 9\".\n\n**Designer’s Note:** If your army contains more than one Transcendent C’tan unit, each of those units must take the Reletavistic Tether ability.\n\nRESTRICTIONS\nWhen mustering your army, each ^^**NECRONS MONSTER**^^ unit from your army has the relevant Necrodermal Binding ability shown below, and you must increase the points cost of each of those units by the amount shown in the Munitorum Field Manual. If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.",
         "hidden": false
       }
     ],
@@ -3815,7 +3815,7 @@
                   {
                     "name": "Hypermotility Protocols",
                     "id": "f76c-6a78-a77d-1988",
-                    "description": "- Friendly IMMORTALS/NECRON WARRIORS units’ ranged attacks have [ASSAULT]. \n- When a friendly IMMORTALS/NECRON WARRIORS unit is selected to make an advance move, that move does not prevent that unit from being eligible to start an action. \n\nThis detachment has the DYNASTY tag and cannot be taken with another DYNASTY detachment.",
+                    "description": "▪ Friendly IMMORTALS/NECRON WARRIORS units’ ranged attacks have [ASSAULT].\n▪ When a friendly ^^**IMMORTALS**^^/^^**NECRON WARRIORS**^^ unit is selected to make an **advance move**, that move does not prevent that unit from being **eligible to start an action**.\nThis **detachment** has the DYNASTY tag and cannot be taken with another ^^**DYNASTY**^^ **detachment**.",
                     "hidden": false
                   }
                 ]
@@ -3966,7 +3966,7 @@
                   {
                     "name": "Empowered Engines",
                     "id": "3c88-d878-40a3-1493",
-                    "description": "Friendly NECRONS TITANIC FLY units have +6\" M. \n\nThis detachment has the HYPERCRYPT tag and cannot be taken with another HYPERCRYPT detachment.",
+                    "description": "Friendly NECRONS TITANIC FLY units have +6\" **M**.\n\nThis detachment has the HYPERCRYPT tag and cannot be taken with another ^^**HYPERCRYPT**^^ detachment.",
                     "hidden": false
                   }
                 ]
@@ -4509,6 +4509,13 @@
             "hidden": false,
             "targetId": "4ee-d749-4ddc-323d",
             "type": "infoGroup"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "b5bf-3c1b-a50e-e075",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -4527,7 +4534,7 @@
             ]
           },
           {
-            "name": "Grand Strategist",
+            "name": "Tactical Leader (Once per battle round, per army)",
             "id": "2547-8479-5963-9153",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -4535,7 +4542,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of your Command phase, if this model is on the battlefield, you gain 1CP.",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -6663,6 +6670,13 @@
             "hidden": false,
             "targetId": "a511-d9ca-17d0-42c5",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "4c79-a319-b0d7-a4a4",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "profiles": [
@@ -6738,7 +6752,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While this model is leading a unit, at the end of your Command phase, if that unit is within range of an objective marker you control, that objective marker remains under your control, even if you have no models within range of it, until your opponent controls it at start or end of any turn.",
+                "$text": "While this model is leading a unit, at the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -10333,6 +10347,13 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "4ae7-eae1-f711-7c50",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -11380,6 +11401,13 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "82c2-f153-08a3-7581",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -11716,6 +11744,20 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "137b-fb2d-d9ae-f1f2",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
+                "typeId": "9b8f-694b-e5e-b573"
               }
             ]
           }
@@ -12919,7 +12961,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the end of your Movement phase, select one friendly NECRONS model within 6\" of the bearer. That model regains up to D3 lost wounds. Each model can only be selected for this ability once per turn.",
+                "$text": "At the end of your Movement phase, you can select one friendly ^^**NECRONS**^^ model within 6\" of the bearer. That model regains up to D3 lost wounds. Each model can only be selected for this ability once per turn.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -13642,7 +13684,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In the Battle-shock step of your opponent's Command phase, if an enemy unit that is below its Starting Strength is within 6\" of this model, that enemy unit must take a Battle-shock test, subtracting 1 from the roll when it does so.",
+                "$text": "In the Battle-Shock step of your opponent’s Command phase, if an enemy unit that is below its Starting Strength is within 6\" of this model, that enemy unit must take a Battle-Shock test, subtracting 1 from the test when it does so.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -13656,7 +13698,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per turn, at the start of your Command, Movement, Shooting, Charge or Fight phase, you can select one enemy unit within 18\" of this model. That unit must take a Battle-shock test, subtracting 1 from the roll when it does so.",
+                "$text": "Once per turn, at the start of your Command, Movement, Shooting, Charge or Fight phase, you can select one enemy unit within 18\" of this model. That unit must take a Battle-Shock test, subtracting 1 from the test when it does so.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -14018,7 +14060,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 60
           },
           {
             "name": "Crusade Points",
@@ -14474,7 +14516,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, after this model’s unit has shot, if it is not within Engagement Range of any enemy units, that unit can make a Normal move of up to 5\". If it does, until the end of the turn, that unit is not eligible to declare a charge.",
+                "$text": "In your Shooting phase, after this model’s unit has shot, if it is not within Engagement Range of any enemy units, that unit can make a Normal move of up to 5\" as if it were your Movement phase. If it does, until the end of the turn, that unit is not eligible to declare a charge.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -15502,7 +15544,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -15853,7 +15895,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 190,
+            "value": 180,
             "conditions": [
               {
                 "id": "db70-3966-b824-3330",
@@ -15957,7 +15999,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this unit’s Reanimation Protocols activate, you can re-roll the dice to see how many wounds are regenerated.",
+                "$text": "Each time this unit’s Reanimation Protocols activate, you can re-roll the dice to see how many wounds are reanimated.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -16442,7 +16484,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "This unit has Scouts 5\".",
+                        "$text": "NECRON WARRIORS unit only. This unit has **Scouts 5\"**",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -16978,7 +17020,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 130,
+            "value": 120,
             "conditions": [
               {
                 "id": "db70-3966-b824-3330",
@@ -17641,7 +17683,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": " This unit’s ranged attacks have [RAPID FIRE 1].",
+                        "$text": "IMMORTALS unit only. This unit’s ranged attacks have [RAPID FIRE 1].",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -18337,7 +18379,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -18701,7 +18743,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per turn, in your opponent's Shooting phase, when an enemy unit makes a ranged attack that targets a friendly NECRONS unit within 3\" of a model with this ability, after that enemy has shot, one model with this ability that is within 3\" of that target can shoot as if it were your Shooting phase, but must target that enemy unit when doing so, and can only do so if that enemy unit is an eligible target.",
+                "$text": "Once per turn, in your opponent’s Shooting phase, when an enemy unit makes a ranged attack that targets a friendly ^^**NECRONS**^^ unit within 3\" of a model with this ability, after that enemy unit has shot, one model with this ability that is within 3\" of that target can shoot as if it were your Shooting phase, but it must target only that enemy unit when doing so, and can only do so if that enemy unit is an eligible target.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -19357,7 +19399,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While a NOBLE model is leading this unit, each time an attack targets this unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of this unit, subtract 1 from the Wound roll.",
+                "$text": "While a Noble model is leading this unit, each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the Wound roll.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -22872,7 +22914,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, that unit cannot have the Benefit of Cover.",
+                "$text": "In your Shooting phase, each time this model is selected to shoot, after resolving its attacks, select one enemy unit that was hit by one or more of those attacks. Until the end of the phase, that unit cannot have the Benefit of Cover.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -23544,7 +23586,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "If your army includes this model, after both players have deployed their armies, select up to three ^^**NECRONS^^** units from your army and redeploy them. When doing so, any of those units can be placed in Strategic Reserves, regardless of how many units are already in Strategic Reserves.",
+                "$text": "If your army includes this model, after both players have deployed their armies, select up to three ^^**NECRONS**^^ units from your army and redeploy them. When doing so, any of those units can be placed into Strategic Reserves, regardless of how many units are already in Strategic Reserves.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -24368,7 +24410,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "This model is eligible to declare a charge in a turn in which it Advanced.",
+                    "$text": "C’tan Shard of the Nightbringer model only. This model is eligible to declare a charge in a turn in which it Advanced.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -25057,7 +25099,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Once per turn, at the start of your opponent’s Shooting phase, select one enemy ^^**Vehicle^^** unit visible to the bearer. That unit must take a Leadership test. Until the end of the phase, each time a model in that unit makes an attack, subtract 1 from the Hit roll and, if that Leadership test was failed, subtract 1 from the Wound roll as well.",
+                    "$text": "C’tan Shard of the Void Dragon model only. Once per turn, at the start of your opponent’s Shooting phase, select one enemy ^^**VEHICLE**^^ unit visible to the bearer. That unit must take a Leadership test. Until the end of the phase, each time a model in that unit makes an attack, subtract 1 from the Hit roll and, if that Leadership test was failed, subtract 1 from the Wound roll as well.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -25914,7 +25956,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "In your turn, when this unit makes an ingress/advance move using its Transdimensional Displacement ability, this unit can end that move more than 6\" horizontally from all enemy units (instead of more than 8\"). When this unit ends that move within 8\" of an enemy unit, this unit is not eligible to declare a charge until the end of the turn.",
+                        "$text": "Transcendent C’tan model only. In your turn, when this unit makes an ingress/advance move using its Transdimensional Displacement ability, this unit can end that move more than 6\" horizontally from all enemy units (instead of more than 8\"). When this unit ends that move within 8\" of an enemy unit, this unit is not eligible to declare a charge until the end of the turn.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -25996,7 +26038,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 65
+            "value": 60
           },
           {
             "name": "Crusade Points",
@@ -26305,7 +26347,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 110,
+            "value": 100,
             "conditions": [
               {
                 "childId": "model",
@@ -27112,6 +27154,20 @@
               {
                 "name": "Description",
                 "$text": "While an enemy unit is within Engagement Range of this unit, subtract 1 from the Objective Control  characteristic of models in that enemy unit (to a minimum of 1). While this unit is within 6\" of one or more friendly CRYPTEK models, the Objective Control characteristic of models in this unit is 1.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Chittering swarm",
+            "id": "c7b2-1a50-bb50-827f",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "While an enemy unit is within Engagement Range of this unit, subtract 1 from the Objective Control characteristic of models in that enemy unit (to a minimum of 1). While this unit is within 6\" of one or more friendly CRYPTEK models, the Objective Control characteristic of models in this unit is 1.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -29195,7 +29251,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "When this unit activates its Reanimation Protocols, +1 to the roll.",
+                        "$text": "TOMB BLADES unit only. When this unit activates its Reanimation Protocols, +1 to the roll.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -31459,7 +31515,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, each time you select a target for this model’s twin tesla destructor, roll one D6 for the target unit and one D6 for every other enemy unit within 3\" of the target unit. On a 5+, the unit being rolled for is struck by arcing energies; after resolving all of this model’s attacks against the target unit, each unit struck by arcing energies suffers D3 mortal wounds.",
+                "$text": "In your Shooting phase, after this model has shot, select up to one enemy unit hit by an attack made by this model’s Twin Tesla Destructor this phase. Roll one D6 for that enemy unit and one D6 for every other enemy unit within 3\" of the target unit. On a 5+, the unit being rolled for is struck by arcing energies; after resolving all of this model’s attacks against the target unit, each unit struck by arcing energies suffers D3 mortal wounds.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -33979,7 +34035,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a model in this unit makes an attack with an enmitic exterminator that targets a unit (excluding MONSTERS and VEHICLES), re-roll a Wound roll of 1. Each time a model in this unit makes an attack with a gauss destructor against a MONSTER or VEHICLE unit, re-roll a Wound roll of 1.",
+                "$text": "Each time a model in this unit makes an attack with an enmitic exterminator that targets a unit (excluding ^^**MONSTERS**^^ and ^^**VEHICLES**^^), re-roll a Wound roll of 1. Each time a model in this unit makes an attack with a gauss destructor that targets a ^^**MONSTER**^^ or ^^**VEHICLE**^^, re-roll a Wound roll of 1.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -34455,7 +34511,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 125
           },
           {
             "name": "Crusade Points",
@@ -36794,7 +36850,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this model targets an enemy unit with its heavy death ray, your opponent must declare if that unit will stand firm or duck for cover:\n■ If it stands firm, when resolving attacks against that unit this phase, a successful unmodified Hit roll of 5+ scores a Critical Hit.\n■ If it ducks for cover, until the start of your next Shooting phase, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
+                "$text": "Each time this model targets an enemy unit with its heavy death ray, your opponent must declare if that unit will stand firm or duck for cover:\n\n▪ If it stands firm, when resolving ranged attacks against that unit this phase, a successful unmodified Hit roll of 5+ scores a Critical Hit.\n▪ If it ducks for cover, until the start of your next Shooting phase, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -37898,7 +37954,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "In your opponent’s Battle-shock step, if an enemy unit within 8\" of this unit is below starting strength, that enemy unit makes a battle‑shock roll.",
+                        "$text": "OBELISK unit only. In your opponent’s Battle-shock step, if an enemy unit within 8\" of this unit is below **starting strength**, that enemy unit makes a battle-shock roll.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -38400,7 +38456,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, when this model is selected to shoot, first select up to 2 different C’tan Powers weapons. Until the end of the phase, this model is equipped with those weapons in addition to its other weapons (this model cannot make attacks with any other C’tan Powers weapon you did not select in this way this phase).",
+                "$text": "In your Shooting phase, when this model is selected to shoot, first select up to two different C’tan Powers weapons (see left). Until the end of the phase, this model is equipped with those weapons in addition to its other weapons (this model cannot make attacks with any other C’tan Powers weapon you did not select in this way this phase).",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -39846,6 +39902,13 @@
             "hidden": false,
             "targetId": "a511-d9ca-17d0-42c5",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "7b6c-1012-451d-df0d",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -39947,7 +40010,7 @@
             "characteristics": [
               {
                 "name": "Effect",
-                "$text": "While a friendly ^^**Necrons^^** (excluding ^^**Monster^^** units) unit is within 6\" of this unit’s Szarekh model, you can re-roll Charge rolls made for that unit and each time a model in that unit makes a melee attack, add 1 to the Strength characteristic of that attack.",
+                "$text": "While a friendly ^^**NECRONS**^^ unit (excluding Monster units) is within 6\" of this unit’s Szarekh model, you can re-roll Charge rolls made for that unit and each time a model in that unit makes a melee attack, add 1 to the Strength characteristic of that attack.",
                 "typeId": "a55f-e008-7f78-1890"
               }
             ]
@@ -39961,7 +40024,7 @@
             "characteristics": [
               {
                 "name": "Effect",
-                "$text": "While a friendly NECRONS unit is within 6\" of this unit’s Szarekh model, add 2\" to the Move characteristic of models in that unit.",
+                "$text": "While a friendly ^^**NECRONS**^^ unit (excluding Monster units) is within 6\" of this unit’s Szarekh model, add 2\" to the Move characteristic of models in that unit.",
                 "typeId": "a55f-e008-7f78-1890"
               }
             ]
@@ -40693,7 +40756,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While a friendly NECRONS INFANTRY unit is within 6” of this FORTIFICATION, models in that unit have the Feel No Pain 6+ ability.",
+                "$text": "While a friendly Necrons Infantry unit is within 6\" of this Fortification, models in that unit have Feel No Pain 6+ ability.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -46242,6 +46305,13 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "13c5-91d1-1052-6554",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -46578,6 +46648,20 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "2162-10ed-f9b6-ea53",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
+                "typeId": "9b8f-694b-e5e-b573"
               }
             ]
           }
@@ -49164,7 +49248,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 65
           },
           {
             "name": "Crusade Points",
@@ -53531,7 +53615,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "NECRONS model only. While the bearer is on the battlefield or in Strategic Reserves, add 1 to the number of units from your army that you can select for the Hyperphasing rule.",
+                    "$text": "^^**NECRONS**^^ model only. While the bearer is on the battlefield or in Strategic Reserves, add one to the number of units from your army that you can select for the Hyperphasing rule.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -53643,7 +53727,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "NECRONS model only. In the Fight phase, each time a model in the bearer's unit is destroyed, if that model had not fought this phase, roll one D6. On a 4+, do not remove the destroyed model from play; it can fight after the attacking model's unit has finished making its attacks, and is then removed from play.",
+                    "$text": "^^**NECRONS**^^ model only. In the Fight phase, each time a model in the bearer’s unit is destroyed, if that model has not fought this phase, roll one D6: on a 4+, do not remove the destroyed model from play; it can fight after the attacking models unit has finished making its attacks, and is then removed from play.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -53883,7 +53967,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "DESTROYER CULT model only. Each time an enemy unit within Engagement Range of the bearer's unit is selected to Fall Back, roll one D6. On a 3+, that unit cannot Fall Back and must Remain Stationary.",
+                    "$text": "DESTROYER CULT model only. Each time an enemy unit within Engagement Range of the bearer’s unit is selected to Fall Back, roll one D6: on a 3+, that unit cannot Fall Back this phase and must Remain Stationary.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -54406,7 +54490,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "CRYPTEK model only. Each time your opponent gains a CP as a result of an ability, roll one D6: on a 2+, you also gain 1CP.",
+                    "$text": "CRYPTEK model only. Each time your opponent gains a CP as the result of an ability, roll one D6: on a 2+, you also gain 1CP.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -55672,7 +55756,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "While a friendly ^^**Necrons**^^ unit (excluding ^^**Monster^^** and ^^**Titianic^^** units) is within 6\" of the bearer, each time a model in that unit makes an attack, re‑roll a Hit roll of 1 and re‑roll a Wound roll of 1.",
+                    "$text": "Overlord or Catacomb Command Barge model only. While a friendly ^^**NECRONS**^^ unit (excluding Monster and Titanic units) is within 6\" of the bearer, each time a model in that unit makes an attack, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -55792,7 +55876,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Ranged weapons equipped by models in the bearer’s unit have the [IGNORES COVER] ability.",
+                    "$text": "^^**NECRONS**^^ model only. Ranged weapons equipped by models in the bearer’s unit have the [IGNORES COVER] ability.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -55904,7 +55988,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "In your Command phase, select one friendly NECRONS VEHICLE or NECRONS MOUNTED unit (excluding TITANIC units) within 6\" of the bearer. Until the start of your next Command phase, that unit is eligible to shoot in a turn in which it Fell Back.",
+                    "$text": "^^**NECRONS**^^ model only. In your Command phase, select one friendly Necrons Vehicle or Necrons Mounted unit (excluding Titanic units) within 6\" of the bearer. Until the start of your next Command phase, that unit is eligible to shoot in a turn in which it Fell Back.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -56016,7 +56100,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "In your Command phase, select one friendly **^^Necrons Vehicle^^** or **^^Necrons Mounted^^** unit (excluding Titanic units) within 6\" of the bearer. Until the start of your next Command phase, each time an attack is allocated to a model in that unit, subtract 1 from the Damage characteristic of that attack.",
+                    "$text": "^^**NECRONS**^^ model only. In your Command phase, select one friendly Necrons Vehicle or Necrons Mounted unit (excluding Titanic units) within 6\" of the bearer. Until the start of your next Command phase, each time an attack is allocated to a model in that unit, subtract 1 from the Damage characteristic of that attack.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -56135,7 +56219,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Add 6\" to the Range characteristic of ranged weapons equipped by models in the bearer’s unit.",
+                    "$text": "^^**NECRONS**^^ model only. Add 6\" to the Range characteristic of ranged weapons equipped by models in the bearer’s unit.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -56262,7 +56346,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "In your Shooting phase, each time the bearer’s unit is selected to shoot, when selecting an ability for the Technosorcerous Augmentations Detachment rule, you can also select from the following abilities: [ANTI‑MONSTER 5+], [ANTI‑VEHICLE 5+].",
+                    "$text": "Cryptek model only. In your Shooting phase, each time the bearer’s unit is selected to shoot, when selecting an ability for the Technosorcerous Augmentations Detachment rule, you can also select from the following abilities: [ANTI-MONSTER 5+], [ANTI-VEHICLE 5+].",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -56374,7 +56458,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time you select the bearer’s unit as the target of a Stratagem, roll one D6, adding 1 if it is within range of one or more objectives: on a 4+, you gain 1CP.",
+                    "$text": "^^**NECRONS**^^ model only. Each time you select the bearer’s unit as the target of a Stratagem, roll one D6, adding 1 if it is within range of one or more objectives: on a 4+, you gain 1CP.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -56501,7 +56585,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "In your Shooting phase, after the bearer has shot, select one enemy unit hit by one or more of those attacks (excluding ^^**Titanic^^** units); until the start of your next turn, that enemy unit is pinned. While a unit is pinned, subtract 2 from that unit’s Move characteristic and subtract 2 from Charge rolls made for that unit.",
+                    "$text": "Cryptek model only. In your Shooting phase, after the bearer has shot, select one enemy unit hit by one or more of those attacks (excluding ^^**TITANIC**^^ units); until the start of your next turn, that enemy unit is pinned. While a unit is pinned, subtract 2 from that unit’s Move characteristic and subtract 2 from Charge rolls made for that unit.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -56659,7 +56743,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "The bearer has the ^^**Destroyer Cult^^** keyword. Add 2\" to the Move characteristic of models in the bearer’s unit and add 2 to the Attacks characteristic of melee weapons equipped by the bearer.",
+                    "$text": "Catacomb Command Barge or Overlord model only. The bearer has the Destroyer Cult keyword. Add 2\" to the Move characteristic of models in the bearer’s unit and add 2 to the Attacks characteristic of melee weapons equipped by the bearer.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -56814,7 +56898,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "The bearer has the **DESTROYER CULT** keyword. Add 3\" to the Move characteristic of the bearer.",
+                    "$text": "CRYPTEK model only. The bearer has the DESTROYER CULT keyword. Add 3\" to the Move characteristic of the bearer.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -56970,7 +57054,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time a model in the bearer’s unit makes an attack, add 1 to the Hit roll.",
+                    "$text": "Destroyer Cult model only. Each time a model in the bearer’s unit makes an attack, add 1 to the Hit roll.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -57126,7 +57210,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time an enemy unit is selected to shoot, after that unit has shot, if any models from the bearer’s unit were destroyed as a result of those attacks, the bearer’s unit can make a Surge move. To do so, roll one D6: the bearer’s unit can be moved a number of inches up to the result, but the bearer’s unit must finish that move as close as possible to the closest enemy unit (excluding ^^**Aircraft^^**). \nWhen doing so, those models can be moved within Engagement Range of that enemy unit. A unit cannot make a Surge move while it is Battle‑shocked.",
+                    "$text": "Destroyer Cult model only. In your opponent’s Shooting phase, when an enemy unit has shot, if a model in this unit was destroyed by those attacks, this unit can make a surge move of up to D6\".",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -64376,7 +64460,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "This unit’s ranged attacks have [ASSAULT].",
+                    "$text": "DESTROYER CULT MOUNTED unit only. This unit’s ranged attacks have [ASSAULT].",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]

@@ -4,7 +4,7 @@
     "id": "sys-352e-adc2-7639-d610",
     "battleScribeVersion": 2.03,
     "readme": "",
-    "revision": 17001,
+    "revision": 17002,
     "type": "gameSystem",
     "xmlns": "http://www.battlescribe.net/schema/gameSystemSchema",
     "categoryEntries": [
@@ -4053,6 +4053,12 @@
         "id": "c68c-a968-354f-bb99",
         "description": "This ability always takes the form **Damaged X**. While a model's remaining wounds are equal to or less than **X**, that model is **damaged**:\n- While a model is **damaged**, that model's attacks have -1 to **hit rolls**.",
         "hidden": false
+      },
+      {
+        "name": "Strategic Commander",
+        "id": "b585-965c-190f-7c63",
+        "hidden": false,
+        "description": "At the start of the battle round, if a model with this ability is your ^^**WARLORD**^^, gain 1CP."
       }
     ],
     "sharedSelectionEntries": [

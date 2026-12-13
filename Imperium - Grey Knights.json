@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 5001,
+    "revision": 5006,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -810,7 +810,7 @@
       {
         "name": "Gate of Infinity",
         "id": "6a5e-1316-2d87-93c5",
-        "description": "If your Army Faction is **^^Grey Knights^^**, at the end of your opponent’s Fight phase, you can select a number of units from your army that are on the battlefield (excluding units that are within Engagement Range of one or more enemy units), providing every model in those units has this ability. The maximum number of units you can select depends on the battle size, as follows:\n\nIncursion - Up to 2 units\nStrike Force - Up to 3 units\nOnslaught - Up to 4 units\n\n- Place those units in **strategic reserves**.\n- Those units can make an **ingress move** in your next Movement phase (including in your first turn)",
+        "description": "If your Army Faction is ^^**GREY KNIGHTS**^^, at the end of your opponent’s Fight phase, you can select a number of units (see below) from your army that are on the battlefield (excluding units that are within Engagement Range of one or more enemy units), provided every model in those units has this ability. The maximum number of units you can select depends on the battle size, as follows:\n\n**BATTLE SIZE****NUMBER OF UNITS**IncursionUp to 2 unitsStrike ForceUp to 3 unitsOnslaughtUp to 4 units\n\n▪ Place those units in strategic reserves.\n▪ Those units can make an ingress move in your next Movement phase (including in your first turn).",
         "hidden": false
       },
       {
@@ -3019,7 +3019,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this model destroys a Character model in the Fight phase, you gain 1CP and, until the end of the battle, add 1 to the Attacks characteristic of its Nemesis force weapon.",
+                "$text": "Each time this model destroys an enemy ^^**CHARACTER**^^ model in the Fight phase, you gain 1CP and until the end of the battle, add 1 to the Attacks characteristic of its Nemesis force weapon.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -3359,7 +3359,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 60
           },
           {
             "name": "Crusade Points",
@@ -4138,7 +4138,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -6609,7 +6609,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a model in this unit makes a melee attack that targets a unit (excluding ^^**Vehicles^^** or ^^**Monsters^^**), improve the Armour Penetration characteristic of that attack by 1.",
+                "$text": "Each time a model in this unit makes a melee attack that targets a unit (excluding ^^**MONSTERS**^^ and ^^**VEHICLES**^^), improve the Armour Penetration characteristic of that attack by 1.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -7684,6 +7684,13 @@
             "hidden": false,
             "targetId": "6a5e-1316-2d87-93c5",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "17ca-51bd-1abd-73b3",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -7957,13 +7964,13 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While this model is leading a unit, add 1 to the Attacks characteristic of Purifying Flame weapons equipped by that unit.",
+                "$text": "While this model is leading a unit, add 1 to the Attacks characteristic of Purifying Flame weapons equipped by models in that unit.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
           },
           {
-            "name": "Foesight (Psychic)",
+            "name": "Foresight (Psychic)",
             "id": "7414-1762-a008-9828",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -7971,7 +7978,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this model makes an attack that targets a ^^**Character^^** unit, you can re-roll the Hit roll.",
+                "$text": "Each time this model makes an attack that targets a ^^**CHARACTER**^^ unit, you can re-roll the Hit roll.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -8438,6 +8445,13 @@
             "hidden": false,
             "targetId": "6a5e-1316-2d87-93c5",
             "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "3e62-4a4d-e4f0-00ab",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -8895,6 +8909,20 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "e97d-45a4-6cc0-297e",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -9261,6 +9289,13 @@
             "hidden": false,
             "targetId": "cb03-8115-df85-19ac",
             "type": "profile"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "b082-2250-6ed1-d5d0",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
+            "type": "rule"
           }
         ],
         "modifierGroups": [
@@ -9599,6 +9634,20 @@
               {
                 "name": "Description",
                 "$text": "Each time this model makes a melee attack that targets a **^^Monster^^** or **^^Vehicle^^** unit, you can re-roll the Hit roll, you can re-roll the Wound roll and you can re-roll the Damage roll.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Tactical Leader (Once per battle round, per army)",
+            "id": "9f69-190b-1cfa-7648",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When you target this unit with a core stratagem, that use is -1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -10019,7 +10068,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 120
           },
           {
             "name": "Crusade Points",
@@ -10119,6 +10168,13 @@
             "id": "2857-22f3-c3ce-fb64",
             "hidden": false,
             "targetId": "6a5e-1316-2d87-93c5",
+            "type": "rule"
+          },
+          {
+            "name": "Strategic Commander",
+            "id": "e927-783a-70ed-bda7",
+            "hidden": false,
+            "targetId": "b585-965c-190f-7c63",
             "type": "rule"
           }
         ],
@@ -10339,7 +10395,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this model’s unit is selected to fight, you can select one enemy unit within Engagement Range of this model’s unit and roll one D6: on a 2-3, that enemy unit suffers 1 mortal wound; on a 4-5, that enemy unit suffers D3 mortal wounds; on a 6+, that enemy unit suffers D3+3 mortal wounds.",
+                "$text": "Each time this model’s unit is selected to fight, you can select one enemy unit within Engagement Range of this model’s unit and roll one D6: on a 2-3, that enemy unit suffers 1 mortal wound; on a 4-5, that enemy unit suffers D3 mortal wounds; on a 6, that enemy unit suffers D3+3 mortal wounds.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
@@ -11058,7 +11114,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a unit disembarks from this model after it has made a Normal move, that unit is still eligible to declare a charge this turn.",
+                "$text": "Each time a unit disembarks from this model after it has made a Normal move, that unit makes an assault disembark move (Core Rules, 18.06) for that disembarkation.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -12557,7 +12613,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a unit disembarks from this model after it has made a Normal move, that unit is still eligible to declare a charge this turn.",
+                "$text": "Each time a unit disembarks from this model after it has made a Normal move, that unit makes an assault disembark move (Core Rules, 18.06) for that disembarkation.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -12917,7 +12973,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -13615,7 +13671,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -14048,7 +14104,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While a friendly ^^**Grey Knights^^** unit is wholly within 6\" of this model, models in that unit have the Feel No Pain 6+ ability against mortal wounds.",
+                "$text": "While a friendly Grey Knights unit is wholly within 6\" of this unit, models in that unit have the Feel No Pain 6+ ability against mortal wounds.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -17160,7 +17216,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time a ^^**Grey Knights^^** model from your army makes an attack which targets that unit, add 1 to the Hit roll.",
+                "$text": "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time a Grey Knights model from your army makes an attack that targets that unit, add 1 to the Hit roll.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -19338,7 +19394,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 205
+            "value": 195
           },
           {
             "name": "Crusade Points",
@@ -20536,7 +20592,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 385,
+            "value": 370,
             "conditions": [
               {
                 "childId": "model",
@@ -20552,7 +20608,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 490,
+            "value": 460,
             "conditions": [
               {
                 "childId": "model",
@@ -22008,7 +22064,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, after this unit has shot, select one enemy unit (excluding ^^**Monsters^^** or ^^**Vehicles^^**) hit by one or more of those attacks; until the start of your next turn, that enemy unit is pinned. While a unit is pinned, subtract 2 from that unit's Move characteristic and subtract 2 from Charge rolls made for it.",
+                "$text": "In your Shooting phase, after this unit has shot, select one enemy unit (excluding ^^**MONSTERS**^^ and ^^**VEHICLES**^^) hit by one or more of those attacks: until the start of your next turn, that enemy unit is pinned. While a unit is pinned, subtract 2 from that unit’s Move characteristic and subtract 2 from Charge rolls made for it.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -25619,7 +25675,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the end of your Command phase, if this unit is within range of an objective marker that you control, that objective marker remains under you control until your opponent's Level of Control over that objective marker is greater than yours at the end of a phase.",
+                "$text": "At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ],
@@ -26430,7 +26486,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a unit with the Deep Strike ability disembarks from this model after it has made a Normal move, that unit is still eligible to declare a charge this turn.",
+                "$text": "Each time a unit with the Deep Strike ability disembarks from this model after it has made a Normal move, that unit makes an assault disembark move (Core Rules, 18.06) for that disembarkation.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -36871,7 +36927,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "^^**Grey Knights Walker^^** model only. Each time the bearer's unit Piles In or Consolidates, the bearer can move up to 6\" instead of 3\".",
+                        "$text": "^^**GREY KNIGHTS WALKER**^^ model only. Each time the bearer’s unit Piles In or Consolidates, the bearer can move up to 6\" instead of up to 3\".",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -37201,7 +37257,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "^^**Grey Knights^^** model only. Each time the bearer's unit is set up using the Deep Strike ability, until the end of the turn, enemy units cannot use the Fire Overwatch ability to shoot at the bearer's unit.",
+                        "$text": "^^**GREY KNIGHTS**^^ model only. Each time the bearer’s unit is set up using the Deep Strike ability, until the end of the turn, enemy units cannot use the Fire Overwatch Stratagem to shoot at the bearer’s unit.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -37578,7 +37634,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "^^**Grey Knights^^** model only. At the start of your Shooting phase, the bearer can use this Enhancement. If it does, select one enemy unit within 24\" of and visible to the bearer; that enemy unit suffers D3 mortal wounds.",
+                        "$text": "^^**GREY KNIGHTS**^^ model only. At the start of your Shooting phase, the bearer can use this Enhancement. If it does, select one enemy unit within 24\" of and visible to the bearer; that unit suffers D3 mortal wounds.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -38054,7 +38110,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "^^**Grey Knights^^** model only. Each time the bearer's unit is set up in your Reinforcements step, the bearer can use this Enhancement. If it does, select one enemy unit within 12\" of and visible to the bearer. That enemy unit must take a Battle-shock test, subtracting one from that test.",
+                        "$text": "^^**GREY KNIGHTS**^^ model only. Each time the bearer’s unit is set up in your Reinforcements step, the bearer can use this Enhancement. If it does, select one enemy unit within 12\" of and visible to the bearer. That enemy unit must take a Battle-shock test, subtracting 1 from that test.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -39388,7 +39444,7 @@
               {
                 "name": "Fury of Titan",
                 "id": "5845-81f6-ba0d-3357",
-                "description": "Each time a unit from your army is set up using the Deep Strike rule, until the end of the turn, each time a model in that unit makes an attack, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.",
+                "description": "Each time a unit from your army is set up using the Deep Strike ability, until the end of the turn, each time a model in that unit makes an attack, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.",
                 "hidden": false
               }
             ]

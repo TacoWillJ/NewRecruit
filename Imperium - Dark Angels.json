@@ -7,7 +7,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 9002,
+    "revision": 9007,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1370,7 +1370,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "This unit can be attached to the following units:\nDEATHWING COMMAND SQUAD, DEATHWING KNIGHTS, DEATHWING TERMINATOR SQUAD, TERMINATOR SQUAD",
+                "$text": "This unit can be attached to the following units:\nDEATHWING COMMAND SQUAD, DEATHWING KNIGHTS, DEATHWING TERMINATOR SQUAD, TERMINATOR ASSAULT SQUAD, TERMINATOR SQUAD",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -3759,7 +3759,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 415
+            "value": 385
           },
           {
             "name": "Crusade Points",
@@ -3933,7 +3933,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the start of your Command phase, select two Primarch of the First Legion abilities. Until the start of your next Command phase, this model has those abilities.",
+                "$text": "At the start of your Command phase, you can select up to two of the abilities in the Primarch of the First Legion section. Until the start of your next Command phase, this model has those abilities.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -3993,7 +3993,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls.",
+                "$text": "▪ Attacks that target this unit with a **S** greater than this unit’s **T** have -1 to **wound rolls**.\n▪ (Once per battle, per army) When attacks are allocated to this model, you can use this ability. If you do, this model has 3+ **InSv**.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -4008,7 +4008,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While this unit is within 3\" of a friendly ^^**Dark Angels Infantry**^^ unit, this unit has Lone Operative.",
+                "$text": "While this unit is within 3\" of a friendly Adeptus Astartes Infantry unit, this unit has Lone Operative.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -4023,20 +4023,6 @@
               {
                 "name": "Description",
                 "$text": "In your Command phase, you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase, in addition to any other combat doctrine.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
-            "name": "The Watchers",
-            "id": "6c7e-c758-1a8c-429e",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "This unit has Feel No Pain 4+ against psychic attacks and mortal wounds.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -4703,7 +4689,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "This unit has the Feel No Pain 3+ ability against Psychic Attacks and mortal wounds.",
+                "$text": "This unit has Feel No Pain 3+ against psychic attacks and mortal wounds.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -4996,7 +4982,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 200
+            "value": 210
           },
           {
             "name": "Crusade Points",
@@ -6536,7 +6522,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 150
+            "value": 160
           },
           {
             "name": "Crusade Points",
@@ -6850,7 +6836,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 10,
+            "value": 15,
             "conditionGroups": [
               {
                 "type": "and",
@@ -7280,7 +7266,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 110
           },
           {
             "name": "Crusade Points",
@@ -7617,7 +7603,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While a friendly ^^**Dark Angels**^^ unit is within 6\" of this unit, that unit has Stealth.",
+                "$text": "While a friendly ^^**ADEPTUS ASTARTES**^^ unit is within 6\" of this unit, that unit has **Stealth**.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -9057,7 +9043,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 135
           },
           {
             "name": "Crusade Points",
@@ -11637,7 +11623,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 380,
+            "value": 400,
             "conditions": [
               {
                 "childId": "model",
@@ -11918,7 +11904,14 @@
                         "hidden": false,
                         "import": true,
                         "targetId": "5a2-c6a5-9b4b-605f",
-                        "type": "selectionEntry"
+                        "type": "selectionEntry",
+                        "costs": [
+                          {
+                            "name": "pts",
+                            "typeId": "51b2-306e-1021-d207",
+                            "value": 5
+                          }
+                        ]
                       },
                       {
                         "name": "Power fist",
@@ -12150,6 +12143,13 @@
                         "shared": true,
                         "type": "max",
                         "value": 1
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 5
                       }
                     ]
                   }
@@ -12418,7 +12418,14 @@
                         "hidden": false,
                         "import": true,
                         "targetId": "5a2-c6a5-9b4b-605f",
-                        "type": "selectionEntry"
+                        "type": "selectionEntry",
+                        "costs": [
+                          {
+                            "name": "pts",
+                            "typeId": "51b2-306e-1021-d207",
+                            "value": 5
+                          }
+                        ]
                       },
                       {
                         "name": "Power fist",

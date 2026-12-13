@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 7003,
+    "revision": 7005,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -2471,7 +2471,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 415
+            "value": 430
           },
           {
             "name": "Crusade Points",
@@ -6954,7 +6954,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 180
+            "value": 200
           },
           {
             "name": "Crusade Points",
@@ -10316,7 +10316,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 135
           },
           {
             "name": "Crusade Points",
@@ -12691,7 +12691,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "At the start of your Command phase, choose one Combat Doctrine to be active for this model's unit until the start of your next Command phase. You cannot select the same Doctrine two turns in a row:\n &middot; Tactical: ranged weapons gain [SUSTAINED HITS 1].\n &middot; Devastator: Heavy weapons fired by models in the unit gain [LETHAL HITS] and the model can shoot Heavy weapons even after Advancing.\n &middot; Assault: the unit can re-roll Charge rolls and melee weapons gain +1 to Wound."
+                "$text": "At the start of your Command phase, you can select one **combat doctrine** listed below. If you do, that **combat doctrine** is active for friendly ^^**ADEPTUS ASTARTES**^^ units with this ability until the start of your next Command phase.\n\nASSAULT DOCTRINEWhen this unit is selected to make an **advance move**, that **advance move** does not prevent this unit from being **eligible to declare a charge**.\n\nDEVASTATOR DOCTRINEThis unit’s ranged attacks have [ASSAULT].\n\nTACTICAL DOCTRINEWhen this unit is selected to make a **fall-back move**, that **fall-back move** does not prevent this unit from being **eligible to shoot** and **eligible to declare a charge**.\nUnless otherwise stated:\n\n▪ You can only select each **combat doctrine** once per battle.\n▪ Only one **combat doctrine** can be active for each unit. If a rule makes a **combat doctrine** active for a unit, any **combat doctrine** previously active for that unit is no longer active for that unit."
               }
             ]
           }

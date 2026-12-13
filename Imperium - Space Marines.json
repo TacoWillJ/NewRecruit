@@ -7,7 +7,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 19008,
+    "revision": 19019,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -17396,7 +17396,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "You can re-roll Charge rolls made for this unit.",
+                "$text": "You can re-roll charge rolls for this unit.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -18701,7 +18701,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "This unit has +1 to Advance and Charge rolls",
+                "$text": "This unit has +1 to advance rolls and charge rolls.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -19653,7 +19653,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -19936,7 +19936,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 170,
+            "value": 150,
             "conditions": [
               {
                 "id": "9ff8-b14b-f8b3-c6ac",
@@ -22471,7 +22471,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 80
           },
           {
             "name": "Crusade Points",
@@ -22754,7 +22754,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 170,
+            "value": 160,
             "conditions": [
               {
                 "id": "7fb-b246-7f73-7065",
@@ -25646,7 +25646,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 95
           },
           {
             "name": "Crusade Points",
@@ -32413,7 +32413,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 95
           },
           {
             "name": "Crusade Points",
@@ -32696,7 +32696,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 180,
+            "value": 190,
             "conditions": [
               {
                 "id": "392e-6b9-8a3c-cc35",
@@ -33359,7 +33359,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 100
           },
           {
             "name": "Crusade Points",
@@ -33649,7 +33649,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 220,
+            "value": 210,
             "conditions": [
               {
                 "id": "c465-ba04-3a7-cc0a",
@@ -36028,7 +36028,7 @@
         ],
         "profiles": [
           {
-            "name": "Sternguard Focus",
+            "name": "Veteran Marksmen",
             "id": "f7ef-79f2-60c-8568",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -36036,7 +36036,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "This unit's ranged attacks can re-roll hit rolls of 1",
+                "$text": "This unit’s ranged attacks can re-roll hit rolls of 1.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -37837,7 +37837,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 95
           },
           {
             "name": "Crusade Points",
@@ -38120,7 +38120,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 180,
+            "value": 190,
             "conditions": [
               {
                 "id": "c997-19f1-338e-a1ad",
@@ -38153,7 +38153,7 @@
         ],
         "profiles": [
           {
-            "name": "Close-quarters Firepower",
+            "name": "Close-quarters Firestorm",
             "id": "f948-3939-520a-6b26",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -38161,7 +38161,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "This unit's attacks that target an enemy unit within 9\" of this unit have +1S",
+                "$text": "This unit’s attacks that target an enemy unit within 9\" of this unit have +1 **S**.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -39433,7 +39433,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 340,
+            "value": 360,
             "conditions": [
               {
                 "id": "94ce-62b2-5a-8904",
@@ -40908,7 +40908,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 380,
+            "value": 400,
             "conditions": [
               {
                 "id": "20bd-62ed-123-c8f9",
@@ -41234,6 +41234,13 @@
                             "targetId": "f9da-852a-d7f0-92e9",
                             "type": "selectionEntryGroup"
                           }
+                        ],
+                        "costs": [
+                          {
+                            "name": "pts",
+                            "typeId": "51b2-306e-1021-d207",
+                            "value": 5
+                          }
                         ]
                       },
                       {
@@ -41446,6 +41453,13 @@
                         "shared": true,
                         "type": "max",
                         "value": 1
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 5
                       }
                     ]
                   }
@@ -41775,7 +41789,14 @@
                         "hidden": false,
                         "import": true,
                         "targetId": "5a2-c6a5-9b4b-605f",
-                        "type": "selectionEntry"
+                        "type": "selectionEntry",
+                        "costs": [
+                          {
+                            "name": "pts",
+                            "typeId": "51b2-306e-1021-d207",
+                            "value": 5
+                          }
+                        ]
                       },
                       {
                         "name": "Power fist",
@@ -46017,7 +46038,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 145
           },
           {
             "name": "Crusade Points",
@@ -46352,7 +46373,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 10,
+            "value": 15,
             "conditionGroups": [
               {
                 "type": "and",
@@ -49322,7 +49343,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 170
+            "value": 180
           },
           {
             "name": "Crusade Points",
@@ -55403,7 +55424,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -55686,7 +55707,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 160,
+            "value": 180,
             "conditions": [
               {
                 "id": "eff2-ccdd-9f4d-9f41",
@@ -62957,7 +62978,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 155
           },
           {
             "name": "Crusade Points",
@@ -63295,7 +63316,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 10,
+            "value": 15,
             "conditionGroups": [
               {
                 "type": "and",
@@ -64153,7 +64174,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 10,
+            "value": 15,
             "conditionGroups": [
               {
                 "type": "and",
@@ -67401,6 +67422,46 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "d6c3-e9d2-430d-6c2f",
+                        "childName": "Eliminator Squad",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ],
         "profiles": [
@@ -68153,7 +68214,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 110
           },
           {
             "name": "Crusade Points",
@@ -77700,7 +77761,7 @@
             ]
           },
           {
-            "name": "Aqullon Optics",
+            "name": "Aquilon Optics",
             "id": "5cd2-7b68-d2cb-e7e4",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -77708,7 +77769,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "This unit's ranged attacks that target a Monster/Vehicle unit can:\n▪ Re-roll one hit roll.\n▪ Re-roll one wound roll.\n▪ Re-roll one damage roll.",
+                "$text": "This unit’s ranged attacks that target a ^^**MONSTER**^^/^^**VEHICLE**^^ unit can:\n\n▪ Re-roll one hit roll.\n▪ Re-roll one wound roll.\n▪ Re-roll one damage roll.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -81131,7 +81192,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 230
+            "value": 220
           },
           {
             "name": "Crusade Points",
@@ -81618,6 +81679,20 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "Assault Ramp",
+            "id": "08a9-3e1e-ed80-3a75",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "In your Movement phase, when this unit ends a normal move, units embarked within this unit can make an assault disembark move.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -81991,7 +82066,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 245
+            "value": 260
           },
           {
             "name": "Crusade Points",
@@ -82914,7 +82989,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 190
+            "value": 200
           },
           {
             "name": "Crusade Points",
@@ -83854,7 +83929,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 260
+            "value": 270
           },
           {
             "name": "Crusade Points",
@@ -84782,7 +84857,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 75
           },
           {
             "name": "Crusade Points",
@@ -86172,7 +86247,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 70
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -86644,7 +86719,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Movement phase, when this unit ends an advance move, units embarked within this unit can make a shock disembark move (pg 157).",
+                "$text": "In your Movement phase, when this unit ends an advance move, units embarked within this unit can make a shock disembark move.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -86761,6 +86836,13 @@
                         "import": true,
                         "targetId": "f9da-852a-d7f0-92e9",
                         "type": "selectionEntryGroup"
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 5
                       }
                     ]
                   }
@@ -86942,6 +87024,13 @@
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 5
                       }
                     ]
                   }
@@ -87541,7 +87630,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "▪ This unit must start the battle in strategic reserves. \n▪ In your first Movement phase, this unit can make an ingress move. \n▪ When this unit is set up, all units embarked within this unit must make a disembark/assault disembark move (pg 157), and those units must be set up more than 8\" away from all enemy units.",
+                "$text": "▪ This unit must start the battle in strategic reserves.\n▪ In your first Movement phase, this unit can make an ingress move.\n▪ When this unit is set up, all units embarked within this unit must make a disembark/assault disembark move, and those units must be set up more than 8\" away from all enemy units.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -87569,7 +87658,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this unit is set up on the battlefield and all units within it have disembarked, units cannot embark within this TRANSPORT",
+                "$text": "When this unit is set up and all units embarked within it have disembarked, units cannot embark within this unit.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -91424,7 +91513,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 110
           }
         ],
         "entryLinks": [
@@ -96920,7 +97009,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -97300,6 +97389,46 @@
                 "shared": true,
                 "type": "atLeast",
                 "value": 1
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "137c-2add-1a51-ee96",
+                        "childName": "Librarian in Phobos Armour",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -101081,7 +101210,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 85
           },
           {
             "name": "Crusade Points",
@@ -101428,6 +101557,46 @@
                 "shared": true,
                 "type": "atLeast",
                 "value": 1
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "5d1d-2230-8199-3ab3",
+                        "childName": "Chaplain on Bike",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -102990,7 +103159,7 @@
             ]
           },
           {
-            "name": "Blessing of the Omnissiah",
+            "name": "Blessings of the Omnissiah",
             "id": "b4c1-7511-e999-2538",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -102998,7 +103167,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Movement phase, at the start or end of this unit's move, you can select one friendly ADEPTUS ASTARTES VEHICLE model within 3\" of this model: \n▪ That VEHICLE model heals D3 wounds. \n▪ That VEHICLE model's attacks can ignore modifiers to hit rolls and wound rolls until the start of your next Movement phase.",
+                "$text": "In your Movement phase, at the start or end of this unit’s move, you can select one friendly Adeptus Astartes Vehicle model within 3\" of this model:\n\n▪ That ^^**VEHICLE**^^ model heals D3 wounds.\n▪ That ^^**VEHICLE**^^ model’s attacks can ignore modifiers to hit rolls and wound rolls until the start of your next Movement phase.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -108967,7 +109136,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 95
           },
           {
             "name": "Crusade Points",
@@ -114196,7 +114365,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "increment",
-            "value": 75,
+            "value": 100,
             "conditionGroups": [
               {
                 "type": "and",
@@ -114310,7 +114479,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more attacks made with its twin macro-accelerator cannon this phase. Until the start of your next turn, while this model is on the battlefield, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
+                "$text": "In your Shooting phase, when this unit has shot, select one enemy unit hit by this model’s Twin Macro-accelerator Cannon weapon. That enemy unit is **suppressed** until the start of your next turn:\n\n▪ While a unit is **suppressed**, that unit’s attacks have -1 to hit rolls.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -115344,7 +115513,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a unit with the Deep Strike ability disembarks from this model after it has made a Normal move, that unit is still eligible to declare a charge this turn.",
+                "$text": "In your Movement phase, when this unit ends a normal move, units embarked within this unit can make an assault disembark move, provided every model in the embarked unit has Deep Strike.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -115566,7 +115735,7 @@
                         "characteristics": [
                           {
                             "name": "Description",
-                            "$text": "Each time the bearer ends a Normal move, you can select one enemy unit it moved over during that move and roll six D6: for each 3+, that unit suffers 1 mortal wound.",
+                            "$text": "In your Movement phase, when this unit ends a normal/advance move, you can select one enemy unit this unit moved over during that move and roll six D6:\n\n▪ For each 3+, that enemy unit suffers 1 mortal wound.",
                             "typeId": "9b8f-694b-e5e-b573"
                           }
                         ]
@@ -134663,7 +134832,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           },
           {
             "name": "Crusade Points",
@@ -134953,7 +135122,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 190,
+            "value": 180,
             "conditions": [
               {
                 "id": "e634-3709-1823-c93",
@@ -135784,7 +135953,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 125
+            "value": 135
           },
           {
             "name": "Crusade Points",
@@ -148029,7 +148198,7 @@
         ],
         "profiles": [
           {
-            "name": "Overlapping Detonations",
+            "name": "Overlapping Destruction",
             "id": "d807-18e3-a046-aca5",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -148037,7 +148206,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, when this unit is selected to shoot you can select one enemy unit visible to it. This unit’s heavy bolters that targeted that selected unit have **[BLAST 1]**.",
+                "$text": "In your Shooting phase, you can select one enemy unit. This unit’s Heavy Bolter weapons that target that enemy unit have [Blast 1].",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -148519,7 +148688,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 105
+            "value": 115
           },
           {
             "name": "Crusade Points",
@@ -148642,6 +148811,46 @@
                 "shared": true,
                 "type": "instanceOf",
                 "value": 0
+              }
+            ]
+          },
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 10,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "2e1f-9342-f5e8-37ab",
+                        "childName": "Land Speeder",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -154053,7 +154262,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Phobos model only. This unit's attacks that target a hidden units can:\n▪ Re-roll wound rolls of 1\n▪ Or: If the assault  doctrine is active for this unit, re-roll wound rolls of 1 and 2",
+                "$text": "Phobos model only. This unit’s attacks that target a hidden unit can:\n\n▪ Re-roll wound rolls of 1.\n▪ Or: If the assault doctrine is active for this unit, re-roll **wound rolls** of 1 and 2.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -276052,7 +276261,7 @@
               {
                 "name": "The Great Wolf Watches",
                 "id": "011b-34dd-92e7-a4db",
-                "description": "Friendly Adeptus Astartes Character units have the following ability:\n\n\nCountercharge: (Once per battle round, per unit) When you target this unit with the Heroic Intervention stratagem, that use is -1CP.",
+                "description": "Friendly Adeptus Astartes Character units have the following ability:\n\n**Countercharge:** (Once per battle round, per unit) When you target this unit with the Heroic Intervention **stratagem**, that use is -1CP.\nRestrictions\nYour army can include Space Wolves units, but it cannot include any ^^**ADEPTUS ASTARTES**^^ units drawn from any other Chapter.",
                 "hidden": false
               }
             ]
@@ -276175,7 +276384,7 @@
               {
                 "name": "Legacy of the Angel",
                 "id": "fe54-db84-ea4e-a5be",
-                "description": "Friendly Blood Angels Character units:\n\n▪ Can re-roll hit rolls of 1.\n▪ Can re-roll wound rolls of 1.\n\nRestrictions: Your army can include Blood Angels units, but it cannot include any Adeptus Astartes units drawn from any other Chapter.",
+                "description": "Friendly Adeptus Astartes Character units:\n\n▪ Can re-roll hit rolls of 1.\n▪ Can re-roll wound rolls of 1.\n\n**Restrictions:** Your army can include Blood Angels units, but it cannot include any ^^**ADEPTUS ASTARTES**^^ units drawn from any other Chapter.",
                 "hidden": false
               }
             ]
@@ -276286,7 +276495,7 @@
               {
                 "name": "Dutiful Tenacity",
                 "id": "8c2e-cb8c-57b1-729f",
-                "description": "Each time an attack targets an ^^**Adeptus Astartes Infantry^^** or ^^**Adeptus Astartes Mounted^^** unit from your army, if the Strength characteristic of that attack is greater than the Toughness characteristic of that unit, subtract 1 from the Wound roll.",
+                "description": "Attacks that target friendly Adeptus Astartes Infantry/Mounted units with a **S** greater than that unit’s **T** have -1 to wound rolls.\n\n**Restrictions:** Your army can include Dark Angels units, but it cannot include any ^^**ADEPTUS ASTARTES**^^ units drawn from any other Chapter.",
                 "hidden": false
               }
             ]
@@ -276389,7 +276598,7 @@
               {
                 "name": "Legendary Slayers",
                 "id": "9b1b-c1c9-2f94-c66f",
-                "description": "Attacks made by friendly Blood Claws/Thunderwolf Cavalry/Wulfen units have [Lethal Hits: Character/Monster/Vehicle].",
+                "description": "Attacks made by friendly Blood Claws/Thunderwolf Cavalry/Wulfen units have [Lethal Hits: Character/Monster/Vehicle].\n\nRestrictions\nYour army can include Space Wolves units, but it cannot include any ^^**ADEPTUS ASTARTES**^^ units drawn from any other Chapter.",
                 "hidden": false
               }
             ]
@@ -276818,7 +277027,7 @@
               {
                 "name": "Mastered Doctrines",
                 "id": "b260-a005-ff0e-1fbc",
-                "description": "If your army includes a Marneus Calgar unit, you can select the assault doctrine/devastator doctrine/tactical doctrine each one additional time per battle.",
+                "description": "If your army includes a Marneus Calgar unit, you can select the assault doctrine/devastator doctrine/tactical doctrine each one additional time per battle.\n\nRestrictions\nYour army can include Ultramarines units, but it cannot include any ^^**ADEPTUS ASTARTES**^^ units drawn from any other Chapter.",
                 "hidden": false
               }
             ]
@@ -277444,7 +277653,7 @@
               {
                 "name": "Black-winged Vigilance",
                 "id": "4616-6546-2834-02e6",
-                "description": "Friendly Ravenwing Fly units' ranged attacks have [IGNORES COVER].\n\n\nRestrictions: Your army can include Dark Angels units, but it cannot include any Adeptus Astartes units drawn from any other Chapter.\n\n\nFriendly Outrider squad units have Battleline.",
+                "description": "Friendly Ravenwing Fly units’ ranged attacks have [IGNORES COVER].\n\nFriendly Outrider squad units have ^^**BATTLELINE**^^.\n\n**Restrictions:** Your army can include Dark Angels units, but it cannot include any ^^**ADEPTUS ASTARTES**^^ units drawn from any other Chapter.",
                 "hidden": false
               }
             ]
@@ -277633,7 +277842,7 @@
               {
                 "name": "Tactical Mastery",
                 "id": "5c45-7dc5-c542-9d57",
-                "description": "You can select the Tactical Doctrine one additional time. ",
+                "description": "You can select the tactical doctrine one additional time per battle.",
                 "hidden": false
               }
             ]
@@ -278105,7 +278314,7 @@
               {
                 "name": "Shadow Masters",
                 "id": "02de-d5dd-3ed8-87a1",
-                "description": "When a Phobos or Scout Squad unit has shot:\n▪ Those attacks do not prevent that unit from being hidden\n▪ Or: That unit can make a normal move of up to D6\". That unit is not eligible to declare a charge until the end of the turn. ",
+                "description": "When a friendly Phobos or Scout SQUAD unit has shot:\n\n▪ Those attacks do not prevent that unit from being hidden.\n▪ Or: That unit can make a normal move of up to D6\". That unit is not eligible to declare a charge until the end of the turn.",
                 "hidden": false
               }
             ]
@@ -278769,7 +278978,7 @@
               {
                 "name": "Templar Vows",
                 "id": "33c4-69ba-36d1-5d02",
-                "description": "At the start of the first battle round, you can select on Vow listed below. That Vow is active for friendly Adeptus Astartes units until the end of the battle. \n\n\nAbhor the Witch, Destroy the Witch: This unit's melee attacks that target a Psyker unit:\n\n▪ Have [Precision]\n▪ Have [Lance]\n\n\nAccept Any Challenge, No Matter the Odds: Friendly melee attacks that target a unit with a T greater than this unit's S have the +1 to wound rolls. \n\n\nUphold the Honour of the Emperor: Friendly Infantry units have:\n▪ At the end of your Movement phase, if this unit is controlling an objective, that objective is secured. \n▪ When this unit is selected to make an advance move, that advance move does not prevent this unit from being eligible to start and action. ",
+                "description": "At the start of the first battle round, you can select one Vow listed below. That Vow is active for friendly ^^**ADEPTUS ASTARTES**^^ units until the end of the battle.\n\nAbhor the Witch, Destroy the Witch\nThis unit’s melee attacks that target a ^^**PSYKER**^^ unit:\n\n▪ Have [PRECISION].\n▪ Have [LANCE].\n\nAccept Any Challenge, No Matter the Odds\nFriendly melee attacks that target a unit with a **T** greater than this unit’s **S** have +1 to wound rolls.\n\nUphold the Honour of the Emperor\nFriendly ^^**INFANTRY**^^ units have:\n\n▪ At the end of your Movement phase, if this unit is controlling an objective, that **objective** is secured.\n▪ When this unit is selected to make an advance move, that **advance move** does not prevent this unit from being eligible to start an action.\n\n**Restrictions:** Your army can include Black Templars units, but it cannot include any ^^**ADEPTUS ASTARTES**^^ units drawn from any other Chapter.",
                 "hidden": false
               }
             ]
@@ -279060,7 +279269,7 @@
                 "name": "Wrath Of Angels",
                 "id": "nflb-4d0d0fd81171",
                 "hidden": false,
-                "description": "Shooting at the sons of Sanguinius from a distance only shortens the distance they have to close. Once per battle, after an enemy unit shoots a friendly Blood Angels unit, if that Blood Angels unit was not destroyed, you can select it to use this Detachment Rule. If you do, it can make a Normal Move of up to 6\", moving as close as possible to the enemy unit that shot it (it cannot be moved within Engagement Range of any enemy units as a result of this move). If, after this move, that Blood Angels unit is within 6\" of the enemy unit that shot it, that enemy unit must take a Battle-shock test.\n\nBlood Angels (HH) units and Primarch can only be included while using this detachment; generic Legiones Astartes (HH) units need any Horus Heresy Legion detachment."
+                "description": "The tactical doctrine is active for Sanguinary Guard units in addition to any other combat doctrine.\n\n**Restrictions:** Your army can include Blood Angels units, but it cannot include any ^^**ADEPTUS ASTARTES**^^ units drawn from any other Chapter."
               },
               {
                 "name": "Stratagem: Thrall Of The Red Thirst (1CP)",
@@ -282051,7 +282260,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Adeptus Astartes Speeder unit only. At the start of your Shooting phase, select one visible enemy unit within 12\" of this unit. That enemy is spotted.\n▪ While a unit is spotted, that unit has +3\" detection range\n\n",
+                        "$text": "Adeptus Astartes speeder unit only. At the start of your Shooting phase, select one visible enemy unit within 12\" of this unit. That enemy unit is **spotted**:\n\n▪ While a unit is **spotted**, that unit has +3\" detection range.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -282481,7 +282690,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Adeptus Astartes Vehicle unit only (excluding Dedicated Transport/Fly/Walker units) This unit:\n▪ Has a 5+ InvSv\n▪ At the end of your Command phase, heals 1 wound",
+                        "$text": "Adeptus Astartes Vehicle unit only (excluding Dedicated Transport/Fly/Walker units). This unit:\n\n▪ Has 5+ InSv.\n▪ At the end of your Command phase, heals 1 wound.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -283282,7 +283491,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "ADEPTUS ASTARTES INFANTRY model only. This unit can re‑roll advance rolls and countercharge rolls.",
+                        "$text": "Adeptus Astartes Infantry model only. This unit can re-roll charge rolls.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -283490,7 +283699,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 20
+                    "value": 25
                   },
                   {
                     "name": "Crusade Points",
@@ -283566,7 +283775,7 @@
                 ]
               },
               {
-                "name": "Troubling Visions",
+                "name": "Unto Death",
                 "id": "9b02-0492-ab9f-c2cd",
                 "hidden": false,
                 "import": true,
@@ -283637,7 +283846,7 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Troubling Visions",
+                    "name": "Unto Death",
                     "id": "84df-770d-abd1-82fb",
                     "hidden": false,
                     "typeId": "9cc3-6d83-4dd3-9b64",
@@ -284665,7 +284874,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 15
+                    "value": 25
                   },
                   {
                     "name": "Crusade Points",
@@ -284740,7 +284949,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Adeptus Astartes model only. This unit has:\n\n\n▪ Wulfen.\n▪ +2”M.",
+                        "$text": "^^**ADEPTUS ASTARTES INFANTRY**^^ model only. This model has:\n\n▪ Wulfen.\n▪ +2\" **M**.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -285091,7 +285300,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Adeptus Astartes model only. Attacks allocated to this model have -1D.",
+                        "$text": "Each time an attack is allocated to the bearer, subtract 1 from the Damage characteristic of that attack.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -289150,7 +289359,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 20
+                    "value": 30
                   },
                   {
                     "name": "Crusade Points",
@@ -289295,7 +289504,7 @@
                   {
                     "name": "pts",
                     "typeId": "51b2-306e-1021-d207",
-                    "value": 10
+                    "value": 15
                   },
                   {
                     "name": "Crusade Points",
@@ -290704,7 +290913,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Tacticus model only. When both players have deployed their armies, you can redeploy up to three friendly Adeptus Astartes units. When doing so, you can set those units up in strategic reserves, regardless of how many units are already in strategic reserves.",
+                        "$text": "Tacticus model only. When both players have deployed their armies, you can redeploy up to three friendly Adeptus Astartes Infantry units. When doing so, you can set those units up in strategic reserves, regardless of how many units are already in **strategic reserves**.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -291449,7 +291658,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Gravis model only. This unit had Scouts 5\"",
+                        "$text": "Gravis model only. This unit has Scouts 5\".",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -292646,7 +292855,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Crusader Squad only. This unit can re-roll Advance rolls.",
+                        "$text": "CRUSADER SQUAD unit only. This unit can re-roll Advance rolls.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -293624,7 +293833,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "Ravenwing Fly/Mounted unit only. In your first Movement phase, this unit can make an ingress move.",
+                        "$text": "Ravenwing Fly/Ravenwing Mounted unit only. In your first Movement phase, this unit can make an ingress move.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -323769,7 +323978,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "**^^Champion of the Chapter^^** only. Change this model's Move characteristic to 9\", change its Toughness characteristic to 6, and change its Save characteristic to 4+. Remove the **^^Tacticus^^** keyword, add the **^^Wulfen^^** keyword and replace the list of units this model can be attached to: **^^Wulfen^^**, **^^Wulfen with Storm Shields^^**.",
+                    "$text": "While this unit is within 6\" of a friendly SPACE WOLVES CHARACTER model (excluding WULFEN models) or within 12\" of a friendly WOLF PRIEST model, if this unit is not **battle-shocked**:\n\n▪ If this unit has ^^**INFANTRY**^^, this unit has +1 **OC**.\n▪ If this unit has ^^**VEHICLE**^^, this unit has +3 **OC**.\n**Bestial Forms:** For the purposes of **transport capacity**, each ^^**WULFEN**^^ model takes up the space of 2 models.",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
