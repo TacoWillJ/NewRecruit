@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 3001,
+    "revision": 3002,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -6922,7 +6922,7 @@
               {
                 "name": "Termagants",
                 "id": "5c17-dcfb-6d07-1b12",
-                "collective": true,
+                "collective": false,
                 "hidden": false,
                 "import": true,
                 "type": "model",
