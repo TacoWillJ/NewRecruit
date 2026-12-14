@@ -572,9 +572,9 @@
   "name": "Sergeant Centurius",
   "subtitle": "Phantom of the Long Damnation",
   "factionLine": "Adeptus Astartes • Legion of the Damned • Imperium",
-  "points": "125",
+  "points": "75",
   "pointsNote": "Points",
-  "invuln": "5+",
+  "invuln": "4+",
   "stats": [
    {
     "model": null,
@@ -588,7 +588,17 @@
   ],
   "weapons": [
    {
-    "name": "Damned plasma pistol (standard)",
+    "name": "Bolt Pistol",
+    "melee": false,
+    "range": "12\"",
+    "a": "1",
+    "skill": "3+",
+    "s": "5",
+    "ap": "-1",
+    "d": "1"
+   },
+   {
+    "name": "Plasma Pistol (standard)",
     "melee": false,
     "range": "12\"",
     "a": "1",
@@ -598,7 +608,7 @@
     "d": "1"
    },
    {
-    "name": "Damned plasma pistol (supercharge)",
+    "name": "Plasma Pistol (supercharge)",
     "melee": false,
     "range": "12\"",
     "a": "1",
@@ -608,27 +618,22 @@
     "d": "2"
    },
    {
-    "name": "Damned bolt pistol",
-    "melee": false,
-    "range": "12\"",
-    "a": "1",
-    "skill": "3+",
-    "s": "4",
-    "ap": "-1",
-    "d": "1"
-   },
-   {
-    "name": "Damned power weapon",
+    "name": "Blazing Blade",
     "melee": true,
     "range": "Melee",
-    "a": "4",
+    "a": "5",
     "skill": "3+",
-    "s": "5",
-    "ap": "-2",
-    "d": "1"
+    "s": "6",
+    "ap": "-3",
+    "d": "2"
    }
   ],
   "abilities": [
+   {
+    "name": "CORE: Deep Strike",
+    "text": "",
+    "variantRules": []
+   },
    {
     "name": "CORE: Leader",
     "text": "",
@@ -640,39 +645,31 @@
    },
    {
     "name": "Leader",
-    "text": "This model can be attached to a unit of Damned Legionnaires. While attached, the Damned Legionnaires unit gains +1 to the Hit roll on Charge and [DEVASTATING WOUNDS] on all bolt weapons (in addition to the detachment rule's effects)."
+    "text": "This model can be attached to the following unit: Damned Legionnaires."
+   },
+   {
+    "name": "Phantom of the Long Damnation",
+    "text": "While this model is leading a unit, each time a model in that unit makes an attack that targets a Battle-shocked unit, add 1 to the Wound roll."
    },
    {
     "name": "Phantasmal Form",
-    "text": "This model has the [FEEL NO PAIN 5+] ability against all attacks, AND each time an attack is allocated to this model, after determining if the attack is successful, your opponent must roll one D6: on a 4+, the attack still resolves; on a 1-3, the attack fizzles harmlessly (treat as a miss). This represents Centurius&apos;s half-real state — sometimes physical, sometimes spectral."
+    "text": "Once per battle round, when an attack is allocated to this model, you can change the Damage characteristic of that attack to 0."
    },
    {
-    "name": "Animus Malorum (Wargear — Daemon Skull-Relic)",
-    "text": "The skull-relic in Centurius's off-hand drinks the souls of the dying within its reach, and returns them as the manifested forms of his fallen brothers.\n\nEach time an enemy model is destroyed within 12\" of this model by any cause (friendly attack, ranged or melee), place one Soul counter beside this model. Centurius can hold a maximum of 3 Soul counters at any time. Once per turn, in your Command phase OR at the end of any phase in which a friendly Damned Legionnaires unit lost one or more models, you can spend 1 Soul counter to return one destroyed Damned Legionnaire model to a friendly Damned Legionnaires unit on the battlefield within 9\" of Centurius. The returned model is set up in Unit Coherency, more than 6\" from any enemy unit, with 1 wound remaining. The soul is consumed in the act of manifestation."
+    "name": "Animus Malorum",
+    "text": "In your Command phase, if this model is leading a unit, you can return 1 destroyed Legionnaire model to that unit. If one or more enemy units were destroyed within 12\" of this model since the start of your previous turn, you can return up to 2 destroyed Legionnaire models instead."
    },
    {
-    "name": "Vengeful Spectre",
-    "text": "If a friendly Damned Legionnaires unit was destroyed earlier in this battle, each time this model or its attached unit makes an attack against the enemy unit that destroyed the Damned Legionnaires, re-roll all failed Hit rolls AND failed Wound rolls. Centurius hunts the killers of his fallen brothers across the war."
+    "name": "Bolt Pistol",
+    "text": "[CLOSE-QUARTERS, IGNORES COVER]"
    },
    {
-    "name": "Manifestation",
-    "text": "During deployment, instead of setting up this model and its attached unit on the battlefield, you can place it in Strategic Reserves. From battle round 1, this model and its unit can arrive: set up wholly within 6\" of any battlefield edge OR wholly within 6\" of a Damned Legionnaires unit on the battlefield, and more than 6\" from any enemy models. The Damned arrive where they are needed, not where they are expected."
+    "name": "Plasma Pistol (standard)",
+    "text": "[CLOSE-QUARTERS, IGNORES COVER]"
    },
    {
-    "name": "Damned plasma pistol (standard)",
-    "text": "[PISTOL, DEVASTATING WOUNDS]"
-   },
-   {
-    "name": "Damned plasma pistol (supercharge)",
-    "text": "[PISTOL, DEVASTATING WOUNDS (HAZARDOUS DOES NOT APPLY — THE WIELDER IS ALREADY DAMNED)]"
-   },
-   {
-    "name": "Damned bolt pistol",
-    "text": "[PISTOL, DEVASTATING WOUNDS]"
-   },
-   {
-    "name": "Damned power weapon",
-    "text": "[DEVASTATING WOUNDS]"
+    "name": "Plasma Pistol (supercharge)",
+    "text": "[CLOSE-QUARTERS, HAZARDOUS, IGNORES COVER]"
    }
   ],
   "composition": "1 Sergeant Centurius model.",

@@ -7,7 +7,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 19019,
+    "revision": 19020,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -13582,6 +13582,14 @@
         "hidden": false,
         "import": true,
         "targetId": "nflb-8155cc6ddeae",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Damned Legionnaires",
+        "id": "nflb-5d13b22f2dc1",
+        "hidden": false,
+        "import": true,
+        "targetId": "nflb-15217dfa980f",
         "type": "selectionEntry"
       }
     ],
@@ -167564,13 +167572,20 @@
             "hidden": false,
             "targetId": "3b76-4053-ece9-6e7d",
             "type": "rule"
+          },
+          {
+            "name": "Deep Strike",
+            "id": "nflb-e09b1a8f3a01",
+            "hidden": false,
+            "targetId": "7cb5-dd6b-dd87-ad3b",
+            "type": "rule"
           }
         ],
         "modifiers": [],
         "profiles": [
           {
             "name": "Sergeant Centurius",
-            "id": "nflb-e83b598e4e7a",
+            "id": "nflb-47e9dddec52f",
             "hidden": false,
             "typeId": "c547-1836-d8a-ff4f",
             "typeName": "Unit",
@@ -167608,13 +167623,13 @@
               {
                 "name": "InSv",
                 "typeId": "55a7-5b54-c60d-11dc",
-                "$text": "5+"
+                "$text": "4+"
               }
             ]
           },
           {
             "name": "Leader",
-            "id": "nflb-ccf7a5fe5982",
+            "id": "nflb-fe4ccef27b62",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -167622,13 +167637,13 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "This model can be attached to the following units: **^^Damned Legionnaires [Legends]^^**"
+                "$text": "This model can be attached to the following unit: **^^Damned Legionnaires^^**"
               }
             ]
           },
           {
-            "name": "Leading Damned Legionnaires",
-            "id": "nflb-dfc56cdeb4b0",
+            "name": "Phantom of the Long Damnation",
+            "id": "nflb-c363dbe00cbd",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -167636,13 +167651,13 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "While attached, the Damned Legionnaires unit gains +1 to the Hit roll on Charge and [DEVASTATING WOUNDS] on all bolt weapons (in addition to the detachment rule's effects)."
+                "$text": "While this model is leading a unit, each time a model in that unit makes an attack that targets a **Battle-shocked** unit, add 1 to the Wound roll."
               }
             ]
           },
           {
             "name": "Phantasmal Form",
-            "id": "nflb-31a90f5558f4",
+            "id": "nflb-724e0da43374",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -167650,13 +167665,13 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "This model has the [FEEL NO PAIN 5+] ability against all attacks, AND each time an attack is allocated to this model, after determining if the attack is successful, your opponent must roll one D6: on a 4+, the attack still resolves; on a 1-3, the attack fizzles harmlessly (treat as a miss). This represents Centurius&apos;s half-real state — sometimes physical, sometimes spectral."
+                "$text": "Once per battle round, when an attack is allocated to this model, you can change the Damage characteristic of that attack to 0."
               }
             ]
           },
           {
-            "name": "Animus Malorum (Wargear — Daemon Skull-Relic)",
-            "id": "nflb-d179e33d3787",
+            "name": "Animus Malorum",
+            "id": "nflb-05fc9ead6d73",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
@@ -167664,35 +167679,7 @@
               {
                 "name": "Description",
                 "typeId": "9b8f-694b-e5e-b573",
-                "$text": "The skull-relic in Centurius's off-hand drinks the souls of the dying within its reach, and returns them as the manifested forms of his fallen brothers.\n\nEach time an enemy model is destroyed within 12\" of this model by any cause (friendly attack, ranged or melee), place one Soul counter beside this model. Centurius can hold a maximum of 3 Soul counters at any time. Once per turn, in your Command phase OR at the end of any phase in which a friendly Damned Legionnaires unit lost one or more models, you can spend 1 Soul counter to return one destroyed Damned Legionnaire model to a friendly Damned Legionnaires unit on the battlefield within 9\" of Centurius. The returned model is set up in Unit Coherency, more than 6\" from any enemy unit, with 1 wound remaining. The soul is consumed in the act of manifestation."
-              }
-            ]
-          },
-          {
-            "name": "Vengeful Spectre",
-            "id": "nflb-f7a365e85da3",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573",
-                "$text": "If a friendly Damned Legionnaires unit was destroyed earlier in this battle, each time this model or its attached unit makes an attack against the enemy unit that destroyed the Damned Legionnaires, re-roll all failed Hit rolls AND failed Wound rolls. Centurius hunts the killers of his fallen brothers across the war."
-              }
-            ]
-          },
-          {
-            "name": "Manifestation",
-            "id": "nflb-d966b2ade6de",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "typeId": "9b8f-694b-e5e-b573",
-                "$text": "During deployment, instead of setting up this model and its attached unit on the battlefield, you can place it in Strategic Reserves. From battle round 1, this model and its unit can arrive: set up wholly within 6\" of any battlefield edge OR wholly within 6\" of a Damned Legionnaires unit on the battlefield, and more than 6\" from any enemy models. The Damned arrive where they are needed, not where they are expected."
+                "$text": "In your Command phase, if this model is leading a unit, you can return 1 destroyed Legionnaire model to that unit. If one or more enemy units were destroyed within 12\" of this model since the start of your previous turn, you can return up to 2 destroyed Legionnaire models instead."
               }
             ]
           }
@@ -167702,20 +167689,20 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 125
+            "value": 75
           }
         ],
         "entryLinks": [
           {
-            "name": "Damned plasma pistol (standard)",
-            "id": "nflb-ec87d56fc6d9",
+            "name": "Bolt Pistol",
+            "id": "nflb-c4327fc5ccfd",
             "hidden": false,
             "import": true,
-            "targetId": "nflb-309c2942c7be",
+            "targetId": "nflb-66a3b21b2a64",
             "type": "selectionEntry",
             "constraints": [
               {
-                "id": "nflb-90f051be39d3",
+                "id": "nflb-f2cbf852b7e5",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -167723,7 +167710,7 @@
                 "value": 1
               },
               {
-                "id": "nflb-39b91c46e13e",
+                "id": "nflb-ab778fd13dff",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -167733,15 +167720,15 @@
             ]
           },
           {
-            "name": "Damned plasma pistol (supercharge)",
-            "id": "nflb-5e6a8e162434",
+            "name": "Plasma Pistol",
+            "id": "nflb-0f37070e1921",
             "hidden": false,
             "import": true,
-            "targetId": "nflb-93c652112f72",
+            "targetId": "nflb-c7929fc32b1e",
             "type": "selectionEntry",
             "constraints": [
               {
-                "id": "nflb-94ab0d1b7812",
+                "id": "nflb-6f0c64b9706a",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -167749,7 +167736,7 @@
                 "value": 1
               },
               {
-                "id": "nflb-4c76c478ba23",
+                "id": "nflb-c35876212f8c",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -167759,15 +167746,15 @@
             ]
           },
           {
-            "name": "Damned bolt pistol",
-            "id": "nflb-1ad10f1380b1",
+            "name": "Blazing Blade",
+            "id": "nflb-57bdc741c969",
             "hidden": false,
             "import": true,
-            "targetId": "nflb-c7a13c7df5b9",
+            "targetId": "nflb-c478ed161cf0",
             "type": "selectionEntry",
             "constraints": [
               {
-                "id": "nflb-6c556e406c5a",
+                "id": "nflb-1c43c2a8ba1c",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -167775,33 +167762,7 @@
                 "value": 1
               },
               {
-                "id": "nflb-65405a03e767",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "name": "Damned power weapon",
-            "id": "nflb-c0a09e0cdbe4",
-            "hidden": false,
-            "import": true,
-            "targetId": "nflb-292b35da44fe",
-            "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "nflb-910bb0c23169",
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "type": "min",
-                "value": 1
-              },
-              {
-                "id": "nflb-7e3a253fb0d7",
+                "id": "nflb-f4e8b8c1c9b6",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -167840,8 +167801,8 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "bbbf-a0fb-d032-3a61",
-                    "childName": "Damned Legionnaires [Legends]",
+                    "childId": "nflb-15217dfa980f",
+                    "childName": "Damned Legionnaires",
                     "field": "selections",
                     "scope": "self",
                     "shared": true,
@@ -272601,268 +272562,6 @@
         ]
       },
       {
-        "name": "Damned plasma pistol (standard)",
-        "id": "nflb-309c2942c7be",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "profiles": [
-          {
-            "name": "Damned plasma pistol (standard)",
-            "id": "nflb-8a87f0616cd1",
-            "hidden": false,
-            "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "typeId": "9896-9419-16a1-92fc",
-                "$text": "12\""
-              },
-              {
-                "name": "A",
-                "typeId": "3bb-c35f-f54-fb08",
-                "$text": "1"
-              },
-              {
-                "name": "BS",
-                "typeId": "94d-8a98-cf90-183e",
-                "$text": "3+"
-              },
-              {
-                "name": "S",
-                "typeId": "2229-f494-25db-c5d3",
-                "$text": "7"
-              },
-              {
-                "name": "AP",
-                "typeId": "9ead-8a10-520-de15",
-                "$text": "-2"
-              },
-              {
-                "name": "D",
-                "typeId": "a354-c1c8-a745-f9e3",
-                "$text": "1"
-              },
-              {
-                "name": "Keywords",
-                "typeId": "7f1b-8591-2fcf-d01c",
-                "$text": "Pistol, Devastating Wounds"
-              }
-            ]
-          }
-        ],
-        "infoLinks": [
-          {
-            "name": "Pistol",
-            "id": "nflb-acbdd3b701be",
-            "hidden": false,
-            "targetId": "8bf7-8812-923d-29e4",
-            "type": "rule"
-          },
-          {
-            "name": "Devastating Wounds",
-            "id": "nflb-92b196bb4fa2",
-            "hidden": false,
-            "targetId": "be1e-ac8e-1e2c-3528",
-            "type": "rule"
-          }
-        ]
-      },
-      {
-        "name": "Damned plasma pistol (supercharge)",
-        "id": "nflb-93c652112f72",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "profiles": [
-          {
-            "name": "Damned plasma pistol (supercharge)",
-            "id": "nflb-6a3dbe059f11",
-            "hidden": false,
-            "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "typeId": "9896-9419-16a1-92fc",
-                "$text": "12\""
-              },
-              {
-                "name": "A",
-                "typeId": "3bb-c35f-f54-fb08",
-                "$text": "1"
-              },
-              {
-                "name": "BS",
-                "typeId": "94d-8a98-cf90-183e",
-                "$text": "3+"
-              },
-              {
-                "name": "S",
-                "typeId": "2229-f494-25db-c5d3",
-                "$text": "8"
-              },
-              {
-                "name": "AP",
-                "typeId": "9ead-8a10-520-de15",
-                "$text": "-3"
-              },
-              {
-                "name": "D",
-                "typeId": "a354-c1c8-a745-f9e3",
-                "$text": "2"
-              },
-              {
-                "name": "Keywords",
-                "typeId": "7f1b-8591-2fcf-d01c",
-                "$text": "Pistol, Devastating Wounds (Hazardous Does Not Apply — The Wielder Is Already Damned)"
-              }
-            ]
-          }
-        ],
-        "infoLinks": [
-          {
-            "name": "Pistol",
-            "id": "nflb-7848b61b7999",
-            "hidden": false,
-            "targetId": "8bf7-8812-923d-29e4",
-            "type": "rule"
-          }
-        ]
-      },
-      {
-        "name": "Damned bolt pistol",
-        "id": "nflb-c7a13c7df5b9",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "profiles": [
-          {
-            "name": "Damned bolt pistol",
-            "id": "nflb-0da0e1094067",
-            "hidden": false,
-            "typeId": "f77d-b953-8fa4-b762",
-            "typeName": "Ranged Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "typeId": "9896-9419-16a1-92fc",
-                "$text": "12\""
-              },
-              {
-                "name": "A",
-                "typeId": "3bb-c35f-f54-fb08",
-                "$text": "1"
-              },
-              {
-                "name": "BS",
-                "typeId": "94d-8a98-cf90-183e",
-                "$text": "3+"
-              },
-              {
-                "name": "S",
-                "typeId": "2229-f494-25db-c5d3",
-                "$text": "4"
-              },
-              {
-                "name": "AP",
-                "typeId": "9ead-8a10-520-de15",
-                "$text": "-1"
-              },
-              {
-                "name": "D",
-                "typeId": "a354-c1c8-a745-f9e3",
-                "$text": "1"
-              },
-              {
-                "name": "Keywords",
-                "typeId": "7f1b-8591-2fcf-d01c",
-                "$text": "Pistol, Devastating Wounds"
-              }
-            ]
-          }
-        ],
-        "infoLinks": [
-          {
-            "name": "Pistol",
-            "id": "nflb-54f5ae68cb53",
-            "hidden": false,
-            "targetId": "8bf7-8812-923d-29e4",
-            "type": "rule"
-          },
-          {
-            "name": "Devastating Wounds",
-            "id": "nflb-5fccde210475",
-            "hidden": false,
-            "targetId": "be1e-ac8e-1e2c-3528",
-            "type": "rule"
-          }
-        ]
-      },
-      {
-        "name": "Damned power weapon",
-        "id": "nflb-292b35da44fe",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "profiles": [
-          {
-            "name": "Damned power weapon",
-            "id": "nflb-20cb58694332",
-            "hidden": false,
-            "typeId": "8a40-4aaa-c780-9046",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {
-                "name": "Range",
-                "typeId": "914c-b413-91e3-a132",
-                "$text": "Melee"
-              },
-              {
-                "name": "A",
-                "typeId": "2337-daa1-6682-b110",
-                "$text": "4"
-              },
-              {
-                "name": "WS",
-                "typeId": "95d1-95f-45b4-11d6",
-                "$text": "3+"
-              },
-              {
-                "name": "S",
-                "typeId": "ab33-d393-96ce-ccba",
-                "$text": "5"
-              },
-              {
-                "name": "AP",
-                "typeId": "41a0-1301-112a-e2f2",
-                "$text": "-2"
-              },
-              {
-                "name": "D",
-                "typeId": "3254-9fe6-d824-513e",
-                "$text": "1"
-              },
-              {
-                "name": "Keywords",
-                "typeId": "893f-9000-ccf7-648e",
-                "$text": "Devastating Wounds"
-              }
-            ]
-          }
-        ],
-        "infoLinks": [
-          {
-            "name": "Devastating Wounds",
-            "id": "nflb-c51eaf1ec30a",
-            "hidden": false,
-            "targetId": "be1e-ac8e-1e2c-3528",
-            "type": "rule"
-          }
-        ]
-      },
-      {
         "name": "The Black Spear",
         "id": "nflb-e5b599a682cf",
         "hidden": false,
@@ -275564,6 +275263,1621 @@
             "hidden": false,
             "targetId": "4111-82e3-9444-e942",
             "type": "rule"
+          }
+        ]
+      },
+      {
+        "name": "Damned Legionnaires",
+        "id": "nflb-15217dfa980f",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {
+            "name": "Infantry",
+            "id": "nflb-4cc002d234a7",
+            "hidden": false,
+            "primary": true,
+            "targetId": "cf47-a0d7-7207-29dc"
+          },
+          {
+            "name": "Explosives",
+            "id": "nflb-2857c41adfaf",
+            "hidden": false,
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Imperium",
+            "id": "nflb-03f714de9901",
+            "hidden": false,
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "nflb-6f8adbc3ad49",
+            "hidden": false,
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
+          },
+          {
+            "name": "Legion Of The Damned",
+            "id": "nflb-297d469989b7",
+            "hidden": false,
+            "primary": false,
+            "targetId": "nflb-ffe624036dfd"
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 165
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "increment",
+            "value": 15,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "localConditionGroups": [
+                  {
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "scope": "parent",
+                    "type": "atLeast",
+                    "value": 2,
+                    "conditions": [
+                      {
+                        "childId": "any",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "before",
+                        "value": 1
+                      },
+                      {
+                        "childId": "nflb-15217dfa980f",
+                        "childName": "Damned Legionnaires",
+                        "field": "selections",
+                        "scope": "self",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "id": "nflb-2dc6de0650b2",
+            "childId": "1556-9b56-fba6-4370",
+            "childName": "Leader",
+            "field": "associations",
+            "scope": "self",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "nflb-d4e74f778a19",
+            "childId": "7dcd-7f61-69a7-0294",
+            "childName": "Support",
+            "field": "associations",
+            "scope": "self",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Legionnaire Sergeant",
+            "id": "nflb-6105c79453e8",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {
+                "name": "M",
+                "typeId": "e703-ecb6-5ce7-aec1",
+                "$text": "6\""
+              },
+              {
+                "name": "T",
+                "typeId": "d29d-cf75-fc2d-34a4",
+                "$text": "5"
+              },
+              {
+                "name": "Sv",
+                "typeId": "450-a17e-9d5e-29da",
+                "$text": "3+"
+              },
+              {
+                "name": "W",
+                "typeId": "750a-a2ec-90d3-21fe",
+                "$text": "2"
+              },
+              {
+                "name": "LD",
+                "typeId": "58d2-b879-49c7-43bc",
+                "$text": "6+"
+              },
+              {
+                "name": "OC",
+                "typeId": "bef7-942a-1a23-59f8",
+                "$text": "1"
+              },
+              {
+                "name": "InSv",
+                "typeId": "55a7-5b54-c60d-11dc",
+                "$text": "4+"
+              }
+            ]
+          },
+          {
+            "name": "Legionnaire",
+            "id": "nflb-15da7cd42eb8",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {
+                "name": "M",
+                "typeId": "e703-ecb6-5ce7-aec1",
+                "$text": "6\""
+              },
+              {
+                "name": "T",
+                "typeId": "d29d-cf75-fc2d-34a4",
+                "$text": "5"
+              },
+              {
+                "name": "Sv",
+                "typeId": "450-a17e-9d5e-29da",
+                "$text": "3+"
+              },
+              {
+                "name": "W",
+                "typeId": "750a-a2ec-90d3-21fe",
+                "$text": "2"
+              },
+              {
+                "name": "LD",
+                "typeId": "58d2-b879-49c7-43bc",
+                "$text": "6+"
+              },
+              {
+                "name": "OC",
+                "typeId": "bef7-942a-1a23-59f8",
+                "$text": "1"
+              },
+              {
+                "name": "InSv",
+                "typeId": "55a7-5b54-c60d-11dc",
+                "$text": "4+"
+              }
+            ]
+          },
+          {
+            "name": "Combat Squads",
+            "id": "nflb-211423480146",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In the Declare Battle Formations step, you can split this unit into two units, each containing as equal a number of models as possible (when splitting a unit in this way, make a note of which models form each of the two new units)."
+              }
+            ]
+          },
+          {
+            "name": "Vengeful Spectres",
+            "id": "nflb-33fa3bb35e52",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "In your Shooting phase or the Fight phase, when this unit has attacked, select one enemy unit (excluding **^^MONSTER^^**/**^^VEHICLE^^** units) hit by those attacks. That unit makes a **battle-shock roll**, with -1 to that **battle-shock roll**."
+              }
+            ]
+          },
+          {
+            "name": "Aid Unlooked For",
+            "id": "nflb-179827ef12bb",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "This unit cannot be given an enhancement, unless otherwise stated."
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deep Strike",
+            "id": "nflb-fc34350294a9",
+            "hidden": false,
+            "targetId": "7cb5-dd6b-dd87-ad3b",
+            "type": "rule"
+          },
+          {
+            "name": "Combat Doctrines",
+            "id": "nflb-37ea75ee1052",
+            "hidden": false,
+            "targetId": "3b76-4053-ece9-6e7d",
+            "type": "rule"
+          },
+          {
+            "name": "Templar Vows",
+            "id": "nflb-62838076c1ae",
+            "hidden": false,
+            "targetId": "f26c-4b28-aaea-40cf",
+            "type": "rule"
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Legionnaire Sergeant",
+            "id": "nflb-c91de6f2e531",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {
+                "id": "nflb-527feccb9406",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "nflb-4719f821a4bb",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 0
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Pistol",
+                "id": "nflb-4d8a49030412",
+                "hidden": false,
+                "defaultSelectionEntryId": "nflb-d4aa6a109da6",
+                "constraints": [
+                  {
+                    "id": "nflb-4a9b4c94ab52",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "nflb-889615bcb023",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Bolt Pistol",
+                    "id": "nflb-d4aa6a109da6",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "nflb-66a3b21b2a64",
+                    "type": "selectionEntry"
+                  },
+                  {
+                    "name": "Plasma Pistol",
+                    "id": "nflb-c675d70d0ec5",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "nflb-c7929fc32b1e",
+                    "type": "selectionEntry"
+                  }
+                ]
+              },
+              {
+                "name": "Melee weapon",
+                "id": "nflb-8b0baff161fb",
+                "hidden": false,
+                "defaultSelectionEntryId": "nflb-0c7237a03f6d",
+                "constraints": [
+                  {
+                    "id": "nflb-3a1df22e761c",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "nflb-b0228d19f356",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Chainsword",
+                    "id": "nflb-0c7237a03f6d",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "nflb-c254a926ed9c",
+                    "type": "selectionEntry"
+                  },
+                  {
+                    "name": "Blazing Blade",
+                    "id": "nflb-691d3411c598",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "nflb-01de3dfbcced",
+                    "type": "selectionEntry"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Legionnaire",
+            "id": "nflb-f548567e3db9",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {
+                "id": "nflb-c8a5a4cea156",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 9
+              },
+              {
+                "id": "nflb-6fc88dcd8a36",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 9
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 0
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Boltgun",
+                "id": "nflb-d632a4dbc8c5",
+                "hidden": false,
+                "import": true,
+                "targetId": "nflb-e8a7beb5eec8",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "nflb-772c3fcf453d",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "nflb-51b4ce2d725d",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Bolt Pistol",
+                "id": "nflb-6fafa2e0e064",
+                "hidden": false,
+                "import": true,
+                "targetId": "nflb-66a3b21b2a64",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "nflb-29a35b90adb2",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "nflb-ce5c3ea583c1",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Spectral Weapon",
+                "id": "nflb-96286644a227",
+                "hidden": false,
+                "import": true,
+                "targetId": "nflb-7bcdaf0f63e6",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "nflb-ae9a2d7b326a",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "nflb-cf18bd55bc82",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "nflb-c8a5a4cea156",
+                "type": "decrement",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "nflb-85a3f97f4097",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "nflb-c8a5a4cea156",
+                "type": "decrement",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "nflb-e13df3bb54ad",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "nflb-c8a5a4cea156",
+                "type": "decrement",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "nflb-6c307f325244",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "nflb-6fc88dcd8a36",
+                "type": "decrement",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "nflb-85a3f97f4097",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "nflb-6fc88dcd8a36",
+                "type": "decrement",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "nflb-e13df3bb54ad",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "nflb-6fc88dcd8a36",
+                "type": "decrement",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "nflb-6c307f325244",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Legionnaire w/ Legionnaire Banner",
+            "id": "nflb-85a3f97f4097",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {
+                "id": "nflb-19d8b9b4076f",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "nflb-7ea26bd17d5d",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 0
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Legionnaire Banner",
+                "id": "nflb-dc4556aa1542",
+                "hidden": false,
+                "typeId": "9cc3-6d83-4dd3-9b64",
+                "typeName": "Abilities",
+                "characteristics": [
+                  {
+                    "name": "Description",
+                    "typeId": "9b8f-694b-e5e-b573",
+                    "$text": "At the end of your Movement phase, if this unit is controlling an objective, that **objective** is secured."
+                  }
+                ]
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Boltgun",
+                "id": "nflb-5a2fa9879a9d",
+                "hidden": false,
+                "import": true,
+                "targetId": "nflb-e8a7beb5eec8",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "nflb-0c712932df59",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "nflb-f1a358d05b9e",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Bolt Pistol",
+                "id": "nflb-2d578e61c59d",
+                "hidden": false,
+                "import": true,
+                "targetId": "nflb-66a3b21b2a64",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "nflb-aae2d1a1ba1a",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "nflb-8e397a023241",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Spectral Weapon",
+                "id": "nflb-6fa4cb788cec",
+                "hidden": false,
+                "import": true,
+                "targetId": "nflb-7bcdaf0f63e6",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "nflb-9aecd9f76f56",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "nflb-64c8ccb4ca73",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Legionnaire w/ Heavy Flamer",
+            "id": "nflb-e13df3bb54ad",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {
+                "id": "nflb-685f50fd60ef",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "nflb-ddfb3c82e697",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 0
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Heavy Flamer",
+                "id": "nflb-f5d9cb546f28",
+                "hidden": false,
+                "import": true,
+                "targetId": "b3e6-f7a7-8357-2055",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "nflb-1f5d394eb52c",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "nflb-91a01970a483",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Bolt Pistol",
+                "id": "nflb-25182d94ff32",
+                "hidden": false,
+                "import": true,
+                "targetId": "nflb-66a3b21b2a64",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "nflb-f4318e68574f",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "nflb-9ed979b5bcf5",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Spectral Weapon",
+                "id": "nflb-77122565f8eb",
+                "hidden": false,
+                "import": true,
+                "targetId": "nflb-7bcdaf0f63e6",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "nflb-6814a8a57860",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "nflb-f50c6cf000c6",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Legionnaire w/ special weapon",
+            "id": "nflb-6c307f325244",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {
+                "id": "nflb-7b45325b9642",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "nflb-2b293929fa64",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 0
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Bolt Pistol",
+                "id": "nflb-20432f987c94",
+                "hidden": false,
+                "import": true,
+                "targetId": "nflb-66a3b21b2a64",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "nflb-4a6faa25051d",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "nflb-6536c6394632",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Spectral Weapon",
+                "id": "nflb-94a2ed09764e",
+                "hidden": false,
+                "import": true,
+                "targetId": "nflb-7bcdaf0f63e6",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "nflb-facf88815bad",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "nflb-8c9190a5ff08",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Special weapon",
+                "id": "nflb-84f13328aabe",
+                "hidden": false,
+                "defaultSelectionEntryId": "nflb-a102e8a718f3",
+                "constraints": [
+                  {
+                    "id": "nflb-00a7d5fdebd3",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "nflb-a947edd59912",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Meltagun",
+                    "id": "nflb-a102e8a718f3",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "nflb-3eb9c5453db7",
+                    "type": "selectionEntry"
+                  },
+                  {
+                    "name": "Plasma Gun",
+                    "id": "nflb-9dd8eb1d5e95",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "nflb-b66dede38673",
+                    "type": "selectionEntry"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bolt Pistol",
+        "id": "nflb-66a3b21b2a64",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Bolt Pistol",
+            "id": "nflb-07210475b26f",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc",
+                "$text": "12\""
+              },
+              {
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08",
+                "$text": "1"
+              },
+              {
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e",
+                "$text": "3+"
+              },
+              {
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3",
+                "$text": "5"
+              },
+              {
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15",
+                "$text": "-1"
+              },
+              {
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3",
+                "$text": "1"
+              },
+              {
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c",
+                "$text": "Close-quarters, Ignores Cover"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Ignores Cover",
+            "id": "nflb-b6c9e247a613",
+            "hidden": false,
+            "targetId": "4640-43e7-30b-215a",
+            "type": "rule"
+          }
+        ]
+      },
+      {
+        "name": "Plasma Pistol",
+        "id": "nflb-c7929fc32b1e",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "➤ Plasma Pistol - Standard",
+            "id": "nflb-4b75a32e905f",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc",
+                "$text": "12\""
+              },
+              {
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08",
+                "$text": "1"
+              },
+              {
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e",
+                "$text": "3+"
+              },
+              {
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3",
+                "$text": "7"
+              },
+              {
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15",
+                "$text": "-2"
+              },
+              {
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3",
+                "$text": "1"
+              },
+              {
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c",
+                "$text": "Close-quarters, Ignores Cover"
+              }
+            ]
+          },
+          {
+            "name": "➤ Plasma Pistol - Supercharge",
+            "id": "nflb-b87f25d4ede2",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc",
+                "$text": "12\""
+              },
+              {
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08",
+                "$text": "1"
+              },
+              {
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e",
+                "$text": "3+"
+              },
+              {
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3",
+                "$text": "8"
+              },
+              {
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15",
+                "$text": "-3"
+              },
+              {
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3",
+                "$text": "2"
+              },
+              {
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c",
+                "$text": "Close-quarters, Hazardous, Ignores Cover"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Ignores Cover",
+            "id": "nflb-ea6449521c8c",
+            "hidden": false,
+            "targetId": "4640-43e7-30b-215a",
+            "type": "rule"
+          },
+          {
+            "name": "Hazardous",
+            "id": "nflb-80b7ba7abc91",
+            "hidden": false,
+            "targetId": "8367-374c-f87-c627",
+            "type": "rule"
+          }
+        ]
+      },
+      {
+        "name": "Boltgun",
+        "id": "nflb-e8a7beb5eec8",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Boltgun",
+            "id": "nflb-bc3d25876beb",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc",
+                "$text": "24\""
+              },
+              {
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08",
+                "$text": "2"
+              },
+              {
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e",
+                "$text": "3+"
+              },
+              {
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3",
+                "$text": "5"
+              },
+              {
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15",
+                "$text": "-1"
+              },
+              {
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3",
+                "$text": "1"
+              },
+              {
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c",
+                "$text": "Ignores Cover, Rapid Fire 1"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Ignores Cover",
+            "id": "nflb-a64b97a64fd6",
+            "hidden": false,
+            "targetId": "4640-43e7-30b-215a",
+            "type": "rule"
+          },
+          {
+            "name": "Rapid Fire",
+            "id": "nflb-545e87c986a9",
+            "hidden": false,
+            "targetId": "c5c8-8b58-b8b6-7786",
+            "type": "rule"
+          }
+        ]
+      },
+      {
+        "name": "Meltagun",
+        "id": "nflb-3eb9c5453db7",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Meltagun",
+            "id": "nflb-92d6e5c48e79",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc",
+                "$text": "12\""
+              },
+              {
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08",
+                "$text": "1"
+              },
+              {
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e",
+                "$text": "3+"
+              },
+              {
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3",
+                "$text": "9"
+              },
+              {
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15",
+                "$text": "-3"
+              },
+              {
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3",
+                "$text": "D3+2"
+              },
+              {
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c",
+                "$text": "Ignores Cover, Melta 2"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Ignores Cover",
+            "id": "nflb-82dffc48be5b",
+            "hidden": false,
+            "targetId": "4640-43e7-30b-215a",
+            "type": "rule"
+          },
+          {
+            "name": "Melta",
+            "id": "nflb-523de6bd897e",
+            "hidden": false,
+            "targetId": "7cdb-fb99-44a9-8849",
+            "type": "rule"
+          }
+        ]
+      },
+      {
+        "name": "Plasma Gun",
+        "id": "nflb-b66dede38673",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "➤ Plasma Gun - Standard",
+            "id": "nflb-126f99752deb",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc",
+                "$text": "24\""
+              },
+              {
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08",
+                "$text": "1"
+              },
+              {
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e",
+                "$text": "3+"
+              },
+              {
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3",
+                "$text": "7"
+              },
+              {
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15",
+                "$text": "-2"
+              },
+              {
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3",
+                "$text": "1"
+              },
+              {
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c",
+                "$text": "Ignores Cover, Rapid Fire 1"
+              }
+            ]
+          },
+          {
+            "name": "➤ Plasma Gun - Supercharge",
+            "id": "nflb-121637d46398",
+            "hidden": false,
+            "typeId": "f77d-b953-8fa4-b762",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "typeId": "9896-9419-16a1-92fc",
+                "$text": "24\""
+              },
+              {
+                "name": "A",
+                "typeId": "3bb-c35f-f54-fb08",
+                "$text": "1"
+              },
+              {
+                "name": "BS",
+                "typeId": "94d-8a98-cf90-183e",
+                "$text": "3+"
+              },
+              {
+                "name": "S",
+                "typeId": "2229-f494-25db-c5d3",
+                "$text": "8"
+              },
+              {
+                "name": "AP",
+                "typeId": "9ead-8a10-520-de15",
+                "$text": "-3"
+              },
+              {
+                "name": "D",
+                "typeId": "a354-c1c8-a745-f9e3",
+                "$text": "2"
+              },
+              {
+                "name": "Keywords",
+                "typeId": "7f1b-8591-2fcf-d01c",
+                "$text": "Hazardous, Ignores Cover, Rapid Fire 1"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Ignores Cover",
+            "id": "nflb-e5eb7fe01821",
+            "hidden": false,
+            "targetId": "4640-43e7-30b-215a",
+            "type": "rule"
+          },
+          {
+            "name": "Rapid Fire",
+            "id": "nflb-3e08dcf43866",
+            "hidden": false,
+            "targetId": "c5c8-8b58-b8b6-7786",
+            "type": "rule"
+          },
+          {
+            "name": "Hazardous",
+            "id": "nflb-af4295370940",
+            "hidden": false,
+            "targetId": "8367-374c-f87-c627",
+            "type": "rule"
+          }
+        ]
+      },
+      {
+        "name": "Chainsword",
+        "id": "nflb-c254a926ed9c",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Chainsword",
+            "id": "nflb-df753b34b2e7",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "typeId": "914c-b413-91e3-a132",
+                "$text": "Melee"
+              },
+              {
+                "name": "A",
+                "typeId": "2337-daa1-6682-b110",
+                "$text": "5"
+              },
+              {
+                "name": "WS",
+                "typeId": "95d1-95f-45b4-11d6",
+                "$text": "3+"
+              },
+              {
+                "name": "S",
+                "typeId": "ab33-d393-96ce-ccba",
+                "$text": "5"
+              },
+              {
+                "name": "AP",
+                "typeId": "41a0-1301-112a-e2f2",
+                "$text": "-3"
+              },
+              {
+                "name": "D",
+                "typeId": "3254-9fe6-d824-513e",
+                "$text": "1"
+              },
+              {
+                "name": "Keywords",
+                "typeId": "893f-9000-ccf7-648e",
+                "$text": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Blazing Blade",
+        "id": "nflb-01de3dfbcced",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Blazing Blade",
+            "id": "nflb-1f8f95a7cb04",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "typeId": "914c-b413-91e3-a132",
+                "$text": "Melee"
+              },
+              {
+                "name": "A",
+                "typeId": "2337-daa1-6682-b110",
+                "$text": "4"
+              },
+              {
+                "name": "WS",
+                "typeId": "95d1-95f-45b4-11d6",
+                "$text": "3+"
+              },
+              {
+                "name": "S",
+                "typeId": "ab33-d393-96ce-ccba",
+                "$text": "6"
+              },
+              {
+                "name": "AP",
+                "typeId": "41a0-1301-112a-e2f2",
+                "$text": "-3"
+              },
+              {
+                "name": "D",
+                "typeId": "3254-9fe6-d824-513e",
+                "$text": "1"
+              },
+              {
+                "name": "Keywords",
+                "typeId": "893f-9000-ccf7-648e",
+                "$text": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spectral Weapon",
+        "id": "nflb-7bcdaf0f63e6",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Spectral Weapon",
+            "id": "nflb-a67214568623",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "typeId": "914c-b413-91e3-a132",
+                "$text": "Melee"
+              },
+              {
+                "name": "A",
+                "typeId": "2337-daa1-6682-b110",
+                "$text": "3"
+              },
+              {
+                "name": "WS",
+                "typeId": "95d1-95f-45b4-11d6",
+                "$text": "3+"
+              },
+              {
+                "name": "S",
+                "typeId": "ab33-d393-96ce-ccba",
+                "$text": "5"
+              },
+              {
+                "name": "AP",
+                "typeId": "41a0-1301-112a-e2f2",
+                "$text": "-3"
+              },
+              {
+                "name": "D",
+                "typeId": "3254-9fe6-d824-513e",
+                "$text": "1"
+              },
+              {
+                "name": "Keywords",
+                "typeId": "893f-9000-ccf7-648e",
+                "$text": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Blazing Blade",
+        "id": "nflb-c478ed161cf0",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Blazing Blade",
+            "id": "nflb-d28b4af8d525",
+            "hidden": false,
+            "typeId": "8a40-4aaa-c780-9046",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {
+                "name": "Range",
+                "typeId": "914c-b413-91e3-a132",
+                "$text": "Melee"
+              },
+              {
+                "name": "A",
+                "typeId": "2337-daa1-6682-b110",
+                "$text": "5"
+              },
+              {
+                "name": "WS",
+                "typeId": "95d1-95f-45b4-11d6",
+                "$text": "3+"
+              },
+              {
+                "name": "S",
+                "typeId": "ab33-d393-96ce-ccba",
+                "$text": "6"
+              },
+              {
+                "name": "AP",
+                "typeId": "41a0-1301-112a-e2f2",
+                "$text": "-3"
+              },
+              {
+                "name": "D",
+                "typeId": "3254-9fe6-d824-513e",
+                "$text": "2"
+              },
+              {
+                "name": "Keywords",
+                "typeId": "893f-9000-ccf7-648e",
+                "$text": ""
+              }
+            ]
           }
         ]
       }
