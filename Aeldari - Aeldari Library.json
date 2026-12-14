@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 5011,
+    "revision": 5012,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -155292,6 +155292,105 @@
                 "hidden": false
               }
             ]
+          },
+          {
+            "name": "Ulthwé Strike Force [NFLB]",
+            "id": "nflb-2b6d9e0648a8",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "categoryLinks": [
+              {
+                "name": "Take and Hold",
+                "id": "nflb-b9d8fc26a960",
+                "hidden": false,
+                "primary": false,
+                "targetId": "1cc1-f11a-4e8f-1bcc"
+              }
+            ],
+            "constraints": [
+              {
+                "id": "nflb-0be55d9c7f1a",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "51b2-306e-1021-d207",
+                "value": 0
+              },
+              {
+                "name": "Detachment Points",
+                "typeId": "82ae-1066-5107-6ae0",
+                "value": 1
+              }
+            ],
+            "rules": [
+              {
+                "name": "Standing Army",
+                "id": "nflb-2f56f41dd282",
+                "hidden": false,
+                "description": "While a friendly **^^Guardian Defenders^^** unit is part of this detachment, improve the Ballistic Skill characteristic of ranged weapons equipped by models in that unit by 1 (to a best of 3+). While a friendly **^^Storm Guardians^^** unit is part of this detachment, improve the Weapon Skill characteristic of melee weapons equipped by models in that unit by 1 (to a best of 3+). These units can be called Black Guardian Defenders and Black Guardian Storm Squads.\n\nComposition: Asuryani units only (no Drukhari, Harlequins, Ynnari or Corsairs). Your army must include at least one **^^Farseer^^** (or **^^Farseer Skyrunner^^**) and at least one **^^Guardian Defenders^^** or **^^Storm Guardians^^** unit. Units in this army are **^^Ulthwé^^** units for these rules."
+              },
+              {
+                "name": "Stratagem: Ulthwé's Vengeance (1CP)",
+                "id": "nflb-7aab7c0e1f8f",
+                "hidden": false,
+                "description": "Battle Tactic. **When:** Your Shooting phase, just after a friendly **^^Ulthwé^^** unit has been selected to shoot. **Target:** That unit. **Effect:** Until the end of the phase, ranged weapons equipped by models in your unit have the **[SUSTAINED HITS 1]** and **[IGNORES COVER]** abilities."
+              },
+              {
+                "name": "Stratagem: Eldritch Foresight (1CP)",
+                "id": "nflb-5b1b252f5c66",
+                "hidden": false,
+                "description": "Strategic Ploy. **When:** Start of your opponent's Shooting phase. **Target:** One friendly **^^Farseer^^** or **^^Warlock Conclave^^** unit. **Effect:** Until the end of the phase, each time an attack targets a friendly **^^Ulthwé^^** unit within 12\" of your unit, subtract 1 from the Hit roll."
+              },
+              {
+                "name": "Stratagem: Last Stand at the Eye (1CP)",
+                "id": "nflb-7c439e15ce58",
+                "hidden": false,
+                "description": "Battle Tactic. **When:** Start of your opponent's Shooting phase. **Target:** One friendly **^^Ulthwé Infantry^^** unit wholly within range of an objective marker you control. **Effect:** Until the end of the phase, models in your unit have a 4+ invulnerable save against ranged attacks, and until the end of the turn your unit automatically passes Battle-shock tests."
+              },
+              {
+                "name": "Stratagem: Doomspeaker's Curse (2CP)",
+                "id": "nflb-eb9a6b453022",
+                "hidden": false,
+                "description": "Strategic Ploy. **When:** Your Command phase. **Target:** One enemy unit within 24\" of and visible to a friendly **^^Farseer^^** model. **Effect:** Until the start of your next turn, each time a friendly **^^Ulthwé^^** model makes an attack that targets that enemy unit, add 1 to the Wound roll. Each enemy unit can only be targeted by this Stratagem once per battle."
+              },
+              {
+                "name": "Stratagem: The Standing Watch (1CP)",
+                "id": "nflb-68e2e9fc765e",
+                "hidden": false,
+                "description": "Battle Tactic. **When:** Battle-shock step of your Command phase. **Target:** One friendly **^^Ulthwé Battleline^^** unit. **Effect:** Until your next Command phase, your unit automatically passes Battle-shock tests, and attacks that target your unit cannot benefit from positive modifiers to the Hit roll."
+              },
+              {
+                "name": "Stratagem: Ulthwé Endures (2CP)",
+                "id": "nflb-8f1e7aa460c9",
+                "hidden": false,
+                "description": "Epic Deed. **When:** End of your opponent's turn, if a friendly **^^Ulthwé Guardian Defenders^^** or **^^Storm Guardians^^** unit was destroyed this battle round. **Target:** That destroyed unit. **Effect:** Set that unit up again at half its Starting Strength (rounding up), each model with 1 wound remaining, wholly within your deployment zone and more than 9\" horizontally from all enemy units. You can only use this Stratagem once per battle."
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "38de-521f-1ce0-44a0",
+                    "field": "selections",
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -169313,6 +169412,262 @@
                         "name": "Description",
                         "$text": "**HAEMONCULUS** model only. Attacks that target this unit with a **S** greater than your unit’s **T** have ‑1 to **wound rolls**.",
                         "typeId": "9b8f-694b-e5e-b573"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ulthwé Strike Force Enhancements [NFLB]",
+            "id": "nflb-a132fd709b1f",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "nflb-929106ee60d9",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "nflb-2b6d9e0648a8",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Witchblade of the Damned",
+                "id": "nflb-97b64d3d3398",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "nflb-1c71d19eb1a0",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  },
+                  {
+                    "id": "nflb-070316803792",
+                    "field": "selections",
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 20
+                  },
+                  {
+                    "name": "Enhancements",
+                    "typeId": "f759-1bc4-cb3a-f0d2",
+                    "value": 1
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Witchblade of the Damned",
+                    "id": "nflb-9173d5f1964e",
+                    "hidden": false,
+                    "typeId": "9cc3-6d83-4dd3-9b64",
+                    "typeName": "Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "typeId": "9b8f-694b-e5e-b573",
+                        "$text": "**^^Farseer^^** or **^^Farseer Skyrunner^^** model only. The bearer's Witchblade has the **[DEVASTATING WOUNDS]** ability and its Damage characteristic is D3+1. In addition, once per battle, the bearer can use its Doom ability without taking a test."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Crystal Targeting Matrix",
+                "id": "nflb-ddab47af084b",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "nflb-6751c80a685c",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  },
+                  {
+                    "id": "nflb-70f7d6f65ca8",
+                    "field": "selections",
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 20
+                  },
+                  {
+                    "name": "Enhancements",
+                    "typeId": "f759-1bc4-cb3a-f0d2",
+                    "value": 1
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Crystal Targeting Matrix",
+                    "id": "nflb-e05ccfe3e1bc",
+                    "hidden": false,
+                    "typeId": "9cc3-6d83-4dd3-9b64",
+                    "typeName": "Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "typeId": "9b8f-694b-e5e-b573",
+                        "$text": "**^^Aeldari Character^^** model only. While the bearer is leading a unit, ranged weapons equipped by models in that unit have the **[SUSTAINED HITS 1]** ability. If that unit is a **^^Guardian Defenders^^** unit, those weapons also have the **[LETHAL HITS]** ability."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Black Robes of Ulthwé",
+                "id": "nflb-571c9d76b727",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "nflb-ba531872a8db",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  },
+                  {
+                    "id": "nflb-dd0e4d60c428",
+                    "field": "selections",
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 20
+                  },
+                  {
+                    "name": "Enhancements",
+                    "typeId": "f759-1bc4-cb3a-f0d2",
+                    "value": 1
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Black Robes of Ulthwé",
+                    "id": "nflb-6e5072ee8797",
+                    "hidden": false,
+                    "typeId": "9cc3-6d83-4dd3-9b64",
+                    "typeName": "Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "typeId": "9b8f-694b-e5e-b573",
+                        "$text": "**^^Aeldari Character^^** model only. Models in the bearer's unit have the Feel No Pain 5+ ability against mortal wounds, and each time a **[PSYCHIC]** ranged attack targets the bearer's unit, subtract 1 from the Hit roll."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "The Eye's Vigil",
+                "id": "nflb-5c81dad5913c",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "nflb-4961c1f58ae0",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  },
+                  {
+                    "id": "nflb-0d54874b1d1d",
+                    "field": "selections",
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1,
+                    "includeChildSelections": true,
+                    "includeChildForces": true
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 20
+                  },
+                  {
+                    "name": "Enhancements",
+                    "typeId": "f759-1bc4-cb3a-f0d2",
+                    "value": 1
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "The Eye's Vigil",
+                    "id": "nflb-0fcf464412f4",
+                    "hidden": false,
+                    "typeId": "9cc3-6d83-4dd3-9b64",
+                    "typeName": "Abilities",
+                    "characteristics": [
+                      {
+                        "name": "Description",
+                        "typeId": "9b8f-694b-e5e-b573",
+                        "$text": "**^^Aeldari Character^^** model only. Once per battle, at the start of your opponent's Command phase, the bearer can take a Battle-shock test (Leadership 5+). If it is passed, until the start of your next turn, add 1 to the Objective Control characteristic of models in friendly **^^Ulthwé^^** units within 12\" of the bearer, and the bearer's unit has the Stealth ability."
                       }
                     ]
                   }

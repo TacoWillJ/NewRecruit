@@ -37,6 +37,7 @@ Run everything from the repo root. Every script is a dry run unless you pass `--
   ("Stratagem: Name (1CP)"), replacing its own earlier ones (ids `nflb-strat-`). Needs Stratagems.csv and
   Detachments.csv in `.wahapedia/`. Report: `.wahapedia/stratagems-report.txt` ("UNUSED ... (4)" lines are
   Boarding Actions / small detachments NR doesn't have; NFLB homebrew detachments are not touched).
+  It also puts the 10 core stratagems (type "Core Stratagem") on the game system's Battle Size entry.
 
 ## 4. Codexes (the slow part)
 - New units must be built: models, weapons, options, points, abilities (Wahapedia tables have all of them; verify in the app).

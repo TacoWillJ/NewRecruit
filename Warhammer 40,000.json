@@ -4,7 +4,7 @@
     "id": "sys-352e-adc2-7639-d610",
     "battleScribeVersion": 2.03,
     "readme": "",
-    "revision": 17002,
+    "revision": 17003,
     "type": "gameSystem",
     "xmlns": "http://www.battlescribe.net/schema/gameSystemSchema",
     "categoryEntries": [
@@ -4465,6 +4465,68 @@
                 "type": "upgrade"
               }
             ]
+          }
+        ],
+        "rules": [
+          {
+            "name": "Core Stratagem: Command Re-Roll (1CP)",
+            "id": "nflb-strat-ceddf4e67de8",
+            "description": "*Core Stratagem* (1CP)\n\n**WHEN:** Any phase, just after you make one of the following rolls for a friendly unit or model:\n\n▪ **Advance roll**\n▪ **Charge roll**\n▪ **Damage roll**\n▪ **Hazard roll**\n▪ **Hit roll**\n▪ **Save roll**\n▪ **Wound roll**\n▪ A roll to determine the number of attacks generated with a weapon.\n\n**TARGET:** That unit or model.\n\n**EFFECT:** You re-roll that roll. If you are rolling more than one dice together, select one of those dice to re-roll (excluding **charge rolls**, which you must re-roll in full).",
+            "hidden": false
+          },
+          {
+            "name": "Core Stratagem: Counteroffensive (2CP)",
+            "id": "nflb-strat-c9af7b442817",
+            "description": "*Core Stratagem* (2CP)\n\n**WHEN:** Fight step of your opponent’s Fight phase, just after an enemy unit has resolved its attacks.\n\n**TARGET:** One friendly unit that is **eligible to fight**.\n\n**EFFECT:** Until the end of the phase, your unit has the **Fights First** ability and it must be the next unit you **select to fight** (12.04).",
+            "hidden": false
+          },
+          {
+            "name": "Core Stratagem: Crushing Impact (1CP)",
+            "id": "nflb-strat-588fe7a69001",
+            "description": "*Core Stratagem* (1CP)\n\n**WHEN:** Your Charge phase, just after a friendly ^^**MONSTER**^^/^^**VEHICLE**^^ unit ends a **charge move**.\n\n**TARGET:** That ^^**MONSTER**^^/^^**VEHICLE**^^ unit.\n\n**EFFECT:** Resolve the following sequence:\n\n▪ Select one enemy unit **engaged** with your unit.\n▪ Select one model in your unit **engaged** with that enemy unit.\n▪ Roll a number of D6 equal to the **T** characteristic of that model: for each 1, your unit suffers 1 **mortal wound**; for each 5+, that enemy unit suffers 1 **mortal wound** (to a maximum of 6 **mortal wounds** per unit).",
+            "hidden": false
+          },
+          {
+            "name": "Core Stratagem: Epic Challenge (1CP)",
+            "id": "nflb-strat-da99e317c9fc",
+            "description": "*Core Stratagem* (1CP)\n\n**WHEN:** Fight phase, just after a friendly ^^**CHARACTER**^^ unit is **selected to fight**.\n\n**TARGET:** That ^^**CHARACTER**^^ unit.\n\n**EFFECT:** Select one ^^**CHARACTER**^^ model in your unit. Until the end of the phase, that model’s melee weapons have the [PRECISION] ability.",
+            "hidden": false
+          },
+          {
+            "name": "Core Stratagem: Explosives (1CP)",
+            "id": "nflb-strat-ab92b3692c46",
+            "description": "*Core Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One friendly **unengaged** ^^**EXPLOSIVES**^^/^^**GRENADES**^^ unit that is **eligible to shoot** and did not make an **advance move** this turn.\n\n**EFFECT:** Resolve the following sequence:\n\n▪ Select one ^^**EXPLOSIVES**^^/^^**GRENADES**^^ model in your unit.\n▪ Select one **unengaged** enemy unit within 8\" of and **visible** to that model.\n▪ Roll six D6: for each 4+, that enemy unit suffers 1 **mortal wound** (06.02).",
+            "hidden": false
+          },
+          {
+            "name": "Core Stratagem: Fire Overwatch (1CP)",
+            "id": "nflb-strat-a2f1957c746c",
+            "description": "*Core Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s Movement phase.\n\n**TARGET:** One friendly **unengaged** unit (excluding ^^**TITANIC**^^ units).\n\n**EFFECT:** Your unit shoots using **snap shooting**.",
+            "hidden": false
+          },
+          {
+            "name": "Core Stratagem: Heroic Intervention (1CP)",
+            "id": "nflb-strat-b976369a3c35",
+            "description": "*Core Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s Charge phase.\n\n**TARGET:** One friendly **unengaged** unit within 12\" of one or more enemy units. You can only select a ^^**VEHICLE**^^ unit if it is a ^^**CHARACTER**^^/^^**WALKER**^^ unit.\n\n**EFFECT:** **Resolve a charge** with your unit (11.02). While doing so, before making the **charge roll**, you must select one of the following modes:\n\n▪ Leap to Defend: When selecting **charge targets**, you can only select enemy units that made a **charge move** this phase and are within the **maximum distance**.\n+1CP\n\n▪ Into the Fray:\n\n▪ When making the **charge roll**, if the result is greater than 6 (after modifiers), change it to 6.\n▪ When selecting **charge targets**, you can select any enemy units that are within 6\" of your unit and within the **maximum distance**.",
+            "hidden": false
+          },
+          {
+            "name": "Core Stratagem: Insane Bravery (1CP)",
+            "id": "nflb-strat-4a64daed3430",
+            "description": "*Core Stratagem* (1CP)\n\n**WHEN:** Battle-shock step of your Command phase, just before you make a **battle-shock roll** for a friendly unit.\n\n**TARGET:** That unit.\n\n**EFFECT:** That **battle-shock roll** is automatically successful.\n\n**RESTRICTIONS:** You cannot use this **stratagem** more than once per battle.",
+            "hidden": false
+          },
+          {
+            "name": "Core Stratagem: Rapid Ingress (1CP)",
+            "id": "nflb-strat-91c883c2595a",
+            "description": "*Core Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s Movement phase.\n\n**TARGET:** One friendly unit that is in **strategic reserves** (excluding ^^**AIRCRAFT**^^).\n\n**EFFECT:** Your unit makes an **ingress move** (20.04).\n\n**RESTRICTIONS:** You cannot use this **stratagem** during the first battle round.",
+            "hidden": false
+          },
+          {
+            "name": "Core Stratagem: Smokescreen (1CP)",
+            "id": "nflb-strat-5fe14f4f92ee",
+            "description": "*Core Stratagem* (1CP)\n\n**WHEN:** Start of your opponent’s Shooting phase.\n\n**TARGET:** One friendly ^^**SMOKE**^^ unit.\n\n**EFFECT:** Until the end of the phase, each time an attack targets either your ^^**SMOKE**^^ unit, or a unit that is not **fully visible** to the attacking model because of one or more models in your ^^**SMOKE**^^ unit, the target has the **benefit of cover** against that attack (13.08).",
+            "hidden": false
           }
         ]
       },

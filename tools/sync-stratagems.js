@@ -102,6 +102,24 @@ for (const { file, node } of found) {
 }
 for (const [did, d] of byDet) if (!used.has(did)) report.push(`UNUSED wahapedia: ${d.faction} :: ${d.name} (${d.rows.length})`);
 
+// Core stratagems (11e, type exactly "Core Stratagem"; the "Core – ..." rows are the old 10e set and
+// "New Orders" belongs to a mission pack) go on the game system's Battle Size entry, so every army shows them.
+const GST = files.find(f => docs[f] && docs[f].gameSystem);
+const core = readCsv(path.join(REPO, '.wahapedia', 'Stratagems.csv')).filter(r => !r.faction_id && r.type.trim() === 'Core Stratagem' && r.name);
+const bs = GST && (docs[GST].gameSystem.sharedSelectionEntries || []).find(e => e.name === 'Battle Size');
+if (!bs) report.push('CORE: no Battle Size entry in the game system');
+else if (core.length) {
+  const before = JSON.stringify(bs.rules || []);
+  const rules = (bs.rules || []).filter(r => !String(r.id).startsWith('nflb-strat-'));
+  for (const s of core.sort((a, b) => a.name.localeCompare(b.name))) {
+    const h = crypto.createHash('sha1').update(`${GST}|${bs.id}|${s.id}`).digest('hex').slice(0, 12);
+    rules.push({ name: `Core Stratagem: ${title(s.name)} (${s.cp_cost}CP)`, id: `nflb-strat-${h}`, description: ruleText(s), hidden: false });
+  }
+  bs.rules = rules;
+  if (JSON.stringify(rules) !== before) changed.add(GST);
+  console.log(`core stratagems: ${core.length} on ${GST} :: Battle Size`);
+}
+
 for (const f of changed) {
   const c = docs[f].catalogue || docs[f].gameSystem;
   c.revision = (c.revision || 0) + 1;
