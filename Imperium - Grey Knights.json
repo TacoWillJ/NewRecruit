@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 5006,
+    "revision": 5007,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -39232,6 +39232,42 @@
                 "id": "e00e-7255-398a-d7fc",
                 "description": "^^**Grey Knights Terminator**^^ units from your army are eligible to shoot and declare a charge in a turn in which they Fell Back.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Giants of the Battlefield (1CP)",
+                "id": "nflb-strat-e9c1a5855b93",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Fight phase.\n\n**TARGET:** One Grey Knights Terminator unit from your army that has not been selected to fight this phase.\n\n**EFFECT:** Until the end of the phase, add 1 to the Attacks characteristic of melee weapons equipped by models in your unit.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Grind Them Underfoot (1CP)",
+                "id": "nflb-strat-31a4ae74c9ab",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Charge phase, just after a Grey Knights Terminator unit from your army ends a Charge move.\n\n**TARGET:** That ^^**GREY KNIGHTS**^^ unit.\n\n**EFFECT:** Select one enemy unit within Engagement Range of your unit, then roll one D6 for each model in your unit that is within Engagement Range of that enemy unit: for each 4+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds).",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Point-Blank Purgation (1CP)",
+                "id": "nflb-strat-ba91854752b6",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One Grey Knights Infantry unit from your army that has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, storm bolter weapons equipped by models in your unit have the [PISTOL] and [TWIN-LINKED] abilities.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Precognitive Strategies (1CP)",
+                "id": "nflb-strat-777865d17ede",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.\n\n**TARGET:** One Grey Knights Infantry unit from your army that is within 8\" of that enemy unit and not within Engagement Range of one or more enemy units.\n\n**EFFECT:** Your unit can make a Normal move of up to D6\".",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Shining Resolve (1CP)",
+                "id": "nflb-strat-3e7eda7e99cc",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Grey Knights Infantry unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the Wound roll.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Unending Fidelity (1CP)",
+                "id": "nflb-strat-7833c115a68b",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Grey Knights Infantry unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit is destroyed, if that model has not shot or fought this phase, roll one D6. On a 4+, do not remove the destroyed model from play; it can shoot or fight after the attacking unit has finished making its attacks, and is then removed from play.",
+                "hidden": false
               }
             ]
           },
@@ -39346,6 +39382,42 @@
                 "id": "9872-36bc-6295-dd34",
                 "description": "Certain areas of the battlefield are within your army's Hallowed Ground, as follows:\n\n- Your deployment zone is always within your army's Hallowed Ground.\n\n- The area of the battlefield within 6\" of one or more **^^Purifier Squad^^** units from your army is within your army’s Hallowed Ground.\n\n- At the start of any phase, if you control at least half of the objective markers within No Man’s Land, until the end of that phase, No Man’s Land is within your army’s Hallowed Ground.\n\n- At the start of any phase, if you control at least half of the objective markers within your opponent’s deployment zone, until the end of that phase, your opponent’s deployment zone is within your army’s Hallowed Ground.\n\nEach time a model in a **^^Grey Knights^^** unit from your army makes a ranged attack that targets a visible target or makes a melee attack, re roll a Hit roll of 1. If that unit is a **^^Purifier Squad^^** and/or is wholly within your army’s Hallowed Ground, you can re roll the Hit roll instead.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Aegis Eternal (1CP)",
+                "id": "nflb-strat-2a24f1b31bf1",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Grey Knights Infantry unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, models in your unit that are wholly within your Hallowed Ground have a 4+ invulnerable save.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Fires of Covenant (1CP)",
+                "id": "nflb-strat-490f19629a26",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Start of your opponent’s Movement phase.\n\n**TARGET:** One Grey Knights Infantry unit from your army.\n\n**EFFECT:** Until the end of the phase, each time an enemy unit is set up or ends a Normal, Advance or Fall Back move within 6\" of your unit, roll one D6, adding 2 to the result if your unit is wholly within your army’s Hallowed Ground: on a 4+, that enemy unit suffers D3 mortal wounds.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Flames of Sanctity (1CP)",
+                "id": "nflb-strat-9c7df6065cca",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** End of the Fight phase.\n\n**TARGET:** One Purifier Squad unit from your army that was eligible to fight this phase.\n\n**EFFECT:** Roll one D6 for each enemy unit within 6\" of your unit, adding 1 to the result if your unit includes Castellan Crowe: on a 4+, that enemy unit suffers D3 mortal wounds.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Hallowed Beacon (1CP)",
+                "id": "nflb-strat-3351d3d0db61",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Reinforcements step of your Movement phase.\n\n**TARGET:** One Grey Knights Infantry unit (excluding Terminator units) that is arriving using the Deep Strike ability this phase.\n\n**EFFECT:** Set up your unit wholly within your army’s Hallowed Ground and more than 6\" horizontally away from all enemy units.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Repelling Sphere (1CP)",
+                "id": "nflb-strat-7f562dbaa3eb",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Start of your opponent’s Charge phase.\n\n**TARGET:** One Grey Knights Infantry unit from your army.\n\n**EFFECT:** Until the end of the phase, each time an enemy unit declares a charge and your unit is one of the targets of that charge, subtract 1 from the Charge roll, or subtract 2 instead if your unit is wholly within your army’s Hallowed Ground.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Sanctified Kill Zone (1CP)",
+                "id": "nflb-strat-07c574cbd51d",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase.\n\n**TARGET:** One ^^**GREY KNIGHTS**^^ unit from your army that has not been selected to shoot or fight this phase and that is wholly within your army’s Hallowed Ground.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack, re-roll a Wound roll of 1, or, re-roll the Wound roll instead if your unit is a Purifier Squad.",
+                "hidden": false
               }
             ]
           },
@@ -39445,6 +39517,42 @@
                 "name": "Fury of Titan",
                 "id": "5845-81f6-ba0d-3357",
                 "description": "Each time a unit from your army is set up using the Deep Strike ability, until the end of the turn, each time a model in that unit makes an attack, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Combat Manifestation (1CP)",
+                "id": "nflb-strat-db65363e72bf",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Your Movement phase.\n\n**TARGET:** One Grey Knights unit from your army that is arriving using the Deep Strike ability this phase.\n\n**EFFECT:** Set your unit up anywhere on the battlefield that is more than 6\" horizontally away from all enemy units, but until the end of the turn, it is not eligible to declare a charge.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Duty Unending (1CP)",
+                "id": "nflb-strat-f9d301855bde",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, just after an enemy unit within Engagement Range of one or more Grey Knights units from your army Falls Back.\n\n**TARGET:** One of those ^^**GREY KNIGHTS**^^ units that is not within Engagement Range of one or more enemy units.\n\n**EFFECT:** If your unit has the Deep Strike ability, it can be placed into Strategic Reserves.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Expeditious Exit (2CP)",
+                "id": "nflb-strat-95ecf1259cd6",
+                "description": "*Strategic Ploy Stratagem* (2CP)\n\n**WHEN:** End of your opponent’s Fight phase.\n\n**TARGET:** One Grey Knights Psyker Infantry unit from your army.\n\n**EFFECT:** If every model in your unit has the Deep Strike ability, remove your unit from the battlefield and place it into Strategic Reserves.\n\n**Designer’s Note:** This Stratagem allows you to remove a unit in addition to those removed using the Gate of Infinity rule, and it allows you to remove a unit within Engagement Range of one or more enemy units.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Purgation Pattern (1CP)",
+                "id": "nflb-strat-9d0ce2a45d28",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One Grey Knights unit from your army that was set up using the Deep Strike ability this turn and has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, weapons equipped by models in your unit have the [SUSTAINED HITS 1] ability.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Shining Veil (1CP)",
+                "id": "nflb-strat-a03cc8006116",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Grey Knights unit that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, your unit has the Stealth ability.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Truesilver Channelling (2CP)",
+                "id": "nflb-strat-0d7db19fdda0",
+                "description": "*Strategic Ploy Stratagem* (2CP)\n\n**WHEN:** Fight phase.\n\n**TARGET:** One Grey Knights Infantry unit from your army that has not been selected to fight this phase.\n\n**EFFECT:** Until the end of the phase, Psychic weapons equipped by models in your unit have the [DEVASTATING WOUNDS] ability.",
                 "hidden": false
               }
             ]
@@ -39546,6 +39654,42 @@
                 "id": "ff5f-b5a9-1735-6b1d",
                 "description": "From the second battle round onwards, at the start of your Movement phase, if you did not select the maximum number of ^^**Grey Knights^^** units from your army using the Gate of Infinity ability at the end of your opponent's previous turn, you can select one ^^**Grey Knights^^** unit from your army that is on the battlefield that could have been selected using the Gate of Infinity ability. Remove that unit from the battlefield and place it into Strategic Reserves.\n\n\n**Designer's Note**: *This means that your unit can retain its position on the battlefield at the end of your Command phase, and then be placed into Strategic Reserves at the start of your Movement phase, to set it up again in your Reinforcements step in another position.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Aggressive Anticipation (1CP)",
+                "id": "nflb-strat-5867f6a4e1dc",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase.\n\n**TARGET:** One GREY KNIGHTS PSYKER unit from your army that has not been selected to shoot or fight this phase.\n\n**EFFECT:** Your unit’s attacks can re-roll hit rolls.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Appointed Hour (1CP)",
+                "id": "nflb-strat-888ce969aa8e",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase.\n\n**TARGET:** One Grey Knights Psyker unit from your army that has not been selected to shoot or fight this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack, an unmodified Hit roll of 5+ scores a Critical Hit.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Forewarned Evasion (1CP)",
+                "id": "nflb-strat-1540fc41c38a",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Grey Knights Walker unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Mirage of Echoes (1CP)",
+                "id": "nflb-strat-e244cf818df5",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** The Reinforcements step of your opponent’s Movement phase, just after an enemy unit is set up.\n\n**TARGET:** One Grey Knights Psyker unit from your army that is within 12\" of that enemy unit and is not within Engagement Range of one or more enemy units.\n\n**EFFECT:** If your unit has the Deep Strike ability, it can be placed into Strategic Reserves.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Necessary End (1CP)",
+                "id": "nflb-strat-d718707a670c",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Grey Knights Infantry unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6. If the result is greater than the current battle round number, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Redirected Strike (1CP)",
+                "id": "nflb-strat-2a3e23c95dac",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** End of your Command phase.\n\n**TARGET:** One Grey Knights Psyker unit from your army that is not within Engagement Range of one or more enemy units.\n\n**EFFECT:** If your unit has the Deep Strike ability, it can be placed into Strategic Reserves.\n\n**Designer’s Note:** This Stratagem lets players utilise abilities that retain control of objective markers and react to their missions and objectives with this unit.",
+                "hidden": false
               }
             ]
           },
@@ -39645,6 +39789,42 @@
                 "name": "Mailed Fist",
                 "id": "7b7c-44a0-ccbd-ecaf",
                 "description": "Each time a ^^**Grey Knights Vehicle**^^ unit from your army Advances, do not make an Advance roll for it; until the end of the phase, add 6\" to the Move characteristic of models in that unit and, until the end of the turn, ranged weapons equipped by models in that unit have the [**^^Assault**^^] ability.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Abominus-Class Targets (1CP)",
+                "id": "nflb-strat-e241c9c57fb0",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase.\n\n**TARGET:** One Grey Knights unit from your army that has not been selected to shoot or fight this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack that targets a ^^**MONSTER**^^ or ^^**VEHICLE**^^ unit, add 1 to the Wound roll.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Argent Wrath (1CP)",
+                "id": "nflb-strat-759bb1baaa49",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Charge phase, just after a Grey Knights Vehicle unit from your army ends a Charge move.\n\n**TARGET:** That ^^**GREY KNIGHTS VEHICLE**^^ unit.\n\n**EFFECT:** Each enemy unit within 3\" of your unit must take a Battle-shock test, subtracting 1 from that test.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Armoured Aegis (1CP)",
+                "id": "nflb-strat-71c25105c31e",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One Grey Knights Psyker Vehicle unit from your army.\n\n**EFFECT:** One model in your unit regains up to 3 lost wounds.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Force Wave (1CP)",
+                "id": "nflb-strat-968421f71264",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase or your Charge phase.\n\n**TARGET:** One Grey Knights Vehicle unit from your army that has not been selected to move or charge this phase.\n\n**EFFECT:** Until the end of the phase, each time your unit makes a Normal, Advance or Charge move, it can move horizontally through terrain features.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Redoubled Assault (1CP)",
+                "id": "nflb-strat-84f86d8ffbc8",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, just after a Grey Knights Vehicle unit from your army Falls Back.\n\n**TARGET:** That ^^**GREY KNIGHTS VEHICLE**^^ unit.\n\n**EFFECT:** Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Truesilver Will (1CP)",
+                "id": "nflb-strat-a678dbea68f9",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Any phase, just after a Grey Knights Psyker Vehicle unit from your army suffers a mortal wound.\n\n**TARGET:** That ^^**GREY KNIGHTS PSYKER VEHICLE**^^ unit.\n\n**EFFECT:** Until the end of the phase, models in your unit have the Feel No Pain 4+ ability against mortal wounds.",
                 "hidden": false
               }
             ]
@@ -39746,6 +39926,42 @@
                 "id": "c4f2-c8d1-6e71-08bb",
                 "description": "Each time a **^^Grey Knights**^^ unit from your army is selected to fight, that unit can take a Leadership test. If that test is passed, select one of the following rules. Until the end of the phase, that unit has that rule.\n- Melee weapons equipped by models in this unit with the [**^^Psychic**^^] ability also have the [**^^Sustained Hits 1**^^] ability.\n- Melee weapons equipped by models in this unit with the [**^^Psychic**^^] ability also have the [**^^Lethal Hits**^^] ability.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Celerity (1CP)",
+                "id": "nflb-strat-d5f7fd5c6600",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Your Charge phase.\n\n**TARGET:** One Grey Knights Psyker Infantry unit from your army.\n\n**EFFECT:** Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Advanced.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Chaos Bane (1CP)",
+                "id": "nflb-strat-d904080918b1",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One Grey Knights Psyker unit from your army that has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, ranged weapons equipped by models in your unit have the [ANTI-CHAOS 4+] ability.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Circle of Sanctuary (1CP)",
+                "id": "nflb-strat-0b02c5242a42",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Start of your opponent’s Movement phase.\n\n**TARGET:** One Grey Knights Character model from your army.\n\n**EFFECT:** Until the end of the phase, enemy units that are set up on the battlefield as Reinforcements cannot be set up within 12\" horizontally of your model.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Hexwrought Reprisal (1CP)",
+                "id": "nflb-strat-fcd9b5bdf5ec",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** End of any phase.\n\n**TARGET:** One Grey Knights Psyker unit from your army that is on the battlefield and suffered one or more mortal wounds this phase.\n\n**EFFECT:** Select one enemy unit which inflicted one or more mortal wounds on your unit this phase, then roll a number of dice equal to the number of mortal wounds your unit suffered this phase: for each 2+, that enemy unit suffers one mortal wound (to a maximum of 6 mortal wounds). These mortal wounds are Psychic Attacks.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Shadow of Anarch (1CP)",
+                "id": "nflb-strat-850d963315a4",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.\n\n**TARGET:** One Grey Knights Psyker unit from your army that is within 8\" of that enemy unit and is not within Engagement Range of one or more enemy units.\n\n**EFFECT:** Your unit can make a Normal move of up to 6\" or, if it has the Deep Strike ability, it can be placed into Strategic Reserves.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Warding Chant (1CP)",
+                "id": "nflb-strat-5e05424aa335",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Grey Knights Psyker unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, models in your unit have the Feel No Pain 5+ ability against attacks with an unmodified Damage characteristic of 1.",
+                "hidden": false
               }
             ]
           },
@@ -39812,6 +40028,30 @@
                 "id": "b49a-3b93-2f38-52fb",
                 "description": "Add 1 to Advance and Charge rolls made for **^^Grey Knights^^** units from your army.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Breach-Shock (1CP)",
+                "id": "nflb-strat-233e0c14c79d",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Fight phase.\n\n**TARGET:** One ^^**GREY KNIGHTS**^^ unit from your army that has not been selected to fight this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\".",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Hexbane Wards (1CP)",
+                "id": "nflb-strat-2e3e599f09d9",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One ^^**GREY KNIGHTS**^^ unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, melee weapons equipped by models in that enemy unit have the [HAZARDOUS] ability.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Sanctified Slaughter (1CP)",
+                "id": "nflb-strat-b5dae84c8229",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Fight phase.\n\n**TARGET:** One ^^**GREY KNIGHTS**^^ unit from your army that charged this turn.\n\n**EFFECT:** Until the end of the phase, melee weapons equipped by models in your unit have the [SUSTAINED HITS 1] ability. If such a weapon already has that ability, until the end of the phase, each time an attack is made with that weapon, a successful unmodified Hit roll of 5+ scores a Critical Hit.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Translocation (1CP)",
+                "id": "nflb-strat-56be02bf9ac3",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase.\n\n**TARGET:** One INTERcEPTOR SqUAD or GREY KNIGHTS CHARAcTER unit from your army that has not been selected to move this phase.\n\n**EFFECT:** The next time your unit is selected to move this phase, models in that unit can move through Walls and closed Hatchways as if they were not there, but when doing so, no model can move more than 6\".\n\n**RESTRICTIONS:** You can only use this Stratagem once.",
+                "hidden": false
               }
             ]
           },
@@ -39877,6 +40117,30 @@
                 "name": "Pre-emptive Strike",
                 "id": "b0c5-76c6-37b8-2efb",
                 "description": "In the Reinforcements step of your first Movement phase, you can set up on the battlefield one **^^Grey Knights^^** Reserves unit from your army using the Deep Strike ability. When doing so, you can set up that unit anywhere on the battlefield that is more than 6\" horizontally away from all enemy models (measure this distance as you would normally for the Deep Strike ability). Until the end of the turn that unit is not eligible to declare a charge.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Armoured Aegis (1CP)",
+                "id": "nflb-strat-deb83711708e",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One GREY KNIGHTS CHARAcTER model from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, your model has the Feel No Pain 4+ ability.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Psybolt Ammunition (1CP)",
+                "id": "nflb-strat-99ee0cf8cd0f",
+                "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One ^^**GREY KNIGHTS**^^ unit from your army that has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, improve the Armour Penetration characteristic of storm bolters equipped by models in your unit by 1.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Relentless Boarders (1CP)",
+                "id": "nflb-strat-0ef5d14f00e3",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Charge phase.\n\n**TARGET:** One ^^**GREY KNIGHTS**^^ unit from your army that has not been selected to charge this phase.\n\n**EFFECT:** Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Fell Back.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Sanctic Circle (2CP)",
+                "id": "nflb-strat-51c48690f1f2",
+                "description": "*Epic Deed Stratagem* (2CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One GREY KNIGHTS CHARAcTER or PALADIN SqUAD unit from your army.\n\n**EFFECT:** Select one objective marker within 9” of and visible to your unit. If that objective marker does not have any enemy models within range of it (excluding Battle-shocked models), your unit must take a Leadership test, subtracting 1 from the result if that objective marker is Secured by your opponent’s army. If that test is passed, that objective marker is no longer considered Secured by your opponent’s army and is Secured by your army.",
                 "hidden": false
               }
             ]
@@ -39978,6 +40242,24 @@
                 "id": "f384-6949-1926-d54d",
                 "description": "When a friendly **PALADIN SQUAD** unit is **selected to fight**, if the **S** of those attacks is lower than the **T** of the target, those attacks have +1 to **wound rolls**.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: A Threat Ended (1CP)",
+                "id": "nflb-strat-aa4f53155ad0",
+                "description": "*Argent Assault Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly PALADIN SQUAD unit is selected to fight.\n\n**TARGET:** That ^^**PALADIN SQUAD**^^ unit.\n\n**EFFECT:** Your unit’s melee attacks have [PRECISION].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Aura of Vengeance (1CP)",
+                "id": "nflb-strat-c859fdee7a30",
+                "description": "*Argent Assault Stratagem* (1CP)\n\n**WHEN:** Fight phase, when an enemy unit targets a friendly PALADIN SQUAD unit.\n\n**TARGET:** That ^^**PALADIN SQUAD**^^ unit.\n\n**EFFECT:** That enemy unit’s melee attacks have [HAZARDOUS].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Truesilver Aegis (1CP)",
+                "id": "nflb-strat-6b8330cd9ede",
+                "description": "*Argent Assault Stratagem* (1CP)\n\n**WHEN:** Any phase, when a friendly PALADIN SQUAD unit suffers a mortal wound.\n\n**TARGET:** That ^^**PALADIN SQUAD**^^ unit.\n\n**EFFECT:** Your unit has Feel No Pain 4+ against mortal wounds.",
+                "hidden": false
               }
             ]
           },
@@ -40078,6 +40360,24 @@
                 "id": "5ed8-b76b-eadc-a7a8",
                 "description": "When you select a unit to be **pinned** by a friendly **PURGATION SQUAD** unit’s **Righteous Persecution** ability, that enemy unit makes a **battle‑shock roll**, with -1 to that **battle‑shock roll**.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Focused Immolation (1CP)",
+                "id": "nflb-strat-fc4466b66dd8",
+                "description": "*Fires of Purgation Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly PURGATION SQUAD unit is selected to shoot.\n\n**TARGET:** That ^^**PURGATION SQUAD**^^ unit.\n\n**EFFECT:** Select one enemy unit. Your unit’s ranged attacks that target that unit have:\n\n▪ [DEVASTATING WOUNDS].\n▪ [SUSTAINED HITS 1].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Soul-Locked (1CP)",
+                "id": "nflb-strat-d303ba19278c",
+                "description": "*Fires of Purgation Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, when a friendly PURGATION SQUAD unit is selected to make a fall-back move.\n\n**TARGET:** That ^^**PURGATION SQUAD**^^ unit.\n\n**EFFECT:** That move does not prevent your unit from being eligible to shoot.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Spiritsear (1CP)",
+                "id": "nflb-strat-7a2e5641a789",
+                "description": "*Fires of Purgation Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly PURGATION SQUAD unit has shot.\n\n**TARGET:** That ^^**PURGATION SQUAD**^^ unit.\n\n**EFFECT:** Select one battle-shocked enemy unit hit by those attacks. That enemy unit suffers D3+1 mortal wounds.",
+                "hidden": false
               }
             ]
           },
@@ -40177,6 +40477,24 @@
                 "name": "Echojump",
                 "id": "c1ea-9cd3-5556-e2a3",
                 "description": "In your Shooting phase, when a friendly **INTERCEPTOR SQUAD** unit has shot, you can use this ability. If you do:\n- That unit <ins>cannot</ins> use its **Personal Teleporters** ability.\n- That unit can make a **surge move** of up to D6+1\".",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Blades from the Beyond (1CP)",
+                "id": "nflb-strat-6d213f767a5a",
+                "description": "*Immaterial Interdiction Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly INTERCEPTOR SQUAD unit that made a charge move this turn is selected to fight.\n\n**TARGET:** That ^^**INTERCEPTOR SQUAD**^^ unit.\n\n**EFFECT:** Your unit’s melee attacks have [LANCE].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: By Thought Alone (1CP)",
+                "id": "nflb-strat-cffa197c83bf",
+                "description": "*Immaterial Interdiction Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly INTERCEPTOR SQUAD unit starts an action.\n\n**TARGET:** That ^^**INTERCEPTOR SQUAD**^^ unit.\n\n**EFFECT:** That action does not prevent your unit from being eligible to shoot.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Responsive Displacement (1CP)",
+                "id": "nflb-strat-54e39e89f630",
+                "description": "*Immaterial Interdiction Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, when an enemy unit that was engaged with a friendly INTERCEPTOR SQUAD unit ends a fall-back move, if that ^^**INTERCEPTOR SQUAD**^^ unit is unengaged.\n\n**TARGET:** That ^^**INTERCEPTOR SQUAD**^^ unit.\n\n**EFFECT:** Your unit can make a normal move of up to D3+3\".",
                 "hidden": false
               }
             ]

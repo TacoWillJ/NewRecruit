@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 19012,
+    "revision": 19013,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -25266,6 +25266,24 @@
                     "id": "bda3-9533-2380-a4e1",
                     "description": "▪ When mustering your army, you can select a friendly Anathema Psykana Character model to be your ^^**WARLORD**^^.\n▪ Friendly Prosecutor SQUAD units have ^^**BATTLELINE**^^.\n▪ Friendly Anathema Psykana units have the following ability:\n**Creeping Dread (Aura):** In the Battle-shock step of your opponent’s Command phase, each enemy unit within 12\" of this unit that is a ^^**PSYKER**^^ unit/below starting strength makes a battle-shock roll, with -1 to that **battle-shock roll**.",
                     "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Anathema Blademastery (1CP)",
+                    "id": "nflb-strat-e758d0c4cf5b",
+                    "description": "*Null Maiden Vigil Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly Vigilator squad unit is selected to fight.\n\n**TARGET:** That ^^**VIGILATOR SQUAD**^^ unit.\n\n**EFFECT:** Your unit’s attacks have:\n\n▪ [Sustained Hits 1]\n▪ Or: [Lethal Hits].",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Psy-Chaff Volley (1CP)",
+                    "id": "nflb-strat-2d53984cbe46",
+                    "description": "*Null Maiden Vigil Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly Prosecutor squad unit has shot.\n\n**TARGET:** That ^^**PROSECUTOR SQUAD**^^ unit.\n\n**EFFECT:** Select one enemy unit hit by those attacks. That unit is **prosecuted** until the end of the turn:\n\n▪ Attacks that target a **prosecuted** unit have +1 **AP**.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Purgation Sweep (1CP)",
+                    "id": "nflb-strat-4d62666557b2",
+                    "description": "*Null Maiden Vigil Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly Witchseeker squad unit is selected to shoot.\n\n**TARGET:** That ^^**WITCHSEEKER SQUAD**^^ unit.\n\n**EFFECT:** Your unit’s [Torrent] attacks have:\n\n▪ +1 **A**.\n▪ Or: If those attacks target a ^^**PSYKER**^^/battle-shocked unit, +2 **A**.",
+                    "hidden": false
                   }
                 ]
               },
@@ -25351,6 +25369,18 @@
                     "id": "9eb2-2cdd-3df7-a94e",
                     "description": "In your Command phase, you can select one enemy unit to be a **dreadful foe** unit until the start of your next Command phase. Friendly ^^**Adeptus Custodes Character** models' attacks that target a **dreadful foe** unit have +1 to **wound rolls**.",
                     "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Duty Unto Death (1CP)",
+                    "id": "nflb-strat-18204ba4d2c4",
+                    "description": "*Auric Champions Stratagem* (1CP)\n\n**WHEN:** Fight phase, when an enemy unit targets a friendly Adeptus Custodes unit.\n\n**TARGET:** That ^^**ADEPTUS CUSTODES**^^ unit.\n\n**EFFECT:** When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if that model is a Character model:\n\n▪ On a 3+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Gilded Champion (1CP)",
+                    "id": "nflb-strat-739386f6bc27",
+                    "description": "*Auric Champions Stratagem* (1CP)\n\n**WHEN:** Any phase, when a friendly Adeptus Custodes Character model has used a (Once per battle, per unit) datasheet ability.\n\n**TARGET:** That ^^**ADEPTUS CUSTODES CHARACTER**^^ model.\n\n**EFFECT:** Your model can use that (Once per battle, per unit) datasheet ability one additional time, but not in the same phase.\n\n**RESTRICTIONS:** You cannot use this **stratagem** on the same ^^**ADEPTUS CUSTODES CHARACTER**^^ model more than once per battle.",
+                    "hidden": false
                   }
                 ]
               },
@@ -25429,6 +25459,24 @@
                     "id": "ddd9-c874-560d-1edf",
                     "description": "At the end of your opponent's Fight phase, if a friendly ^^**Adeptus Custodes Terminator**^^ unit is **unengaged**, you can place that unit in **strategic reserves**.",
                     "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Fury of the Emperor (1CP)",
+                    "id": "nflb-strat-7d3fce846814",
+                    "description": "*Lions of the Emperor Stratagem* (1CP)\n\n**WHEN:** Your Charge phase, when a friendly Adeptus Custodes Terminator unit that made an ingress move this turn is selected to declare a charge.\n\n**TARGET:** That ^^**ADEPTUS CUSTODES TERMINATOR**^^ unit.\n\n**EFFECT:** Your unit has +2 to charge rolls.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Unleash the Lions (1CP)",
+                    "id": "nflb-strat-6481c947886f",
+                    "description": "*Lions of the Emperor Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One friendly Adeptus Custodes Terminator unit that has 2+ models.\n\n**EFFECT:** One model remains in your unit (that model must be a ^^**CHARACTER**^^ model if your unit is an **attached** unit), and the remaining models in your unit are split into separate new units, each containing one model. These units (including your original unit) each have a **starting strength** of 1. Any ‘once per battle’ abilities your original unit has already used cannot be used again by the new units.\n\nThe new units do not have any of the persisting effects of your original unit (e.g. if your unit was selected as an enemy Blade Champion’s **mark**, only your original unit is that unit's **mark**). Models from your original unit that had lost any wounds do not regain any lost wounds, models with **enhancements** still have those **enhancements**, and if one of those models was your WARLORD, that model is still your ^^**WARLORD**^^.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Vigil Unending (2CP)",
+                    "id": "nflb-strat-b0d28de70f4f",
+                    "description": "*Lions of the Emperor Stratagem* (2CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly Adeptus Custodes Terminator unit.\n\n**TARGET:** That ^^**ADEPTUS CUSTODES TERMINATOR**^^ unit.\n\n**EFFECT:** Attacks that target your unit have -1 **D** until that enemy unit has attacked.",
+                    "hidden": false
                   }
                 ]
               },
@@ -25506,6 +25554,24 @@
                     "name": "Moritoi Ancients",
                     "id": "364e-dc9e-6d15-e3a8",
                     "description": "- While a friendly ^^**Adeptus Custodes Dreadnought**^^ unit is at **starting strength**, that unit has +2 OC.\n- While a friendly ^^**Adeptus Custodes Dreadnought**^^ unit is below **starting strength**, that unit's attacks can re-roll **hit rolls** of 1.\nWhile a friendly ^^**Adeptus Custodes Dreadnought**^^ unit is **below half-strength**, that unit's attacks can:\n- Re-roll **hit rolls** of 1.\n- Re-roll **wound rolls** of 1.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Honoured Interred (1CP)",
+                    "id": "nflb-strat-8cfad164556a",
+                    "description": "*Might of the Moritoi Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase.\n\n**TARGET:** One friendly Adeptus Custodes Dreadnought unit.\n\n**EFFECT:** Your unit has the following ability:\n**Honoured Interred (Aura):** Friendly Adeptus Custodes units within 6\" of this unit can re-roll hit rolls of 1.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Unceasing Onslaught (1CP)",
+                    "id": "nflb-strat-4a9e7fad6c01",
+                    "description": "*Might of the Moritoi Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, when a friendly Adeptus Custodes Dreadnought unit ends an advance move.\n\n**TARGET:** That ^^**ADEPTUS CUSTODES DREADNOUGHT**^^ unit.\n\n**EFFECT:**\n\n▪ Your unit’s ranged attacks have [Assault] until the end of the turn.\n▪ That move does not prevent your unit from being eligible to declare a charge.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Unstoppable Momentum (1CP)",
+                    "id": "nflb-strat-586a9f672520",
+                    "description": "*Might of the Moritoi Stratagem* (1CP)\n\n**WHEN:** Your Movement/Charge phase, when a friendly Adeptus Custodes Dreadnought unit is selected to move or declares a charge.\n\n**TARGET:** That ^^**ADEPTUS CUSTODES DREADNOUGHT**^^ unit.\n\n**EFFECT:** Your unit has Mobile.",
                     "hidden": false
                   }
                 ]
@@ -25599,6 +25665,42 @@
                     "id": "758f-0503-c9ac-db2f",
                     "description": "In the Fight phase, when a friendly ^^**Adeptus Custodes**^^ unit is **selected to fight**, that unit's melee attacks have:\n- [SUSTAINED HITS 1]\n- Or: [LETHAL HITS]",
                     "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: In Auramite Clad (1CP)",
+                    "id": "nflb-strat-6a44c72d8d54",
+                    "description": "*Guardians of the Throne Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly Adeptus Custodes unit (excluding Custodian Wardens units).\n\n**TARGET:** That ^^**ADEPTUS CUSTODES**^^ unit.\n\n**EFFECT:** Attacks that target your unit have -1 **AP** until that enemy unit has attacked.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Prime Target (1CP)",
+                    "id": "nflb-strat-a504d6e2a608",
+                    "description": "*Guardians of the Throne Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly Adeptus Custodes unit is selected to shoot.\n\n**TARGET:** That ^^**ADEPTUS CUSTODES**^^ unit.\n\n**EFFECT:** Your unit’s ranged attacks can:\n\n▪ Re-roll one hit roll.\n▪ Re-roll one wound roll.\n▪ Re-roll one damage roll.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Shield of Honour (1CP)",
+                    "id": "nflb-strat-3d0ae4fd5674",
+                    "description": "*Guardians of the Throne Stratagem* (1CP)\n\n**WHEN:** Start of the Fight phase.\n\n**TARGET:** One friendly Adeptus Custodes Infantry/Mounted unit.\n\n**EFFECT:** When an enemy model engaged with your unit selects targets, if that enemy model does not select your unit as the target of all of its attacks, that enemy model’s attacks have:\n\n▪ -1 to hit rolls.\n▪ -1 to wound rolls.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Superhuman Focus (1CP)",
+                    "id": "nflb-strat-32ee5aa69397",
+                    "description": "*Guardians of the Throne Stratagem* (1CP)\n\n**WHEN:** End of any phase.\n\n**TARGET:** One friendly Adeptus Custodes unit that is not readied.\n\n**EFFECT:** Your unit is **readied**.\n\n**RESTRICTIONS:** You cannot select the same unit as the target of this Stratagem more than once per battle round.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Swift As the Eagle (1CP)",
+                    "id": "nflb-strat-577005252770",
+                    "description": "*Guardians of the Throne Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Trusted Sentinel unit.\n\n**TARGET:** That ^^**TRUSTED SENTINEL**^^ unit.\n\n**EFFECT:** Your unit can make a normal move of up to D3+3\".",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Unlimited Endurance (1CP)",
+                    "id": "nflb-strat-d9d7cbcdba59",
+                    "description": "*Guardians of the Throne Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, when a friendly Adeptus Custodes unit ends an advance move.\n\n**TARGET:** That ^^**ADEPTUS CUSTODES**^^ unit.\n\n**EFFECT:** Until the end of the turn:\n\n▪ Your unit’s ranged attacks have [Assault].\n▪ That **advance move** does not prevent your unit from being eligible to declare a charge.",
+                    "hidden": false
                   }
                 ]
               },
@@ -25677,6 +25779,24 @@
                     "id": "b96e-763e-ecc7-e9eb",
                     "description": "While a friendly ^^**Trusted Sentinel**^^ unit is within range of an **objective**, that unit's attacks can re-roll **wound rolls** of 1.",
                     "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Avenge the Fallen (1CP)",
+                    "id": "nflb-strat-a0ed28df62d7",
+                    "description": "*Honoured Companions Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly Trusted Sentinel unit that is below starting strength is selected to fight.\n\n**TARGET:** That ^^**TRUSTED SENTINEL**^^ unit.\n\n**EFFECT:** Your unit’s melee attacks (excluding those made by Character models) have +2 **A**.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Emperor's Domain (1CP)",
+                    "id": "nflb-strat-733775312581",
+                    "description": "*Honoured Companions Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly Trusted Sentinel unit is selected to make a consolidation move.\n\n**TARGET:** That ^^**TRUSTED SENTINEL**^^ unit.\n\n**EFFECT:** You can select the objective **consolidation mode** for that **consolidation move**, regardless of that **consolidation move**’s Before Moving restrictions.\n\nThis means your unit can move out of engagement range with enemy units, provided it meets the conditions of the **objective consolidation mode**.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Swift As the Eagle (1CP)",
+                    "id": "nflb-strat-758eabeac2de",
+                    "description": "*Honoured Companions Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Trusted Sentinel unit.\n\n**TARGET:** That ^^**TRUSTED SENTINEL**^^ unit.\n\n**EFFECT:** Your unit can make a normal move of up to D3+3\".",
+                    "hidden": false
                   }
                 ]
               },
@@ -25754,6 +25874,24 @@
                     "name": "Flare Shields",
                     "id": "af31-35de-fdc6-1850",
                     "description": "Friendly ^^**Grav-Assault**^^ units have 4+ **InSv** against ranged attacks.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Advanced Stabilisers (1CP)",
+                    "id": "nflb-strat-e23632e11ee2",
+                    "description": "*Grav-Assault Force Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly grav-assault unit is selected to shoot.\n\n**TARGET:** That ^^**GRAV-ASSAULT**^^ unit.\n\n**EFFECT:** Your unit’s ranged attacks have [Assault].",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Inevitable Annihilation (1CP)",
+                    "id": "nflb-strat-e3b50d7eeda2",
+                    "description": "*Grav-Assault Force Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly grav-assault unit is selected to shoot.\n\n**TARGET:** That ^^**GRAV-ASSAULT**^^ unit.\n\n**EFFECT:** Your unit can ignore modifiers to your unit’s:\n\n▪ **BS**.\n▪ Hit rolls.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Victory Before Death (1CP)",
+                    "id": "nflb-strat-d553c1d3135b",
+                    "description": "*Grav-Assault Force Stratagem* (1CP)\n\n**WHEN:** Any phase, when a friendly grav-assault unit within range of an objective is destroyed.\n\n**TARGET:** That ^^**GRAV-ASSAULT**^^ unit. You can target that unit with this **stratagem** even though it is **destroyed**.\n\n**EFFECT:** Select one **objective** that:\n\n▪ Your unit was controlling when it was **destroyed**.\n▪ Has no enemy units (excluding ^^**AIRCRAFT**^^ units) within range of it.\nThat **objective** is secured.",
                     "hidden": false
                   }
                 ]
@@ -25859,6 +25997,24 @@
                         "id": "5b87-bb5a-0d26-0109",
                         "description": "While a friendly ^^**Adeptus Custodes**^^ unit (excluding ^^**Monster/Vehicle**^^ units) is within range of an objective, ranged attacks that target that unit with a S greater than that unit's T have -1 to **wound rolls**.\n\n**Favoured Ka'tah**: SALVUS\nAdditional Effect: Your unit's ranged attacks have +6\" R.",
                         "hidden": false
+                      },
+                      {
+                        "name": "Stratagem: Manoeuvre and Fire (1CP)",
+                        "id": "nflb-strat-21332d40433e",
+                        "description": "*Aquilan Shield Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, when a friendly Adeptus Custodes unit is selected to make a fall-back move.\n\n**TARGET:** That ^^**ADEPTUS CUSTODES**^^ unit.\n\n**EFFECT:** That move does not prevent your unit from being eligible to shoot/declare a charge.",
+                        "hidden": false
+                      },
+                      {
+                        "name": "Stratagem: Rapid Reactions (1CP)",
+                        "id": "nflb-strat-accc35e3a002",
+                        "description": "*Aquilan Shield Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, when an enemy unit ends a fall-back move.\n\n**TARGET:** One friendly Adeptus Custodes Infantry unit that was engaged with that enemy unit at the start of the phase.\n\n**EFFECT:** Your unit shoots using normal shooting, but while doing so your unit can only target that enemy unit.",
+                        "hidden": false
+                      },
+                      {
+                        "name": "Stratagem: Tip of the Talon (1CP)",
+                        "id": "nflb-strat-33a050978a9b",
+                        "description": "*Aquilan Shield Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly Adeptus Custodes unit is selected to shoot.\n\n**TARGET:** That ^^**ADEPTUS CUSTODES**^^ unit.\n\n**EFFECT:** Your unit’s ranged attacks that target an enemy unit within 9\" of your unit have +1 **S**.",
+                        "hidden": false
                       }
                     ]
                   },
@@ -25943,6 +26099,24 @@
                         "name": "Instruments of the Emperor's Wrath",
                         "id": "7a55-6e33-3670-9c81",
                         "description": "Friendly ^^**Adeptus Custodes**^^ units can re-roll **charge rolls**.\n\n**Favoured Ka'tah**: DACATARAI\nAdditional Effect: When an enemy unit **engaged** with your unit makes a **pile in/consolidation move**, -2\" from that **pile in/consolidation move**.",
+                        "hidden": false
+                      },
+                      {
+                        "name": "Stratagem: Golden Light of the Moiraides (2CP)",
+                        "id": "nflb-strat-3b0bd35acea8",
+                        "description": "*Dread Host Stratagem* (2CP)\n\n**WHEN:** Your Movement phase, when a friendly Adeptus Custodes unit is selected to make an ingress move.\n\n**TARGET:** That ^^**ADEPTUS CUSTODES**^^ Unit.\n\n**EFFECT:** Until the start of your next turn:\n\n▪ Attacks that target your unit have -1 to hit rolls.\n▪ Enemy units cannot target your unit with snap shooting attacks.",
+                        "hidden": false
+                      },
+                      {
+                        "name": "Stratagem: Lightning Wrath (1CP)",
+                        "id": "nflb-strat-d187b86a4011",
+                        "description": "*Dread Host Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly Adeptus Custodes unit is selected to make a pile-in move.\n\n**TARGET:** That ^^**ADEPTUS CUSTODES**^^ unit.\n\n**EFFECT:** When making that **pile-in move**, your unit can move up to D3+3\".",
+                        "hidden": false
+                      },
+                      {
+                        "name": "Stratagem: Preternatural Rapidity (1CP)",
+                        "id": "nflb-strat-0e75b1555e06",
+                        "description": "*Dread Host Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, when a friendly Adeptus Custodes unit ends an advance move.\n\n**TARGET:** That ^^**ADEPTUS CUSTODES**^^ unit.\n\n**EFFECT:** That **advance move** does not prevent your unit from being eligible to declare a charge.",
                         "hidden": false
                       }
                     ]
@@ -26029,6 +26203,24 @@
                         "id": "20ef-ce2b-28a6-67d0",
                         "description": "Friendly ^^**Adeptus Custodes**^^ units have **Fights First**.\n\n**Favoured Ka'tah**: CONSERVAI\nAdditional Effect: Until the end of the turn, being selected to make an **advance/fall-back move** does not prevent your unit from being **eligible to start an action**.",
                         "hidden": false
+                      },
+                      {
+                        "name": "Stratagem: Bearers of His Light (1CP)",
+                        "id": "nflb-strat-19686dfc7c86",
+                        "description": "*Emissaries Imperatus Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly Adeptus Custodes unit is selected to fight.\n\n**TARGET:** That ^^**ADEPTUS CUSTODES**^^ unit.\n\n**EFFECT:** Your unit’s melee attacks can ignore modifiers to hit rolls and wound rolls.",
+                        "hidden": false
+                      },
+                      {
+                        "name": "Stratagem: Selfless Service (1CP)",
+                        "id": "nflb-strat-6e0bd03c3ee5",
+                        "description": "*Emissaries Imperatus Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s Charge phase.\n\n**TARGET:** One friendly unengaged Adeptus Custodes unit within 6\" of an enemy unit. You can only select a ^^**VEHICLE**^^ unit if it is a ^^**CHARACTER**^^/^^**WALKER**^^ unit.\n\n**EFFECT:** Declare a charge with your unit:\n\n▪ When making the charge roll, if the result is greater than 6 (after modifiers), change it to 6.\n▪ When selecting charge targets, you can select any enemy units that are within 6\" of your unit and within the **maximum distance**.",
+                        "hidden": false
+                      },
+                      {
+                        "name": "Stratagem: Slayers of Nightmares (1CP)",
+                        "id": "nflb-strat-68e9ac1848d3",
+                        "description": "*Emissaries Imperatus Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly Adeptus Custodes unit is selected to fight.\n\n**TARGET:** That ^^**ADEPTUS CUSTODES**^^ unit.\n\n**EFFECT:** Your unit’s melee attacks that target a unit with a **T** greater than this unit’s **T** have +1 to wound rolls.",
+                        "hidden": false
                       }
                     ]
                   },
@@ -26113,6 +26305,24 @@
                         "name": "Magna Imperator",
                         "id": "4e0d-9757-de02-730b",
                         "description": "When a friendly ^^**Adeptus Custodes**^^ unit is selected to attack, that unit's attacks can:\n- Re-roll one **hit roll**.\n- Re-roll one **wound roll**.\n\n**Favoured Ka'tah**: RENDAX\nAdditional Effect: You can select one enemy ^^**Monster/Vehicle**^^ unit **engaged** with your unit and roll one D6:\n- On a 1-2, that enemy unit suffers 1 **mortal wound**.\n- On a 3-5, that enemy unit suffers D3 mortal wounds**.\n- On a 6, that enemy unit suffers 3 **mortal wounds**.",
+                        "hidden": false
+                      },
+                      {
+                        "name": "Stratagem: Impenetrable Bastion (1CP)",
+                        "id": "nflb-strat-4bdba8177a9e",
+                        "description": "*Emperor's Chosen Stratagem* (1CP)\n\n**WHEN:** End of your Movement phase.\n\n**TARGET:** One friendly Adeptus Custodes unit (excluding Monster/Vehicle units).\n\n**EFFECT:** Select one objective your unit is controlling. That **objective** is secured.",
+                        "hidden": false
+                      },
+                      {
+                        "name": "Stratagem: In Auramite Clad (1CP)",
+                        "id": "nflb-strat-8b787b83ef7c",
+                        "description": "*Emperor's Chosen Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly Adeptus Custodes unit (excluding Custodian Wardens units).\n\n**TARGET:** That ^^**ADEPTUS CUSTODES**^^ unit.\n\n**EFFECT:** Attacks that target your unit have -1 **AP** until that enemy unit has attacked.",
+                        "hidden": false
+                      },
+                      {
+                        "name": "Stratagem: Superhuman Focus (1CP)",
+                        "id": "nflb-strat-3b75b512250f",
+                        "description": "*Emperor's Chosen Stratagem* (1CP)\n\n**WHEN:** End of any phase.\n\n**TARGET:** One friendly Adeptus Custodes unit that is not readied.\n\n**EFFECT:** Your unit is **readied**.\n\n**RESTRICTIONS:** You cannot select the same unit as the target of this **stratagem** more than once per battle round.",
                         "hidden": false
                       }
                     ]
@@ -26199,6 +26409,24 @@
                         "id": "f693-707c-ec2e-a202",
                         "description": "While a friendly ^^**Adeptus Custodes**^^ unit (excluding ^^**Monster/Vehicle**^^ units) is within range of an **objective**, melee attacks that target that unit with a S greater than that unit's T have -1 to **wound rolls**.\n\n**Favoured Ka'tah**: KAPTARIS\nAdditional Effect: You can select one enemy unit **engaged** with your unit. That enemy unit must make a ^^**battle-shock roll**^^, with -1 to that ^^**battle-shock roll**^^. You cannot select the same enemy unit for this effect more than once per phase.",
                         "hidden": false
+                      },
+                      {
+                        "name": "Stratagem: Grim Responsibility (1CP)",
+                        "id": "nflb-strat-b59e8171f7e2",
+                        "description": "*Shadowkeepers Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly Adeptus Custodes Infantry unit is selected to fight.\n\n**TARGET:** That ^^**ADEPTUS CUSTODES**^^ unit.\n\n**EFFECT:** Your unit’s melee attacks have [Lethal Hits: Character/Monster].",
+                        "hidden": false
+                      },
+                      {
+                        "name": "Stratagem: Indomitable Guardians (1CP)",
+                        "id": "nflb-strat-420436a72275",
+                        "description": "*Shadowkeepers Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Fight phase, when an enemy unit has fought.\n\n**TARGET:** One friendly Adeptus Custodes unit that is within range of an objective and is eligible to fight.\n\n**EFFECT:** Your unit has Fights First and must be the next unit you select to fight.",
+                        "hidden": false
+                      },
+                      {
+                        "name": "Stratagem: No Escape (2CP)",
+                        "id": "nflb-strat-6f20b55e5b75",
+                        "description": "*Shadowkeepers Stratagem* (2CP)\n\n**WHEN:** Your opponent’s Movement phase, when an enemy unit ends a fall-back move.\n\n**TARGET:** One friendly unengaged Adeptus Custodes Infantry unit that is within 6\" of that enemy unit.\n\n**EFFECT:** Declare a charge with your unit. When selecting charge targets, you can only select enemy units that made a **fall-back move** this phase and are within the **maximum distance**.",
+                        "hidden": false
                       }
                     ]
                   },
@@ -26283,6 +26511,24 @@
                         "name": "Talon Sortie",
                         "id": "c39a-0ba0-0c34-84ee",
                         "description": "When a friendly Adeptus Custodes unit makes a fall-back move, that **fall-back move** does not prevent that unit from being eligible to charge.\n\n**Favoured ka’tah:** Calistus\n**Additional Effect:** Your unit has +2\" **M**.",
+                        "hidden": false
+                      },
+                      {
+                        "name": "Stratagem: At Spear's Length (1CP)",
+                        "id": "nflb-strat-04f1d825a231",
+                        "description": "*Solar Watch Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, when a friendly Adeptus Custodes unit is selected to make a fall-back move.\n\n**TARGET:** That ^^**ADEPTUS CUSTODES**^^ unit.\n\n**EFFECT:** That **fall-back move** does not prevent your unit from being eligible to shoot.",
+                        "hidden": false
+                      },
+                      {
+                        "name": "Stratagem: Gravimetric Grenade (1CP)",
+                        "id": "nflb-strat-791dee3a56a7",
+                        "description": "*Solar Watch Stratagem* (1CP)\n\n**WHEN:** Start of your opponent’s Charge phase.\n\n**TARGET:** One friendly unengaged Adeptus Custodes unit.\n\n**EFFECT:** Select one visible enemy unit within 12\" of your unit. When that enemy unit declares a charge, that enemy unit has -1 to charge rolls.",
+                        "hidden": false
+                      },
+                      {
+                        "name": "Stratagem: Inexorable (1CP)",
+                        "id": "nflb-strat-9f16bfc3ee35",
+                        "description": "*Solar Watch Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, when a friendly Adeptus Custodes unit is selected to move.\n\n**TARGET:** That ^^**ADEPTUS CUSTODES**^^ unit.\n\n**EFFECT:** Until the end of the turn, your unit can ignore modifiers to your unit’s:\n\n▪ **M**.\n▪ Advance rolls and charge rolls.",
                         "hidden": false
                       }
                     ]

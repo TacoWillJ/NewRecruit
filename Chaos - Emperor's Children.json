@@ -7,7 +7,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 31,
     "library": false,
-    "revision": 14007,
+    "revision": 14008,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -18504,6 +18504,42 @@
                     "id": "26e3-58c8-a7f2-9697",
                     "description": "Emperor’s Children Character units from your army can ignore any or all modifiers to their Move characteristic and any or all modifiers to Advance and Charge rolls made for them.\n\nAt the start of the battle, your ^^**WARLORD**^^’s unit is your army’s Favoured Champions. The first time in each player’s turn that an ^^**EMPEROR’S CHILDREN CHARACTER**^^ unit from your army destroys an enemy unit, after resolving all of its attacks, that ^^**CHARACTER**^^ unit becomes your army’s new Favoured Champions, replacing the old one.\n\nEach time a model in your army’s Favoured Champions unit makes an attack, you can re-roll the Wound roll.",
                     "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Beautiful Death (1CP)",
+                    "id": "nflb-strat-813eb5881588",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Emperor’s Children Character unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 to the result if your unit is your army’s Favoured Champions. On a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Devoted Duellists (1CP)",
+                    "id": "nflb-strat-2afb8a8a4baf",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Fight phase.\n\n**TARGET:** One or more Emperor’s Children Character units from your army that have not been selected to fight this phase.\n\n**EFFECT:** Select one enemy unit. Until the end of the phase, melee weapons equipped by models in those ^^**CHARACTER**^^ units have the [SUSTAINED HITS 1] ability while targeting that enemy unit.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Diabolic Majesty (1CP)",
+                    "id": "nflb-strat-d034c6683f03",
+                    "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase, just after an Emperor’s Children Character unit becomes your army’s Favoured Champions.\n\n**TARGET:** That ^^**EMPEROR’S CHILDREN**^^ unit.\n\n**EFFECT:** Each enemy unit within 6\" of your unit must take a Battle-shock test, subtracting 1 from the result.\n\n**RESTRICTIONS:** You can only use this Stratagem once per battle round.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Heightened Jealousy (1CP)",
+                    "id": "nflb-strat-0b392d6b7cc6",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase, just after an Emperor’s Children Character unit becomes your army’s Favoured Champions, or just after your army’s Favoured Champions unit destroys an enemy unit.\n\n**TARGET:** Your army’s Favoured Champions unit.\n\n**EFFECT:** Until the end of the phase, each time a model in an ^^**EMPEROR’S CHILDREN CHARACTER**^^ unit from your army that is not your army’s Favoured Champions makes an attack, add 1 to the Strength characteristic of that attack.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Refusal to Be Outdone (1CP)",
+                    "id": "nflb-strat-a0dc8cda316b",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Charge phase, when a friendly EMPEROR’S CHILDREN CHARACTER unit within 12\" of an engaged enemy unit declares a charge.\n\n**TARGET:** That ^^**EMPEROR’S CHILDREN CHARACTER**^^ unit.\n\n**EFFECT:** Your unit can re-roll charge rolls. Your unit must end that charge move engaged with one or more of those enemy units.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Vengeful Surge (1CP)",
+                    "id": "nflb-strat-08d30c3d642f",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged EMPEROR’S CHILDREN CHARACTER unit this phase has shot.\n\n**TARGET:** That ^^**EMPEROR’S CHILDREN CHARACTER**^^ unit.\n\n**EFFECT:** Your unit can make a surge move of up to D6\". If your unit is not your army’s Favoured Champions, you can re-roll the dice to determine the distance of that **surge move**.",
+                    "hidden": false
                   }
                 ]
               },
@@ -18576,6 +18612,42 @@
                     "id": "39f0-3f81-55b0-5da6",
                     "description": "Each time an Emperor’s Children unit from your army is selected to fight, if it made a Charge move this turn, select one of the abilities below. While resolving those attacks, melee weapons equipped by models in that unit have that ability:\n\n▪ [LETHAL HITS]\n▪ [SUSTAINED HITS 1]",
                     "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Cruel Bladesman (1CP)",
+                    "id": "nflb-strat-ae77f8e3b18a",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Fight phase.\n\n**TARGET:** One Emperor’s Children unit from your army that made a Charge move this turn and has not been selected to fight this phase.\n\n**EFFECT:** Until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by models in your unit by 1.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Cut Down the Weak (2CP)",
+                    "id": "nflb-strat-8b2db93582f1",
+                    "description": "*Strategic Ploy Stratagem* (2CP)\n\n**WHEN:** Your opponent’s Movement phase, just after an enemy unit Falls Back.\n\n**TARGET:** One Emperor’s Children unit from your army (you can only select a Vehicle if it is a Walker) that is within 6\" of that enemy unit and would be eligible to declare a charge against that enemy unit if it were your Charge phase.\n\n**EFFECT:** Your unit can declare a charge. When doing so, you must select that enemy unit as a target of that charge, and your unit does not receive a Charge bonus this turn.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Death Ecstasy (2CP)",
+                    "id": "nflb-strat-7ab8ee7552a3",
+                    "description": "*Strategic Ploy Stratagem* (2CP)\n\n**WHEN:** Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Emperor’s Children unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Deft Parry (1CP)",
+                    "id": "nflb-strat-f24eb10a6db1",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Emperor’s Children unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Incessant Violence (1CP)",
+                    "id": "nflb-strat-e2b865c118fd",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Fight phase, just before an Emperor’s Children unit from your army Consolidates.\n\n**TARGET:** That ^^**EMPEROR’S CHILDREN**^^ unit.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes a Consolidation move, it can move up to 6\" instead of up to 3\", provided your unit ends that Consolidation move within Engagement Range of one or more enemy units.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Terrifying Spectacle (1CP)",
+                    "id": "nflb-strat-3e34a91516a6",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Command phase.\n\n**TARGET:** One Emperor’s Children unit from your army that made a Charge move in the previous turn and destroyed one or more enemy units in the previous Fight phase.\n\n**EFFECT:** Each enemy unit within 6\" of your unit must take a Battle-shock test, subtracting 1 from that test if they are Below Half-strength. Enemy units affected by this Stratagem do not need to take any other Battle-shock tests in the same phase.",
+                    "hidden": false
                   }
                 ]
               },
@@ -18647,6 +18719,42 @@
                     "name": "Mechanised Murder",
                     "id": "543c-c7fe-bd85-793c",
                     "description": "Each time an ^^**Emperor's Children^^** model from your army makes an attack, if it is a ^^**Transport^^** model or disembarked from a ^^**Transport^^** this turn, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Advance and Claim (1CP)",
+                    "id": "nflb-strat-2601d9064637",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One Emperor’s Children Transport from your army that has one or more Tormentors units embarked within it (excluding Battle-shocked units).\n\n**EFFECT:** Select one objective marker you control that your ^^**TRANSPORT**^^ is within range of. That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Ceaseless Onslaught (1CP)",
+                    "id": "nflb-strat-a368d8b65c9f",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Charge phase.\n\n**TARGET:** One Emperor’s Children unit from your army that disembarked from a Transport that made a Normal move this turn.\n\n**EFFECT:** Your ^^**EMPEROR’S CHILDREN**^^ unit is treated as having made an assault disembark move (Core Rules, 18.06) for that disembarkation.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Dynamic Breakthrough (1CP)",
+                    "id": "nflb-strat-c6b35360484a",
+                    "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Your Movement phase.\n\n**TARGET:** One Emperor’s Children Vehicle unit from your army that has not been selected to move this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes a move, it can move through enemy models (excluding ^^**MONSTERS**^^ and ^^**VEHICLES**^^). When doing so, it can move within Engagement Range of such models but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Onto the Next (1CP)",
+                    "id": "nflb-strat-d02830de03a0",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** End of the Fight phase.\n\n**TARGET:** One EMPEROR’S CHILDREN unit from your army that destroyed an enemy unit this phase, and one friendly TRANSPORT it is able to embark within.\n\n**EFFECT:** If your ^^**EMPEROR’S CHILDREN**^^ unit is wholly within 6\" of that ^^**TRANSPORT**^^, it can embark within it. Your unit can embark within that ^^**TRANSPORT**^^ in a turn it disembarked from a ^^**TRANSPORT**^^.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Outflanking Strike (1CP)",
+                    "id": "nflb-strat-5dfc8f1210ed",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s Fight phase.\n\n**TARGET:** One Emperor’s Children Transport from your army, or up to two Emperor’s Children Dedicated Transports from your army.\n\n**EFFECT:** For each of those ^^**TRANSPORTS**^^ wholly within 9\" of one or more battlefield edges, remove it from the battlefield and place it into Strategic Reserves.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Reactive Disembarkation (1CP)",
+                    "id": "nflb-strat-12499f5b1714",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Emperor’s Children Transport from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** One Emperor’s Children unit embarked within your ^^**TRANSPORT**^^ can disembark. When doing so, models in that unit can be set up anywhere on the battlefield wholly within 6\" of that ^^**TRANSPORT**^^ and not within Engagement Range of one or more enemy units.",
                     "hidden": false
                   }
                 ]
@@ -18734,6 +18842,42 @@
                     "id": "2aec-b6cb-9185-ff51",
                     "description": "At the start of the battle round, if your ^^**WARLORD**^^ is on the battlefield, you must pledge a number to Slaanesh representing how many enemy units will be destroyed this battle round. At the end of the battle round, if the number of enemy units destroyed this battle round is greater than or equal to your pledge, you gain a number of Pact points equal to your pledge. Otherwise, you do not gain any Pact points this battle round and your ^^**WARLORD**^^ model suffers D3 mortal wounds.\n\nEmperor’s Children units from your army gain a bonus depending on how many Pact points you have gained during the battle, as shown below (these are all cumulative).\n\n**PACT POINTS****BONUS****1+**Each time a model in this unit makes an attack, re-roll a **Hit roll** of 1.**3+**Each time a model in this unit makes an attack, re-roll a **Wound roll** of 1.**5+**Melee weapons equipped by models in this unit have the [LETHAL HITS] and [SUSTAINED HITS 1] abilities.**7+**Each time a model in this unit makes an attack, a Critical Hit is scored on an unmodified **Hit roll** of 5+.",
                     "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Armour of Abhorrence (1CP)",
+                    "id": "nflb-strat-4245e9ac11f8",
+                    "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Emperor’s Children unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the attacking unit has finished making its attacks, each time an attack targets a model in your unit, worsen the Armour Penetration characteristic of that attack by 1.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Embrace the Pain (1CP)",
+                    "id": "nflb-strat-6adb2649600e",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Start of the Fight phase.\n\n**TARGET:** One Emperor’s Children Infantry unit from your army.\n\n**EFFECT:** Until the end of the phase, each time an enemy model within Engagement Range of your unit selects targets, it must select your unit as the target of its attacks.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Martial Perfection (1CP)",
+                    "id": "nflb-strat-2d5c0593554b",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Fight phase.\n\n**TARGET:** One Emperor’s Children unit from your army that has not been selected to fight this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Hit roll.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Protection of the Dark Prince (1CP)",
+                    "id": "nflb-strat-a9717c07c22b",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Any phase, just after a mortal wound or attack is allocated to a model in an Emperor’s Children unit from your army.\n\n**TARGET:** That ^^**EMPEROR’S CHILDREN**^^ unit.\n\n**EFFECT:** Until the end of the phase, models in your unit have the Feel No Pain 6+ ability, and the Feel No Pain 4+ ability against mortal wounds.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Unbound Arrogance (1CP)",
+                    "id": "nflb-strat-a5a980e8134c",
+                    "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase, just after an Emperor’s Children unit from your army destroys an enemy unit.\n\n**TARGET:** That ^^**EMPEROR’S CHILDREN**^^ unit.\n\n**EFFECT:** Increase your pledge to Slaanesh by 1.\n\n**RESTRICTIONS:** You can only use this Stratagem once per battle round.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Unshakeable Opponents (1CP)",
+                    "id": "nflb-strat-9eb7767869e5",
+                    "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Command phase.\n\n**TARGET:** One Emperor’s Children unit from your army.\n\n**EFFECT:** Until the end of the turn, each time a model in your unit makes an attack, you can ignore any or all modifiers to the following: that attack’s Ballistic Skill or Weapon Skill characteristic; the Hit roll; the Wound roll.",
+                    "hidden": false
                   }
                 ]
               },
@@ -18805,6 +18949,42 @@
                     "name": "Quicksilver Grace",
                     "id": "f70e-ecaa-833d-bbb7",
                     "description": "You can re-roll Advance rolls made for **^^Emperor's Children^^** units from your army.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Capricious Reactions (1CP)",
+                    "id": "nflb-strat-51ff63084328",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Emperor’s Children unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Combat Stimms (2CP)",
+                    "id": "nflb-strat-a6df4b477c97",
+                    "description": "*Battle Tactic Stratagem* (2CP)\n\n**WHEN:** Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Emperor’s Children iNFANTRY unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, each time an attack targets your unit, subtract 1 from the Wound roll.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Cruel Raiders (1CP)",
+                    "id": "nflb-strat-6695bb3387be",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s Fight phase.\n\n**TARGET:** One Emperor’s Children unit from your army that is wholly within 9\" of one or more battlefield edges and not within 3\" horizontally of one or more enemy units.\n\n**EFFECT:** Remove your unit from the battlefield and place it into Strategic Reserves.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Dark Vigour (1CP)",
+                    "id": "nflb-strat-daa26a6f3192",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.\n\n**TARGET:** One Emperor’s Children unit from your army (excluding Beasts and Vehicles) that is within 8\" of the enemy unit that just ended that move.\n\n**EFFECT:** Your unit can make a Normal move of up to 6\".",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Honour the Prince (1CP)",
+                    "id": "nflb-strat-f713a207e132",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Movement phase.\n\n**TARGET:** One Emperor’s Children Infantry unit from your army that has not been selected to move this phase.\n\n**EFFECT:** Until the end of the phase, if your unit Advances, do not make an Advance roll. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Violent Excess (1CP)",
+                    "id": "nflb-strat-935231a5aff5",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Fight phase.\n\n**TARGET:** One Emperor’s Children unit from your army that has not been selected to fight this phase.\n\n**EFFECT:** Until the end of the phase, melee weapons equipped by models in your unit have the [SUSTAINED HITS 1] ability.",
                     "hidden": false
                   }
                 ]
@@ -18897,6 +19077,42 @@
                     "id": "079a-b3a3-72ce-f4de",
                     "description": "▪ While an Emperor’s Children unit from your army is within 6\" of one or more friendly Legions of Excess units, it is Empowered.\n▪ While a ^^**LEGIONS OF EXCESS**^^ unit from your army is within 6\" of one or more friendly ^^**EMPEROR’S CHILDREN**^^ units, it is Empowered.\n\nWhile a unit from your army is Empowered, weapons equipped by models in that unit have the [sustained hits 1] ability. If such a weapon already has that ability, each time an attack is made with that weapon, an unmodified Hit roll of 5+ scores a Critical Hit.\n\nLEGIONS OF EXCESS\nYou can include Legions of Excess units in your army, even though they do not have the ^^**EMPEROR’S CHILDREN**^^ Faction keyword. The combined points cost of such units you can include in your army is:\n\n▪ **Incursion:** Up to 500 pts\n▪ **Strike Force:** Up to 1000 pts\n▪ **Onslaught:** Up to 1500 pts\nNo ^^**LEGIONS OF EXCESS**^^ models from your army can be your ^^**WARLORD**^^.",
                     "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Dark Apparitions (2CP)",
+                    "id": "nflb-strat-d76a13d634e2",
+                    "description": "*Strategic Ploy Stratagem* (2CP)\n\n**WHEN:** End of your opponent’s Fight phase.\n\n**TARGET:** One Daemonettes unit from your army that is not within Engagement Range of one or more enemy units.\n\n**EFFECT:** Remove your unit from the battlefield and place it into Strategic Reserves. If it arrives back on the battlefield in the Reinforcements step of your next Movement phase using the Deep Strike ability, it can be set up anywhere that is more than 6\" horizontally away from all enemy units (instead of more than 8\"), provided it is also set up wholly within 8\" of one or more friendly Emperor’s Children units.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Ecstatic Slaughter (1CP)",
+                    "id": "nflb-strat-273c1a6ee946",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Fight phase, just after a ^^**LEGIONS OF EXCESS**^^ unit from your army destroys an enemy unit.\n\n**TARGET:** That Legions OF Excess unit and one friendly Emperor’s Children unit within 6\" of it that is not within Engagement Range of one or more enemy units.\n\n**EFFECT:** Your ^^**EMPEROR’S CHILDREN**^^ unit can declare a charge. If it does so and it has already been selected to fight this phase, it cannot fight again this phase.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Sustained by Agony (1CP)",
+                    "id": "nflb-strat-723538d1436d",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Fight phase, just after an Emperor’s Children unit from your army destroys an enemy unit.\n\n**TARGET:** That ^^**EMPEROR’S CHILDREN**^^ unit.\n\n**EFFECT:** Select one friendly Legions of Excess unit within 6\" of your unit. One model in that ^^**LEGIONS OF EXCESS**^^ unit recovers up to 3 lost wounds or, if it is a Daemonettes unit, return upto D3+3 destroyed models to it instead.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Sycophantic Surge (1CP)",
+                    "id": "nflb-strat-d8ed085d7b45",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Charge phase.\n\n**TARGET:** One LEGIONS OF EXCESS unit from your army.\n\n**EFFECT:** Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced or Fell Back, provided at least one of the targets of that charge is within Engagement Range of one or more Emperor’s Children units from your army.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Uncanny Reactions (1CP)",
+                    "id": "nflb-strat-2a03894ecb6d",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Slaanesh unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Violent Crescendo (2CP)",
+                    "id": "nflb-strat-57fdc57b281d",
+                    "description": "*Strategic Ploy Stratagem* (2CP)\n\n**WHEN:** Fight phase.\n\n**TARGET:** One Slaanesh Beasts, Slaanesh Infantry or SLAANESH Mounted unit from your army that has not been selected to fight this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\". When doing so, it does not need to end that move closer to the closest enemy model, provided it ends that move as close as possible to the closest enemy unit.",
+                    "hidden": false
                   }
                 ]
               },
@@ -18975,6 +19191,42 @@
                     "id": "9a13-8599-a4b7-272f",
                     "description": "Once per battle round, when you target a ^^**Fulgrim^^** unit from your army with the Sinuous Breach or Prideful Superiority Stratagem, you can reduce the CP cost of that use of that Stratagem by 1CP.",
                     "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Catalytic Stimulus (1CP)",
+                    "id": "nflb-strat-2ea3eb6d5342",
+                    "description": "*Court of the Phoenician Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an enemy unit has shot.\n\n**TARGET:** One EMPEROR’S CHILDREN unit from your army that lost one or more wounds as a result of those attacks.\n\n**EFFECT:** Your unit can make a surge move of up to D6\".",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Close-Quarters Excruciation (1CP)",
+                    "id": "nflb-strat-70de359b34df",
+                    "description": "*Court of the Phoenician Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One Emperor’s Children unit from your army that has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, each time an ^^**EMPEROR’S CHILDREN**^^ model in your unit makes an attack that targets an eligible unit within 12\", improve the Strength and Armour Penetration characteristics of that attack by 1.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Contemptuous Disregard (1CP)",
+                    "id": "nflb-strat-4f38f657b9d3",
+                    "description": "*Court of the Phoenician Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase.\n\n**TARGET:** One Emperor’s Children unit from your army.\n\n**EFFECT:** Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the Wound roll.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Euphoric Inspiration (1CP)",
+                    "id": "nflb-strat-d288f19f355c",
+                    "description": "*Court of the Phoenician Stratagem* (1CP)\n\n**WHEN:** Your Charge phase.\n\n**TARGET:** One Emperor’s Children Daemon unit from your army.\n\n**EFFECT:** Until the end of the phase, you can re-roll Charge rolls for friendly Emperor’s Children units within 6\" of your unit.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Prideful Superiority (2CP)",
+                    "id": "nflb-strat-62f4ae1eee62",
+                    "description": "*Court of the Phoenician Stratagem* (2CP)\n\n**WHEN:** Fight phase.\n\n**TARGET:** One Emperor’s Children unit from your army that has not been selected to fight this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack that targets a ^^**CHARACTER**^^ unit, you can re-roll the Hit roll and you can re-roll the Wound roll.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Sinuous Breach (1CP)",
+                    "id": "nflb-strat-e23f083a39e4",
+                    "description": "*Court of the Phoenician Stratagem* (1CP)\n\n**WHEN:** Your Movement phase or your Charge phase.\n\n**TARGET:** One Emperor’s Children Daemon unit from your army that has not been selected to move or charge this phase.\n\n**EFFECT:** Until the end of the phase, each time your unit makes a Normal, Advance or Charge move, it can move horizontally through terrain features.",
+                    "hidden": false
                   }
                 ]
               },
@@ -19046,6 +19298,24 @@
                     "name": "Eager to Kill",
                     "id": "a036-6dda-95b7-e7ec",
                     "description": "When a friendly **EMPEROR’S CHILDREN TERMINATOR** unit is set up, that unit has +1 to **charge rolls** until the end of the turn.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Delight in Agony (1CP)",
+                    "id": "nflb-strat-68d1daab5481",
+                    "description": "*Elegant Brutes Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly EMPEROR’S CHILDREN TERMINATOR unit.\n\n**TARGET:** That ^^**EMPEROR’S CHILDREN TERMINATOR**^^ unit.\n\n**EFFECT:** Attacks that target your unit with a **S** greater than your unit’s **T** have -1 to wound rolls.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Psychedelic Soulflame (1CP)",
+                    "id": "nflb-strat-d6cf3d57c8d9",
+                    "description": "*Elegant Brutes Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase, when a friendly EMPEROR’S CHILDREN TERMINATOR unit is selected to attack.\n\n**TARGET:** That ^^**EMPEROR’S CHILDREN TERMINATOR**^^ unit\n\n**EFFECT:** Your unit’s attacks have +2 **S**.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Warp Plunge (1CP)",
+                    "id": "nflb-strat-7dd3135570db",
+                    "description": "*Elegant Brutes Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s Fight phase.\n\n**TARGET:** One friendly unengaged EMPEROR’S CHILDREN TERMINATOR unit.\n\n**EFFECT:** Place your unit in strategic reserves.",
                     "hidden": false
                   }
                 ]
@@ -19119,6 +19389,24 @@
                     "id": "f9b1-917a-e199-5a16",
                     "description": "When a friendly EMPEROR’S CHILDREN BATTLELINE unit is selected to make an advance/fall‑back move, that unit's BATTLELINE models' attacks have [SUSTAINED HITS 1] until the end of the turn.",
                     "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Absolute Sensory Overload (1CP)",
+                    "id": "nflb-strat-44ffffcc78b4",
+                    "description": "*Frenzied Host Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly EMPEROR’S CHILDREN BATTLELINE unit is selected to shoot.\n\n**TARGET:** That ^^**EMPEROR’S CHILDREN BATTLELINE**^^ unit.\n\n**EFFECT:** Those ranged attacks do not prevent your unit from being hidden.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Agonised Cacophony (1CP)",
+                    "id": "nflb-strat-2cffbb31e996",
+                    "description": "*Frenzied Host Stratagem* (1CP)\n\n**WHEN:** Start of your Shooting phase.\n\n**TARGET:** One friendly EMPEROR’S CHILDREN BATTLELINE unit.\n\n**EFFECT:** Select one visible enemy unit within 12\" of your unit. That enemy unit has +6\" detection range.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Possessive Mania (1CP)",
+                    "id": "nflb-strat-7299c40d3b11",
+                    "description": "*Frenzied Host Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly EMPEROR’S CHILDREN BATTLELINE unit within range of an objective.\n\n**TARGET:** That ^^**EMPEROR’S CHILDREN BATTLELINE**^^ unit.\n\n**EFFECT:** Attacks that target your unit have -1 **AP** until that enemy unit has attacked.",
+                    "hidden": false
                   }
                 ]
               },
@@ -19190,6 +19478,24 @@
                     "name": "Entitled to Victory",
                     "id": "44e2-0378-2a0c-48c1",
                     "description": "Friendly **FLAWLESS BLADES** units have **Fights First**.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Honour Is for Fools (1CP)",
+                    "id": "nflb-strat-0f0fbbe5d205",
+                    "description": "*Spectacle of Slaughter Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly FLAWLESS BLADES unit is selected to fight.\n\n**TARGET:** That ^^**FLAWLESS BLADES**^^ unit.\n\n**EFFECT:** Your unit’s melee attacks have [PRECISION].",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Intoxicated by Triumph (1CP)",
+                    "id": "nflb-strat-29d710d334b5",
+                    "description": "*Spectacle of Slaughter Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, when an enemy unit that was engaged with a friendly FLAWLESS BLADES unit ends a fall-back move, if that ^^**FLAWLESS BLADES**^^ unit is unengaged.\n\n**TARGET:** That ^^**FLAWLESS BLADES**^^ unit.\n\n**EFFECT:** Your unit can make a normal move of up to D3+3\".",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Single-Minded Strike (1CP)",
+                    "id": "nflb-strat-f58db6cb67a8",
+                    "description": "*Spectacle of Slaughter Stratagem* (1CP)\n\n**WHEN:** Your Charge phase, when a friendly FLAWLESS BLADES unit starts a charge move.\n\n**TARGET:** That ^^**FLAWLESS BLADES**^^ unit.\n\n**EFFECT:** Your unit can move through models (excluding ^^**MONSTER/VEHICLE**^^ models).",
                     "hidden": false
                   }
                 ]

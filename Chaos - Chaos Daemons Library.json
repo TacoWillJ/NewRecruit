@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 21005,
+    "revision": 21006,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -2392,6 +2392,44 @@
                     "targetId": "877e-cc0c-8a1d-be46",
                     "type": "rule"
                   }
+                ],
+                "rules": [
+                  {
+                    "name": "Stratagem: Corrupt Realspace (1CP)",
+                    "id": "nflb-strat-9024dfe1cb8a",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Start of any Command phase.\n\n**TARGET:** One ^^**LEGIONES DAEMONICA**^^ unit from your army that is within range of an objective marker you control.\n\n**EFFECT:** That objective marker is said to be Corrupted and remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of any turn. In addition, while an objective marker is Corrupted and under your control, the area of the battlefield within 6\" of that objective marker is considered to be within your army’s Shadow of Chaos. ",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Daemonic Invulnerability (1CP)",
+                    "id": "nflb-strat-b79790cfc0d4",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One ^^**LEGIONES DAEMONICA**^^ unit from your army that was selected as the target of one or more of that enemy unit’s attacks.\n\n**EFFECT:** Until the end of the phase, each time an invulnerable saving throw is made for a model in your unit, re-roll a saving throw of 1.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Denizens of the Warp (1CP)",
+                    "id": "nflb-strat-237dd17cd3c9",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase.\n\n**TARGET:** One ^^**LEGIONES DAEMONICA**^^ unit from your army that is arriving using the Deep Strike ability this phase.\n\n**EFFECT:** Your unit can be set up anywhere on the battlefield that is more than 6\" horizontally away from all enemy models.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Draught of Terror (1CP)",
+                    "id": "nflb-strat-80f9cd9cc326",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase.\n\n**TARGET:** One ^^**LEGIONES DAEMONICA**^^ unit from your army that has not been selected to shoot or fight this phase.\n\n**EFFECT:** Until the end of the phase, improve the Armour Penetration characteristic of weapons equipped by models in that unit by 1. In addition, until the end of the phase, each time such a weapon targets a unit that is Battle-shocked, you can re-roll the Wound roll.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: The Realm of Chaos (1CP)",
+                    "id": "nflb-strat-ec75bf24ed56",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s turn.\n\n**TARGET:** Up to two LEGIONES DAEMONICA units from your army that are within your army’s Shadow of Chaos, or one other ^^**LEGIONES DAEMONICA**^^ unit from your army.\n\n**EFFECT:**\n\n▪ Place your unit in strategic reserves.\n▪ Your unit must make an ingress move in your next Movement phase (including in your first turn).\n\n**RESTRICTION:** You cannot target units that are within Engagement Range of one or more enemy units with this Stratagem.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Warp Surge (1CP)",
+                    "id": "nflb-strat-294c190c88d7",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Charge phase.\n\n**TARGET:** One ^^**LEGIONES DAEMONICA**^^ unit from your army that is within your army’s Shadow of Chaos.\n\n**EFFECT:** Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced.",
+                    "hidden": false
+                  }
                 ]
               },
               {
@@ -2462,6 +2500,42 @@
                     "name": "Beguiling Aura",
                     "id": "39be-93e1-e33d-c052",
                     "description": "LEGIONES DAEMONICA SLAANESH units from your army are eligible to declare a charge in a turn in which they Fell Back.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Archagonists (2CP)",
+                    "id": "nflb-strat-dfd357e9ebd8",
+                    "description": "*Battle Tactic Stratagem* (2CP)\n\n**WHEN:** Fight phase.\n\n**TARGET:** One Legiones Daemonica Slaanesh Monster unit or up to two Legiones Daemonica Slaanesh units (excluding Monsters) from your army that have not been selected to fight this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in one of those units makes an attack, add 1 to the Wound roll.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Cavalcade of Blades (1CP)",
+                    "id": "nflb-strat-e3872fd189c0",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Charge phase, just after a Legiones Daemonica Slaanesh unit from your army ends a Charge move.\n\n**TARGET:** That ^^**LEGIONES DAEMONICA SLAANESH**^^ unit.\n\n**EFFECT:** Select one enemy unit within Engagement Range of your unit, then roll one D6 for each model in your unit that is within Engagement Range of that enemy unit, or roll six D6 instead if your unit is a ^^**MONSTER**^^ unit: for each 4+, that enemy unit suffers 1 mortal wound.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Overwhelming Excess (1CP)",
+                    "id": "nflb-strat-66d3bf656eb5",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Legiones Daemonica Slaanesh unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Phantasmal Longing (1CP)",
+                    "id": "nflb-strat-f7d8ca730b56",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase or your Charge phase.\n\n**TARGET:** One Legiones Daemonica Slaanesh unit from your army.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes a move, it can move through terrain features.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Rapturous Agony (1CP)",
+                    "id": "nflb-strat-20623174783a",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly LEGIONES DAEMONICA SLAANESH unit (excluding MONSTER/VEHICLE units).\n\n**TARGET:** That ^^**LEGIONES DAEMONICA SLAANESH**^^ unit.\n\n**EFFECT:** Attacks that target your unit with a **S** greater than your unit’s **T** have -1 to wound rolls.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Sensory Excruciation (1CP)",
+                    "id": "nflb-strat-dc3fa23de492",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One Legiones Daemonica Slaanesh Monster unit from your army that is on the battlefield.\n\n**EFFECT:** Each unit on the battlefield that is within your army’s Shadow of Chaos must take a Battle-shock test, subtracting 1 from that test if they are Below Half-strength.\n\n**Designer’s Note:** This Stratagem forces all friendly and enemy units alike within your army’s Shadow of Chaos to take a Battle-shock test. This can allow a Chaos Daemons player to heal units from their army through the Daemonic Manifestation army rule, at the risk of causing some of their own units to become Battle-shocked.",
                     "hidden": false
                   }
                 ]
@@ -2534,6 +2608,42 @@
                     "name": "Fates in Flux",
                     "id": "80bc-eca8-f505-af8f",
                     "description": "You start the battle with three Flux tokens (we recommend using a dice to track how many Flux tokens you have). You can spend one Flux token just after an Advance roll, Hit roll, Wound roll, Damage roll, saving throw or Hazardous test is made for a LEGIONES DAEMONICA TZEENTCH model or LEGIONES DAEMONICA TZEENTCH unit from your army to re‑roll the result of that roll, throw or test. Flux tokens can also be spent to enhance the effect of some Stratagems. Each time you spend a Flux token, reduce the number of Flux tokens you have by one and your opponent gains one Flux token. \n\n\n Whenever your opponent has one or more Flux tokens, they can spend one Flux token after an Advance roll, Hit roll, Wound roll or saving throw is made for a model or unit from their army, to re‑roll the result of that roll or throw. If they do, they reduce the number of Flux tokens they have by one and you gain one Flux token. This is ignored if your opponent has the Fates in Flux Detachment rule. \n\n\nIn your Command phase, if your opponent has one or more Flux tokens, you gain one Flux token. \n\n\n**Designer’s Note**: *When using fast dice rolling, this rule can be used to spend any number of Flux tokens (up to the amount you have), to re‑roll a number of dice up to the amount spent, after rolling multiple rolls or saving throws at once.*",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Delirium Unmade (1CP)",
+                    "id": "nflb-strat-136cca99fa3d",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s Fight phase.\n\n**TARGET:** One Legiones Daemonica Tzeentch unit from your army that is not within Engagement Range of one or more enemy units. Alternatively, you can spend one Flux token when you use this Stratagem and target up to two ^^**LEGIONES DAEMONICA TZEENTCH**^^ units from your army instead (including those within Engagement Range of one or more enemy units).\n\n**EFFECT:** Remove your units from the battlefield and place them into Strategic Reserves.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Fateborne Nightmares (1CP)",
+                    "id": "nflb-strat-d0069e23ee04",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase or your Charge phase.\n\n**TARGET:** One Legiones Daemonica Tzeentch unit from your army.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes a move, it can move through terrain features.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Ficklefire (1CP)",
+                    "id": "nflb-strat-215390cd9bf9",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One Legiones Daemonica Tzeentch unit from your army that is within Engagement Range of one or more enemy units.\n\n**EFFECT:** Until the end of the phase, enemy units are not considered to be within Engagement Range of your unit for the purposes of selecting targets for, and resolving attacks with, ranged weapons. Until the end of the phase, each time an enemy model is destroyed while its unit is within Engagement Range of your unit, roll one D6: on a 5+, your unit suffers 1 mortal wound after the attacking unit has finished making its attacks.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Flickering Reality (1CP)",
+                    "id": "nflb-strat-4f4fe1fc759d",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Legiones Daemonica Tzeentch unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Roll one D6, then you can spend one Flux token to re-roll the result: until the end of the phase, each time an attack targets your unit, on an unmodified Hit roll (after any re-roll) of that result, the attack sequence ends, even if the original Hit roll would have been a Critical Hit.\n\n**Example:** If you roll a 2 and choose to spend one Flux token to re-roll the result, and the re-roll is a 6, then until the end of the phase, each time an attack targets your unit, on an unmodified Hit roll of 6 the attack sequence ends, that attack fails to hit and no Critical Hit effects (e.g. Lethal Hits) are resolved.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Impossible Eclipse (1CP)",
+                    "id": "nflb-strat-1ea766ccdf96",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Any phase.\n\n**TARGET:** One Legiones Daemonica Tzeentch Monster unit from your army that is on the battlefield.\n\n**EFFECT:** Select No Man’s Land or your opponent’s deployment zone, or spend one Flux token and select both. Until the end of the phase, the selected areas of the battlefield are within your army’s Shadow of Chaos.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Pyrogenesis (1CP)",
+                    "id": "nflb-strat-46585f5f127d",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase.\n\n**TARGET:** One Legiones Daemonica Tzeentch unit from your army that has not been selected to shoot or fight that phase.\n\n**EFFECT:** Until the end of the phase, add 2 to the Strength characteristic of weapons equipped by models in your unit, or spend one Flux token and add 3 to the Strength characteristic of those weapons and improve the Armour Penetration characteristic of those weapons by 1 instead.",
                     "hidden": false
                   }
                 ]
@@ -2613,6 +2723,42 @@
                     "id": "0a0b-2c0a-fc4a-757d",
                     "description": "At the end of a phase in which a **^^Legiones Daemonica Khorne**^^ unit from your army destroyed an enemy unit that was within range of an objective marker at the start of the phase, if your unit has a higher Level of Control over that objective marker, that objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
                     "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Blood Begets Skulls (1CP)",
+                    "id": "nflb-strat-f6c7326d9370",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Charge phase.\n\n**TARGET:** One Legiones Daemonica Khorne unit from your army that has not been selected to charge this phase.\n\n**EFFECT:** Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Fools’ Flight (2CP)",
+                    "id": "nflb-strat-fa5eb3940854",
+                    "description": "*Strategic Ploy Stratagem* (2CP)\n\n**WHEN:** Your opponent’s Movement phase, when an enemy unit ends a fall-back move.\n\n**TARGET:** One friendly unengaged LEGIONES DAEMONICA KHORNE unit that is within 6\" of that enemy unit.\n\n**EFFECT:** Declare a charge with your unit. When selecting charge targets, you can only select enemy units that made a fall-back move this phase and are within the maximum distance.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Gore‑hungry Onslaught (1CP)",
+                    "id": "nflb-strat-25bfdca06b28",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase or your Charge phase.\n\n**TARGET:** One Legiones Daemonica Khorne unit from your army.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes a move, it can move through terrain features.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Sheathed in Brass (1CP)",
+                    "id": "nflb-strat-d9b2169e7ed9",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Legiones Daemonica Khorne unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, models in your unit have a Save characteristic of 3+.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Skulls Beget Blood (1CP)",
+                    "id": "nflb-strat-0a482968b342",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One Legiones Daemonica Khorne Infantry or Legiones Daemonica Khorne Mounted unit from your army (excluding units that Fell Back this turn) that is not within Engagement Range of one or more enemy units.\n\n**EFFECT:** Select one enemy unit that is not within Engagement Range of one or more units from your army and is within 8\" of and visible to your unit. Roll six D6: for each 4+, that enemy unit suffers 1 mortal wound.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Wrath Undeniable (1CP)",
+                    "id": "nflb-strat-e2c3a85cebda",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Legiones Daemonica Khorne unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit is destroyed by a melee attack, if that model has not fought this phase, roll one D6: on a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+                    "hidden": false
                   }
                 ]
               },
@@ -2684,6 +2830,42 @@
                     "name": "Melancholic Miasma",
                     "id": "5d0f-7c63-fb1e-c882",
                     "description": "While an enemy unit is within 9\" of one or more LEGIONES DAEMONICA NURGLE units from your army, that enemy unit is within your army’s Shadow of Chaos. In each player’s Command phase, select one enemy unit within your army’s Shadow of Chaos. That unit must take a Battle‑shock test.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Fever Visions (1CP)",
+                    "id": "nflb-strat-5fd939bc0f90",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase.\n\n**TARGET:** One Legiones Daemonica Nurgle unit from your army that has not been selected to shoot or fight this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack, add 1 to the Hit roll. After your unit has finished making its attacks, select one enemy unit hit by one or more of those attacks; that enemy unit must take a Battle-shock test.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Foetid Resurgence (2CP)",
+                    "id": "nflb-strat-7286d8472f0d",
+                    "description": "*Strategic Ploy Stratagem* (2CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One LEGIONES DAEMONICA NURGLE unit from your army that is on the battlefield.\n\n**EFFECT:** Return up to 1 destroyed model to your unit (excluding CHARACTER models) or up to D3 destroyed models instead (excluding ^^**CHARACTER**^^ models) if your unit is a BATTLELINE unit, with their full wounds remaining. If your unit is a MONSTER unit, one model in your unit regains up to D3+1 lost wounds instead.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Murkshadows (1CP)",
+                    "id": "nflb-strat-52383fb986eb",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Movement phase.\n\n**TARGET:** One Legiones Daemonica Nurgle Infantry unit from your army.\n\n**EFFECT:** Until the end of the phase, each time your unit makes a Normal move, add 5\" to the Move characteristic of models in your unit.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Plague of Woes (1CP)",
+                    "id": "nflb-strat-779daf45fcc3",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Command phase, before selecting any targets for the Melancholic Miasma Detachment rule.\n\n**TARGET:** One Legiones Daemonica Nurgle unit from your army.\n\n**EFFECT:** Until the end of the phase, after an enemy unit takes a Battle-shock test as a result of the Melancholic Miasma Detachment rule, select one other enemy unit within 9\" of your unit; that enemy unit must take a Battle-shock test.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Rot and Renewal (1CP)",
+                    "id": "nflb-strat-dec83f8395c5",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase or your Charge phase.\n\n**TARGET:** One Legiones Daemonica Nurgle unit from your army.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes a move, it can move through terrain features.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Seeping Virulence (1CP)",
+                    "id": "nflb-strat-b680fb24cfa7",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Fight phase.\n\n**TARGET:** One Legiones Daemonica Nurgle unit from your army that has not been selected to fight this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in that unit makes an attack, an unmodified Hit roll of 5+ scores a Critical Hit.",
                     "hidden": false
                   }
                 ]
@@ -2757,6 +2939,42 @@
                     "id": "78ed-576b-c0bf-0182",
                     "description": "Units from your army have the relevant abilities presented below.\n\nMURDERER’S COWLThe most murderous seek not to hide in the Dark Master’s pall. The shadows extend before them, offering a rapid route to slaughter.SHADOW LEGION KHORNE units only. This unit is eligible to shoot and declare a charge in a turn in which it Advanced.PENUMBRAL PUPPETRYMutative agents of change, touched by the Dark Master’s umbral aura, summon illusory magicks to confound and confuse their desperate foes.SHADOW LEGION TZEENTCH units only.\n\n▪ In your opponent’s Shooting phase, when an enemy unit is **selected to shoot**, friendly ^^**SHADOW LEGION TZEENTCH**^^ units more than 12\" from that enemy unit have **Stealth** until that unit has shot.\n▪ Melee attacks that target this unit have -1 to **hit rolls**.\nGLOAM ROTBorne upon the gloaming wisp of Be’lakor’s shadow, this debilitating curse atrophies muscle and withers flesh, greatly weakening its victims.SHADOW LEGION NURGLE units only. Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic, subtract 1 from the **Wound roll**.SHADOW’S CARESSThe Dark Master’s shadow falls across his thralls, masking their approach.SHADOW LEGION SLAANESH units only. Enemy units cannot target this unit with **snap shooting** attacks.DISCIPLES OF BE’LAKORBe’lakor’s immortal ego draws into his orbit those as yet unclaimed by any one Chaos God. Their hate-filled pacts are made to the entire fell pantheon, and the dangerous boons they receive see them plunged along paths of perpetual night straight into the enemy’s midst.SHADOW LEGION UNDIVIDED units only.\n\n▪ This unit has the **Dark Pacts** army rule, and can use it as described in Codex: Chaos Space Marines, even though your Army Faction is not ^^**HERETIC ASTARTES**^^. If this unit is BE’LAKOR, it automatically passes the **Leadership test** required for Dark Pacts.\n▪ SHADOW LEGION HERETIC ASTARTES models in this unit have the **Deep Strike** ability.",
                     "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Binding Shadow (1CP)",
+                    "id": "nflb-strat-b08d2630db0a",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s Fight phase.\n\n**TARGET:** Up to one Shadow Legion Heretic Astartes unit from your army and up to one Shadow Legion Legiones Daemonica unit from your army. You can only select units that are not within Engagement Range of one or more enemy units.\n\n**EFFECT:** Remove those selected units from the battlefield and place them into Strategic Reserves.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Channelled Wrath (1CP)",
+                    "id": "nflb-strat-536fd6a1a620",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Fight phase.\n\n**TARGET:** One Shadow Legion unit from your army that has not been selected to fight this phase.\n\n**EFFECT:** Until the end of the phase, melee weapons equipped by models in your unit have the [LANCE] ability. If your unit has the Khorne keyword, until the end of the phase, improve the Armour Penetration characteristic of those weapons by 1 as well.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Death Denied (1CP)",
+                    "id": "nflb-strat-efac0ca27bcc",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One Shadow Legion unit from your army.\n\n**EFFECT:** One model in your unit regains up to 3 lost wounds. In addition, If your unit has the Tzeentch keyword, return up to one destroyed model (excluding Character models) to your unit with its full wounds remaining.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Encroaching Darkness (1CP)",
+                    "id": "nflb-strat-659646dd91bc",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** Up to one Shadow Legion Heretic Astartes unit from your army and up to one Shadow Legion Legiones Daemonica unit from your army. You can only select units that arrived from Reserves this turn.\n\n**EFFECT:** Until the end of the phase, weapons equipped by models in your selected units have the [IGNORES COVER] ability.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Shade Path (2CP)",
+                    "id": "nflb-strat-62d6a279fcec",
+                    "description": "*Battle Tactic Stratagem* (2CP)\n\n**WHEN:** Start of your opponent's Charge phase.\n\n**TARGET:** One friendly SHADOW LEGION unit.\n\n**EFFECT:** Select one visible enemy unit within 12\" of your unit. When that enemy unit declares a charge, that enemy unit has -1 to charge rolls. If your unit has Nurgle, that enemy unit must make a battle-shock roll.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Spiteful Demise (1CP)",
+                    "id": "nflb-strat-2d834927bc3d",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Any phase, just after a Shadow Legion unit from your army is destroyed, before removing the last model in that unit from the battlefield and before rolling any dice for the Deadly Demise ability.\n\n**TARGET:** That ^^**SHADOW LEGION**^^ unit. You can use this Stratagem on that unit even though it was just destroyed.\n\n**EFFECT:** Roll one D6 for each enemy unit that is within Engagement Range of the last model in your unit, adding 2 to the result if your unit has the Slaanesh keyword: on a 4-5, that enemy unit suffers D3 mortal wounds; on a 6+, that enemy unit suffers 3 mortal wounds.",
+                    "hidden": false
                   }
                 ]
               },
@@ -2828,6 +3046,24 @@
                     "name": "Unholy Avalanche",
                     "id": "6409-f3cf-512e-0c87",
                     "description": "If a friendly **LEGIONES DAEMONICA MOUNTED** unit made a **fall‑back move** this turn, that move does not prevent that unit from being **eligible to shoot/eligible to declare a charge**.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: From Beyond the Veil (2CP)",
+                    "id": "nflb-strat-c116b88ad08d",
+                    "description": "*Cavalcade of Chaos Stratagem* (2CP)\n\n**WHEN:** End of the Movement phase, from the start of the battle.\n\n**TARGET:** One friendly LEGIONES DAEMONICA MOUNTED unit in strategic reserves.\n\n**EFFECT:** Your unit can make an ingress move.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Inescapable Manifestations (1CP)",
+                    "id": "nflb-strat-e01a6fc803cf",
+                    "description": "*Cavalcade of Chaos Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, when a unit is selected to make a fall-back move, if that unit is engaged with a friendly LEGIONES DAEMONICA MOUNTED unit.\n\n**TARGET:** That ^^**LEGIONES DAEMONICA MOUNTED**^^ unit.\n\n**EFFECT:** When an enemy unit **engaged** with your unit is selected to make a **fall-back move**, that enemy unit must use the desperate escape mode. If that enemy unit is battle-shocked, -1 from those hazard rolls.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Warp-Riders (1CP)",
+                    "id": "nflb-strat-2f63eeb42f06",
+                    "description": "*Cavalcade of Chaos Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, when a friendly LEGIONES DAEMONICA MOUNTED unit is selected to move.\n\n**TARGET:** That ^^**LEGIONES DAEMONICA MOUNTED**^^ unit.\n\n**EFFECT:** Your unit has MOBILE.",
                     "hidden": false
                   }
                 ]
@@ -2922,6 +3158,30 @@
                     "id": "19c7-2501-d1b4-4451",
                     "description": "Friendly LEGIONES DAEMONICA CHARACTER models (excluding MONSTER models) have +1 Ld and OC.",
                     "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Bilious Blessing (1CP)",
+                    "id": "nflb-strat-1c25af12a1bc",
+                    "description": "*Lords of the Warp Stratagem* (1CP)\n\n**WHEN:** Start of your Shooting phase.\n\n**TARGET:** One friendly LEGIONES DAEMONICA CHARACTER NURGLE unit (excluding ^^**MONSTER**^^ units).\n\n**EFFECT:** Select one visible enemy unit within 8\" of your unit and roll seven D6:\n\n▪ For each 4+, that enemy unit suffers 1 mortal wound",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Call to Murder (1CP)",
+                    "id": "nflb-strat-5ed03b41a9f3",
+                    "description": "*Lords of the Warp Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly LEGIONES DAEMONICA KHORNE CHARACTER unit (excluding ^^**MONSTER**^^ units) that made a charge move this turn is selected to fight.\n\n**TARGET:** That ^^**LEGIONES DAEMONICA CHARACTER KHORNE**^^ unit.\n\n**EFFECT:** Your unit’s melee attacks have +1 **A**.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Carnival of Excess (1CP)",
+                    "id": "nflb-strat-0b29828ebeed",
+                    "description": "*Lords of the Warp Stratagem* (1CP)\n\n**WHEN:** Fight phase, when an enemy unit has fought.\n\n**TARGET:** One friendly LEGIONES DAEMONICA CHARACTER SLAANESH unit (excluding ^^**MONSTER**^^ units) that has not been selected to fight this phase.\n\n**EFFECT:** Your unit has Fights First and must be the next unit you **select to fight**.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Skirling Magicks (1CP)",
+                    "id": "nflb-strat-9cfb14ba0c37",
+                    "description": "*Lords of the Warp Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly LEGIONES DAEMONICA CHARACTER TZEENTCH unit (excluding ^^**MONSTER**^^ units) is selected to shoot.\n\n**TARGET:** That ^^**LEGIONES DAEMONICA CHARACTER TZEENTCH**^^ unit.\n\n**EFFECT:** Your unit’s ranged attacks have [LETHAL HITS].",
+                    "hidden": false
                   }
                 ]
               },
@@ -2993,6 +3253,24 @@
                     "name": "Shudderblink",
                     "id": "1e7e-379f-1b7e-df7d",
                     "description": "When a friendly **LEGIONES DAEMONICA BATTLELINE** unit is selected to make an **advance move**: \n- That unit’s ranged attacks have **[ASSAULT]** until the end of the turn. \n- That move does not prevent that unit from being **eligible to declare a charge**.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Daemonic Infestation (1CP)",
+                    "id": "nflb-strat-42802f87c4a3",
+                    "description": "*Warptide Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One friendly LEGIONES DAEMONICA BATTLELINE unit (excluding PINK HORRORS units).\n\n**EFFECT:** Your unit heals 3 wounds.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Incorporeal Entities (1CP)",
+                    "id": "nflb-strat-ed1e83a029ab",
+                    "description": "*Warptide Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, when an enemy unit targets a friendly LEGIONES DAEMONICA BATTLELINE unit.\n\n**TARGET:** That ^^**LEGIONES DAEMONICA BATTLELINE**^^ unit.\n\n**EFFECT:** Ranged attacks that target your unit with a **S** greater than your unit’s **T** have -1 to wound rolls.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Soulseeing (1CP)",
+                    "id": "nflb-strat-ec366517029d",
+                    "description": "*Warptide Stratagem* (1CP)\n\n**WHEN:** Start of your Shooting phase.\n\n**TARGET:** One friendly LEGIONES DAEMONICA BATTLELINE unit.\n\n**EFFECT:** Select one visible enemy unit within 12\" of your unit. That enemy unit has +6\" detection range.",
                     "hidden": false
                   }
                 ]

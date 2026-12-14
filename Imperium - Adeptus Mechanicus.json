@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 20008,
+    "revision": 20009,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -79287,6 +79287,42 @@
                 "id": "4981-c675-821-f9f1",
                 "description": "BATTLE ROUND1BOMBARDMENT\nAt the start of the first battle round, for each enemy unit within your opponent’s deployment zone, your opponent must decide whether that unit will take cover or stand firm. You then roll one D6 for each of those enemy units and apply the relevant result below:\n\n▪ **Unit Standing Firm:** On a 3+, that unit suffers D3 mortal wounds.\n▪ **Unit Taking Cover:** That unit is battle-shocked. On a 5+, that unit suffers D3 **mortal wounds**\n\nBATTLE ROUND2 &emsp;&emsp; ONWARDSFALLOUT\nAt the start of your Command phase during the second, third, fourth and fifth battle rounds, roll one D6 for each enemy unit within your opponent’s deployment zone. On a 3+, that unit suffers 1 mortal wound and must take a Battle-shock test.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Aggressor Imperative (1CP)",
+                "id": "nflb-strat-be4f4555560f",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Movement phase.\n\n**TARGET:** One SKITARII unit from your army that has not been selected to move this phase. If that unit is BATTLELINE, you can also target one friendly ^^**SKITARII**^^ unit (excluding ^^**BATTLELINE**^^ units) within 6\" of it.\n\n**EFFECT:** Until the end of the phase, each time one of those units Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in that unit.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Baleful Halo (2CP)",
+                "id": "nflb-strat-ec02883a8ab6",
+                "description": "*Battle Tactic Stratagem* (2CP)\n\n**WHEN:** Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One ^^**ADEPTUS MECHANICUS**^^ unit from your army (excluding Vehicle units) that was selected as the target of one or more of that enemy unit’s attacks. If that unit is BATTLELINE, you can also target one friendly SKITARII unit (excluding ^^**BATTLELINE**^^ units) within 6\" of it.\n\n**EFFECT:** Until the end of the phase, each time an attack targets one of those units from your army, subtract 1 from the Wound roll.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Bulwark Imperative (2CP)",
+                "id": "nflb-strat-5a40cb96763f",
+                "description": "*Battle Tactic Stratagem* (2CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One SKITARII unit from your army that was selected as the target of one or more of the attacking unit’s attacks. If that unit is BATTLELINE, you can also target one friendly ^^**SKITARII**^^ unit (excluding ^^**BATTLELINE**^^ units) within 6\" of it.\n\n**EFFECT:** Until the end of the phase, models in those units from your army have a 4+ invulnerable save.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Extinction Order (1CP)",
+                "id": "nflb-strat-9eeff8eaa35a",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One Tech-Priest model from your army and one objective marker within 24\" of that model.\n\n**EFFECT:** Roll one D6 for each enemy unit within range of that objective marker. On a 4+, that unit suffers 1 mortal wound and it must take a Battle-shock test.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Lethal Dosage (1CP)",
+                "id": "nflb-strat-14cd8a6c7b25",
+                "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One ^^**ADEPTUS MECHANICUS**^^ unit from your army that has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, ranged weapons equipped by models in your unit have the [LETHAL HITS] ability.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Pre-Calibrated Purge Solution (1CP)",
+                "id": "nflb-strat-61d1a8b6ee3f",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One ^^**ADEPTUS MECHANICUS**^^ unit from your army that has not been selected to shoot this phase. If that unit is BATTLELINE, you can also target one friendly SKITARII unit (excluding ^^**BATTLELINE**^^ units) within 6\" of it.\n\n**EFFECT:** Until the end of the phase, each time a model in one of those units makes a ranged attack, if the target of that attack is within your opponent’s deployment zone, you can re-roll the Hit roll.",
+                "hidden": false
               }
             ]
           },
@@ -79373,6 +79409,42 @@
                 "id": "66a8-d10b-deee-fe42",
                 "description": "Friendly SKITARII INFANTRY, SKITARII MOUNTED and IRONSTRIDER BALLISTARII units have Stealth.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Binharic Offence (2CP)",
+                "id": "nflb-strat-51f8621296ee",
+                "description": "*Strategic Ploy Stratagem* (2CP)\n\n**WHEN:** The start of your Shooting phase or the start of the Fight phase.\n\n**TARGET:** Two SKITARII units from your army that have not been selected to shoot or fight this phase, and one enemy unit.\n\n**EFFECT:** Until the end of the phase, improve the Armour Penetration characteristic of weapons equipped by models in both of your units by 1.\n\n**RESTRICTIONS:** Until the end of the phase, each time a model in either of your units makes an attack, it can only target that enemy unit (and only if it is an eligible target].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Bionic Endurance (1CP)",
+                "id": "nflb-strat-c8d9dca75d52",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One SICARIAN, PTERAXII or SYDONIAN unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, models in your unit have the Feel No Pain 5+ ability.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Expedited Purge Protocol (1CP)",
+                "id": "nflb-strat-3eca77dc326c",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Charge phase.\n\n**TARGET:** One SKITARII unit from your army.\n\n**EFFECT:** Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Isolate and Destroy (1CP)",
+                "id": "nflb-strat-b4d5ff13a2d5",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One SICARIAN, PTERAXII, SYDONIAN,\nIRONSTRIDER BALLISTARII or SKITARII MOUNTED unit from your army that has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack, if there are no other enemy units within 6\" of the unit targeted by that attack, add 1 to the Wound roll.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Programmed Withdrawal (1CP)",
+                "id": "nflb-strat-b44a44e17919",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s Fight phase.\n\n**TARGET:** Up to two SICARIAN units from your army, or one SKITARII INFANTRY or SKITARII MOUNTED unit from your army.\n\n**EFFECT:** Remove those units from the battlefield and place them into Strategic Reserves.\n\n**RESTRICTIONS:** Each unit targeted with this Stratagem must be more than 3\" away from all enemy units.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Shroud Protocols (1CP)",
+                "id": "nflb-strat-93a80df52c13",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One SKITARII INFANTRY unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\".",
+                "hidden": false
               }
             ]
           },
@@ -79449,6 +79521,42 @@
                 "name": "Acquisition at any cost",
                 "id": "1bc3-7b38-21d2-2d73",
                 "description": "At the start of your Command phase, select one objective marker. Until the start of your next Command phase, that objective marker is your Acquisition objective marker. Each time an ADEPTUS MECHANICUS model from your army makes an attack, if that model’s  unit is within range of your Acquisition objective marker, or if the target of that attack is within range of your Acquisition objective marker, re-roll a Wound roll of 1.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Auto-Oracular Retrieval (2CP)",
+                "id": "nflb-strat-4c505c534a3b",
+                "description": "*Battle Tactic Stratagem* (2CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One ^^**ADEPTUS MECHANICUS**^^ unit from your army that disembarked from a ^^**TRANSPORT**^^ this turn.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes a ranged attack that targets an enemy unit within range of your Acquisition objective marker, add 1 to the Wound roll.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Cached Acquisition (1CP)",
+                "id": "nflb-strat-b6bd6feddce1",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Any phase.\n\n**TARGET:** One ^^**ADEPTUS MECHANICUS**^^ unit from your army that was just destroyed while it was within range of an objective marker you controlled. You can use this Stratagem on that unit even though it was just destroyed.\n\n**EFFECT:** That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Incense Exhausts (1CP)",
+                "id": "nflb-strat-dca94f4fbb2c",
+                "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One ADEPTUS MECHANICUS INFANTRY unit\nfrom your army that was selected as the target of one or more of the attacking unit’s attacks, and one friendly ADEPTUS MECHANICUS SMOKE unit within 6\" of it.\n\n**EFFECT:** Until the end of the phase, both of those units have the Stealth ability and the Benefit of Cover.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Infoslave Skull (1CP)",
+                "id": "nflb-strat-5e022f273724",
+                "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One TECH-PRIEST model from your army and one objective marker within 24\" of that model (excluding your Acquisition objective marker].\n\n**EFFECT:** Until the start of your next Command phase, that objective marker is also considered to be one of your Acquisition objective markers for all rules purposes.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Priority Reclamation (1CP)",
+                "id": "nflb-strat-64836c2379c6",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Fight phase, just before an ^^**ADEPTUS MECHANICUS**^^ unit from your army Consolidates.\n\n**TARGET:** That ^^**ADEPTUS MECHANICUS**^^ unit.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes a Consolidation move, it can move up to 6\" instead of up to 3\", provided your unit ends that Consolidation move within range of your Acquisition objective marker.\n\n**RESTRICTIONS:** You cannot target a unit with this Stratagem if it is within 3\" of one or more enemy units.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Reactive Safeguard (1CP)",
+                "id": "nflb-strat-3121b6de629c",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Charge phase, just after an enemy unit has declared a charge.\n\n**TARGET:** One ADEPTUS MECHANICUS INFANTRY\nunit from your army within range of your Acquisition objective marker that was selected as a target of that charge, and one friendly ADEPTUS MECHANICUS TRANSPORT.\n\n**EFFECT:** Your unit can embark within that ^^**TRANSPORT**^^.\n\n**RESTRICTIONS:** Every model in your unit must be within 3\" of that ^^**TRANSPORT**^^ and there must be sufficient transport capacity to embark the entire unit.",
                 "hidden": false
               }
             ]
@@ -79533,6 +79641,42 @@
                 "name": "Benediction of the Omnissiah",
                 "id": "650a-c3b2-3606-f927",
                 "description": "At the start of the first battle round, select one of the following Benedictions of the Omnissiah to be active for **^^Cult Mechanicus^^** units from your army until the end of the battle:\n\nPanegyric Procession:\n\nEach time a **^^Cult Mechanicus^^** model from your army makes a ranged attack that targets a unit within half range, improve the Armour Penetration characteristic of that attack by 1.\n\nCitation in Savagery:\n\nEach time a **^^Cult Mechanicus^^** unit from your army is selected to fight, if that unit made a Charge move this turn, until the end of the phase, add 1 to the Strength and Attacks characteristics of melee weapons equipped by models in that unit.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Chant of the Remorseless Fist (1CP)",
+                "id": "nflb-strat-45233d618b3f",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Fight phase.\n\n**TARGET:** One CULT MECHANICUS unit from your army that has not been selected to fight this phase.\n\n**EFFECT:** Until the end of the phase, each time a ^^**CULT MECHANICUS**^^ model in your unit makes a melee attack, add 1 to the Wound roll.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Incantation of the Iron Soul (1CP)",
+                "id": "nflb-strat-0e366cc9ee37",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Any phase, just after you allocate a mortal wound to a CULT MECHANICUS model from your army.\n\n**TARGET:** That ^^**CULT MECHANICUS**^^ model’s unit.\n\n**EFFECT:** Until the end of the phase, ^^**CULT MECHANICUS**^^ models in your unit have the Feel No Pain 4+ ability against mortal wounds.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Litany of the Electromancer (1CP)",
+                "id": "nflb-strat-a3113970944e",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One CULT MECHANICUS unit from your army.\n\n**EFFECT:** Roll one D6 for each enemy unit within 6\" of one or more ^^**CULT MECHANICUS**^^ models in your unit, adding 1 to the result if that model is an ELECTRO-PRIEST. On a 5+, that enemy unit suffers D3 mortal wounds.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Luminescent Blessing (1CP)",
+                "id": "nflb-strat-6fa6a4479263",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One CULT MECHANICUS unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, ^^**CULT MECHANICUS**^^ models in your unit have a 4+ invulnerable save.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Tribute of Emphatic Veneration (1CP)",
+                "id": "nflb-strat-b6ced5b81f2d",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Start of your Movement phase.\n\n**TARGET:** One CULT MECHANICUS unit from your army and one enemy unit within 18\" of it.\n\n**EFFECT:** That enemy unit must take a Battle-shock test. If that test is failed, until the start of your next Command phase, each time a model in that enemy unit makes an attack, subtract 1 from the Hit roll.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Verse of Vengeance (1CP)",
+                "id": "nflb-strat-fa117d0b6336",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One CULT MECHANICUS unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, each time a ^^**CULT MECHANICUS**^^ model in your unit is destroyed, if that model has not fought this phase, roll one D6: on a 4+, do not remove it from play. The destroyed model can fight after the attacking model’s unit has finished making its attacks, and is then removed from play.",
                 "hidden": false
               }
             ]
@@ -79627,6 +79771,42 @@
                 "id": "6cd2-7fa1-3feb-5b8b",
                 "description": "Add 2\" to the Move characteristic of models in ^^**Legio Cybernetica**^^ units from your army. In addition, unless that unit is Battle‑shocked, add 1 to the Objective Control characteristic of models in that unit.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Auto-Divinatory Targeting (1CP)",
+                "id": "nflb-strat-e10e4b0e5aad",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE unit from your army, and one objective marker.\n\n**EFFECT:** Until the start of your next Command phase, ranged weapons equipped by models in your unit have a Ballistic Skill characteristic of 3+ and the [IGNORES COVER] ability, but they can only target units within range of the selected objective marker.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Benevolence of the Omnissiah (1CP)",
+                "id": "nflb-strat-3e88b1e29fae",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE unit from your army.\n\n**EFFECT:** Until the start of your next Command phase, models in your unit have the Feel No Pain 6+ ability, which is improved to Feel No Pain 5+ against mortal wounds.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Machine Spirit Resurgent (1CP)",
+                "id": "nflb-strat-4cdca73592bc",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE unit from your army that is below its Starting Strength.\n\n**EFFECT:** Until the start of your next Command phase, each time a model in your unit makes an attack, you can re-roll the Hit roll. If your unit is Below Half-strength, you can re-roll the Wound roll as well.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Machine Superiority (1CP)",
+                "id": "nflb-strat-5ce77e8a61fb",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE unit from your army.\n\n**EFFECT:** Until the end of the turn, your unit is eligible to shoot in a turn in which it Fell Back and you can ignore any or all modifiers to its characteristics and/or to any roll or test made for it (excluding modifiers to saving throws).",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Motive Imperative (1CP)",
+                "id": "nflb-strat-33b044350f49",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One ADEPTUS MECHANICUS VEHICLE unit from your army.\n\n**EFFECT:** Until the start of your next Command phase, add 3\" to the Move characteristic of models in your unit and add 1 to Advance and Charge rolls made for it.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Transcendent Cogitation (1CP)",
+                "id": "nflb-strat-d69b36627be9",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One LEGIO CYBERNETICA or ADEPTUS MECHANICUS VEHICLE unit from your army.\n\n**EFFECT:** Until the start of your next Command phase, the Conqueror Imperative and Protector Imperative are both active for your unit.",
+                "hidden": false
               }
             ]
           },
@@ -79718,6 +79898,42 @@
                 "id": "d8b4-a13d-c7da-cfb7",
                 "description": "In your Command phase, select one or more ADEPTUS MECHANICUS units from your army (including units that are embarked within TRANSPORTS). The maximum number of units you can select depends on the battle size, as follows:\n\n\nINCURSION: 1 UNIT\nSTRIKE FORCE: 2 UNITS\nONSLAUGHT: 3 UNITS\n\nUntil the start of your next Command phase, those units gain the HALO OVERRIDE keyword. Then, select one of the Override abilities below. Until the start of your next Command phase, units from your army with the HALO OVERRIDE keyword have the selected Override ability:\n\nElectromotive Energisation\nAdd 2\" to the Move characteristic of models in this unit.\n\nMicroactuator Bracing\nAdd 1 to the Toughness characteristic of models in this unit.\n\nPredation Protocols\nThis unit is eligible to declare a charge in a turn in which it Advanced.\n\nMuted Servomotors\nModels in this unit have the Stealth ability.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Aggressive Impulse (1CP)",
+                "id": "nflb-strat-19b2f5f4feaa",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase.\n\n**TARGET:** One Skorpius Dunerider model from your army that has not been selected to move this phase.\n\n**EFFECT:** Until the end of the turn, each time an ^^**ADEPTUS MECHANICUS**^^ unit disembarks from that model after it has made a Normal move, that unit makes an assault disembark move (Core Rules, 18.06) for that disembarkation.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Analytical Divination (1CP)",
+                "id": "nflb-strat-7d9e83eaadb0",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.\n\n**TARGET:** One Adeptus Mechanicus Infantry unit (excluding Kataphron units) from your army that is within 8\" of that enemy unit and not within Engagement Range of one or more enemy units.\n\n**EFFECT:** Your unit can make a Normal move of up to D6\", or up to 6\" instead if it is a ^^**HALO OVERRIDE**^^ unit.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Eradication Protocols (1CP)",
+                "id": "nflb-strat-add05eca10b3",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase.\n\n**TARGET:** One ^^**ADEPTUS MECHANICUS**^^ unit from your army that has not been selected to shoot or fight this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack, re-roll a Wound roll of 1, and, if it is a ^^**HALO OVERRIDE**^^ unit, re-roll a Hit roll of 1.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Guided Retreat (1CP)",
+                "id": "nflb-strat-0e22371576be",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, when a friendly ^^**ADEPTUS MECHANICUS**^^ unit is selected to make a fall-back move.\n\n**TARGET:** That ^^**ADEPTUS MECHANICUS**^^ unit.\n\n**EFFECT:**\n\n▪ If your unit is a ^^**HALO OVERRIDE**^^ unit, your unit can re-roll hazard rolls.\n▪ That **fall-back move** does not prevent your unit from:\n\n▪ Being eligible to shoot.\n▪ Being eligible to declare a charge.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Neural Overload (1CP)",
+                "id": "nflb-strat-f7dd408e4d0c",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase.\n\n**TARGET:** One ^^**ADEPTUS MECHANICUS**^^ unit from your army.\n\n**EFFECT:** If your unit is a ^^**HALO OVERRIDE**^^ unit, it suffers D3 mortal wounds. Select one Override ability. Until the start of your next Command phase, that ability is active for your unit.\n\n**Designer’s Note:** This means that if the targeted unit already has the ^^**HALO OVERRIDE**^^ keyword, it can be affected by multiple Override abilities at the same time, but suffers mortal wounds to do so. Alternatively, if your unit does not have the ^^**HALO OVERRIDE**^^ keyword, it instead has the chosen Override ability until the start of your next Command phase, but does not benefit from any other Override abilities that are active.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Targeting Override (1CP)",
+                "id": "nflb-strat-916a8738f90e",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase.\n\n**TARGET:** One ^^**ADEPTUS MECHANICUS**^^ unit from your army that has not been selected to shoot or fight this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack, an unmodified Hit roll of 5+ scores a Critical Hit.",
+                "hidden": false
               }
             ]
           },
@@ -79795,6 +80011,42 @@
                 "id": "dc09-cb01-528e-56d9",
                 "description": "Each time a model in a **^^Skitarii^^** unit from your army makes an attack: \n- If the Protector Imperative is active for that unit, re‑roll a Hit roll of 1.\n- If the Conqueror Imperative is active for that unit, re‑roll a Wound roll of 1.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Analytic Reprisals (1CP)",
+                "id": "nflb-strat-33db899508dc",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an enemy unit has shot.\n\n**TARGET:** One Skitarii Infantry unit from your army that lost one or more models as a result of the attacking unit’s attacks.\n\n**EFFECT:** Your unit can shoot as if it were your Shooting phase, but must target only that enemy unit when doing so, and can only do so if that enemy unit is an eligible target.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Precision Onslaught (1CP)",
+                "id": "nflb-strat-f0badf4d8faf",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Charge phase, just after a Sicarian unit from your army declares a charge.\n\n**TARGET:** That ^^**SICARIAN**^^ unit.\n\n**EFFECT:** Until the end of the phase, when your unit ends a Charge move, select one enemy unit within Engagement Range of it, then roll one D6 for each model in your unit that is within Engagement Range of that enemy unit: for each 4+, that enemy unit suffers 1 mortal wound.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Servo‑driven Charge (1CP)",
+                "id": "nflb-strat-ec4dd4fca38b",
+                "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Fight phase.\n\n**TARGET:** One ^^**ADEPTUS MECHANICUS**^^ unit from your army that has not been selected to fight this phase.\n\n**EFFECT:** Until the end of the phase, melee weapons equipped by models in your unit have the [LANCE] ability.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Threat‑cogitation Targeters (1CP)",
+                "id": "nflb-strat-f09caffae940",
+                "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One Skitarii Vehicle unit from your army that has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, each time a ranged attack made by a model in your unit is allocated to a ^^**MONSTER**^^ or ^^**VEHICLE**^^ model, you can re-roll the Damage roll.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Unrelenting Aggression (1CP)",
+                "id": "nflb-strat-76c6cadfd74b",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, just after an ^^**ADEPTUS MECHANICUS**^^ unit from your army Falls Back.\n\n**TARGET:** That ^^**ADEPTUS MECHANICUS**^^ unit.\n\n**EFFECT:** Until the end of the turn, your unit is eligible to shoot in a turn in which it Fell Back. If your unit has the Skitarii keyword, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back instead.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Unshackled Wrath (1CP)",
+                "id": "nflb-strat-6b125d648ebf",
+                "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One Skitarii unit from your army that has not been selected to shoot this phase.\n\n**EFFECT:** Select the [SUSTAINED HITS 1] or [LETHAL HITS] ability. Until the end of the phase, ranged weapons equipped by models in your unit have the selected ability. You can instead select the ^^**[SUSTAINED HITS 1]**^^, ^^**[LETHAL HITS]**^^ and [HAZARDOUS] abilities to apply to those weapons until the end of the phase.",
+                "hidden": false
               }
             ]
           },
@@ -79871,6 +80123,24 @@
                 "name": "Noospheric Recon",
                 "id": "1651-2f8e-81c9-b135",
                 "description": "- Friendly **PTERAXII/INFILTRATORS/RANGERS/SERBERYS RAIDERS/ SERBERYS SULPHURHOUNDS** units have **RECON AUGURY**. \n- Friendly **RECON AUGURY** units have the following ability: **Enhanced Augurs**: In your Shooting phase, this unit can select one **visible** enemy unit within 12\". That enemy unit is **analysed**: \n- While a unit is **analysed**, that unit has +3\" **detection range**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Clandestine Reposition (1CP)",
+                "id": "nflb-strat-e2807a68aa41",
+                "description": "*Cohort Acquisitus Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s Fight phase.\n\n**TARGET:** One friendly **unengaged** INFILTRATORS/PTERAXII unit.\n\n**EFFECT:** Place your unit in **strategic reserves**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Defect Scrutiny (1CP)",
+                "id": "nflb-strat-dd6b25d1a098",
+                "description": "*Cohort Acquisitus Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly ADEPTUS MECHANICUS unit is **selected to shoot**.\n\n**TARGET:** That ^^**ADEPTUS MECHANICUS**^^ unit.\n\n**EFFECT:** Select one **visible** enemy unit within 12\" of a friendly RECON AUGURY unit. Your unit’s ranged attacks that target that enemy unit have **[IGNORES COVER]**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Repolarised Augurs (1CP)",
+                "id": "nflb-strat-fe2107768ddc",
+                "description": "*Cohort Acquisitus Stratagem* (1CP)\n\n**WHEN:** Start of your opponent’s Movement phase.\n\n**TARGET:** One friendly **unengaged** RECON AUGURY unit.\n\n**EFFECT:** Your unit has -3\" **detection range** until the end of the turn.",
                 "hidden": false
               }
             ]
@@ -79958,6 +80228,24 @@
                 "id": "d07d-594b-cc77-344c",
                 "description": "Friendly TECH-PRIEST models have: \n- 4+ InSv. \n- Feel No Pain 5+. \n\nFriendly TECH-PRIEST models have the following ability:\n**Baffling Data Screed**: In your Shooting phase, when this unit is **selected to shoot**, if this unit is not **battle-shocked**, you can use this ability. If you do, roll one D6: \n- On a 2+, select one enemy **VEHICLE** unit within 12\" of this unit. That enemy unit makes a **battle-shock roll**, with -1 to that **battle-shock roll**. A unit cannot be selected for this ability more than once per turn. \n- Or: On 2+, those ranged attacks do not prevent this unit from being **hidden**.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Holy Avarice (1CP)",
+                "id": "nflb-strat-85ea79f5c92c",
+                "description": "*Lords of the Forge Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly TECH-PRIEST unit **starts an action**.\n\n**TARGET:** That ^^**TECH-PRIEST**^^ unit.\n\n**EFFECT:** That **action** does not prevent your unit from being **eligible to shoot**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Overloaded Safeguards (1CP)",
+                "id": "nflb-strat-95334805ca96",
+                "description": "*Lords of the Forge Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, when a friendly TECH-PRIEST unit is selected to make a **fall-back move**.\n\n**TARGET:** That ^^**TECH-PRIEST**^^ unit.\n\n**EFFECT:** That move does not prevent your unit from being **eligible to shoot/declare a charge**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Scriptural Prognosis (1CP)",
+                "id": "nflb-strat-8597343a359f",
+                "description": "*Lords of the Forge Stratagem* (1CP)\n\n**WHEN:** In your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly TECH-PRIEST unit that is within range of an **objective**.\n\n**TARGET:** That ^^**TECH-PRIEST**^^ unit.\n\n**EFFECT:** Attacks that target your unit have -1 **AP** until that enemy unit has attacked.",
+                "hidden": false
               }
             ]
           },
@@ -80041,6 +80329,24 @@
                 "name": "Cyber-static Canticles",
                 "id": "91a7-62dc-3c81-cebb",
                 "description": "▪ Friendly CORPUSCARII units’ ranged attacks have **[LETHAL HITS]**.\n▪ When a friendly FULGURITE unit has fought, that unit **heals** D3 wounds.\n\nThis **detachment** has the DATA-PSALM tag and cannot be taken with another ^^**DATA-PSALM**^^ **detachment**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Chant of Electrotraction (1CP)",
+                "id": "nflb-strat-ac10ca2b24fb",
+                "description": "*Luminen Auto-choir Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, when a friendly ELECTRO-PRIESTS unit is selected to make an **advance move**.\n\n**TARGET:** That ^^**ELECTRO-PRIESTS**^^ unit.\n\n**EFFECT:** That move does not prevent your unit from being **eligible to declare a charge**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Echoes of the Conduit Wars (1CP)",
+                "id": "nflb-strat-f47bcb7c41c0",
+                "description": "*Luminen Auto-choir Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase, when a friendly ELECTRO-PRIESTS unit is **selected to attack**.\n\n**TARGET:** That ^^**ELECTRO-PRIESTS**^^ unit.\n\n**EFFECT:** Your unit’s attacks that target a unit within range of an objective can:\n\n▪ Re-roll **hit rolls** of 1.\n▪ Re-roll **wound rolls** of 1.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Momentum Feedback (1CP)",
+                "id": "nflb-strat-cf3fb85f4123",
+                "description": "*Luminen Auto-choir Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, when an enemy unit that targeted a friendly **unengaged** ELECTRO-PRIESTS unit has shot.\n\n**TARGET:** That ^^**ELECTRO-PRIESTS**^^ unit.\n\n**EFFECT:** Your unit can make a **surge move** of up to D6\".",
                 "hidden": false
               }
             ]

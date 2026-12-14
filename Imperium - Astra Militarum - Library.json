@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 6006,
+    "revision": 6007,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "categoryEntries": [
@@ -137884,6 +137884,42 @@
                 "id": "b65e-c54b-b8fe-e8e2",
                 "description": "Each time a model in a **^^Regiment^^** unit from your army makes a ranged attack that targets a visible unit (excluding **^^Monsters^^** and **^^Vehicles^^**) that attack has the **[LETHAL HITS]** ability.\n\nEach time a model in a **^^Squadron^^** unit from your army makes a ranged attack that targets a visible **^^Monster^^** or **^^Vehicle^^** unit, that attack has the **[LETHAL HITS]** ability.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Coordinated Action (1CP)",
+                "id": "nflb-strat-14561b83a9a4",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Start of any phase.\n\n**TARGET:** One Regiment unit from your army and one Squadron unit from your army within 6\" of and visible to that ^^**REGIMENT**^^ unit.\n\n**EFFECT:** Until the end of the phase, Orders affecting one of your units affect the other, and vice versa.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Fields of Fire (1CP)",
+                "id": "nflb-strat-432f02b15749",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One Regiment unit and one Squadron unit from your army that have not been selected to shoot this phase.\n\n**EFFECT:** Select one enemy unit. Until the end of the phase, each time your selected ^^**REGIMENT**^^ and ^^**SQUADRON**^^ units make an attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Flexible Command (2CP)",
+                "id": "nflb-strat-409a1aa47a2d",
+                "description": "*Strategic Ploy Stratagem* (2CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** Any number of Astra Militarum Officer units from your army.\n\n**EFFECT:** Until the end of the phase, your Officers can issue Orders to Regiment units and Squadron units.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Inspired Command (1CP)",
+                "id": "nflb-strat-a44261a9ab3a",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Command phase.\n\n**TARGET:** One Astra Militarum Officer unit from your army.\n\n**EFFECT:** Your ^^**OFFICER**^^ can issue one Order as if it were your Command phase.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Reinforcements! (2CP)",
+                "id": "nflb-strat-9d3d3736a06d",
+                "description": "*Strategic Ploy Stratagem* (2CP)\n\n**WHEN:** Any phase.\n\n**TARGET:** One Infantry Regiment unit from your army that was just destroyed. You can target that unit with this Stratagem even though it was just destroyed.\n\n**EFFECT:** Add a new unit to your army identical to your destroyed unit, in Strategic Reserves, at its Starting Strength and with all of its wounds remaining.\n\n**RESTRICTIONS:** This Stratagem cannot be used to return destroyed ^^**CHARACTER**^^ units to Attached units. You can only use this Stratagem once per battle.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Stalwart Protector (1CP)",
+                "id": "nflb-strat-598e515bc15e",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Astra Militarum Vehicle unit from your army.\n\n**EFFECT:** Until the end of the phase, each time a ranged attack is allocated to an ^^**INFANTRY**^^ model from your army, if that model is not fully visible to every model in the attacking unit because of your ^^**VEHICLE**^^, that model has the Benefit of Cover against that attack.",
+                "hidden": false
               }
             ]
           },
@@ -137988,6 +138024,24 @@
                 "name": "Fire Zone Purge",
                 "id": "c0cb-43e7-e7e6-11ea",
                 "description": "▪ If a friendly 000043265MILITARUM TEMPESTUS OFFICER% model is your ^^**WARLORD**^^, friendly TEMPESTUS SCIONS units have:\n\n▪ ^^**BATTLELINE**^^.\n▪ +1 **OC**.\n\n▪ When a friendly MILITARUM TEMPESTUS unit is selected to shoot, if that unit was set up this turn, that unit’s ranged attacks have +1 to hit rolls.\n▪ Friendly MILITARUM TEMPESTUS COMMAND SQUAD units have the following ability:\n\n**Enemy Position Identified (Once per phase, per army):** In your Shooting phase, you can select one visible enemy unit within 18\" of this unit. Friendly ^^**ASTRA MILITARUM**^^ units’ ranged attacks that target that enemy unit have [IGNORES COVER].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Firing Hot (2CP)",
+                "id": "nflb-strat-fb47ae5a79e7",
+                "description": "*Bridgehead Strike Stratagem* (2CP)\n\n**WHEN:** Your Shooting phase, when a friendly MILITARUM TEMPESTUS/KASRKIN unit is selected to shoot.\n\n**TARGET:** That ^^**MILITARUM TEMPESTUS/KASRKIN**^^ unit.\n\n**EFFECT:** Your unit’s Hot-shot Lascarbines, Hot-shot Lasguns, Hot-shot Laspistols, Hot-shot Marksman Rifles, Hot-shot Volley Guns and Sentry Hot-shot Volley Guns weapons that targeted an enemy unit within 12\" have +1 **S** and **AP**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: On My Position (1CP)",
+                "id": "nflb-strat-3820ac09a5a0",
+                "description": "*Bridgehead Strike Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s Charge phase.\n\n**TARGET:** One friendly engaged REGIMENT unit.\n\n**EFFECT:** Roll one D6 for each enemy unit **engaged** with your unit:\n\n▪ On a 2+ that enemy unit suffers D6 mortal wounds.\nThen, your unit suffers 3D3 **mortal wounds**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Servo‑designators (1CP)",
+                "id": "nflb-strat-9ed891874cb3",
+                "description": "*Bridgehead Strike Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly MILITARUM TEMPESTUS unit has shot.\n\n**TARGET:** That ^^**MILITARUM TEMPESTUS**^^ unit.\n\n**EFFECT:** Select one enemy unit hit by those ranged attacks. Friendly ^^**MILITARUM TEMPESTUS**^^ units’ ranged attacks that target that enemy unit have [IGNORES COVER].",
                 "hidden": false
               }
             ]
@@ -138103,6 +138157,42 @@
                 "id": "faf3-6fc0-6682-dfa9",
                 "description": "At the start of the battle round, select one of the following types of artillery support.\n\n▪ **Creeping Barrage:** Roll one D6 for each enemy unit that is more than 12\" from every model from your army that is on the battlefield: On a 5+, until the end of the battle round, that unit is shaken. While a unit is shaken, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it. The maximum number of units that can be shaken by this rule in each battle round depends on the battle size, as shown below.\n▪ **Incendiary Bombardment:** Select a number of enemy units more than 12\" from every model from your army that is on the battlefield. Until the end of the battle round, those enemy units are scattered. While a unit is scattered, it cannot have the Benefit of Cover. The maximum number of units you can select in this way depends on the battle size, as shown below.\n▪ **Smoke Shells:** Select a number of units from your army. Until the end of the battle round, those units have the Stealth ability. The maximum number of units you can select in this way depends on the battle size, as shown below.\n\n**BATTLE SIZE****MAXIMUM NUMBER OF UNITS**Incursion2Strike Force3Onslaught4",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Callous Sacrifice (1CP)",
+                "id": "nflb-strat-cfd01373d5b7",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One Platoon unit from your army that is within Engagement Range of one or more enemy units.\n\n**EFFECT:** Until the end of the phase, enemy units are not considered to be within Engagement Range of your unit for the purposes of selecting targets of ranged weapons. Until the end of the phase, each time an enemy model loses a wound, while that model’s unit is within Engagement Range of your unit, roll one D6: on a 4+, one model from your unit is destroyed after the attacking unit has finished making its attacks.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Flare Burst (1CP)",
+                "id": "nflb-strat-044fd0b831dd",
+                "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One Astra Militarum Character unit from your army that has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, each time your unit makes an attack that targets a visible enemy unit within 12\", you can re-roll the Hit roll.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Furious Fusillade (1CP)",
+                "id": "nflb-strat-3da77d6ea214",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One Platoon unit from your army that has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, add 1 to the Attacks characteristic of ranged weapons equipped by models in your unit while targeting an enemy unit within half range.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Minefield (1CP)",
+                "id": "nflb-strat-afec51135153",
+                "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Start of your opponent’s Charge phase.\n\n**TARGET:** One Platoon unit from your army.\n\n**EFFECT:** Until the end of the phase, each time an enemy unit ends a Charge move within Engagement Range of your unit, roll one D6 for each model in that enemy unit: for each 5+, that enemy unit suffers 1 mortal wound (to a maximum of 6 mortal wounds).",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Over the Top (2CP)",
+                "id": "nflb-strat-c5365b9fa57f",
+                "description": "*Strategic Ploy Stratagem* (2CP)\n\n**WHEN:** Start of your Command phase.\n\n**TARGET:** One Infantry Officer model from your army.\n\n**EFFECT:** Until the end of the phase, when your model issues the Move! Move! Move! Order, it can issue that Order to any number of eligible friendly Infantry Regiment units, regardless of range to your model.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Trench Fighters (1CP)",
+                "id": "nflb-strat-93af00010115",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Astra Militarum Infantry unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 2 to the result if it is a Regiment model. On a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+                "hidden": false
               }
             ]
           },
@@ -138208,6 +138298,42 @@
                 "id": "5e37-69a6-b478-2cd5",
                 "description": "Each time an **^^Astra Militarum^^** model from your army makes a ranged attack in a turn in which it disembarked from a **^^Transport^^**, add 1 to the Wound roll.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Clear and Secure (1CP)",
+                "id": "nflb-strat-cee05064b598",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One ^^**ASTRA MILITARUM**^^ unit from your army that disembarked from a Transport this turn and has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack that targets a unit within range of an objective marker, you can re-roll the Hit roll and you can re-roll the Wound roll.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Hasty Extraction (1CP)",
+                "id": "nflb-strat-f27519cd22f8",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Charge phase, after an enemy unit has selected targets for its charge but before it makes a Charge move.\n\n**TARGET:** One Astra Militarum Infantry unit from your army that was selected as a target of that charge.\n\n**EFFECT:** Provided your unit is not within Engagement Range of one or more enemy units and every model in your unit is within 3\" of an AsTRA Militarum Transport from your army, it can embark within that ^^**TRANSPORT**^^.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Move Out (1CP)",
+                "id": "nflb-strat-776089298d9c",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s turn.\n\n**TARGET:** One ^^**ASTRA MILITARUM**^^ unit from your army.\n\n**EFFECT:** Provided your unit is not within Engagement Range of one or more enemy units and every model in your unit is within 3\" of an Astra Militarum Transport from your army, it can embark within that ^^**TRANSPORT**^^.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Rapid Dispersal (1CP)",
+                "id": "nflb-strat-67058d24c4c0",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase.\n\n**TARGET:** One Astra Militarum Infantry unit from your army that disembarked from a Transport this phase.\n\n**EFFECT:** Your ^^**INFANTRY**^^ unit can make a Normal move of up to D6\".",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Swift Interception (1CP)",
+                "id": "nflb-strat-ddbd52a6ff54",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.\n\n**TARGET:** One Transport unit from your army (excluding AIRCRAFT and TiTANic units) that is not within Engagement Range of one or more enemy units, and is within 8\" of the enemy unit that just ended that move.\n\n**EFFECT:** Your ^^**TRANSPORT**^^ can make a Normal move of up to 6\".",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Vox-Relay (1CP)",
+                "id": "nflb-strat-a2544a1712f6",
+                "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One Infantry Officer unit from your army embarked within a Transport. You can use this Stratagem on that unit even though it is embarked within a ^^**TRANSPORT**^^.\n\n**EFFECT:** Until the end of the phase, your unit can issue Orders even though it is not on the battlefield, and it can issue Orders to Astra Militarum Transport units from your army [excluding TiTANic units) regardless of the distance to and from your unit’s ^^**TRANSPORT**^^.",
+                "hidden": false
               }
             ]
           },
@@ -138312,6 +138438,42 @@
                 "name": "Iron Tread",
                 "id": "4f39-4662-ab91-2be4",
                 "description": "Each time a Squadron unit from your army Advances, do not make an Advance roll for it; until the end of the phase, add 6\" to the Move characteristic of models in that unit, and when making that Advance move, that unit can move within Engagement Range of enemy models but cannot end that move within Engagement Range of enemy models.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Ablative Plating (2CP)",
+                "id": "nflb-strat-b5a62fe9cf5c",
+                "description": "*Wargear Stratagem* (2CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Astra Militarum Vehicle unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, each time an attack is allocated to your unit, subtract 1 from the Damage characteristic of that attack.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Blazing Advance (1CP)",
+                "id": "nflb-strat-932eb4f84f6b",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, just after a Squadron unit from your army Advances.\n\n**TARGET:** That ^^**SQUADRON**^^ unit.\n\n**EFFECT:** Until the end of the turn, your unit is eligible to shoot in a turn in which it Advanced.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Crash Through (1CP)",
+                "id": "nflb-strat-b4474de7c8a4",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase or your Charge phase.\n\n**TARGET:** One Astra Militarum Vehicle unit from your army that has not been selected to move or charge this phase.\n\n**EFFECT:** Until the end of the phase, each time your unit makes a Normal, Advance or Charge move, it can move horizontally through terrain features as if they were not there.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Final Hour (1CP)",
+                "id": "nflb-strat-9caa0c65b472",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One Squadron unit from your army that is Below Half-strength (excluding Officer units).\n\n**EFFECT:** Until the end of the battle round, ranged weapons equipped by models in your unit (excluding ^^**[ONE SHOT]**^^ weapons) have the [HAZARDOUS] ability, and each time a model in your unit makes a ranged attack, you can ignore any or all modifiers to that attack’s Ballistic Skill characteristic and to the Hit roll.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Furious Cannonade (1CP)",
+                "id": "nflb-strat-b0b4ac7ed7af",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One Squadron unit from your army that has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack that targets a unit within 12\", improve the Armour Penetration characteristic of that attack by 1.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Tactical Withdrawal (1CP)",
+                "id": "nflb-strat-69e17ab35793",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, just after a Squadron unit from your army Falls Back.\n\n**TARGET:** That ^^**SQUADRON**^^ unit.\n\n**EFFECT:** Until the end of the turn, your unit is eligible to shoot in a turn in which it Fell Back.",
                 "hidden": false
               }
             ]
@@ -138424,6 +138586,42 @@
                 "name": "Masters of Camouflage",
                 "id": "9878-8c91-dee3-c0a1",
                 "description": "In your opponent’s Shooting phase, when an enemy unit is selected to shoot, friendly ^^**ASTRA MILITARUM**^^ units (excluding TITANIC units) more than 12\" from that enemy unit have Stealth until that unit has shot.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Courageous Diversion (1CP)",
+                "id": "nflb-strat-02589fe59e28",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Start of your opponent’s Shooting phase.\n\n**TARGET:** One Astra Militarum Infantry or Astra Militarum Mounted unit from your army.\n\n**EFFECT:** Until the end of the phase, your unit has the Feel No Pain 6+ ability, and each time an enemy model makes an attack, if your unit is the closest eligible target, subtract 1 from the Hit roll.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Crack Shots (1CP)",
+                "id": "nflb-strat-f1713dc34a98",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One Platoon unit from your army that has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, ranged weapons equipped by models in your unit have the [PRECISION] ability.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Draw Them Out (1CP)",
+                "id": "nflb-strat-c321cb396b30",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.\n\n**TARGET:** One Platoon unit from your army that is within 8\" of that enemy unit, and is not within Engagement Range of one or more enemy units.\n\n**EFFECT:** Your unit can make a Normal move of up to 6\".",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Scouting Outriders (1CP)",
+                "id": "nflb-strat-511e416be3bd",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s turn.\n\n**TARGET:** One Astra Militarum Mounted or Astra Militarum Walker unit from your army that is wholly within 10\" of one or more battlefield edges and not within Engagement Range of one or more enemy units.\n\n**EFFECT:** Remove your unit from the battlefield and place it into Strategic Reserves.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Scramble Field (1CP)",
+                "id": "nflb-strat-4c5d5484dd14",
+                "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Start of your opponent’s Reinforcements step.\n\n**TARGET:** One Astra Militarum Infantry unit from your army.\n\n**EFFECT:** Until the end of the phase, enemy units that are set up on the battlefield as Reinforcements cannot be set up within 12\" of your unit.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Tanglefoot Grenades (1CP)",
+                "id": "nflb-strat-df686679e855",
+                "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Start of your opponent’s Charge phase.\n\n**TARGET:** One ASTRA MILITARUM GRENADES unit from your army.\n\n**EFFECT:** Select one visible enemy unit within 12\" of your unit. When that enemy unit declares a charge, that enemy unit has -1 to charge rolls.",
                 "hidden": false
               }
             ]
@@ -138551,6 +138749,42 @@
                 "id": "875a-bbfc-8184-0f73",
                 "description": "Add 1 to the number of Orders each **^^Astra Militarum Officer^^** model from your army can issue, as stated on their datasheet.\n\nWhile an **^^Astra Militarum^^** unit from your army is affected by an Order, each time a model in that unit makes an attack, re‑roll a Hit roll of 1.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Additional Armour (1CP)",
+                "id": "nflb-strat-97d2d206ca38",
+                "description": "*Grizzled Company Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One ^^**ASTRA MILITARUM**^^ unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Mordian Minute (1CP)",
+                "id": "nflb-strat-322361fabbf9",
+                "description": "*Grizzled Company Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One Astra Militarum Infantry unit from your army affected by the First Rank, Fire! Second Rank, Fire! Order.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack, improve the Strength characteristic of that attack by 1. ",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: No Retreat! (1CP)",
+                "id": "nflb-strat-a11caa3d3ce9",
+                "description": "*Grizzled Company Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One ^^**ASTRA MILITARUM**^^ unit from your army affected by the Duty and Honour! Order.\n\n**EFFECT:** If your unit is within range of an objective marker you control, that objective marker remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of a phase.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Purging Fire (1CP)",
+                "id": "nflb-strat-2a6fa88aff8d",
+                "description": "*Grizzled Company Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One ^^**ASTRA MILITARUM**^^ unit from your army affected by an Order that has not been selected to shoot this phase.\n\n**EFFECT:** If your unit is within range of an objective marker, until the end of the phase, ranged weapons equipped by models in your unit have the [LETHAL HITS] ability.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Snap to It (1CP)",
+                "id": "nflb-strat-b55d6ece6f5e",
+                "description": "*Grizzled Company Stratagem* (1CP)\n\n**WHEN:** Start of any phase.\n\n**TARGET:** One Astra Militarum Officer unit from your army.\n\n**EFFECT:** Your unit’s ^^**OFFICER**^^ model can issue 1 Order as if it were your Command phase.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Veteran Sharpshooters (1CP)",
+                "id": "nflb-strat-6c52cbc7380c",
+                "description": "*Grizzled Company Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One ^^**ASTRA MILITARUM**^^ unit from your army that has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, ranged weapons equipped by models in your unit have the [IGNORES COVER] ability.",
+                "hidden": false
               }
             ]
           },
@@ -138620,6 +138854,30 @@
                 "id": "43f2-6e27-bb5f-cfee",
                 "description": "Each time an **^^Astra Militarum^^** unit from your army is selected to shoot, you can select one other friendly **^^Astra Militarum^^** unit (excluding **^^Ogryn^^** units). Until the end of the phase, models in the attacking unit can ignore models in that friendly unit for the purposes of determining visibility.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Against the Odds (1CP)",
+                "id": "nflb-strat-a8347779484d",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase.\n\n**TARGET:** One ^^**ASTRA MILITARUM**^^ unit from your army (excluding OGRYN units) that has not been selected to shoot or fight this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack, on a Critical Wound, improve the Armour Penetration characteristic of that attack by 2.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Brutal Choke Point (1CP)",
+                "id": "nflb-strat-e1e3f83e59aa",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent's Movement or Charge phase.\n\n**TARGET:** One ^^**ASTRA MILITARUM**^^ unit from your army (excluding OGRYN units) that has not fired Overwatch this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack while firing Overwatch, an unmodified Hit roll of 5+ is required to score a hit, instead of an unmodified 6.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Duck and Cover (1CP)",
+                "id": "nflb-strat-a0bbd789854a",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your opponent's Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One ^^**ASTRA MILITARUM**^^ unit from your army (excluding OGRYN units) that was selected as the target of one or more of the attacking unit’s attacks and has one or more models on the opposite side of an open Hatchway from one or more models in the attacking unit.\n\n**EFFECT:** Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Idle Hands (1CP)",
+                "id": "nflb-strat-9f2fab0810d4",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase.\n\n**TARGET:** One ^^**ASTRA MILITARUM**^^ unit from your army that has not been selected to move this phase and is not within Engagement Range of one or more enemy units.\n\n**EFFECT:** Select one closed Hatchway within 1\" of your unit. Your unit can operate that Hatchway.\n\n**RESTRICTIONS:** Until the end of the turn, your unit cannot operate a Hatchway again.",
+                "hidden": false
               }
             ]
           },
@@ -138688,6 +138946,30 @@
                 "name": "Purge-sweep Protocols",
                 "id": "7f7a-16b9-b85b-d930",
                 "description": "Each time a **^^Militarum Tempestus^^** unit from your army is selected to shoot, if one or more models in that unit are within 1\" of an open Hatchway and every model in that unit is on the same side of that Hatchway, select one enemy unit on the opposite side of that Hatchway from that unit. Until the end of the phase, ranged weapons equipped by models in that unit have the **[LETHAL HITS]** ability while targeting that enemy unit.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Brutal Training (1CP)",
+                "id": "nflb-strat-20c58c1f2639",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Fight phase.\n\n**TARGET:** One MILITARUM TEMPESTUS unit from your army that has not been selected to fight this phase.\n\n**EFFECT:** Until the end of the phase, add 1 to the Attacks and Strength characteristics of melee weapons equipped by models in your unit.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Coordinated Strike (1CP)",
+                "id": "nflb-strat-579b6fa41db7",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Start of your Command phase.\n\n**TARGET:** One OffIcER model from your army.\n\n**EFFECT:** Select one Order your model can issue. Every ^^**ASTRA MILITARUM**^^ unit from your army is issued that Order (regardless of any keywords those units are normally required to have).\n\n**RESTRICTIONS:** Until the end of the turn, ^^**OFFICER**^^ models from your army cannot issue Orders. You can only use this Stratagem once.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Fire-Pattern Hurricanus (1CP)",
+                "id": "nflb-strat-6b3dcee7022b",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, just after a MILITARUM TEMPESTUS unit from your army has shot.\n\n**TARGET:** That ^^**MILITARUM TEMPESTUS**^^ unit.\n\n**EFFECT:** Select one enemy unit hit by one or more of those attacks. Until the start of your next Shooting phase, subtract 2 from the Move characteristic of models in that enemy unit, and subtract 2 from Advance and Charge rolls made for it.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Lockdown (1CP)",
+                "id": "nflb-strat-1cb97a8245aa",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase.\n\n**TARGET:** One ^^**ASTRA MILITARUM**^^ unit from your army that has not been selected to move this phase.\n\n**EFFECT:** Until the end of the phase, after your unit ends a move, you can select one open Hatchway it moved through during that move; close that Hatchway.",
                 "hidden": false
               }
             ]
@@ -138799,6 +139081,42 @@
                 "name": "Keywords",
                 "id": "044a-2663-701b-5b44",
                 "description": "In the Muster Armies step, you can select one or more **^^Astra Militarum Titanic^^** units from your army to gain the **^^Character^^** keyword.\n\n**Designer’s Note:** *This means that the selected units can be given Enhancements, and one of them can be selected as your **^^Warlord^^**.*",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Accuracy Under Pressure (2CP)",
+                "id": "nflb-strat-39f3b4e9f4e4",
+                "description": "*Battle Tactic Stratagem* (2CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One ^^**ASTRA MILITARUM**^^ unit from your army that has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Hit roll.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Adamantine Behemoth (1CP)",
+                "id": "nflb-strat-826a0f391917",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase or your Charge phase.\n\n**TARGET:** One Astra Militarum Vehicle unit from your army that has not been selected to move or charge this phase.\n\n**EFFECT:** Until the end of the phase, each time your unit makes a Normal, Advance or Charge move, it can move horizontally through terrain features.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Engine of Wrath (1CP)",
+                "id": "nflb-strat-77a7549a2e74",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Fight phase.\n\n**TARGET:** One Astra Militarum Titanic unit from your army that has not been selected to fight this phase.\n\n**EFFECT:** Select one enemy unit within Engagement Range of your unit. Until the end of the phase, add 6 to the Attacks characteristic of melee weapons equipped by models in your unit, improve the Armour Penetration characteristic of those weapons by 2, and each time a model in your unit fights, it can only target that enemy unit.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Imposing Arrival (1CP)",
+                "id": "nflb-strat-c931a8a48c4a",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Reinforcements step of your Movement phase, from the second battle round onwards.\n\n**TARGET:** One Astra Militarum Titanic unit from your army that is in Reserves.\n\n**EFFECT:** Set up your unit on the battlefield, wholly within 8\" of the battlefield edge and more than 6\" horizontally away from all enemy units.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Shattering Salvo (1CP)",
+                "id": "nflb-strat-f1ea6a1ce706",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, just after an Astra Militarum Titanic unit from your army has shot.\n\n**TARGET:** That ^^**ASTRA MILITARUM TITANIC**^^ unit.\n\n**EFFECT:** Select one enemy unit hit by one or more of those attacks. Until the end of the phase, that enemy unit cannot have the Benefit of Cover.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Withering Firepower (1CP)",
+                "id": "nflb-strat-9004eef5e2a9",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, just after an Astra Militarum Vehicle unit from your army has shot.\n\n**TARGET:** That ^^**ASTRA MILITARUM VEHICLE**^^ unit.\n\n**EFFECT:** Select one enemy unit hit by one or more of those attacks. That enemy unit must take a Battle-shock test, subtracting 1 from that test.",
                 "hidden": false
               }
             ]
@@ -138927,6 +139245,42 @@
                 "id": "a000-80e8-9b15-d7fe",
                 "description": "**^^Astra Militarum Squadron^^** units from your army have the **^^Armoured Skirmisher^^** keyword (excluding **^^Artillery^^** units and units containing one or more models with a Wounds characteristic of 13 or higher).",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Burst of Speed (1CP)",
+                "id": "nflb-strat-51498a1054cc",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** End of your Movement phase.\n\n**TARGET:** One ^^**ASTRA MILITARUM**^^ unit from your army that did not Remain Stationary or arrive from Reserves this phase.\n\n**EFFECT:** Your unit can make a Normal move of up to D6\".",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Combined Fire (1CP)",
+                "id": "nflb-strat-3769ee0af2f6",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, just after an Armoured Skirmisher unit from your army has shot.\n\n**TARGET:** That ^^**ARMOURED SKIRMISHER**^^ unit.\n\n**EFFECT:** Select one enemy unit hit by one or more of those attacks. Until the end of the phase, that enemy unit cannot have the Benefit of Cover, and each time an ^^**ARMOURED SKIRMISHER**^^ unit from your army makes an attack that targets that unit, improve the Strength characteristic of that attack by 2.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Mobile Firebase (1CP)",
+                "id": "nflb-strat-e1133749bb46",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, just after an Armoured Skirmisher unit from your army Advances or Falls Back.\n\n**TARGET:** That ^^**ARMOURED SKIRMISHER**^^ unit.\n\n**EFFECT:** Until the end of the turn, your unit is eligible to shoot in a turn in which it Advanced or Fell Back.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Opening Salvo (1CP)",
+                "id": "nflb-strat-d18b0c487070",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One ^^**ASTRA MILITARUM**^^ unit from your army that disembarked from a Transport this turn and has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack, add 1 to the Wound roll.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Order the Advance (1CP)",
+                "id": "nflb-strat-697a8d63d6b0",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Start of your Movement phase.\n\n**TARGET:** One Astra Militarum Officer unit from your army.\n\n**EFFECT:** Select one or more friendly ^^**ASTRA MILITARUM**^^ units within 6\" of your unit; until the end of the phase, you can re-roll Advance rolls made for those units.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Supporting Ordnance (1CP)",
+                "id": "nflb-strat-a1ab4c57db62",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One Armoured Skirmisher unit from your army that has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack that targets a visible ^^**MONSTER**^^ or ^^**VEHICLE**^^ unit, you can re-roll the Hit roll.",
+                "hidden": false
               }
             ]
           },
@@ -139038,6 +139392,24 @@
                 "name": "Absolutist Principles",
                 "id": "6abe-1ad7-db07-37df",
                 "description": "▪ Friendly BULLGRYN SQUAD/OGRYN SQUAD/RATLINGS units have ABHUMAN.\n▪ Friendly COMMISSAR models can:\n\n▪ Issue the Take Aim! Order.\n▪ Issue 1 Order to a friendly ^^**ABHUMAN**^^ unit.\n\n▪ Friendly COMMISSAR/RATLINGS units have the following ability:\n\n**Enemy Position Identified (Once per phase, per army):** In your Shooting phase, you can select one visible enemy unit within 18\" of this unit. Friendly ^^**ASTRA MILITARUM**^^ units’ ranged attacks that target that enemy unit have [IGNORES COVER].\n\nThis detachment has the ABHUMAN tag and cannot be taken with another ^^**ABHUMAN**^^ **detachment**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Low Profile (1CP)",
+                "id": "nflb-strat-e26078695512",
+                "description": "*Abhuman Auxiliaries Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly RATLINGS unit has shot.\n\n**TARGET:** That ^^**RATLINGS**^^ unit.\n\n**EFFECT:** Those ranged attacks do not prevent your unit from being hidden.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Stirred to Action (1CP)",
+                "id": "nflb-strat-ba3e03d602ab",
+                "description": "*Abhuman Auxiliaries Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged BULLGRYN SQUAD/OGRYN SQUAD unit has shot.\n\n**TARGET:** That ^^**BULLGRYN SQUAD/OGRYN SQUAD**^^ unit.\n\n**EFFECT:** Your unit can make a surge move of up to D6\".",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Thick-Skulled Obdurance (1CP)",
+                "id": "nflb-strat-1a05de27bc6e",
+                "description": "*Abhuman Auxiliaries Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly BULLGRYN SQUAD/OGRYN SQUAD unit that is within range of an objective.\n\n**TARGET:** That ^^**BULLGRYN SQUAD/OGRYN SQUAD**^^ unit.\n\n**EFFECT:** Attacks that target your unit have -1 **AP** until that enemy unit has attacked.",
                 "hidden": false
               }
             ]
@@ -139159,6 +139531,24 @@
                 "name": "Designated Targets",
                 "id": "0887-d27e-6238-e2b7",
                 "description": "Friendly SCOUT SENTINEL/ASTRA MILITARUM INFANTRY SMOKE units have the following abilities:\n\n**Signal Flares:** In your Shooting phase, this unit can select one visible enemy unit within 24\". That enemy unit is **designated**:\n\n▪ While a unit is **designated**, that unit has +3\" detection range.\n\n**Enemy Position Identified (Once per phase, per army):** In your Shooting phase, you can select one visible enemy unit within 18\" of this unit. Friendly ^^**ASTRA MILITARUM**^^ units’ ranged attacks that target that enemy unit have [IGNORES COVER].\n\nThis **detachment** has the **RECON** tag and cannot be taken with another **RECON detachment**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Close-Range Detection (1CP)",
+                "id": "nflb-strat-9a5c9f6a3ffc",
+                "description": "*Designation Force Stratagem* (1CP)\n\n**WHEN:** Start of your Shooting phase.\n\n**TARGET:** One friendly SCOUT SENTINEL/ASTRA MILITARUM INFANTRY unit.\n\n**EFFECT:** While a visible enemy unit is within 6\" of your unit, that unit has +3\" detection range.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Sump-Smog Screen (1CP)",
+                "id": "nflb-strat-68836bbcb3f7",
+                "description": "*Designation Force Stratagem* (1CP)\n\n**WHEN:** Start of your opponent’s Shooting phase\n\n**TARGET:** One friendly ASTRA MILITARUM INFANTRY SMOKE unit.\n\n**EFFECT:** When an attack targets either your unit, or a unit that is not fully visible to the attacking model because of one or more models in your unit, the target has the benefit of cover against that attack.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Triggered Alerts (1CP)",
+                "id": "nflb-strat-f123ea33dff9",
+                "description": "*Designation Force Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged ASTRA MILITARUM INFANTRY unit.\n\n**TARGET:** That ^^**ASTRA MILITARUM INFANTRY**^^ unit.\n\n**EFFECT:** Your unit can make a normal move of up to D3+3\"",
                 "hidden": false
               }
             ]

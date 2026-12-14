@@ -7,7 +7,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 19020,
+    "revision": 19021,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -277048,6 +277048,42 @@
                 "id": "cf8e-b330-be85-11d0",
                 "description": "You can select one Combat Doctrine one additional time per battle. ",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: A Worthy Death (1CP)",
+                "id": "nflb-strat-ec85c09a7673",
+                "description": "*Gladius Task Force Stratagem* (1CP)\n\n**WHEN:** Fight phase, when an enemy unit targets a friendly ^^**ADEPTUS ASTARTES**^^ unit.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6:\n\n▪ On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Adaptive Strategy (1CP)",
+                "id": "nflb-strat-56031906137d",
+                "description": "*Gladius Task Force Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One friendly ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** Select one combat doctrine. That **combat doctrine** is active for your unit until the start of your next Command phase.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Armour of Contempt (1CP)",
+                "id": "nflb-strat-419309031224",
+                "description": "*Gladius Task Force Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ^^**ADEPTUS ASTARTES**^^ unit.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** Attacks that target your unit have -1 **AP** until that enemy unit has attacked.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Might of Angels (1CP)",
+                "id": "nflb-strat-5a44ae9633ff",
+                "description": "*Gladius Task Force Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly ^^**ADEPTUS ASTARTES**^^ unit is selected to fight.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** Your unit’s melee attacks have [Lance].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Responsive Tactics (1CP)",
+                "id": "nflb-strat-321e91451d1c",
+                "description": "*Gladius Task Force Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Adeptus Astartes Infantry/Mounted unit.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES INFANTRY**^^/^^**MOUNTED**^^ unit.\n\n**EFFECT:** Your unit can make a normal move of up to D6\".",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Storm of Devastation (1CP)",
+                "id": "nflb-strat-968f7f7d9ac3",
+                "description": "*Gladius Task Force Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly ^^**ADEPTUS ASTARTES**^^ unit is selected to shoot.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** Your unit’s ranged attacks have [IGNORES COVER].",
+                "hidden": false
               }
             ]
           },
@@ -277158,6 +277194,42 @@
                 "id": "ab94-6f80-af0b-a719",
                 "description": "Friendly KILL TEAM units with this ability have the following abilities:\n\n\nFuror Tactics: If the devastator doctrine is active for your unit, your unit’s attacks have [SUSTAINED HITS 1].\n\n\nMalleus Tactics: If the tactical doctrine is active for your unit, your unit’s attacks have [LETHAL HITS].\n\n\nPurgatus Tactics: If the assault doctrine is active for your unit, your unit’s attacks that target an enemy unit within 9\" of this unit have [PRECISION].\n\n\nRESTRICTIONS: Your army can include ADEPTUS ASTARTES DEATHWATCH units, but it cannot include any ADEPTUS ASTARTES units drawn from any other Chapter.\n\n\nWith the exception of Kill Team Cassius (see Legends: Agents of the Imperium), your army cannot include any AGENTS OF THE IMPERIUM DEATHWATCH units.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Adaptive Tactics (1CP)",
+                "id": "nflb-strat-30c40ae231d0",
+                "description": "*Black Spear Task Force Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One friendly ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** Select one combat doctrine. That **combat doctrine** is active for your unit until the start of your next Command phase.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Armour of Contempt (1CP)",
+                "id": "nflb-strat-64329aff15fe",
+                "description": "*Black Spear Task Force Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ^^**ADEPTUS ASTARTES**^^ unit.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** Attacks that target your unit have -1 **AP** until that enemy unit has attacked.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Dragonfire Rounds (1CP)",
+                "id": "nflb-strat-9ae27d0df820",
+                "description": "*Black Spear Task Force Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase when a KILL TEAM unit is selected to shoot.\n\n**TARGET:** That ^^**KILL TEAM**^^ unit.\n\n**EFFECT:** Your unit’s ranged attacks:\n\n▪ Can re-roll wound rolls of 1.\n▪ Have [IGNORES COVER].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Hellfire Rounds (1CP)",
+                "id": "nflb-strat-9cf05758d454",
+                "description": "*Black Spear Task Force Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase when a KILL TEAM unit is selected to shoot.\n\n**TARGET:** That ^^**KILL TEAM**^^ unit.\n\n**EFFECT:** Your unit’s ranged attacks (excluding [DEVASTATING WOUNDS] attacks) have [ANTI-non-VEHICLE 4+].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Kraken Rounds (1CP)",
+                "id": "nflb-strat-118053ee8c46",
+                "description": "*Black Spear Task Force Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase when a KILL TEAM unit is selected to shoot.\n\n**TARGET:** That ^^**KILL TEAM**^^ unit.\n\n**EFFECT:** Your unit’s ranged attacks:\n\n▪ Have +6\" **R**.\n▪ Have +1 **S**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Site-To-Site Teleportation (1CP)",
+                "id": "nflb-strat-55ce6de4d37a",
+                "description": "*Black Spear Task Force Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s Fight phase.\n\n**TARGET:** One friendly unengaged ADEPTUS ASTARTES INFANTRY unit.\n\n**EFFECT:**\n\n▪ Place your unit in strategic reserves.\n▪ If your unit has Kill Team, your unit has Deep Strike until the end of your next Movement phase.",
+                "hidden": false
               }
             ]
           },
@@ -277251,6 +277323,24 @@
                 "name": "Ironstorm Auto-Targeters",
                 "id": "feb7-0eb3-c8b1-d047",
                 "description": "Friendly Adeptus Astartes Vehicle units' (excluding Walker units) ranged attacks can:\n▪ Re-roll one hit roll\n▪ Re-roll one wound roll",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Headhunter Doctrine (1CP)",
+                "id": "nflb-strat-eff2670f4715",
+                "description": "*Ironstorm Spearhead Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly Adeptus Astartes Vehicle unit (excluding Dedicated Transport/Fly/Walker units) is selected to shoot.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES VEHICLE**^^ unit.\n\n**EFFECT:** Your unit’s ranged attacks have [Lethal Hits: Monster/Vehicle].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Layered Ceramite (1CP)",
+                "id": "nflb-strat-45dcaf6914de",
+                "description": "*Ironstorm Spearhead Stratagem* (1CP)\n\n**WHEN:** Any phase, when a friendly Adeptus Astartes Vehicle unit suffers a mortal wound.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES VEHICLE**^^ unit.\n\n**EFFECT:** Your unit has Feel No Pain 5+ against **mortal wounds**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Might of the Machine Spirit (1CP)",
+                "id": "nflb-strat-f6210d947ad6",
+                "description": "*Ironstorm Spearhead Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One friendly Adeptus Astartes Vehicle unit (excluding Dedicated Transport/Fly/Walker units).\n\n**EFFECT:** Until the start of your next Command phase, your unit can ignore modifiers to your unit’s:\n\n▪ **M**.\n▪ **BS**.\n▪ Hit rolls and wound rolls.",
                 "hidden": false
               }
             ]
@@ -277355,6 +277445,24 @@
                 "id": "2da2-a6e8-3c4a-ed1e",
                 "description": "Friendly Adeptus Astartes Mounted/Speeder units have +2\"M",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Hurtling Targets (1CP)",
+                "id": "nflb-strat-9f5da0c944e2",
+                "description": "*Stormlance Task Force Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, when an enemy unit targets a friendly Adeptus Astartes Mounted/Speeder unit.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES MOUNTED**^^/^^**SPEEDER**^^ unit.\n\n**EFFECT:** Ranged attacks that target your unit have -1 to hit rolls.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Sudden Onslaught (1CP)",
+                "id": "nflb-strat-6802e1158b42",
+                "description": "*Stormlance Task Force Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, when a friendly Adeptus Astartes Mounted/Speeder unit is selected to make an advance move.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES MOUNTED**^^/^^**SPEEDER**^^ unit.\n\n**EFFECT:** Your unit can change its advance rolls to a 6.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Wind-Swift Evasion (1CP)",
+                "id": "nflb-strat-4009e8cd42e8",
+                "description": "*Stormlance Task Force Stratagem* (1CP)\n\n**WHEN:** End of the Fight phase.\n\n**TARGET:** One friendly Adeptus Astartes Mounted unit that was eligible to fight this phase.\n\n**EFFECT:**\n\n▪ If your unit is unengaged, your unit can make a normal move.\n▪ Or: If your unit is engaged, your unit can make a fall-back move.",
+                "hidden": false
               }
             ]
           },
@@ -277457,6 +277565,24 @@
                 "name": "Vowed Target",
                 "id": "faf6-7377-c475-6b73",
                 "description": "In your Command phase, you can use this ability. If you do, select one objective. That objective is your vowed objective until your next Command phase.\n\n\n▪ Friendly Deathwing Infantry unit’s attacks that target an enemy unit within range of your vowed objective have +1 to wound rolls.\n\n\nRestrictions: Your army can include Dark Angels units, but it cannot include any Adeptus Astartes units drawn from any other Chapter.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Duty Unto Death (1CP)",
+                "id": "nflb-strat-9d6f9da3508e",
+                "description": "*Inner Circle Task Force Stratagem* (1CP)\n\n**WHEN:** Fight phase, when an enemy unit targets a friendly Deathwing unit.\n\n**TARGET:** That ^^**DEATHWING**^^ unit.\n\n**EFFECT:** When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if your unit is engaged with an enemy unit within range of your vowed objective:\n\n▪ On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Relic Teleportarium (1CP)",
+                "id": "nflb-strat-c81d08716710",
+                "description": "*Inner Circle Task Force Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, when a friendly Deathwing unit with the Deep Strike ability is selected to make an ingress move.\n\n**TARGET:** That ^^**DEATHWING**^^ unit.\n\n**EFFECT:**\n\n▪ Your unit can be set up more than 6\" horizontally from all enemy units (instead of more than 8\").\n▪ Your unit is not eligible to declare a charge until the end of this turn.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Wrath of the Lion (1CP)",
+                "id": "nflb-strat-74033331ec36",
+                "description": "*Inner Circle Task Force Stratagem* (1CP)\n\n**WHEN:** Your Charge phase, when a friendly Deathwing unit ends a charge move.\n\n**TARGET:** That ^^**DEATHWING**^^ unit.\n\n**EFFECT:** Select one enemy unit engaged with your unit. If you do, roll one D6 for each model in your unit **engaged** with that enemy unit:\n\n▪ For each 3+, that enemy unit suffers 1 mortal wound (to a maximum of 6 **mortal wounds**).",
                 "hidden": false
               }
             ]
@@ -277576,6 +277702,24 @@
                 "name": "The Great Wolf Watches",
                 "id": "011b-34dd-92e7-a4db",
                 "description": "Friendly Adeptus Astartes Character units have the following ability:\n\n**Countercharge:** (Once per battle round, per unit) When you target this unit with the Heroic Intervention **stratagem**, that use is -1CP.\nRestrictions\nYour army can include Space Wolves units, but it cannot include any ^^**ADEPTUS ASTARTES**^^ units drawn from any other Chapter.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Birth of a Saga (1CP)",
+                "id": "nflb-strat-8a5b1503e361",
+                "description": "*Champions of Fenris Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One friendly ^^**ADEPTUS ASTARTES**^^ unit (excluding Monster/Vehicle units).\n\n**EFFECT:** Until the start of your next Command phase, your unit has ^^**CHARACTER**^^.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Champion's Guidance (1CP)",
+                "id": "nflb-strat-3d0621091c46",
+                "description": "*Champions of Fenris Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly Adeptus Astartes Character unit is selected to fight.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES CHARACTER**^^ unit.\n\n**EFFECT:** Your unit’s melee attacks can re-roll hit rolls of 1 and wound rolls of 1.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Heroic Resolve (2CP)",
+                "id": "nflb-strat-b2b1d9aaf806",
+                "description": "*Champions of Fenris Stratagem* (2CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly Adeptus Astartes Character unit.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES CHARACTER**^^ unit.\n\n**EFFECT:** Attacks that target your unit have -1 **D** until that enemy unit has attacked.",
                 "hidden": false
               }
             ]
@@ -277700,6 +277844,42 @@
                 "id": "fe54-db84-ea4e-a5be",
                 "description": "Friendly Adeptus Astartes Character units:\n\n▪ Can re-roll hit rolls of 1.\n▪ Can re-roll wound rolls of 1.\n\n**Restrictions:** Your army can include Blood Angels units, but it cannot include any ^^**ADEPTUS ASTARTES**^^ units drawn from any other Chapter.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Focused Fury (1CP)",
+                "id": "nflb-strat-e9d6e2cab25b",
+                "description": "*Angelic Inheritors Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly ^^**ADEPTUS ASTARTES**^^ unit is selected to fight.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** Your unit’s melee attacks:\n\n▪ Have [LETHAL HITS].\n▪ Or: If your unit is a Character unit, have [LETHAL HITS], [LANCE].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: In the Shadow of Great Wings (1CP)",
+                "id": "nflb-strat-65a2932c1335",
+                "description": "*Angelic Inheritors Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, when an enemy unit targets a friendly Adeptus Astartes Character unit.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES CHARACTER**^^ unit.\n\n**EFFECT:** Your unit has:\n\n▪ Stealth.\n▪ -3\" detection range.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Instant of Grace (1CP)",
+                "id": "nflb-strat-7744873b418a",
+                "description": "*Angelic Inheritors Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One friendly Adeptus Astartes Infantry unit.\n\n**EFFECT:** Your unit has ^^**CHARACTER**^^ until the start of your next Command phase.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Measured Strategist (1CP)",
+                "id": "nflb-strat-d3af412721c7",
+                "description": "*Angelic Inheritors Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One friendly Adeptus Astartes Character unit.\n\n**EFFECT:** Select one combat doctrine. That **combat doctrine** is active for your unit until the start of your next Command phase.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Strike Now for Glory (1CP)",
+                "id": "nflb-strat-92a6409ca7a6",
+                "description": "*Angelic Inheritors Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase when a friendly Adeptus Astartes unit is selected to attack.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** Your unit’s ranged attacks have [SUSTAINED HITS 1].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Unto the Burning Skies (1CP)",
+                "id": "nflb-strat-d4496a207d16",
+                "description": "*Angelic Inheritors Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s Fight phase.\n\n**TARGET:** One friendly The Sanguinor/unengaged Adeptus Astartes Jump Pack unit.\n\n**EFFECT:** Place your unit in strategic reserves.",
+                "hidden": false
               }
             ]
           },
@@ -277811,6 +277991,42 @@
                 "id": "8c2e-cb8c-57b1-729f",
                 "description": "Attacks that target friendly Adeptus Astartes Infantry/Mounted units with a **S** greater than that unit’s **T** have -1 to wound rolls.\n\n**Restrictions:** Your army can include Dark Angels units, but it cannot include any ^^**ADEPTUS ASTARTES**^^ units drawn from any other Chapter.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: In Sacrifice, Victory (1CP)",
+                "id": "nflb-strat-69c286438829",
+                "description": "*Wrath of the Rock Stratagem* (1CP)\n\n**WHEN:** Any phase, when a friendly Deathwing/Ravenwing unit within range of an objective is destroyed.\n\n**TARGET:** That ^^**DEATHWING**^^/^^**RAVENWING**^^ unit. You can target that unit with this stratagem even though it is destroyed.\n\n**EFFECT:** Select one **objective**:\n\n▪ That no enemy units (excluding ^^**AIRCRAFT**^^ units) are within range of.\n▪ That your unit was controlling at the end of the previous phase.\nThat **objective** is secured.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Inescapable Justice (1CP)",
+                "id": "nflb-strat-085c312b84d1",
+                "description": "*Wrath of the Rock Stratagem* (1CP)\n\n**WHEN:** The Fight phase, when a friendly Adeptus Astartes unit is selected to fight.\n\n**TARGET:** That Adeptus Astartes unit.\n\n**EFFECT:** Your unit's melee attacks have [Precision].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Knights of Iron (1CP)",
+                "id": "nflb-strat-48179d1e3735",
+                "description": "*Wrath of the Rock Stratagem* (1CP)\n\n**WHEN:** Your Movement/Charge phase, when a friendly Ravenwing unit is selected to move or declares a charge.\n\n**TARGET:** That ^^**RAVENWING**^^ unit.\n\n**EFFECT:** Your unit has Mobile.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Lion's Will (1CP)",
+                "id": "nflb-strat-5271b1933647",
+                "description": "*Wrath of the Rock Stratagem* (1CP)\n\n**WHEN:** Command phase.\n\n**TARGET:** One friendly ^^**ADEPTUS ASTARTES**^^ unit that is within range of an objective.\n\n**EFFECT:** Your unit has +1 **OC** until the end of the turn.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Relics of the Dark Age (1CP)",
+                "id": "nflb-strat-a802c878c49d",
+                "description": "*Wrath of the Rock Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly Adeptus Astartes Infantry/Mounted unit is selected to shoot.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES INFANTRY**^^/^^**MOUNTED**^^ unit.\n\n**EFFECT:** Your unit’s ranged attacks have +2 **S**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Tactical Mastery (1CP)",
+                "id": "nflb-strat-b71e9eea76f4",
+                "description": "*Wrath of the Rock Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One friendly Deathwing/Ravenwing unit.\n\n**EFFECT:** Select one combat doctrine. That **combat doctrine** is active for your unit until the start of your next Command phase.",
+                "hidden": false
               }
             ]
           },
@@ -277914,6 +278130,24 @@
                 "id": "9b1b-c1c9-2f94-c66f",
                 "description": "Attacks made by friendly Blood Claws/Thunderwolf Cavalry/Wulfen units have [Lethal Hits: Character/Monster/Vehicle].\n\nRestrictions\nYour army can include Space Wolves units, but it cannot include any ^^**ADEPTUS ASTARTES**^^ units drawn from any other Chapter.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Co-Ordinated Strike (1CP)",
+                "id": "nflb-strat-4c3a262952c5",
+                "description": "*Saga of the Beastslayer Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s Fight phase.\n\n**TARGET:** One unengaged Blood Claws/Thunderwolf Cavalry/Wulfen unit that is within 9\" of one or more battlefield edges.\n\n**EFFECT:** Place your unit in strategic reserves.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Impetuosity (1CP)",
+                "id": "nflb-strat-5c61b374bf0b",
+                "description": "*Saga of the Beastslayer Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged Blood Claws/Thunderwolf Cavalry/Wulfen unit has shot.\n\n**TARGET:** That ^^**BLOOD CLAWS**^^/^^**THUNDERWOLF CAVALRY**^^/^^**WULFEN**^^ unit.\n\n**EFFECT:** Your unit can make a surge move of up to D6\".",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Unbridled Feroicity (1CP)",
+                "id": "nflb-strat-4ac3edc5e640",
+                "description": "*Saga of the Beastslayer Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly Blood Claws/Thunderwolf Cavalry/Wulfen unit is selected to fight.\n\n**TARGET:** That ^^**BLOOD CLAWS**^^/^^**THUNDERWOLF CAVALRY**^^/^^**WULFEN**^^ unit.\n\n**EFFECT:** Your unit’s melee attacks have [LANCE].",
+                "hidden": false
               }
             ]
           },
@@ -278016,6 +278250,42 @@
                 "name": "Vulkan's Quest",
                 "id": "317f-19b4-6fb6-0761",
                 "description": "▪ You can select the devastator doctrine one additional time per battle.\n▪ Friendly Adeptus Astartes units’ ranged attacks that target a unit within 12”, have +1 S.\n\n\nIf your army includes a Vulkan He’stan unit, friendly Infernus Squad units have the following:\n▪ When this unit is selected to make an advance/fall-back move, that advance/fall-back move does not prevent this unit from being eligible to start an action.\n▪ When this unit starts an action, that action does not prevent this unit from being eligible to shoot.\n\n\nRestrictions: Your army can include Salamanders units, but it cannot include any Adeptus Astartes units drawn from any other Chapter.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Blazing Earth (1CP)",
+                "id": "nflb-strat-ea7cfe90141c",
+                "description": "*Forgefather's Seekers Stratagem* (1CP)\n\n**WHEN:** Start of your opponent’s Charge phase.\n\n**TARGET:** One friendly unengaged ^^**ADEPTUS ASTARTES**^^ unit equipped with one or more Torrent/Melta weapons.\n\n**EFFECT:** Select one visible enemy unit within 12\" of your unit. That enemy unit has -1 to charge rolls.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Burning Vengeance (1CP)",
+                "id": "nflb-strat-7b859324ec45",
+                "description": "*Forgefather's Seekers Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, when an enemy unit has shot a friendly Adeptus Astartes Transport unit.\n\n**TARGET:** One friendly ^^**ADEPTUS ASTARTES**^^ unit embarked within that ^^**ADEPTUS ASTARTES TRANSPORT**^^ unit.\n\n**EFFECT:** Your ^^**ADEPTUS ASTARTES**^^ unit can:\n\n▪ Make a disembark move.\n▪ Shoot using normal shooting, but when doing so your unit can only target that enemy unit.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Crucible of Battle (1CP)",
+                "id": "nflb-strat-71fbf0a164b6",
+                "description": "*Forgefather's Seekers Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase, when a friendly Adeptus Astartes infantry unit is selected to attack an enemy unit within 6\".\n\n**TARGET:** That ^^**ADEPTUS ASTARTES INFANTRY**^^ unit.\n\n**EFFECT:** Your unit’s attacks can:\n\n▪ Re-roll hit rolls of 1.\n▪ Re-roll wound rolls of 1.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Forged in Fire (1CP)",
+                "id": "nflb-strat-8aa1adf88392",
+                "description": "*Forgefather's Seekers Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly engaged ^^**ADEPTUS ASTARTES**^^ unit is selected to shoot.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** Your unit’s Torrent weapons:\n\n▪ Do not have [Blast].\n▪ Have [Close-Quarters].\n▪ Have +1 **A**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Immolation Protocols (1CP)",
+                "id": "nflb-strat-3c1a7d1ecc6d",
+                "description": "*Forgefather's Seekers Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly Adeptus Astartes infantry unit is selected to attack.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES INFANTRY**^^.\n\n**EFFECT:** Your unit’s ranged [TORRENT] attacks have +1 **AP**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Wrath and Ruin (1CP)",
+                "id": "nflb-strat-31c8d8d3e990",
+                "description": "*Forgefather's Seekers Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One friendly Adeptus Astartes Infantry unit.\n\n**EFFECT:** The assault doctrine or tactical doctrine is active for your unit, until the start of your next Command phase.",
                 "hidden": false
               }
             ]
@@ -278121,6 +278391,42 @@
                 "id": "1869-3566-2284-e685",
                 "description": "Friendly Adeptus Astartes units have Stealth.\n\n\nFriendly Phobos/Scout Squad units have -3\" detection range.\n\n\nFriendly Aethon Shaan units have the following ability:\n\n\nUnparalleled Tactician: (Once per battle round, per army) When you use the Into Darkness stratagem, that use is -1CP..",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Feint and Thrust (1CP)",
+                "id": "nflb-strat-a5ce871053d6",
+                "description": "*Shadowmark Talon Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One friendly Adeptus Astartes Infantry unit.\n\n**EFFECT:** The tactical doctrine is active for your unit in addition to any other combat doctrine, until the start of your next Command phase.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Into Darkness (1CP)",
+                "id": "nflb-strat-aefe2c4fb27e",
+                "description": "*Shadowmark Talon Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s Fight phase.\n\n**TARGET:** One unengaged Adeptus Astartes Infantry unit.\n\n**EFFECT:** Place your unit in strategic reserves.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Lay Low the Tyrants (1CP)",
+                "id": "nflb-strat-a05143cad598",
+                "description": "*Shadowmark Talon Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly Adeptus Astartes Infantry unit is selected to fight.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES INFANTRY**^^.\n\n**EFFECT:** Your unit’s melee attacks have [Precision].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Murderous Fusillade (1CP)",
+                "id": "nflb-strat-ceb40dded838",
+                "description": "*Shadowmark Talon Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly Adeptus Astartes Infantry unit that made an ingress move this turn is selected to shoot.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES INFANTRY**^^ unit.\n\n**EFFECT:** Your unit’s ranged attacks have:\n\n▪ +1 **BS**.\n▪ +1 **AP**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Raptorial Vigilance (1CP)",
+                "id": "nflb-strat-219d55ae7903",
+                "description": "*Shadowmark Talon Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Adeptus Astartes Infantry unit.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES INFANTRY**^^ unit.\n\n**EFFECT:** Your unit can make a normal move of:\n\n▪ Up to D6\".\n▪ Or: If your unit is a Phobos/Scout Squad unit, up to 6\".",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Suppressed Weapons (1CP)",
+                "id": "nflb-strat-4c82134bbedd",
+                "description": "*Shadowmark Talon Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly Adeptus Astartes Infantry unit has shot.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES INFANTRY**^^ unit.\n\n**EFFECT:** Those attacks do not prevent your unit from being hidden.",
+                "hidden": false
               }
             ]
           },
@@ -278224,6 +278530,42 @@
                 "name": "Storm-Swift Onslaught",
                 "id": "32d2-d63a-d2b0-274a",
                 "description": "▪ You can select the assault doctrine or tactical doctrine one additional time per battle.\n▪ Friendly Adeptus Astartes Mounted/Speeder units have +1 to advance rolls.\n▪ Friendly Suboden Khan units have the following ability:\n\n\nWrath of the First Khan: At the end of the Fight phase, if this unit was eligible to fight this phase, you can use this ability. If you do:\n\n\n▪ If this unit is unengaged, this unit can make a normal move.\n▪ Or: If this unit is engaged, this unit can make a fall-back move.\n\n\nRestrictions: Your army can include White Scars units, but it cannot include any Adeptus Astartes units drawn from any other Chapter.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Evasive Manoeuvers (1CP)",
+                "id": "nflb-strat-408e682f97a7",
+                "description": "*Spearpoint Task Force Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, when an enemy unit targets a friendly Adeptus Astartes Mounted/Speeder unit.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES MOUNTED**^^/^^**SPEEDER**^^ unit.\n\n**EFFECT:** Ranged attacks that target your unit have -1 to wound rolls.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Flawless Riders (1CP)",
+                "id": "nflb-strat-28a1f2d3552b",
+                "description": "*Spearpoint Task Force Stratagem* (1CP)\n\n**WHEN:** Your Movement/Charge phase, when a friendly Adeptus Astartes mounted unit is selected to move or declares a charge.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES MOUNTED**^^ unit.\n\n**EFFECT:** Your unit has Mobile.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Hunter's Instincts (1CP)",
+                "id": "nflb-strat-357100e2c2d4",
+                "description": "*Spearpoint Task Force Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Adeptus Astartes Infantry/Mounted/Speeder unit.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES INFANTRY**^^/^^**MOUNTED**^^/^^**SPEEDER**^^ unit.\n\n**EFFECT:** Your unit can make a normal move of up to D3+3\".",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Mobile Lethality (1CP)",
+                "id": "nflb-strat-3eb2f0928c03",
+                "description": "*Spearpoint Task Force Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, when a friendly ^^**ADEPTUS ASTARTES**^^ unit is selected to make an advance/fall-back move.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:**\n\n▪ That **fall-back move** does not prevent your unit from being eligible to shoot.\n▪ Your unit’s ranged attacks have [ASSAULT].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Spear Thrust and Sabre Swing (1CP)",
+                "id": "nflb-strat-2c56c0abd0fb",
+                "description": "*Spearpoint Task Force Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly ^^**ADEPTUS ASTARTES**^^ unit is selected to fight.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** Your unit’s melee attacks:\n\n▪ Have [LETHAL HITS].\n▪ Or: Have [LANCE].\n▪ Or: If your unit has Mounted, have [LETHAL HITS] and [LANCE].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Withdraw and Regroup (1CP)",
+                "id": "nflb-strat-0dd72af8403a",
+                "description": "*Spearpoint Task Force Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s Fight phase.\n\n**TARGET:** One friendly unengaged Adeptus Astartes Mounted/Speeder unit.\n\n**EFFECT:** Place your unit in strategic reserves.",
                 "hidden": false
               }
             ]
@@ -278343,6 +278685,42 @@
                 "id": "b260-a005-ff0e-1fbc",
                 "description": "If your army includes a Marneus Calgar unit, you can select the assault doctrine/devastator doctrine/tactical doctrine each one additional time per battle.\n\nRestrictions\nYour army can include Ultramarines units, but it cannot include any ^^**ADEPTUS ASTARTES**^^ units drawn from any other Chapter.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Armour of Contempt (1CP)",
+                "id": "nflb-strat-3aba2e4b5082",
+                "description": "*Blade of Ultramar Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ^^**ADEPTUS ASTARTES**^^ unit.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** Attacks that target your unit have -1 **AP** until that enemy unit has attacked.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Courage and Honour! (1CP)",
+                "id": "nflb-strat-532310c7f222",
+                "description": "*Blade of Ultramar Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly ^^**ADEPTUS ASTARTES**^^ unit is selected to fight.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** Your unit’s melee attacks have [Lance].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Exemplary Vigilance (1CP)",
+                "id": "nflb-strat-3e0c8ea704a9",
+                "description": "*Blade of Ultramar Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly ^^**ADEPTUS ASTARTES**^^ unit is selected to shoot.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** Your unit’s ranged attacks have [IGNORES COVER].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Practical Tactics (1CP)",
+                "id": "nflb-strat-522582a8583b",
+                "description": "*Blade of Ultramar Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Adeptus Astartes Infantry/Mounted unit.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES INFANTRY**^^/^^**MOUNTED**^^ unit.\n\n**EFFECT:** Your unit can make a normal move of up to D3+3\".",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Tactical Foresight (1CP)",
+                "id": "nflb-strat-9e431b7d1bc7",
+                "description": "*Blade of Ultramar Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ^^**ADEPTUS ASTARTES**^^ unit.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** Attacks that target your unit with a **S** greater than this unit’s **T** have -1 to wound rolls.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Ultramarian Adaptivity (1CP)",
+                "id": "nflb-strat-f4f00516500d",
+                "description": "*Blade of Ultramar Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One friendly ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** Select one combat doctrine. That **combat doctrine** is active for your unit until the start of your next Command phase.",
+                "hidden": false
               }
             ]
           },
@@ -278445,6 +278823,42 @@
                 "name": "Master of Wolves",
                 "id": "d02f-b1eb-9dcc-fd33",
                 "description": "\n\nFriendly ADEPTUS ASTARTES units (excluding MONSTER/VEHICLES units) with this ability have the following abilities:\n\n\nEncircling Jaws: If the assault doctrine is active for your unit, your unit has +1 to advance rolls and charge rolls.\n\n\nHunter’s Eye: If the devastator doctrine is active for your unit, your unit’s ranged attacks can re-roll hit rolls of 1.\n\n\nFerocious Strike: If the tactical doctrine is active for your unit, your unit’s attacks that target an enemy unit with 9” have [Sustained Hits 1].\n\n\nFriendly Logan Grimnar units have the following ability:\n\n\nHowling Onslaught: (Once per battle, per army) In your command phase, you can use this ability. If you do, friendly Adeptus Astartes Monster/Vehicle units benefit from the Master of Wolves rule until the start of your next command phase.\n\n\nRestrictions: Your army can include Space Wolves units, but it cannot include any Adeptus Astartes units drawn from any other Chapter.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Battle Instincts (1CP)",
+                "id": "nflb-strat-8ad33d199186",
+                "description": "*Saga of the Great Wolf Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged Adeptus Astartes Infantry/Mounted unit has shot.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES INFANTRY**^^/^^**MOUNTED**^^ unit.\n\n**EFFECT:** Your unit can make a normal move of up to D3+3\".",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Eye of the Pack (1CP)",
+                "id": "nflb-strat-690418ae7ea9",
+                "description": "*Saga of the Great Wolf Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, or the Fight phase, when a friendly Adeptus Astartes Infantry unit is selected to attack.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES INFANTRY**^^ unit.\n\n**EFFECT:** Your unit’s attacks can re-roll wound rolls of 1 and 2.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Fangs of the Pack (1CP)",
+                "id": "nflb-strat-032c8741764f",
+                "description": "*Saga of the Great Wolf Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly Adeptus Astartes Infantry/Mounted unit is selected to fight.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES INFANTRY**^^/^^**MOUNTED**^^ unit.\n\n**EFFECT:** Your unit’s melee attacks have [Precision].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Fenrisian Ferocity (1CP)",
+                "id": "nflb-strat-f7a4be73f6c0",
+                "description": "*Saga of the Great Wolf Stratagem* (1CP)\n\n**WHEN:** Your Movement/Charge phase, when a friendly Adeptus Astartes Mounted/Walker unit is selected to move or declares a charge.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES MOUNTED**^^/^^**WALKER**^^ unit.\n\n**EFFECT:** Your unit has Mobile.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Grimnar's Command (1CP)",
+                "id": "nflb-strat-68d64e7ee8fc",
+                "description": "*Saga of the Great Wolf Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One friendly ^^**ADEPTUS ASTARTES**^^ unit (excluding Monster/Vehicle units).\n\n**EFFECT:** Select one combat doctrine. That **combat doctrine** is active for your unit until the start of your next Command phase.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Wolf Totems (1CP)",
+                "id": "nflb-strat-15b886d675b5",
+                "description": "*Saga of the Great Wolf Stratagem* (1CP)\n\n**WHEN:** Any phase, when a friendly Adeptus Astartes Infantry/Mounted unit suffers a mortal wound.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES INFANTRY**^^/^^**MOUNTED**^^ unit.\n\n**EFFECT:** Your unit has Feel No Pain 5+ against **mortal wounds**.",
                 "hidden": false
               }
             ]
@@ -278551,6 +278965,42 @@
                 "id": "505c-7ce2-155c-682c",
                 "description": "▪ While a friendly Adeptus Astartes unit is within a terrain area, that unit’s attacks can re-roll wound rolls of 1.\n▪ Friendly Adeptus Astartes units are entrenched while all of the following apply:\n  ▪ That unit is within a terrain area.\n  ▪ That unit was not set up this turn.\n  ▪ No model in that unit moved more than 3\" this turn.\n▪ Friendly Darnath Lysander/Tor Garadon units have the following ability:\n  Defensive Mastery: At the start of each phase, this unit is entrenched.\n\n\nDarnath Lysander's/Tor Garadon's unit is always entrenched, regardless of the conditions listed above.\n\n\nRestrictions: Your army can include Imperial Fists units, but it cannot include any Adeptus Astartes units drawn from any other Chapter.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Augmented Targeting (1CP)",
+                "id": "nflb-strat-388e3469f05e",
+                "description": "*Ceramite Sentinels Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase, when a friendly ^^**ADEPTUS ASTARTES**^^ unit is selected to attack.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** Your unit’s attacks have:\n\n▪ [LETHAL HITS].\n▪ Or: [SUSTAINED HITS 1].\n▪ Or: If your unit is entrenched, [LETHAL HITS] and [SUSTAINED HITS 1].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Establish Supremacy (1CP)",
+                "id": "nflb-strat-dac3979b00f9",
+                "description": "*Ceramite Sentinels Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly entrenched ADEPTUS ASTARTES INFANTRY unit is selected to make a consolidation move.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES INFANTRY**^^ unit.\n\n**EFFECT:** You can select the objective consolidation mode for that **consolidation move**, regardless of that **consolidation move**’s Before Moving restrictions.\n\n**Designer’s Note:** This means your unit can move out of engagement range with enemy units, provided it meets the conditions of the objective consolidation mode.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Evasive Repositioning (1CP)",
+                "id": "nflb-strat-5b49dae165a0",
+                "description": "*Ceramite Sentinels Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, when an enemy unit has shot.\n\n**TARGET:** One friendly unengaged Adeptus Astartes Infantry/Mounted unit that lost a wound as a result of those attacks.\n\n**EFFECT:**\n\n▪ Your unit can make a normal move of up to D6\".\n▪ Or: If your unit is entrenched, your unit can make a normal move of up to D3+3\".\nYour unit is not able to embark within a ^^**TRANSPORT**^^ until the end of the turn.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Priority Strike (1CP)",
+                "id": "nflb-strat-547f62714f46",
+                "description": "*Ceramite Sentinels Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase, when a friendly Adeptus Astartes Infantry/Mounted unit is selected to attack.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES INFANTRY**^^/^^**MOUNTED**^^ unit.\n\n**EFFECT:** Your unit’s attacks that target a ^^**MONSTER**^^/^^**VEHICLE**^^ unit, have +1 to wound rolls.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Stand to the End (1CP)",
+                "id": "nflb-strat-ca73055c45f7",
+                "description": "*Ceramite Sentinels Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ^^**ADEPTUS ASTARTES**^^ unit (excluding ^^**MONSTER**^^/^^**VEHICLE**^^ units).\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:**\n\n▪ Attacks that target your unit with a **S** greater than your unit’s **T** have -1 to wound rolls.\n▪ Or: If your unit is entrenched, attacks that target your unit have -1 to wound rolls.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Unyielding Might (1CP)",
+                "id": "nflb-strat-afbf253534df",
+                "description": "*Ceramite Sentinels Stratagem* (1CP)\n\n**WHEN:** Command phase.\n\n**TARGET:** One friendly ^^**ADEPTUS ASTARTES**^^ unit that is within range of an objective.\n\n**EFFECT:** Your unit has +1 **OC** until the end of the turn.",
+                "hidden": false
               }
             ]
           },
@@ -278654,6 +279104,24 @@
                 "id": "7156-df8c-e6c2-96be",
                 "description": "In the Fight phase, if a friendly Sword Brethren Squad unit is within range of an objective, that unit's melee attacks have +1A\n\n\nRestrictions: Your army can include BLACK TEMPLARS units, but it cannot include any ADEPTUS ASTARTES units drawn from any other Chapter.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Blade of Detestation (1CP)",
+                "id": "nflb-strat-cdd781223a1a",
+                "description": "*Marshal's Household Stratagem* (1CP)\n\n**WHEN:** Your Charge phase, when a friendly Sword Brethren Squad unit ends a charge move.\n\n**TARGET:** That ^^**SWORD BRETHREN SQUAD**^^.\n\n**EFFECT:** Select one enemy unit engaged with your unit. Roll one D6 for each model in your unit **engaged** with that enemy unit:\n\n▪ For each 4+, that enemy unit suffers 1 mortal wound (to a maximum of 6 **mortal wounds**).",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Slayers of Abominations (1CP)",
+                "id": "nflb-strat-4dd0c8735be2",
+                "description": "*Marshal's Household Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly Sword Brethren Squad unit is selected to fight.\n\n**TARGET:** That ^^**SWORD BRETHREN SQUAD**^^ unit.\n\n**EFFECT:** Your unit’s melee attacks that target a ^^**MONSTER**^^/^^**VEHICLE**^^ unit have +2 **S**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Unsparing Execution (1CP)",
+                "id": "nflb-strat-c79846db6ad1",
+                "description": "*Marshal's Household Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, when a unit is selected to make a fall-back move, if that unit is engaged with a friendly Sword Brethren Squad unit.\n\n**TARGET:** That ^^**SWORD BRETHREN SQUAD**^^ unit.\n\n**EFFECT:** When an enemy unit **engaged** with your unit is selected to make a **fall-back move**, that enemy unit must use the desperate escape mode, with -1 to those hazard rolls if that enemy unit is battle-shocked.",
+                "hidden": false
               }
             ]
           },
@@ -278756,6 +279224,24 @@
                 "name": "Wrath of Angels",
                 "id": "eae0-07ec-3f4e-ef3a",
                 "description": "The tactical doctrine is active for Sanguinary Guard units in addition to any other combat doctrine.\n\nRestrictions: Your army can include Blood Angels units, but it cannot include any Adeptus Astartes units drawn from any other Chapter.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Blinding Blurs of Vengeance (1CP)",
+                "id": "nflb-strat-1c4b3b13027a",
+                "description": "*Encarmine Speartip Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, when an enemy unit targets a friendly Sanguinary Guard unit.\n\n**TARGET:** That ^^**SANGUINARY GUARD**^^ unit.\n\n**EFFECT:** Your unit has:\n\n▪ Stealth.\n▪ -3\" detection range.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Inexorable Valour (1CP)",
+                "id": "nflb-strat-7b396199abc7",
+                "description": "*Encarmine Speartip Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, when an enemy unit that was engaged with a friendly Sanguinary Guard unit ends a fall-back move, if that ^^**SANGUINARY GUARD**^^ unit is unengaged.\n\n**TARGET:** That ^^**SANGUINARY GUARD**^^ unit.\n\n**EFFECT:** Your unit can make a normal move of up to D3+3\".",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Judgement of the Golden Host (1CP)",
+                "id": "nflb-strat-32536e88ab36",
+                "description": "*Encarmine Speartip Stratagem* (1CP)\n\n**WHEN:** Your Charge phase, when a friendly Sanguinary Guard unit form your army ends a charge move.\n\n**TARGET:** That ^^**SANGUINARY GUARD**^^ unit.\n\n**EFFECT:** Select one enemy unit engaged with your unit. Roll one D6 for each model in your unit **engaged** with that enemy unit:\n\n▪ For each 3+, that enemy unit suffers 1 mortal wound.",
                 "hidden": false
               }
             ]
@@ -278866,6 +279352,24 @@
                 "id": "c202-7521-84d8-0231",
                 "description": "Friendly DEATH COMPANY units have the following:\n- At the start of each phase, the assault doctrine is active for this unit.\n- The devastator/tactical doctrine cannot be active for this unit.\n\n*This means that, regardless of any other rules, Death Company units can never have an active doctrine other than the assault doctrine.*\n\nRestrictions: Your army can include Blood Angels units, but it cannot include any Adeptus Astartes units drawn from any other Chapter.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Death Begets Vengeance (1CP)",
+                "id": "nflb-strat-988dcf7be817",
+                "description": "*Wrath of the Doomed Stratagem* (1CP)\n\n**WHEN:** Any phase, when a friendly Death Company unit is destroyed by an enemy unit.\n\n**TARGET:** That enemy unit.\n\n**EFFECT:** That enemy unit is hated until the end of the battle:\n\n▪ While a unit is hated, friendly ^^**DEATH COMPANY**^^ units’ attacks that target that unit have +1 to wound rolls.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: No Barrier to Retribution (1CP)",
+                "id": "nflb-strat-93c5cda9b5f4",
+                "description": "*Wrath of the Doomed Stratagem* (1CP)\n\n**WHEN:** Your Movement or your Charge phase, when a friendly Death Company Dreadnought unit is selected to make a normal/advance/charge move.\n\n**TARGET:** That ^^**DEATH COMPANY DREADNOUGHT**^^ unit.\n\n**EFFECT:** Your unit has Mobile.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Rage-Fuelled Response (1CP)",
+                "id": "nflb-strat-8e27056fd777",
+                "description": "*Wrath of the Doomed Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged Death Company unit has shot.\n\n**TARGET:** That ^^**DEATH COMPANY**^^ unit.\n\n**EFFECT:** Your unit can make a surge move of up to D6\".",
+                "hidden": false
               }
             ]
           },
@@ -278969,6 +279473,24 @@
                 "id": "4616-6546-2834-02e6",
                 "description": "Friendly Ravenwing Fly units’ ranged attacks have [IGNORES COVER].\n\nFriendly Outrider squad units have ^^**BATTLELINE**^^.\n\n**Restrictions:** Your army can include Dark Angels units, but it cannot include any ^^**ADEPTUS ASTARTES**^^ units drawn from any other Chapter.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Skyborne Surveillance (1CP)",
+                "id": "nflb-strat-27ccb965fea3",
+                "description": "*Darkflight Pursuit Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly Ravenwing Fly unit has shot.\n\n**TARGET:** That ^^**RAVENWING FLY**^^ unit.\n\n**EFFECT:** Visible enemy units within 6\" of your unit have +3\" detection range.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: We Are Vengeance (1CP)",
+                "id": "nflb-strat-bd8ccc916327",
+                "description": "*Darkflight Pursuit Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged Ravenwing Fly unit has shot.\n\n**TARGET:** That ^^**RAVENWING FLY**^^ unit.\n\n**EFFECT:** Your unit can make a normal move of up to D3+3\".",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Wings of Shadow (1CP)",
+                "id": "nflb-strat-b91280607d32",
+                "description": "*Darkflight Pursuit Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, when an enemy unit targets a friendly Ravenwing Fly/Mounted unit.\n\n**TARGET:** That ^^**RAVENWING FLY**^^/^^**MOUNTED**^^ unit.\n\n**EFFECT:** Your unit has Stealth.",
+                "hidden": false
               }
             ]
           },
@@ -279062,6 +279584,24 @@
                 "name": "Assault Mastery",
                 "id": "a35b-6f08-ad9b-de35",
                 "description": "You can select the assault doctrine one additional time per battle",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Armour of Contempt (1CP)",
+                "id": "nflb-strat-ca0b9ae9b185",
+                "description": "*Assault Brethren Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ^^**ADEPTUS ASTARTES**^^ unit.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** Attacks that target your unit have -1 **AP** until that enemy unit has attacked.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Duty in Death (1CP)",
+                "id": "nflb-strat-9d69d28148e9",
+                "description": "*Assault Brethren Stratagem* (1CP)\n\n**WHEN:** Fight phase, when an enemy unit targets a friendly ^^**ADEPTUS ASTARTES**^^ unit.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if the assault doctrine is active for your unit:\n\n▪ On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Gene-Wrought Might (1CP)",
+                "id": "nflb-strat-8110950dee02",
+                "description": "*Assault Brethren Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly ^^**ADEPTUS ASTARTES**^^ unit is selected to fight.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** Your unit’s melee attacks have:\n\n▪ [Lance].\n▪ Or: If the assault doctrine is active for your unit, [Lance] and +1 **AP**.",
                 "hidden": false
               }
             ]
@@ -279158,6 +279698,24 @@
                 "id": "5c45-7dc5-c542-9d57",
                 "description": "You can select the tactical doctrine one additional time per battle.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Armour of Contempt (1CP)",
+                "id": "nflb-strat-3b68dffcc0aa",
+                "description": "*Tactical Brethren Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ^^**ADEPTUS ASTARTES**^^ unit.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** Attacks that target your unit have -1 **AP** until that enemy unit has attacked.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Domination Fire (1CP)",
+                "id": "nflb-strat-8017f99b0b95",
+                "description": "*Tactical Brethren Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly ^^**ADEPTUS ASTARTES**^^ unit has shot.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** Select one enemy unit hit by those attacks. That enemy unit is **suppressed** until the start of your next turn:\n\n▪ While a unit is **suppressed**, that unit’s attacks have -1 to hit rolls.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Masterful Tactics (1CP)",
+                "id": "nflb-strat-7ba2de0f9c27",
+                "description": "*Tactical Brethren Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Adeptus Astartes Infantry/Mounted unit.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES INFANTRY**^^/^^**MOUNTED**^^ unit.\n\n**EFFECT:** Your unit can make a normal move of:\n\n▪ Up to D6\".\n▪ Or: If the tactical doctrine is active for your unit, up to 6\".",
+                "hidden": false
               }
             ]
           },
@@ -279252,6 +279810,24 @@
                 "id": "1b96-58ca-1b00-369e",
                 "description": "You can select the devastator doctrine one additional time per battle. ",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Armour of Contempt (1CP)",
+                "id": "nflb-strat-e291cfc99523",
+                "description": "*Devastator Brethren Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly ^^**ADEPTUS ASTARTES**^^ unit.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** Attacks that target your unit have -1 **AP** until that enemy unit has attacked.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Hail of Vengeance (2CP)",
+                "id": "nflb-strat-adf7bf81dd44",
+                "description": "*Devastator Brethren Stratagem* (2CP)\n\n**WHEN:** Your opponent’s Shooting phase, when an enemy unit has shot, if those attacks destroyed a model in a friendly ^^**ADEPTUS ASTARTES**^^ unit.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** Your unit shoots using normal shooting, but while doing so your unit can only target that enemy unit.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Storm of Fire (1CP)",
+                "id": "nflb-strat-49ebc1212077",
+                "description": "*Devastator Brethren Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly ^^**ADEPTUS ASTARTES**^^ unit is selected to shoot.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** Your unit’s ranged attacks have:\n\n▪ [Ignores Cover].\n▪ Or: If the devastator doctrine is active for your unit, [Ignores Cover] and +1 **AP**.",
+                "hidden": false
               }
             ]
           },
@@ -279345,6 +279921,24 @@
                 "name": "Death Blow",
                 "id": "e2a6-b966-9485-a576",
                 "description": "Friendly Adeptus Astartes Terminator units have +1 to charge rolls",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Gunship Extraction (1CP)",
+                "id": "nflb-strat-86cfc6e9beb3",
+                "description": "*Terminator Storm Force Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s Fight phase.\n\n**TARGET:** One friendly unengaged adeptus astartes terminator unit.\n\n**EFFECT:** Place your unit in strategic reserves.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Merciless Veterans (1CP)",
+                "id": "nflb-strat-89fbb1d2c073",
+                "description": "*Terminator Storm Force Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly adeptus astartes Terminator unit is selected to shoot.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES TERMINATOR**^^ unit.\n\n**EFFECT:** Your unit’s ranged attacks have:\n\n▪ [Lethal Hits].\n▪ [Sustained Hits 1].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Tactical Dreadnought Fortitude (2CP)",
+                "id": "nflb-strat-86d664f20e2a",
+                "description": "*Terminator Storm Force Stratagem* (2CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly adeptus astartes Terminator unit.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES TERMINATOR**^^ unit.\n\n**EFFECT:** Attacks that target your unit have -1 **D** until that enemy unit has attacked.",
                 "hidden": false
               }
             ]
@@ -279442,6 +280036,24 @@
                 "id": "08f8-05fb-3139-34f4",
                 "description": "Friendly Tacticus units can re-roll advance rolls.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Relentless Assault (1CP)",
+                "id": "nflb-strat-37818687624f",
+                "description": "*Tacticus Attack Force Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase, when a friendly Tacticus unit is selected to attack.\n\n**TARGET:** That ^^**TACTICUS**^^ unit.\n\n**EFFECT:** Your unit’s attacks have:\n\n▪ [Sustained Hits 1: non-Monster/Vehicle].\n▪ Or: [Lethal Hits: Monster/Vehicle].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Tactical Focus (1CP)",
+                "id": "nflb-strat-7e0210d734ed",
+                "description": "*Tacticus Attack Force Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly Tacticus unit is selected to make a consolidation move.\n\n**TARGET:** That ^^**TACTICUS**^^ unit.\n\n**EFFECT:** When making that **consolidation move**, your unit can move up to D3+3\".",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Transhuman Swiftness (1CP)",
+                "id": "nflb-strat-b296a8b400d8",
+                "description": "*Tacticus Attack Force Stratagem* (1CP)\n\n**WHEN:** Fight phase, when an enemy unit has fought.\n\n**TARGET:** One friendly Tacticus unit that is within range of an objective and is eligible to fight.\n\n**EFFECT:** Your unit has Fights First and must be the next unit you select to fight.",
+                "hidden": false
               }
             ]
           },
@@ -279535,6 +280147,24 @@
                 "name": "Codex Fire-Patterns",
                 "id": "b77e-8b26-5dc1-70d0",
                 "description": "Friendly Tacticus units [Rapid Fire] attacks benefit from [Rapid Fire] when targeting units up to that attack's maximum range. ",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: For the Emperor! (1CP)",
+                "id": "nflb-strat-530e621d1f6b",
+                "description": "*Tacticus Firestorm Force Stratagem* (1CP)\n\n**WHEN:** Command phase.\n\n**TARGET:** One friendly Tacticus unit that is within range of an objective.\n\n**EFFECT:** Your unit has +1 **OC** until the end of the turn.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Point-Blank Brutality (1CP)",
+                "id": "nflb-strat-96b8f16e6db0",
+                "description": "*Tacticus Firestorm Force Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly engaged Tacticus unit is selected to shoot.\n\n**TARGET:** That ^^**TACTICUS**^^ unit.\n\n**EFFECT:** Your unit’s ranged attacks (excluding [Blast] attacks) have:\n\n▪ [Close-Quarters].\n▪ [Ignores Cover].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Relentless Assault (1CP)",
+                "id": "nflb-strat-5fb8695cd3e9",
+                "description": "*Tacticus Firestorm Force Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase, when a friendly Tacticus unit is selected to attack.\n\n**TARGET:** That ^^**TACTICUS**^^ unit.\n\n**EFFECT:** Your unit’s attacks have:\n\n▪ [Sustained Hits 1: non-Monster/Vehicle].\n▪ Or: [Lethal Hits: Monster/Vehicle].",
                 "hidden": false
               }
             ]
@@ -279630,6 +280260,24 @@
                 "id": "02de-d5dd-3ed8-87a1",
                 "description": "When a friendly Phobos or Scout SQUAD unit has shot:\n\n▪ Those attacks do not prevent that unit from being hidden.\n▪ Or: That unit can make a normal move of up to D6\". That unit is not eligible to declare a charge until the end of the turn.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Mortis Snares (1CP)",
+                "id": "nflb-strat-ddb5312cf8b4",
+                "description": "*Phobos Shadow Force Stratagem* (1CP)\n\n**WHEN:** End of your Movement phase.\n\n**TARGET:** One friendly unengaged Phobos/Scout Squad unit.\n\n**EFFECT:** If your unit is controlling an objective, that **objective** is **snared**. While an **objective** is **snared**, when an enemy unit ends a move within range of that **objective**, roll one D6:\n\n▪ On a 2+, that enemy unit suffers D6 mortal wounds.\n▪ That **objective** is no longer **snared**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Strike from the Shadows (1CP)",
+                "id": "nflb-strat-f3c1412be306",
+                "description": "*Phobos Shadow Force Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase, when a friendly hidden Phobos unit is selected to attack.\n\n**TARGET:** That ^^**PHOBOS**^^ unit.\n\n**EFFECT:** Your unit’s attacks have:\n\n▪ +1 **S**.\n▪ [Lethal Hits].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Tactical Withdrawal (1CP)",
+                "id": "nflb-strat-95f1a8229796",
+                "description": "*Phobos Shadow Force Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s Fight phase.\n\n**TARGET:** One friendly unengaged Phobos/Scout SQUAD unit.\n\n**EFFECT:** Place your unit in strategic reserves.",
+                "hidden": false
               }
             ]
           },
@@ -279723,6 +280371,24 @@
                 "name": "Vanguard Ambushers",
                 "id": "4740-bb90-46bb-346c",
                 "description": "At the end of your Movement phase, if a friendly Phobos unit is hidden, that unit’s attacks can re-roll wound rolls of 1 until the end of the turn.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Strike from the Shadows (1CP)",
+                "id": "nflb-strat-f4def93706eb",
+                "description": "*Phobos Shock Force Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase, when a friendly hidden Phobos unit is selected to attack.\n\n**TARGET:** That ^^**PHOBOS**^^ unit.\n\n**EFFECT:** Your unit’s attacks have:\n\n▪ +1 **S**.\n▪ [Lethal Hits].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Transhuman Reactions (1CP)",
+                "id": "nflb-strat-8b593d90aad8",
+                "description": "*Phobos Shock Force Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Phobos unit.\n\n**TARGET:** That ^^**PHOBOS**^^ unit.\n\n**EFFECT:** Your unit can make a normal move of:\n\n▪ Up to D6\".\n▪ Or: If the tactical doctrine is active for your unit, up to 6\".",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Umbral Evasion (1CP)",
+                "id": "nflb-strat-6342a3879b89",
+                "description": "*Phobos Shock Force Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, when an enemy unit targets a friendly Phobos unit.\n\n**TARGET:** That ^^**PHOBOS**^^ unit.\n\n**EFFECT:** Ranged attacks that target your unit have -1 to hit rolls.",
                 "hidden": false
               }
             ]
@@ -279818,6 +280484,24 @@
                 "id": "55c1-6fe9-562f-48c2",
                 "description": "In a turn a friendly Gravis unit made a normal move, that unit's ranged attacks:\n▪ Do not have [Heavy] \n▪ Have +1 to hit rolls",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Annihilating Force (1CP)",
+                "id": "nflb-strat-da0182d8fd68",
+                "description": "*Gravis Linebreaker Force Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase, when a friendly Gravis unit is selected to attack.\n\n**TARGET:** That ^^**GRAVIS**^^ unit.\n\n**EFFECT:** Your unit’s attacks have [Lethal Hits].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Armoured Impact (1CP)",
+                "id": "nflb-strat-3569bf4ec2e6",
+                "description": "*Gravis Linebreaker Force Stratagem* (1CP)\n\n**WHEN:** Your Charge phase, when a friendly Gravis unit ends a charge move.\n\n**TARGET:** That ^^**GRAVIS**^^ unit.\n\n**EFFECT:** When your unit ends a **charge move**, you can select one enemy unit engaged with your unit. If you do, roll one D6 for each model in your unit **engaged** with that enemy unit:\n\n▪ For each 3+, that enemy unit suffers 1 mortal wound.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Purgation Push (1CP)",
+                "id": "nflb-strat-9d891e2b594c",
+                "description": "*Gravis Linebreaker Force Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly Gravis unit has shot.\n\n**TARGET:** That ^^**GRAVIS**^^ unit.\n\n**EFFECT:**\n\n▪ If your unit is unengaged, your unit can make a normal move of up to 5\", and must end that move within range of an objective.\n▪ Your unit is not eligible to declare a charge or embark within a Transport until the end of the turn.",
+                "hidden": false
               }
             ]
           },
@@ -279912,6 +280596,24 @@
                 "id": "b5ca-38bb-caa8-799a",
                 "description": "While a friendly Gravis unit is within range of an objective, attacks that target that unit with a S greater than that unit's T have -1 to wound rolls",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Annihilating Force (1CP)",
+                "id": "nflb-strat-4eb105f1fd29",
+                "description": "*Gravis Siege Force Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase, when a friendly Gravis unit is selected to attack.\n\n**TARGET:** That ^^**GRAVIS**^^ unit.\n\n**EFFECT:** Your unit’s attacks have [Lethal Hits].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Stand Unyielding (1CP)",
+                "id": "nflb-strat-d905773f52b2",
+                "description": "*Gravis Siege Force Stratagem* (1CP)\n\n**WHEN:** End of your Movement phase.\n\n**TARGET:** One friendly Gravis unit.\n\n**EFFECT:** Select one objective your unit is controlling. That **objective** is secured.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Suppression Volleys (1CP)",
+                "id": "nflb-strat-850447c333a2",
+                "description": "*Gravis Siege Force Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly Gravis unit has shot.\n\n**TARGET:** That ^^**GRAVIS**^^ unit.\n\n**EFFECT:** Select one enemy unit hit by those attacks. That enemy unit makes a battle-shock roll, with -1 to that **battle-shock roll**.",
+                "hidden": false
               }
             ]
           },
@@ -279999,6 +280701,24 @@
                 "id": "4b60-7366-0ef4-76b5",
                 "description": "Friendly Adeptus Astartes Dreadnought units can re-roll hit rolls of 1",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Adamantine Terror (1CP)",
+                "id": "nflb-strat-ac3757f311c9",
+                "description": "*Ironclad Champions Stratagem* (1CP)\n\n**WHEN:** Start of the Fight phase.\n\n**TARGET:** One friendly Dreadnought unit.\n\n**EFFECT:** Each enemy unit engaged with your unit makes a battle-shock roll, with -1 to that **battle-shock roll**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Mercy Is Weakness (1CP)",
+                "id": "nflb-strat-123993a79d8b",
+                "description": "*Ironclad Champions Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase, when a friendly Dreadnought unit is selected to attack.\n\n**TARGET:** That ^^**DREADNOUGHT**^^ unit.\n\n**EFFECT:** Your unit’s attacks have:\n\n▪ [lethal hits].\n▪ Or: [Sustained Hits 1].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Upstoppable Advance (1CP)",
+                "id": "nflb-strat-c6dfd462d296",
+                "description": "*Ironclad Champions Stratagem* (1CP)\n\n**WHEN:** Your Movement/Charge phase, when a friendly Dreadnought unit is selected to move or declares a charge.\n\n**TARGET:** That ^^**DREADNOUGHT**^^ unit.\n\n**EFFECT:** Your unit has Mobile.",
+                "hidden": false
               }
             ]
           },
@@ -280085,6 +280805,24 @@
                 "name": "Combined Deployment",
                 "id": "518b-fe87-0821-dc60",
                 "description": "In your Shooting phase, when a friendly Adeptus Astartes Transport unit has shot, you can select one enemy unit hit by those attacks. That enemy unit is assailed until the end of the turn. \n▪ While a unit is assailed, when an Adeptus Astartes unit that disembarked this turn targets that unit, those attacks have [Sustained Hits 1]",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Aggressive Disembarkation (1CP)",
+                "id": "nflb-strat-e45a35a32ed5",
+                "description": "*Gauntlet Task Force Stratagem* (1CP)\n\n**WHEN:** Any phase, when a friendly ^^**ADEPTUS ASTARTES**^^ unit embarked within a Transport is selected to move.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** While making that move, each model in your unit can be set up within the **set-up distance** of that ^^**TRANSPORT**^^.\n\nThis allows you to set up your unit within the **set-up distance** of your ^^**TRANSPORT**^^, instead of wholly within that distance.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Duty Is Never Done (1CP)",
+                "id": "nflb-strat-cf0353ded28a",
+                "description": "*Gauntlet Task Force Stratagem* (1CP)\n\n**WHEN:** End of the Fight phase.\n\n**TARGET:** One friendly unengaged Adeptus Astartes Infantry unit that was eligible to fight this phase, is wholly within 6\" of a friendly Transport unit, and is eligible to embark within that ^^**TRANSPORT**^^ unit.\n\n**EFFECT:** Your unit embarks within that ^^**TRANSPORT**^^ unit.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Storm and Secure (1CP)",
+                "id": "nflb-strat-495a86603b92",
+                "description": "*Gauntlet Task Force Stratagem* (1CP)\n\n**WHEN:** End of your Movement phase.\n\n**TARGET:** One friendly Adeptus Astartes Transport unit that has an Adeptus Astartes Battleline unit embarked within it.\n\n**EFFECT:** Select one objective your unit is controlling. That **objective** is secured.",
                 "hidden": false
               }
             ]
@@ -280190,6 +280928,24 @@
                 "id": "1093-42df-a7d1-3f55",
                 "description": "Each time a friendly Crusader Squad unit makes a surge move, instead of selecting a surge target, you can select the closest objective to that unit. When that unit makes that surge move, each model in that unit must end that surge move as close as possible to that objective instead. \n\n\nRestrictions: Your army can include BLACK TEMPLARS units, but it cannot include any ADEPTUS ASTARTES units drawn from any other Chapter.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Angels Defiant (1CP)",
+                "id": "nflb-strat-2411e0f45dfd",
+                "description": "*Fist of the God-Emperor Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly CRUSADER SQUAD unit.\n\n**TARGET:** That ^^**CRUSADER SQUAD**^^ unit.\n\n**EFFECT:** Attacks that target your unit with a **S** greater than your unit’s **T** have -1 to wound rolls.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Avowed Destruction (1CP)",
+                "id": "nflb-strat-e507d6df6f8d",
+                "description": "*Fist of the God-Emperor Stratagem* (1CP)\n\n**WHEN:** The Fight phase, when a friendly CRUSADER SQUAD unit is selected to fight.\n\n**TARGET:** That ^^**CRUSADER SQUAD**^^ unit.\n\n**EFFECT:** Your unit’s melee attacks:\n\n▪ Have [LETHAL HITS].\n▪ Or: Have [SUSTAINED HITS 1].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Doctrinal Flexibility (1CP)",
+                "id": "nflb-strat-8ba7d81ce42b",
+                "description": "*Fist of the God-Emperor Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One friendly Crusader Squad unit.\n\n**EFFECT:** Select one combat doctrine. That **combat doctrine** is active for your unit until the start of your next Command phase.",
+                "hidden": false
               }
             ]
           },
@@ -280293,6 +281049,42 @@
                 "name": "Templar Vows",
                 "id": "33c4-69ba-36d1-5d02",
                 "description": "At the start of the first battle round, you can select one Vow listed below. That Vow is active for friendly ^^**ADEPTUS ASTARTES**^^ units until the end of the battle.\n\nAbhor the Witch, Destroy the Witch\nThis unit’s melee attacks that target a ^^**PSYKER**^^ unit:\n\n▪ Have [PRECISION].\n▪ Have [LANCE].\n\nAccept Any Challenge, No Matter the Odds\nFriendly melee attacks that target a unit with a **T** greater than this unit’s **S** have +1 to wound rolls.\n\nUphold the Honour of the Emperor\nFriendly ^^**INFANTRY**^^ units have:\n\n▪ At the end of your Movement phase, if this unit is controlling an objective, that **objective** is secured.\n▪ When this unit is selected to make an advance move, that **advance move** does not prevent this unit from being eligible to start an action.\n\n**Restrictions:** Your army can include Black Templars units, but it cannot include any ^^**ADEPTUS ASTARTES**^^ units drawn from any other Chapter.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Devout Push (1CP)",
+                "id": "nflb-strat-ee5a4ee9eec9",
+                "description": "*Vow-sworn Crusaders Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly Adeptus Astartes Infantry unit is selected to make a pile-in/consolidation move.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES INFANTRY**^^ unit.\n\n**EFFECT:** When making that **pile-in**/**consolidation move**, your unit can move up to D3+3\".",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Dread Crusaders (1CP)",
+                "id": "nflb-strat-18d0aa64aaf4",
+                "description": "*Vow-sworn Crusaders Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Charge phase, when an enemy unit selects charge targets.\n\n**TARGET:** One Adeptus Astartes Infantry unit that was selected as a charge target by that enemy unit this phase.\n\n**EFFECT:** That enemy unit must make a battle-shock roll, with -1 to that **battle-shock roll**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: For the Emperor's Honour! (1CP)",
+                "id": "nflb-strat-b61838b2820c",
+                "description": "*Vow-sworn Crusaders Stratagem* (1CP)\n\n**WHEN:** The Fight phase, when a friendly Adeptus Astartes Infantry unit is selected to fight.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES INFANTRY**^^ unit.\n\n**EFFECT:** Your unit’s melee attacks have [PRECISION].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Heresy Begets Retribution (1CP)",
+                "id": "nflb-strat-e3a3f7703087",
+                "description": "*Vow-sworn Crusaders Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly Adeptus Astartes Infantry unit.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES INFANTRY**^^ unit.\n\n**EFFECT:** Your unit can make a surge move of up to D6\".",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Pious Enmity (1CP)",
+                "id": "nflb-strat-a899e8f91f2b",
+                "description": "*Vow-sworn Crusaders Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly Chaplain/Judiciar unit is selected to fight.\n\n**TARGET:** That ^^**CHAPLIN**^^/^^**JUDICIAR**^^ unit.\n\n**EFFECT:**\n\n▪ Your unit’s melee attacks can re-roll hit rolls of 1.\n▪ Or: Your unit’s melee attacks that target a ^^**MONSTER**^^/^^**VEHICLE**^^ unit can re-roll **hit rolls** of 1 and wound rolls of 1.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Spoor of the Unholy (1CP)",
+                "id": "nflb-strat-5b6cf4ee52a2",
+                "description": "*Vow-sworn Crusaders Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase, when a friendly ^^**ADEPTUS ASTARTES**^^ unit is selected to attack.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** Your unit can ignore modifiers to your unit’s:\n\n▪ **BS** and **WS**.\n▪ Hit rolls.",
                 "hidden": false
               }
             ]
@@ -280406,6 +281198,42 @@
                 "id": "fbce-3eac-c3a9-b353",
                 "description": "Each time a friendly ADEPTUS ASTARTES unit is selected to shoot or selected to fight apply one of the following when resolving those attacks:\n\n\n▪ If that unit is within 6\" of a friendly Cannok Var/Iron Father Feirros unit you can:\n  ▪ Re-roll one hit roll.\n  ▪ Re-roll one wound roll.\n  ▪ Re-roll one damage roll.\n▪ Otherwise you can:\n  ▪ Re-roll one hit roll.\n  ▪ Or: Re-roll one wound roll.\n  ▪ Or: Re-roll one damage roll.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Ancient Fury (1CP)",
+                "id": "nflb-strat-061bd052e11b",
+                "description": "*Medusa's Wrath Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One friendly ADEPTUS ASTARTES DREADNOUGHT unit.\n\n**EFFECT:** Until the start of your next Command phase, your unit has:\n\n▪ +1\" **M**.\n▪ +1 **T**.\n▪ +1 **Ld**.\n▪ +1 **OC**.\n▪ +1 to hit rolls.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Methodical Brutality (1CP)",
+                "id": "nflb-strat-0d2db1780bcf",
+                "description": "*Medusa's Wrath Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase when a friendly ^^**ADEPTUS ASTARTES**^^ unit is selected to attack.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** Your unit’s attacks have [SUSTAINED HITS 1].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Power of the Machine Spirit (1CP)",
+                "id": "nflb-strat-2e01a524711f",
+                "description": "*Medusa's Wrath Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged Adeptus Astartes Vehicle unit has shot.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES VEHICLE**^^ unit.\n\n**EFFECT:** Your unit shoots using:\n\n▪ Snap shooting.\n▪ Or: If your unit is at half-strength/below half-strength, normal shooting.\nWhile doing so your unit can only target that enemy unit.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Spirits of Iron (1CP)",
+                "id": "nflb-strat-cdea42f4ea57",
+                "description": "*Medusa's Wrath Stratagem* (1CP)\n\n**WHEN:** Any phase, when a friendly ^^**ADEPTUS ASTARTES**^^ unit suffers a mortal wound.\n\n**TARGET:** That ^^**ADEPTUS ASTARTES**^^ unit.\n\n**EFFECT:** Your unit has Feel no pain 5+ against **mortal wounds**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Unbowed Conviction (1CP)",
+                "id": "nflb-strat-0ecdcf34feff",
+                "description": "*Medusa's Wrath Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One friendly ^^**ADEPTUS ASTARTES**^^ unit that is below starting strength.\n\n**EFFECT:** Until the start of your next Command phase, your unit can ignore modifiers to your unit’s:\n\n▪ **BS** and **WS**.\n▪ Hit rolls and Wound rolls.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Vengeful Animus (1CP)",
+                "id": "nflb-strat-ece072449ad0",
+                "description": "*Medusa's Wrath Stratagem* (1CP)\n\n**WHEN:** Any phase, when a friendly ADEPTUS ASTARTES VEHICLE unit is destroyed, before rolling for deadly demise.\n\n**TARGET:** That friendly ^^**ADEPTUS ASTARTES VEHICLE**^^ unit.\n\n**EFFECT:** Change any **deadly demise rolls** made for this unit to an unmodified 6.",
+                "hidden": false
               }
             ]
           },
@@ -280444,6 +281272,32 @@
                     "value": 1
                   }
                 ]
+              }
+            ],
+            "rules": [
+              {
+                "name": "Stratagem: Blackstar Extraction (1CP)",
+                "id": "nflb-strat-9c1060c01829",
+                "description": "*Deathwatch Support Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s Fight phase.\n\n**TARGET:** One friendly unengaged KILL TEAM unit.\n\n**EFFECT:** Place your unit in strategic reserves.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Dragonfire Rounds (1CP)",
+                "id": "nflb-strat-71459fd58df6",
+                "description": "*Deathwatch Support Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase when a KILL TEAM unit is selected to shoot.\n\n**TARGET:** That ^^**KILL TEAM**^^ unit.\n\n**EFFECT:** Your unit’s ranged attacks:\n\n▪ Can re-roll wound rolls of 1.\n▪ Have [IGNORES COVER].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Hellfire Rounds (1CP)",
+                "id": "nflb-strat-e8ed5dbc58dc",
+                "description": "*Deathwatch Support Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase when a KILL TEAM unit is selected to shoot.\n\n**TARGET:** That ^^**KILL TEAM**^^ unit.\n\n**EFFECT:** Your unit’s ranged attacks (excluding [DEVASTATING WOUNDS] attacks) have [ANTI-non-VEHICLE 4+].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Kraken Rounds (1CP)",
+                "id": "nflb-strat-3561ca8f4037",
+                "description": "*Deathwatch Support Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase when a KILL TEAM unit is selected to shoot.\n\n**TARGET:** That ^^**KILL TEAM**^^ unit.\n\n**EFFECT:** Your unit’s ranged attacks have:\n\n▪ Have +6\" **R**.\n▪ Have +1 **S**.",
+                "hidden": false
               }
             ]
           },

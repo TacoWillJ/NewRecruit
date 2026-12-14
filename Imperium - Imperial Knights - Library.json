@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 5007,
+    "revision": 5008,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "categoryEntries": [
@@ -27877,6 +27877,42 @@
                 "id": "92f9-bfbb-ce23-f12a",
                 "description": "Each time an **IMPERIAL KNIGHTS** unit from your army Advances, until the end of the turn, ranged weapons equipped by **IMPERIAL KNIGHTS** models from your army have the **[ASSAULT]** ability.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Full Tilt (2CP)",
+                "id": "nflb-strat-6ebf0de3952c",
+                "description": "*Battle Tactic Stratagem* (2CP)\n\n**WHEN:** Your Movement phase.\n\n**TARGET:** One Imperial Knights unit from your army that has not been selected to move this phase.\n\n**EFFECT:** Until the end of the phase, add 2\" to the Move characteristic of your models and add 2 to Advance rolls made for those model’s units.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Rotate Ion Shields (1CP)",
+                "id": "nflb-strat-69a9f9106ff8",
+                "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Imperial Knights unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, models in your unit have a 4+ invulnerable save.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Run Them Through! (1CP)",
+                "id": "nflb-strat-b658555f1631",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Fight phase.\n\n**TARGET:** One Imperial Knights unit from your army that has not been selected to fight this phase.\n\n**EFFECT:** Until the end of the phase, melee weapons equipped by your models have the [LANCE] ability.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Tactical Foil (1CP)",
+                "id": "nflb-strat-62a2baeeba82",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.\n\n**TARGET:** One Imperial Knights model from your army that is within 8\" of that unit.\n\n**EFFECT:** Your model can make a Normal move of up to D6\".",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Thunderstomp (1CP)",
+                "id": "nflb-strat-c9ef6e903456",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Fight phase.\n\n**TARGET:** One Imperial Knights model from your army that has not been selected to fight this phase.\n\n**EFFECT:** Until the end of the phase, the Attacks characteristic of any armoured Feet melee weapons equipped by your model is 8, the Attacks characteristic of any titanic Feet melee weapons equipped by your model is 12, and improve the Armour Penetration characteristic of those weapons by 1.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Vow of Retribution (1CP)",
+                "id": "nflb-strat-3a34f13f3374",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One Imperial Knights unit from your army that has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, ranged weapons equipped by your models have the [LETHAL HITS] ability.",
+                "hidden": false
               }
             ]
           },
@@ -27989,6 +28025,24 @@
                 "id": "f6ed-f1b0-9371-8e98",
                 "description": "You can include **TECH-PRIEST DOMINUS/TECH-PRIEST MANIPULUS/MARSHAL/RANGERS/VANGUARD** units in your army. The combined points value of such units cannot exceed 500 points.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: In the Shadow of Giants (1CP)",
+                "id": "nflb-strat-6a67b7ea192c",
+                "description": "*Questor Forgepact Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, when a friendly ADEPTUS MECHANICUS unit is selected to make an advance/fall-back move.\n\n**TARGET:** That ^^**ADEPTUS MECHANICUS**^^ unit.\n\n**EFFECT:** That move does not prevent your unit from being eligible to start an action.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Omnissiah’s Grace (1CP)",
+                "id": "nflb-strat-375e4b1c6776",
+                "description": "*Questor Forgepact Stratagem* (1CP)\n\n**WHEN:** Any phase, when a friendly IMPERIAL KNIGHTS unit suffers a mortal wound.\n\n**TARGET:** That ^^**IMPERIAL KNIGHTS**^^ unit.\n\n**EFFECT:** Your unit has Feel No Pain 5+ against mortal wounds.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Vengeance of the Machine Cult (1CP)",
+                "id": "nflb-strat-6f192003512a",
+                "description": "*Questor Forgepact Stratagem* (1CP)\n\n**WHEN:** Any phase, when a friendly IMPERIAL KNIGHTS TITANIC unit is destroyed by an enemy unit.\n\n**TARGET:** One friendly ADEPTUS MECHANICUS unit.\n\n**EFFECT:** That enemy unit is marked until the end of the battle:\n\n▪ While a unit is marked, friendly ^^**ADEPTUS MECHANICUS**^^ units’ attacks that target that unit can re-roll wound rolls.",
+                "hidden": false
               }
             ]
           },
@@ -28090,6 +28144,42 @@
                 "id": "f5bc-534b-8e6d-53fb",
                 "description": "At the start of the first battle round, select two objectives to be your foundations. Place a circular 40mm foundation marker in each one. When you draw a line from any part of one your foundation markers to any part of the other, if any part of a model’s base (or any part of a model’s hull, for a model without a base) crosses that line, that model’s unit is said to be on your defensive line.\n\nWhile an IMPERIAL KNIGHTS unit from your army is on your defensive line, that unit has the following ability:\n\n**Against the Horde:** Each time a model in this unit makes an attack that targets a visible enemy unit, you can ignore any or all modifiers to the Hit roll, and weapons equipped by models in this unit have the [SUSTAINED HITS 1] ability.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Drive Them Out! (1CP)",
+                "id": "nflb-strat-b790ed312f2a",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase.\n\n**TARGET:** One Imperial Knights unit from your army that has not been selected to shoot or fight this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack that targets an enemy unit on your defensive line, an unmodified Hit roll of 5+ scores a Critical Hit.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Fortress of Intimidation (1CP)",
+                "id": "nflb-strat-ddba47da9078",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Start of your opponent’s Charge phase.\n\n**TARGET:** One Imperial Knights Titanic unit from your army that is on your defensive line.\n\n**EFFECT:** Until the end of the phase, each time an enemy unit selects your unit as a target of a charge, that unit must take a Battle-shock test, subtracting 1 from the result.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Lancebreaker (1CP)",
+                "id": "nflb-strat-b6cfb14c3212",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Imperial Knights unit from your army that was selected as the target of one or more of the attacking unit’s attacks and is on your defensive line.\n\n**EFFECT:** Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greaterthan the Toughness characteristic of your unit, subtract 1 from the Wound roll",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Marshal the Defence (1CP)",
+                "id": "nflb-strat-10269982af62",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Movement phase.\n\n**TARGET:** Up to two Imperial Knights units from your army that have not been selected to move this phase.\n\n**EFFECT:** Until the end of the phase, add 3\" to the Move characteristic of models in your units.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Steadfast Superiority (1CP)",
+                "id": "nflb-strat-1e1859dae34d",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Fight phase.\n\n**TARGET:** One Imperial Knights unit from your army that is within Engagement Range of one or more enemy units, that is on your defensive line and that has not already been selected to fight this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack, you can re-roll the Hit roll.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Titanic Bombardment (1CP)",
+                "id": "nflb-strat-32fa3fb33d2a",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One Imperial Knights Titanic unit from your army that Remained Stationary this turn, that is on your defensive line and that has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, ranged weapons equipped by models in your unit have the [SUSTAINED HITS 2] ability.",
+                "hidden": false
               }
             ]
           },
@@ -28186,6 +28276,42 @@
                 "id": "84b5-0b13-f5e8-9202",
                 "description": "The Enhancements shown below can become expended. You cannot use such Enhancements while they are expended. Each time you fulfil your Oath, each expended Enhancement is no longer expended.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Courageous Stand (1CP)",
+                "id": "nflb-strat-090d653c55b8",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Imperial Knights Titanic unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, models in your unit have the Feel No Pain 6+ ability.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Driven by the Past (1CP)",
+                "id": "nflb-strat-cb8c1ca58beb",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Your Charge phase.\n\n**TARGET:** One Imperial Knights Titanic unit from your army.\n\n**EFFECT:** Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Advanced.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Hero’s Tread (1CP)",
+                "id": "nflb-strat-17f8fbb25387",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** End of your Command phase.\n\n**TARGET:** One Imperial Knights Titanic model from your army that is within range of an objective marker you control.\n\n**EFFECT:** Your Level of Control over that objective marker is 5 (unless it would otherwise be higher), until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Moment of Glory (1CP)",
+                "id": "nflb-strat-6e64bc753b4d",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Fight phase, just before an Imperial Knights Titanic unit from your army Consolidates.\n\n**TARGET:** That ^^**IMPERIAL KNIGHTS TITANIC**^^ unit.\n\n**EFFECT:** Until the end of the phase, each time your unit Consolidates, models in it can move an additional 3\" provided your unit can end that move within Engagement Range of one or more enemy units.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Titanic Duel (1CP)",
+                "id": "nflb-strat-c61558d84d73",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase.\n\n**TARGET:** One Imperial Knights Titanic model from your army that has not been selected to shoot or fight this phase.\n\n**EFFECT:** Until the end of the phase, each time your model makes an attack that targets a ^^**MONSTER**^^, ^^**TITANIC**^^ or ^^**WALKER**^^ unit, add 1 to the Hit roll and add 1 to the Wound roll.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Unstoppable Warrior (2CP)",
+                "id": "nflb-strat-ffa4435b5661",
+                "description": "*Epic Deed Stratagem* (2CP)\n\n**WHEN:** Your Movement phase, just after an Imperial Knights Titanic unit from your army Falls Back.\n\n**TARGET:** That ^^**IMPERIAL KNIGHTS TITANIC**^^ unit.\n\n**EFFECT:** Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back.",
+                "hidden": false
               }
             ]
           },
@@ -28274,6 +28400,42 @@
                 "name": "Keywords",
                 "id": "d8d5-e534-0f94-32df",
                 "description": "**^^Armiger^^** models from your army gain the **^^Battleline^^** keyword.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Exemplar’s Wisdom (1CP)",
+                "id": "nflb-strat-92d35e833641",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, just after an Imperial Knights Titanic model from your army has shot.\n\n**TARGET:** That ^^**IMPERIAL KNIGHTS TITANIC**^^ model, and one or more friendly Armiger models affected by that model’s Bondsman ability.\n\n**EFFECT:** Select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time one of your ^^**ARMIGER**^^ models makes an attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Let Duty Be Your Shield (1CP)",
+                "id": "nflb-strat-63aaff7d9b4e",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Armiger unit from your army that was selected as the target of one or more of the attacking units attacks.\n\n**EFFECT:** Until the end of the phase, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Mantle of the Mentor (1CP)",
+                "id": "nflb-strat-5a1d7bc13f71",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Start of your Shooting phase.\n\n**TARGET:** One Armiger model from your army, or one Imperial Knights Titanic model from your army, and one or more friendly ^^**ARMIGER**^^ models affected by that model’s Bondsman ability.\n\n**EFFECT:** Until the end of the phase, your ^^**ARMIGER**^^ models are eligible to shoot in a turn in which they Fell Back.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Squires Ofthe Hunt (1CP)",
+                "id": "nflb-strat-e05916134eb5",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s Fight phase.\n\n**TARGET:** One Armiger model from your army, or one Imperial Knights Titanic model from your army, and one or more friendly ^^**ARMIGER**^^ models affected by that model’s Bondsman ability.\n\n**EFFECT:** For each of your ^^**ARMIGER**^^ models that is within 9\" of one or more battlefield edges and not within Engagement Range of one or more enemy units, remove that ^^**ARMIGER**^^ model from the battlefield and place it into Strategic Reserves.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Thin Their Ranks (1CP)",
+                "id": "nflb-strat-f410ce48bb41",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Start of your Shooting phase.\n\n**TARGET:** One Armiger model from your army, or one Imperial Knights Titanic model from your army, and one or more friendly ^^**ARMIGER**^^ models affected by that model’s Bondsman ability.\n\n**EFFECT:** Until the end of the phase, ranged weapons equipped by your ^^**ARMIGER**^^ models have the [RAPID FIRE 1] ability.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Virtue of Courage (1CP)",
+                "id": "nflb-strat-8f23de0012bc",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Start of the Fight phase.\n\n**TARGET:** One Armiger model from your army, or one Imperial Knights Titanic model from your army, and one or more friendly ^^**ARMIGER**^^ models affected by that model’s Bondsman ability.\n\n**EFFECT:** Select one enemy unit. Until the end of the phase, each time one of your ^^**ARMIGER**^^ models makes an attack that targets that enemy unit, add 1 to the Hit roll.",
                 "hidden": false
               }
             ]
@@ -28382,6 +28544,42 @@
                 "id": "762c-3127-9381-5daa",
                 "description": "**^^Imperial Knights^^** models from your army have the Feel No Pain 6+ ability. In addition, at the start of your Command phase, each **^^Imperial Knights^^** model from your army regains 1 lost wound.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Flanking Manoeuvres (1CP)",
+                "id": "nflb-strat-f2f1670524e8",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s Fight phase.\n\n**TARGET:** One Armiger unit from your army that is within 9\" of one or more battlefield edges and not within Engagement Range of one or more enemy units.\n\n**EFFECT:** Remove your unit from the battlefield and place it into Strategic Reserves.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Full Tilt (1CP)",
+                "id": "nflb-strat-36d8c95c38ec",
+                "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Your Movement phase.\n\n**TARGET:** One Imperial Knights unit from your army.\n\n**EFFECT:** Until the end of the phase, if your unit Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit, or 9\" instead if your unit is an Armiger or Destrier unit.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Noble Sacrifice (1CP)",
+                "id": "nflb-strat-6b338ca07867",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Any phase.\n\n**TARGET:** One Imperial Knights unit from your army that was just destroyed. You can target that unit with this Stratagem even though it was just destroyed.\n\n**EFFECT:** Your unit’s Deadly Demise ability inflicts mortal wounds on a D6 roll of 4+, adding 1 to the result if it is an Armiger unit, instead of only a 6.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Point‑blank Barrage (1CP)",
+                "id": "nflb-strat-f15d51f262bf",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One Imperial Knights unit from your army that has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, when making ranged attacks with Blast weapons, models in your unit can target enemy units within Engagement Range of your unit (provided no other friendly units are also within Engagement Range of that enemy unit). In addition, until the end of the phase, your unit does not suffer the penalty to its Hit rolls for being within Engagement Range of one or more enemy units, but each time a model in your unit makes an attack with a Blast weapon that targets a unit within Engagement Range of your unit, on an unmodified Hit roll of 1, your unit suffers 1 mortal wound after all of its attacks have been resolved.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Strength from Exile (1CP)",
+                "id": "nflb-strat-db288bb92fd6",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase.\n\n**TARGET:** One Imperial Knights unit from your army that has not been selected to shoot or fight this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack, if there are no other friendly units within 9\" of your unit, re-roll a Hit roll of 1 and re-roll a Wound roll of 1.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Survivor of Strife (1CP)",
+                "id": "nflb-strat-56fff77ac229",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Imperial Knights unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the Wound roll.",
+                "hidden": false
               }
             ]
           },
@@ -28457,6 +28655,24 @@
                 "name": "Rain of Devastation",
                 "id": "5e85-e9c4-c88f-0403",
                 "description": "Friendly **IMPERIAL KNIGHTS DOMINUS** units’ attacks that target a unit in a **terrain area** have +1 to **hit rolls**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Fire Shocked (1CP)",
+                "id": "nflb-strat-350f463dcbc3",
+                "description": "*Dominus Foebreakers Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly IMPERIAL KNIGHTS DOMINUS unit has shot.\n\n**TARGET:** That ^^**IMPERIAL KNIGHTS DOMINUS**^^ unit.\n\n**EFFECT:** Select one enemy unit hit by those attacks. That enemy unit makes a battle-shock roll, with -1 to that **battle-shock roll**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Foebreaker Firestorm (1CP)",
+                "id": "nflb-strat-6bd6ec3fa520",
+                "description": "*Dominus Foebreakers Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly engaged IMPERIAL KNIGHTS DOMINUS unit is selected to shoot.\n\n**TARGET:** That ^^**IMPERIAL KNIGHTS DOMINUS**^^ unit.\n\n**EFFECT:** Your unit’s [BLAST] ranged attacks:\n\n▪ Do not have ^^**[BLAST]**^^.\n▪ Have +1 **A**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Ground-Shaking Strides (1CP)",
+                "id": "nflb-strat-78d9277416f6",
+                "description": "*Dominus Foebreakers Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, when a friendly IMPERIAL KNIGHTS DOMINUS unit is selected to move.\n\n**TARGET:** That ^^**IMPERIAL KNIGHTS DOMINUS**^^ unit.\n\n**EFFECT:** Your unit has +2\" **M**.",
                 "hidden": false
               }
             ]
@@ -28540,6 +28756,24 @@
                 "name": "Driven From Their Lairs",
                 "id": "13a0-e056-4856-cc9c",
                 "description": "While a friendly ARMIGER unit is affected by a Bondsman ability, that unit’s ranged attacks have [IGNORES COVER].\n\nThis detachment has the ARMIGERS tag and cannot be taken with another ^^**ARMIGERS**^^ **detachment**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Helm Conditioning (1CP)",
+                "id": "nflb-strat-43e5c632ebec",
+                "description": "*Throne-Bonded Outriders Stratagem* (1CP)\n\n**WHEN:** Your Command phase, when a friendly IMPERIAL KNIGHTS unit uses a Bondsman ability.\n\n**TARGET:** That ^^**IMPERIAL KNIGHTS**^^ unit.\n\n**EFFECT:** When selecting an ARMIGER model for that **Bondsman** ability, you can select one within 18\" of your unit (excluding models already affected by a **Bondsman** ability).",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Honoured to Serve (1CP)",
+                "id": "nflb-strat-01013ea1601e",
+                "description": "*Throne-Bonded Outriders Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly ARMIGER unit has shot.\n\n**TARGET:** That ^^**ARMIGER**^^ unit.\n\n**EFFECT:** Those attacks do not prevent your unit from being eligible to start an action.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Neural Lash (1CP)",
+                "id": "nflb-strat-c7f334672bed",
+                "description": "*Throne-Bonded Outriders Stratagem* (1CP)\n\n**WHEN:** Command phase.\n\n**TARGET:** One friendly IMPERIAL KNIGHTS TITANIC unit.\n\n**EFFECT:** Select one friendly battle-shocked ARMIGER unit within 12\" of your unit. That ^^**ARMIGER**^^ unit is no longer **battle-shocked**.",
                 "hidden": false
               }
             ]

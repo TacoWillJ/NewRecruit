@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 8008,
+    "revision": 8009,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -91200,6 +91200,42 @@
                 "id": "7d88-fb67-ac56-ec9",
                 "description": "Friendly **ORKS** units' melee attacks have **[SUSTAINED HITS 1]**.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Breakin' Heads (1CP)",
+                "id": "nflb-strat-64b7728159c2",
+                "description": "*War Horde Stratagem* (1CP)\n\n**WHEN:** Any phase, when a friendly attached Orks Infantry unit becomes battle-shocked.\n\n**TARGET:** That ^^**ORKS INFANTRY**^^ unit. You can target that unit with this **stratagem** even though it is **battle-shocked**.\n\n**EFFECT:** Roll one D3:\n\n▪ Your unit suffers a number of mortal wounds equal to the result.\n▪ Your unit is no longer **battle-shocked**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Close-Range Dakka (1CP)",
+                "id": "nflb-strat-ab43076b36fa",
+                "description": "*War Horde Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly ^^**ORKS**^^ unit is selected to shoot.\n\n**TARGET:** That ^^**ORKS**^^ unit.\n\n**EFFECT:** Your unit’s ranged attacks have:\n\n▪ [Rapid Fire 1].\n▪ Or: If that attack already has ^^**[RAPID FIRE]**^^, +1 to the value of that ^^**[RAPID FIRE]**^^ (e.g. ^^**[RAPID FIRE 1]**^^ becomes ^^**[RAPID FIRE 2]**^^).",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Fungus-Fuel Injection (1CP)",
+                "id": "nflb-strat-cd8b0b3afe93",
+                "description": "*War Horde Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, when a friendly Orks mounted/vehicle unit is selected to move.\n\n**TARGET:** That ^^**ORKS MOUNTED**^^/^^**VEHICLE**^^ unit.\n\n**EFFECT:** Your unit has +2\" **M**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Hit 'em Harder (1CP)",
+                "id": "nflb-strat-5ca52f04144f",
+                "description": "*War Horde Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly ^^**ORKS**^^ unit is selected to fight.\n\n**TARGET:** That ^^**ORKS**^^ unit.\n\n**EFFECT:** Your unit’s melee attacks have [Lethal Hits].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Mow 'em Down (1CP)",
+                "id": "nflb-strat-84e27a8be068",
+                "description": "*War Horde Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly Orks Vehicle unit (excluding Walker units) that made a charge move this turn is selected to fight.\n\n**TARGET:** That ^^**ORKS VEHICLE**^^ unit.\n\n**EFFECT:** Your unit’s melee attacks have:\n\n▪ [Cleave 1].\n▪ Or: If that attack already has ^^**[CLEAVE]**^^, +1 to the value of that ^^**[CLEAVE]**^^ (e.g. ^^**[CLEAVE 1]**^^ becomes ^^**[CLEAVE 2]**^^).",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Orks Is Never Beaten (1CP)",
+                "id": "nflb-strat-1ad2b65eb783",
+                "description": "*War Horde Stratagem* (1CP)\n\n**WHEN:** Fight phase, when an enemy unit targets a friendly ^^**ORKS**^^ unit (excluding Titanic units).\n\n**TARGET:** That ^^**ORKS**^^ unit.\n\n**EFFECT:** When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if your unit is riled up:\n\n▪ On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",
+                "hidden": false
               }
             ]
           },
@@ -91294,6 +91330,24 @@
                 "name": "Da Hunt Is On",
                 "id": "b82f-6b0d-7564-87df",
                 "description": "Friendly Beast Snagga units’ attacks that target a ^^**MONSTER**^^/^^**VEHICLE**^^ unit have +1 **AP**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Goaded Into Action (1CP)",
+                "id": "nflb-strat-d86f9c4edcbe",
+                "description": "*Da Big Hunt Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, when an enemy unit has shot.\n\n**TARGET:** One friendly unengaged Beast Snagga unit that lost a wound as a result of those attacks.\n\n**EFFECT:** Your unit can make a surge move of up to D6\". If your unit is riled up, it can re-roll that D6.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Instinctive Hunters (1CP)",
+                "id": "nflb-strat-233cfc48338a",
+                "description": "*Da Big Hunt Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s Fight phase.\n\n**TARGET:** One friendly unengaged Beast Snagga unit within 6\" of a battlefield edge.\n\n**EFFECT:** Place your unit in strategic reserves.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Where D'ya Fink You're Going? (1CP)",
+                "id": "nflb-strat-a4fd9c779d53",
+                "description": "*Da Big Hunt Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, when an enemy unit is selected to make a fall-back move, if that enemy unit is engaged with a friendly Beast Snagga unit.\n\n**TARGET:** That ^^**BEAST SNAGGA**^^ unit.\n\n**EFFECT:** When an enemy unit **engaged** with your unit is selected to make a **fall-back move**, that enemy unit must use the desperate escape mode. If that enemy unit is a ^^**MONSTER**^^/^^**VEHICLE**^^ unit, that enemy unit makes three additional hazard rolls for each ^^**BEAST SNAGGA**^^ unit it is **engaged** with, with -1 from those **hazard rolls** if that enemy unit is battle-shocked.",
                 "hidden": false
               }
             ]
@@ -91434,6 +91488,24 @@
                 "id": "3664-2bb3-64e4-e684",
                 "description": "In your Shooting phase or the Fight phase, when a friendly Orks Walker unit (excluding Titanic units) is selected to attack, you can use this ability. If you do, roll either one D6 or two D6 (keep re-rolling duplicate results). This unit’s attacks have the relevant rule(s):\n\n**^^**TRY DAT BUTTON!**^^**^^**D6**^^^^**RESULT**^^**1-2**+1 **A****3-4**+2 **S****5-6**+1 **AP**\nIf you rolled two D6, when this unit has attacked, this unit makes one hazard roll.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Crazed Rampage (1CP)",
+                "id": "nflb-strat-0d9614488e2c",
+                "description": "*Dread Mob Stratagem* (1CP)\n\n**WHEN:** Fight phase, when an enemy unit targets a friendly Orks Walker unit (excluding Titanic units).\n\n**TARGET:** That ^^**ORKS WALKER**^^ unit.\n\n**EFFECT:** When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +3 to the result if your unit has Deff Dread:\n\n▪ On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Dread Power (1CP)",
+                "id": "nflb-strat-fdb3bfcb39dd",
+                "description": "*Dread Mob Stratagem* (1CP)\n\n**WHEN:** Your Movement phase.\n\n**TARGET:** One friendly Orks Walker unit.\n\n**EFFECT:** Your unit is riled up until the start of your next turn.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Stomping Juggernaut (1CP)",
+                "id": "nflb-strat-aa424f940890",
+                "description": "*Dread Mob Stratagem* (1CP)\n\n**WHEN:** Your Movement/Charge phase, when a friendly Orks Walker unit is selected to move or declares a charge.\n\n**TARGET:** That ^^**ORKS WALKER**^^ unit.\n\n**EFFECT:** Your unit has ^^**MOBILE**^^.",
+                "hidden": false
               }
             ]
           },
@@ -91528,6 +91600,24 @@
                 "name": "Mob-handed Brutality",
                 "id": "4e1-4598-e547-e79c",
                 "description": "- Friendly **BOYZ** units' melee attacks have **[SUSTAINED HITS 1]**.\n- If a friendly **ORKS INFANTRY** unit made a **charge move** this turn, that unit's melee attacks have **[LETHAL HITS: non-MONSTER/VEHICLE]**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: 'ere We Go (1CP)",
+                "id": "nflb-strat-3c9236ef9915",
+                "description": "*Green Tide Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, when a friendly Beast Snagga Boyz/Boyz unit is selected to move.\n\n**TARGET:** That ^^**BEAST SNAGGA BOYZ**^^/^^**BOYZ**^^ unit.\n\n**EFFECT:** Your unit has +2 to advance rolls.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Mob Mentality (1CP)",
+                "id": "nflb-strat-71b31692345f",
+                "description": "*Green Tide Stratagem* (1CP)\n\n**WHEN:** Start of the Battle-shock step of your Command phase.\n\n**TARGET:** One friendly Orks Infantry unit of 13+ models.\n\n**EFFECT:** Select one visible friendly ^^**ORKS**^^ unit within 12\" of your unit. That unit’s battle-shock rolls are automatically successful.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Unbridled Carnage (1CP)",
+                "id": "nflb-strat-fa0fb823e827",
+                "description": "*Green Tide Stratagem* (1CP)\n\n**WHEN:** Fight phase, when a friendly Boyz unit that made a charge move this turn is selected to fight.\n\n**TARGET:** That ^^**BOYZ**^^ unit.\n\n**EFFECT:** Your unit’s melee attacks have +1 **A**.",
                 "hidden": false
               }
             ]
@@ -91624,6 +91714,24 @@
                 "id": "2195-4d6e-a1f1-1b63",
                 "description": "Friendly **MEGANOBZ/NOBZ** units' melee attacks have **[SUSTAINED HITS 1]**.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Armed to Da Teef (1CP)",
+                "id": "nflb-strat-c98161ac0eab",
+                "description": "*Bully Boyz Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase, when a friendly Meganobz/Nobz unit is selected to attack.\n\n**TARGET:** That ^^**MEGANOBZ**^^/^^**NOBZ**^^ unit.\n\n**EFFECT:** Your unit’s attacks can:\n\n▪ Re-roll hit rolls of 1.\n▪ If your unit is riled up, re-roll **hit rolls**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Hulking Brutes (1CP)",
+                "id": "nflb-strat-f2df591670e8",
+                "description": "*Bully Boyz Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, when an enemy unit targets a friendly Meganobz/Nobz unit.\n\n**TARGET:** That ^^**MEGANOBZ**^^/^^**NOBZ**^^ unit.\n\n**EFFECT:** Ranged attacks that target your unit with a **S** greater than your unit’s **T** have -1 to wound rolls.\n+1CPOr: Ranged attacks that target your unit have -1 to **wound rolls**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Too Arrogant to Die (1CP)",
+                "id": "nflb-strat-0679258d7b27",
+                "description": "*Bully Boyz Stratagem* (1CP)\n\n**WHEN:** Fight phase, when an enemy unit targets a friendly Meganobz/Nobz unit.\n\n**TARGET:** That ^^**MEGANOBZ**^^/^^**NOBZ**^^ unit.\n\n**EFFECT:** When a model in your unit is destroyed, if your unit has not been selected to fight this phase, roll one D6, with +1 to that roll if your unit is riled up:\n\n▪ On a 4+, do not remove that model from the battlefield. When your unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",
+                "hidden": false
               }
             ]
           },
@@ -91718,6 +91826,24 @@
                 "name": "Adrenaline Junkies",
                 "id": "800f-b674-d975-c458",
                 "description": "- Friendly **WARBIKERS** units have **BATTLELINE**.\n- When a friendly **SPEED FREEKS** unit is selected to make an **advance/fall-back move**:\n    - That unit's ranged attacks have **[ASSAULT]** until the end of the turn.\n    - That move does not prevent that unit from being **eligible to declare a charge**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Dakkastorm (1CP)",
+                "id": "nflb-strat-9bd55b00554e",
+                "description": "*Kult of Speed Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly Speed Freeks unit is selected to shoot.\n\n**TARGET:** That ^^**SPEED FREEKS**^^ unit.\n\n**EFFECT:** Your unit’s ranged attacks have [Sustained Hits 1].",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Delicious Eating Squigs (1CP)",
+                "id": "nflb-strat-64c65673ed5b",
+                "description": "*Kult of Speed Stratagem* (1CP)\n\n**WHEN:** Your Movement phase.\n\n**TARGET:** One friendly Rukkatrukk Squigbuggies unit.\n\n**EFFECT:** Select any number of friendly Orks Infantry units within 3\" of your unit. Each selected unit heals 3 wounds.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Speediest Freeks (1CP)",
+                "id": "nflb-strat-80b78db09098",
+                "description": "*Kult of Speed Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, when an enemy unit targets a friendly Speed Freeks unit.\n\n**TARGET:** That ^^**SPEED FREEKS**^^ unit.\n\n**EFFECT:** Ranged attacks that target your unit fail on an unmodified hit roll of 1-3.",
                 "hidden": false
               }
             ]
@@ -91814,6 +91940,24 @@
                 "id": "8e19-56b8-b90a-ae8d",
                 "description": "▪ Friendly Stormboyz units have ^^**BATTLELINE**^^.\n▪ When a friendly Boyz/Kommandos/Stormboyz unit is selected to make a fall-back move, that **fall-back move** does not prevent that unit from being eligible to declare a charge.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Dubious Restraint (1CP)",
+                "id": "nflb-strat-87ce94c8d44e",
+                "description": "*Taktikal Brigade Stratagem* (1CP)\n\n**WHEN:** Start/end of your Movement phase.\n\n**TARGET:** One friendly Boyz/Kommandos/Stormboyz unit.\n\n**EFFECT:** Select one objective your unit is controlling. That **objective** is secured.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Mind Mostly on the Mission (1CP)",
+                "id": "nflb-strat-70dcfdfbd7dc",
+                "description": "*Taktikal Brigade Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, when a friendly Boyz/Kommandos/Stormboyz unit is selected to make an advance/fall-back move.\n\n**TARGET:** That ^^**BOYZ**^^/^^**KOMMANDOS**^^/^^**STORMBOYZ**^^ unit.\n\n**EFFECT:** That move does not prevent your unit from being eligible to start an action.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: While Their Backs Are Turned (1CP)",
+                "id": "nflb-strat-e1ebab6ac837",
+                "description": "*Taktikal Brigade Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s Movement phase.\n\n**TARGET:** One friendly unengaged Boyz/Kommandos/Stormboyz unit that was **engaged** at the start of the phase.\n\n**EFFECT:** Your unit can make a normal move of up to 6\".",
+                "hidden": false
               }
             ]
           },
@@ -91886,6 +92030,30 @@
                 "id": "3255-16d4-cadf-94dd",
                 "description": "Each time an attack targets an **^^Orks^^** unit from your army (excluding **^^Grots^^** units), if the Strength characteristic of that attack is greater than the Toughness characteristic of that **^^Orks^^** unit, subtract 1 from the Wound roll.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Eager to Fight (1CP)",
+                "id": "nflb-strat-ec2540a2446a",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, in the Reinforcements step, just after an ^^**ORKS**^^ unit from your army is set up in an Entry Zone.\n\n**TARGET:** That ^^**ORKS**^^ unit.\n\n**EFFECT:** Your unit can make an Advance move.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Enraged Rush (1CP)",
+                "id": "nflb-strat-80daf5a3fb76",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an enemy unit has shot.\n\n**TARGET:** One BOYz unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Your unit can make an Enraged Rush move. To do so, roll one D6: your unit can be moved a distance in inches up to the result, but must end that move as close as possible to the attacking unit. When doing so, those models can be moved within Engagement Range of that enemy unit, but only that enemy unit.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Pile Through (1CP)",
+                "id": "nflb-strat-74c41743efd6",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, just after an ORKS unit from your army opens a Hatchway.\n\n**TARGET:** That ^^**ORKS**^^ unit.\n\n**EFFECT:** Until the end of the turn, your unit has the Fights First ability.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Ramboyz Rampage (1CP)",
+                "id": "nflb-strat-0f835742178f",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase.\n\n**TARGET:** One BOYz unit from your army that has not been selected to move this phase.\n\n**EFFECT:** Until the end of the turn, your unit is eligible to declare a charge in a turn in which it Advanced and each time your unit Advances, do not make an Advance roll; instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit.",
+                "hidden": false
               }
             ]
           },
@@ -91951,6 +92119,30 @@
                 "name": "Comin' Through",
                 "id": "c6cf-4eb3-0f1f-aee9",
                 "description": "In your Movement phase, Desperate Escape tests taken for **^^Orks^^** models from your army are automatically passed and each time an **^^Orks^^** unit from your army makes a Normal, Advance or Fall Back move, it can move through other models as if they were not there, provided those other models have a lower Toughness characteristic than it.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Cornered and Krumped (1CP)",
+                "id": "nflb-strat-45ff8fa1f9e5",
+                "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, just after an enemy unit is selected to Fall Back.\n\n**TARGET:** One ^^**ORKS**^^ unit from your army that is within Engagement Range of that enemy unit.\n\n**EFFECT:** Your unit can fight as if it were the Fight phase, but when doing so, models in your unit can only target that enemy unit (and only if it is an eligible target) and each time a model in your unit makes an attack, an unmodified Hit roll of 6 is required to score a hit.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Loot on the Move (1CP)",
+                "id": "nflb-strat-a62678e861c0",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, just after an ORKS unit from your army opens a Hatchway.\n\n**TARGET:** That ^^**ORKS**^^ unit.\n\n**EFFECT:** Until the end of the battle, that Hatchway cannot be closed. Until the end of the turn, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Pile Through (1CP)",
+                "id": "nflb-strat-c7b53357ff08",
+                "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, just after an ^^**ORKS**^^ unit from your army opens a Hatchway.\n\n**TARGET:** That ^^**ORKS**^^ unit.\n\n**EFFECT:** Until the end of the turn, your unit has the Fights First ability.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Pit Fighter (1CP)",
+                "id": "nflb-strat-705f265f0668",
+                "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Your Charge phase.\n\n**TARGET:** One WARBOSS model from your army.\n\n**EFFECT:** Until the end of the phase, your model is eligible to declare a charge in a turn in which it Fell Back.",
                 "hidden": false
               }
             ]
@@ -92047,6 +92239,24 @@
                 "id": "5742-4494-1463-2670",
                 "description": "- Friendly **WAGON** units can re-roll **charge rolls**.\n- When a friendly **WAGON** unit is selected to make an **advance move**, that unit can change **advance rolls** to a 6.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Impending Krunch (1CP)",
+                "id": "nflb-strat-f4d2cddf8b8d",
+                "description": "*Blitz Brigade Stratagem* (1CP)\n\n**WHEN:** Your Charge phase, when a friendly Wagon unit ends a charge move.\n\n**TARGET:** That ^^**WAGON**^^ unit.\n\n**EFFECT:** Each enemy unit engaged with your unit makes a battle-shock roll, with -1 to that **battle-shock roll**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Keep It Runnin' (1CP)",
+                "id": "nflb-strat-7f2afd82ba26",
+                "description": "*Blitz Brigade Stratagem* (1CP)\n\n**WHEN:** End of the Fight phase.\n\n**TARGET:** One friendly unengaged Orks Infantry unit that was eligible to fight this phase and is wholly within 6\" of a friendly Transport unit that ^^**INFANTRY**^^ unit is able to embark within.\n\n**EFFECT:** Your ^^**INFANTRY**^^ unit embarks within that ^^**TRANSPORT**^^ unit.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Readied Brawlers (1CP)",
+                "id": "nflb-strat-214320e9c2c4",
+                "description": "*Blitz Brigade Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, when a friendly Wagon unit ends a normal move.\n\n**TARGET:** That ^^**WAGON**^^ unit.\n\n**EFFECT:** Units embarked within your unit can make an assault disembark move.",
+                "hidden": false
               }
             ]
           },
@@ -92141,6 +92351,24 @@
                 "name": "Sneaky Little Gitz",
                 "id": "d8aa-3b47-7b76-54e0",
                 "description": "- Friendly **GRETCHIN** units have **BATTLELINE**.\n- When a friendly **GRETCHIN** unit is selected to make an **advance/fall-back move**, that move does not prevent this unit from being **eligible to start an action**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Grot Shields (1CP)",
+                "id": "nflb-strat-7d15457216ef",
+                "description": "*Runt Swarm Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, when an enemy unit targets a friendly Orks Infantry unit (excluding Gretchin units).\n\n**TARGET:** One friendly ^^**GRETCHIN**^^ unit within 3\" of that ^^**ORKS INFANTRY**^^ unit.\n\n**EFFECT:** When an enemy unit is making attacks, at the end of the Hit Rolls step, if those attacks target that ^^**ORKS INFANTRY**^^ unit, your opponent does the following:\n\n▪ Select one hit.\n▪ End the attack sequence for that hit.\n▪ Your ^^**GRETCHIN**^^ unit suffers one **mortal wound**.\nYour opponent repeats these steps until there are no hits to resolve, or until your ^^**GRETCHIN**^^ unit is **destroyed** (whichever happens first). When your ^^**GRETCHIN**^^ unit is **destroyed**, the attack sequence continues for any remaining hits.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Infested War Zone (2CP)",
+                "id": "nflb-strat-2a26db3255f3",
+                "description": "*Runt Swarm Stratagem* (2CP)\n\n**WHEN:** Any phase, when an enemy unit has attacked.\n\n**TARGET:** One friendly Gretchin unit that was just destroyed. You can target that unit with this **stratagem** even though that unit was just **destroyed**.\n\n**EFFECT:** Add a new ^^**GRETCHIN**^^ unit to your army identical to your **destroyed** unit, in strategic reserves, at its starting strength, with its full wounds remaining.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Scarper! (1CP)",
+                "id": "nflb-strat-6b875d5b7919",
+                "description": "*Runt Swarm Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged Gretchin unit.\n\n**TARGET:** That ^^**GRETCHIN**^^ unit.\n\n**EFFECT:** Your unit can make a normal move of:\n\n▪ Up to D6\".\n▪ Or: Up to 6\" instead if your unit is an attached unit.",
                 "hidden": false
               }
             ]
@@ -92237,6 +92465,24 @@
                 "id": "c7d1-e5c7-5a19-ce4c",
                 "description": "Friendly **ORKS INFANTRY** units’ ranged attacks have **[ASSAULT]**.\n- While this unit is **riled up**, +3\" **R**.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Glowin' Dakka (1CP)",
+                "id": "nflb-strat-ea656a863a70",
+                "description": "*Shoota Boyz Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly Orks Infantry unit is selected to shoot.\n\n**TARGET:** That ^^**ORKS INFANTRY**^^ unit.\n\n**EFFECT:** Your unit’s ranged attacks that target a unit within 9\" have +1 **AP**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Kustom Dakka (1CP)",
+                "id": "nflb-strat-c16ad6623ab3",
+                "description": "*Shoota Boyz Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly Orks Infantry unit is selected to shoot.\n\n**TARGET:** That ^^**ORKS INFANTRY**^^ unit.\n\n**EFFECT:** Your unit’s ranged attacks that target a unit (excluding ^^**MONSTER**^^/^^**VEHICLE**^^ units) have +1 to wound rolls.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Never Enough Dakka (1CP)",
+                "id": "nflb-strat-250cdf6979f1",
+                "description": "*Shoota Boyz Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly Orks Infantry unit is selected to shoot.\n\n**TARGET:** That ^^**ORKS INFANTRY**^^ unit.\n\n**EFFECT:** Your unit’s ranged attacks have [Sustained Hits 1].",
+                "hidden": false
               }
             ]
           },
@@ -92331,6 +92577,24 @@
                 "name": "Wreckin' and Lootin'",
                 "id": "7528-5be2-2f37-a809",
                 "description": "In your Shooting phase, when a friendly **BREAKA BOYZ/FLASH GITZ/TANKBUSTAS** unit is **selected to shoot**, if any of the following apply, that unit's attacks can re-roll **hit rolls** of 1:\n- That unit is within range of an **objective**.\n- The target of that attack is within range of an **objective**.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Drive-By Bustin' (1CP)",
+                "id": "nflb-strat-0c0381107f9e",
+                "description": "*Wreckas Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly Orks Transport unit is selected to shoot.\n\n**TARGET:** That ^^**ORKS TRANSPORT**^^ unit.\n\n**EFFECT:** Your unit’s ranged attacks with weapons selected for the Firing Deck ability have +1 to hit rolls.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Grab It (1CP)",
+                "id": "nflb-strat-df28d533bd48",
+                "description": "*Wreckas Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly **unengaged** Breaka Boyz/Flash Gitz/Tankbustas unit has shot.\n\n**TARGET:** That Breaka ^^**BOYZ**^^/^^**FLASH GITZ**^^/^^**TANKBUSTAS**^^ unit.\n\n**EFFECT:**\n\n▪ Your unit can make a **normal move** of up to 6\", and must end that move within range of an **objective**.\n▪ Your unit is not **eligible to declare a charge** or embark within a Transport until the end of the turn.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Gun-Crazy Show-Offs (1CP)",
+                "id": "nflb-strat-b515f2ba5c4e",
+                "description": "*Wreckas Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, when an enemy unit has shot.\n\n**TARGET:** One friendly Flash Gitz/Tankbustas unit hit by those attacks.\n\n**EFFECT:** Your unit shoots using normal shooting, but while doing so your unit can only target that enemy unit.",
                 "hidden": false
               }
             ]
@@ -92499,6 +92763,12 @@
                 "id": "4afb-6846-8095-5107",
                 "description": "In your Shooting phase, when all of a friendly Big Mek/Mek Gunz/Morkanaut/Wazbom Blastajet unit’s ranged attacks target a single enemy unit, roll one D6:\n\n**^^**UNPREDICTABLE GENIUS**^^**^^**D6**^^^^**RESULT**^^**1****Dat’s Weird:** The target unit has 4+ **InSv** until your unit has shot.**2-3****Hop Splat:** Select one other enemy unit within 3\" of the target. That unit suffers D3 **mortal wounds**.**4****Seekerz:** Those attacks have +1 to **hit rolls**.**5****Lifted:** The target unit has FLY, and cannot have the **benefit of cover**, until your unit has shot.**6****Runtified:** The target unit has -1 **T** until your unit has shot.",
                 "hidden": false
+              },
+              {
+                "name": "Stratagem: Vindictive Artillerists (1CP)",
+                "id": "nflb-strat-a188ae3641b5",
+                "description": "*Madcap Meks Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly Mek Gunz unit is selected to shoot.\n\n**TARGET:** That ^^**MEK GUNZ**^^ unit.\n\n**EFFECT:** Your unit’s ranged attacks have:\n\n▪ [Lethal Hits].\n▪ Or: [Sustained Hits 1].\n▪ Or: [Hazardous], [Lethal Hits], [Sustained Hits 1].",
+                "hidden": false
               }
             ]
           },
@@ -92593,6 +92863,24 @@
                 "name": "Skyborne Loons",
                 "id": "7974-f931-6a81-8b1f",
                 "description": "▪ Friendly Orks Aircraft units do not count towards the combined points value of your strategic reserves units.\n▪ While a friendly Orks Aircraft/Deffkoptas unit is riled up, this unit’s ranged attacks have +1 to hit rolls.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Flyin' Headbutt (1CP)",
+                "id": "nflb-strat-738eca4a5ee0",
+                "description": "*Flyboyz Stratagem* (1CP)\n\n**WHEN:** Any phase, when a friendly Orks Aircraft unit is destroyed, before rolling for any Deadly Demise.\n\n**TARGET:** That ^^**ORKS**^^ unit.\n\n**EFFECT:** Your unit does not have the **Deadly Demise** ability. Select one enemy unit within 12\" of your unit and roll eight D6:\n\n▪ For each 4+, that enemy unit suffers 1 mortal wound.\nThen remove your unit from the battlefield.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Long, Uncontrolled Bursts (1CP)",
+                "id": "nflb-strat-e1b58afed9eb",
+                "description": "*Flyboyz Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly Orks Aircraft/Deffkoptas unit is selected to shoot.\n\n**TARGET:** That ^^**ORKS AIRCRAFT**^^/^^**DEFFKOPTAS**^^ unit.\n\n**EFFECT:** When your unit’s ranged attacks target a ^^**FLY**^^ unit, those attacks can re-roll hit rolls.",
+                "hidden": false
+              },
+              {
+                "name": "Stratagem: Whirligig Evasion (1CP)",
+                "id": "nflb-strat-aca28bc4202b",
+                "description": "*Flyboyz Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, when an enemy unit ends a move.\n\n**TARGET:** One friendly unengaged Deffkoptas unit within 8\" of that enemy unit.\n\n**EFFECT:** Your unit can make a normal move of:\n\n▪ Up to D6\".\n▪ Or: If your unit is riled up, up to 6\".",
                 "hidden": false
               }
             ]

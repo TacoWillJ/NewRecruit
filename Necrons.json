@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 27006,
+    "revision": 27007,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -3129,6 +3129,44 @@
                     "targetId": "388f-814a-df25-c988",
                     "type": "rule"
                   }
+                ],
+                "rules": [
+                  {
+                    "name": "Stratagem: Protocol of the Conquering Tyrant (1CP)",
+                    "id": "nflb-strat-72196662f83d",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One ^^**NECRONS**^^ unit from your army that has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack that targets a unit within half range, re-roll a Hit roll of 1. If a NECRONS CHARACTER is leading your unit, until the end of the phase, you can re-roll the Hit roll for that attack instead.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Protocol of the Eternal Revenant (1CP)",
+                    "id": "nflb-strat-e1ef42c8670c",
+                    "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Any phase.\n\n**TARGET:** One NECRONS INFANTRY CHARACTER model from your army that was just destroyed. You can use this Stratagem on that model even though it was just destroyed.\n\n**EFFECT:** At the end of the phase, set up the destroyed model on the battlefield, unengaged and as close as possible to where it was destroyed. That model is not part of an attached unit and its unit has a starting strength of 1. That model has half of its starting number of wounds remaining.\n\n**RESTRICTION:** Each model can only be targeted with this **Stratagem** once per battle.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Protocol of the Hungry Void (1CP)",
+                    "id": "nflb-strat-47941ed45925",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Fight phase.\n\n**TARGET:** One ^^**NECRONS**^^ unit from your army that has not been selected to fight this phase.\n\n**EFFECT:** Until the end of the phase, add 1 to the Strength characteristic of melee weapons equipped by models in your unit. In addition, If a Necrons Character is leading your unit, until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by models in your unit by 1. (this is not cumulative with any other modifiers that improve Armour Penetration].",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Protocol of the Sudden Storm (1CP)",
+                    "id": "nflb-strat-2c21aad7d890",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase.\n\n**TARGET:** One ^^**NECRONS**^^ unit from your army.\n\n**EFFECT:** Until the end of the turn, ranged weapons equipped by models in your unit have the [ASSAULT] ability. In addition, if a Necrons Character is leading your unit, until the end of the phase, you can re-roll Advance rolls made for your unit.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Protocol of the Undying Legions (1CP)",
+                    "id": "nflb-strat-6fd469bcf14f",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has resolved its attacks.\n\n**TARGET:** One ^^**NECRONS**^^ unit from your army that had one or more of its models destroyed as a result of the attacking unit’s attacks.\n\n**EFFECT:** Your unit activates its Reanimation Protocols and reanimates D3 wounds (or D3+1 wounds if a NECRONS CHARACTER is leading your unit].",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Protocol of the Vengeful Stars (2CP)",
+                    "id": "nflb-strat-de10ce5f139b",
+                    "description": "*Strategic Ploy Stratagem* (2CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an enemy unit destroys a ^^**NECRONS**^^ unit from your army.\n\n**TARGET:** One NECRONS CHARACTER unit from your army that was within 6\" of that ^^**NECRONS**^^ unit when it was destroyed.\n\n**EFFECT:** After the attacking unit has resolved its attacks, your unit can shoot as if it were your Shooting phase, but it must target only that enemy unit when doing so, and can only do so if that enemy unit is an eligible target.",
+                    "hidden": false
+                  }
                 ]
               },
               {
@@ -3201,6 +3239,44 @@
                     "hidden": false,
                     "targetId": "cb2f-c68b-f66e-93ae",
                     "type": "rule"
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Stratagem: Blood-Fuelled Cruelty (1CP)",
+                    "id": "nflb-strat-c14d7c540e0b",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, just after an enemy unit ends a Fall Back move.\n\n**TARGET:** One DESTROYER CULT or FLAYED ONES unit from your army that started the phase within Engagement Range of that enemy unit.\n\n**EFFECT:** Roll one D6: on a 2-5, that enemy unit suffers D3 mortal wounds; on a 6, that enemy unit suffers 3 mortal wounds. Your unit can then make a Normal move, but must end that move as close as possible to that enemy unit.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Insanity’s Ire (1CP)",
+                    "id": "nflb-strat-824d050e4382",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged DESTROYER CULT/FLAYED ONES unit this phase has shot.\n\n**TARGET:** That ^^**DESTROYER CULT/FLAYED ONES**^^ unit.\n\n**EFFECT:** Your unit can make a surge move of up to D6\".",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Masks of Death (1CP)",
+                    "id": "nflb-strat-5a0b2b6db00d",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One DESTROYER CULT or FLAYED ONES unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Murderous Reanimation (1CP)",
+                    "id": "nflb-strat-3a635a25eb12",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Fight phase.\n\n**TARGET:** One DESTROYER CULT or FLAYED ONES unit from your army that has just destroyed an enemy unit, or just caused an enemy unit that was not Below Half-strength to become Below Half-strength.\n\n**EFFECT:** Your unit’s Reanimation Protocols activate.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Pitiless Hunters (1CP)",
+                    "id": "nflb-strat-a9dba44c1c07",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Fight phase.\n\n**TARGET:** One DESTROYER CULT or FLAYED ONES unit from your army that has not been selected to fight this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\".",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: The Spoor of Frailty (1CP)",
+                    "id": "nflb-strat-66f64879bcad",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase.\n\n**TARGET:** One DESTROYER CULT or FLAYED ONES unit from your army that has not been selected to shoot or fight this phase.\n\n**EFFECT:** Until the end of the phase, each time a model from your unit makes an attack that targets a unit below Starting Strength, add 1 to the Hit roll. If the target is Below Half-strength, add 1 to the Wound roll as well.",
+                    "hidden": false
                   }
                 ]
               },
@@ -3280,6 +3356,44 @@
                     "targetId": "5aff-abb1-f06d-23a5",
                     "type": "rule"
                   }
+                ],
+                "rules": [
+                  {
+                    "name": "Stratagem: Countertemporal Shift (1CP)",
+                    "id": "nflb-strat-a7a332bc66c1",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One CANOPTEK unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\".",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Curse of the Cryptek (1CP)",
+                    "id": "nflb-strat-78aaee07b879",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has shot or fought.\n\n**TARGET:** One CRYPTEK model from your army that was destroyed by one of the attacking unit’s attacks.\nYou can use this Stratagem on that model even though it was just destroyed.\n\n**EFFECT:** Until the end of the battle, each time a friendly CANOPTEK model makes an attack that targets the attacking unit, add 1 to the Hit roll and add 1 to the Wound roll.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Cynosure of Eradication (2CP)",
+                    "id": "nflb-strat-c13d07dae6a5",
+                    "description": "*Battle Tactic Stratagem* (2CP)\n\n**WHEN:** The start of your Shooting phase or the start of the Fight phase.\n\n**TARGET:** One CRYPTEK or CANOPTEK unit from your army that is wholly within your army’s Power Matrix.\n\n**EFFECT:** Until the end of the phase, weapons equipped by ^^**CRYPTEK**^^ or ^^**CANOPTEK**^^ models in your unit have the [DEVASTATING WOUNDS] ability.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Reactive Subroutines (1CP)",
+                    "id": "nflb-strat-55195afd6c26",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, just after an enemy unit ends a Normal, Advance or Fall Back move.\n\n**TARGET:** One CANOPTEK unit from your army that is within 8\" of that enemy unit.\n\n**EFFECT:** Your unit can make a Normal move of up to 6\".",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Solar Pulse (1CP)",
+                    "id": "nflb-strat-b3c0e943563b",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Start of your Shooting phase.\n\n**TARGET:** One CRYPTEK model from your army.\n\n**EFFECT:** Select one objective marker within 18\" of your ^^**CRYPTEK**^^ model. Until the end of the phase, weapons equipped by friendly ^^**NECRONS**^^ models have the [IGNORES COVER] ability while targeting units within range of that objective marker.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Suboptimal Facade (1CP)",
+                    "id": "nflb-strat-d48acb6c7b4a",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Charge phase, just after an enemy unit has declared a charge.\n\n**TARGET:** One CANOPTEK unit from your army that was selected as a target of that charge and is wholly within your army’s Power Matrix.\n\n**EFFECT:** Your unit’s Reanimation Protocols activate.",
+                    "hidden": false
+                  }
                 ]
               },
               {
@@ -3352,6 +3466,44 @@
                     "hidden": false,
                     "targetId": "a0f8-2836-4418-50a4",
                     "type": "rule"
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Stratagem: Enslaved Artifice (1CP)",
+                    "id": "nflb-strat-42fe3b2b6af4",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase.\n\n**TARGET:** One ^^**NECRONS**^^ unit from your army (excluding TITANIC units) that has not been selected to shoot or fight this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack, an unmodified Hit roll of 5+ scores a Critical Hit.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Nanoassembly Protocols (1CP)",
+                    "id": "nflb-strat-fe318aac78d5",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One NECRONS VEHICLE unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, each time an attack is allocated to a model in your unit, subtract 1 from the Damage characteristic of that attack.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Sentinels of Eternity (1CP)",
+                    "id": "nflb-strat-fe69028ed945",
+                    "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One LYCHGUARD or TRIARCH PRAETORIANS unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6: on a 4+, do not remove it from play. The destroyed model can fight after the attacking model’s unit has finished making attacks, and is then removed from play.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Suffer No Rival (1CP)",
+                    "id": "nflb-strat-21024952709d",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Fight phase.\n\n**TARGET:** One LYCHGUARD or TRIARCH unit from your army that has not been selected to fight this phase.\n\n**EFFECT:** Until the end of the phase, melee weapons equipped by models in your unit have the [PRECISION] ability.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Territorial Obsession (1CP)",
+                    "id": "nflb-strat-2d50bda01bf5",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One Lychguard or Triarch unit from your army.\n\n**EFFECT:** Until the start of your next Command phase, add 1 to the Objective Control characteristic of models in your unit. If your unit has the VEHICLE keyword, add 3 to the Objective Control characteristic instead.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Your Time Is Nigh (1CP)",
+                    "id": "nflb-strat-a26f461dae90",
+                    "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Any phase, just after your opponent’s ^^**WARLORD**^^ is destroyed.\n\n**TARGET:** Your ^^**NECRONS WARLORD**^^.\n\n**EFFECT:** Until the end of the battle, each time an enemy unit takes a Battle-shock or Leadership test, subtract 1 from the result.",
+                    "hidden": false
                   }
                 ]
               },
@@ -3432,6 +3584,44 @@
                     "hidden": false,
                     "targetId": "bf08-bb20-d69d-1063",
                     "type": "rule"
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Stratagem: Cosmic Precision (1CP)",
+                    "id": "nflb-strat-a9b231d7c2aa",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase.\n\n**TARGET:** One ^^**NECRONS**^^ unit from your army (excluding MONSTER units) that is arriving using an ingress move this phase.\n\n**EFFECT:** Your unit can be set up anywhere on the battlefield that is more than 6\" horizontally away from all enemy models.\n\n**RESTRICTIONS:** A unit targeted with this Stratagem is not eligible to declare a charge in the same turn.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Dimensional Corridor (2CP)",
+                    "id": "nflb-strat-dd266398e5ae",
+                    "description": "*Strategic Ploy Stratagem* (2CP)\n\n**WHEN:** Your Charge phase.\n\n**TARGET:** One ^^**NECRONS**^^ unit from your army that was set up on the battlefield this turn using the Eternity Gate ability of a MONOLITH model that started the turn on the battlefield.\n\n**EFFECT:** Your unit is eligible to charge this phase.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Entropic Damping (1CP)",
+                    "id": "nflb-strat-4f314b06c675",
+                    "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One TITANIC model from your army that was selected as the target of one or more of the attacking unit’s attacks and is within 18\" of the attacking unit.\n\n**EFFECT:** Until the end of the phase, weapons equipped by models in the attacking unit have the [HAZARDOUS] ability.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Hyperphasic Recall (2CP)",
+                    "id": "nflb-strat-d421ebe5a417",
+                    "description": "*Strategic Ploy Stratagem* (2CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has shot or fought.\n\n**TARGET:** One NECRONS INFANTRY unit from your army that had one or more of its models destroyed as a result of the attacking unit’s attacks and one friendly MONOLITH model.\n\n**EFFECT:** Remove your ^^**INFANTRY**^^ unit from the battlefield and then set it back up anywhere on the battlefield that is wholly within 6\" of your ^^**MONOLITH**^^ model and not within Engagement Range of one or more enemy units.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Quantum Deflection (1CP)",
+                    "id": "nflb-strat-34e3f4e3d3e9",
+                    "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One NECRONS VEHICLE unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, models in your unit have a 4+ invulnerable save.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Reanimation Crypts (1CP)",
+                    "id": "nflb-strat-99591c7519b0",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** Your ^^**NECRONS WARLORD**^^.\n\n**EFFECT:** For each of your ^^**NECRONS**^^ units in Reserves, that Reserves unit’s Reanimation Protocols activate.",
+                    "hidden": false
                   }
                 ]
               },
@@ -3520,6 +3710,44 @@
                     "targetId": "1dfc-5377-99ac-a700",
                     "type": "rule"
                   }
+                ],
+                "rules": [
+                  {
+                    "name": "Stratagem: Chronoshift (1CP)",
+                    "id": "nflb-strat-88db83b8077e",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase.\n\n**TARGET:** One Necrons Vehicle or Necrons Mounted unit (excluding Titanic units) from your army that has not been selected to move this phase.\n\n**EFFECT:** Until the end of the phase, if your unit Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6\" to the Move characteristic of models in your unit.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Dimensional Tunnel (1CP)",
+                    "id": "nflb-strat-f5b1e79f5ed0",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase.\n\n**TARGET:** One Necrons Vehicle or Necrons Mounted unit (excluding Titanic units) from your army.\n\n**EFFECT:** Until the end of the phase, models in your unit can move horizontally through models and terrain features.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Endless Servitude (1CP)",
+                    "id": "nflb-strat-18aed29ec1f1",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** End of your Fight phase.\n\n**TARGET:** One ^^**NECRONS**^^ unit (excluding Monster and Titanic units) from your army that is within range of one or more objective markers you control.\n\n**EFFECT:** Your unit’s Reanimation Protocols activate.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Merciless Reclamation (2CP)",
+                    "id": "nflb-strat-8d05fbc87b6f",
+                    "description": "*Battle Tactic Stratagem* (2CP)\n\n**WHEN:** Your Shooting phase or the Fight phase.\n\n**TARGET:** One ^^**NECRONS**^^ unit (excluding Monster and Titanic units) from your army that has not been selected to shoot or fight this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack, if the target of that attack is within range of one or more objective markers, add 1 to the Wound roll.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Reactive Reposition (1CP)",
+                    "id": "nflb-strat-7fbc904a33f7",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an enemy unit has shot.\n\n**TARGET:** One ^^**NECRONS**^^ unit from your army (excluding Monster and Titanic units) that was the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Your unit can make a Normal move of up to D6\".",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Unyielding Forms (2CP)",
+                    "id": "nflb-strat-0f3f0c71b5cc",
+                    "description": "*Battle Tactic Stratagem* (2CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Necrons Vehicle or Necrons Mounted unit (excluding Titanic units) from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, each time an attack targets a model in your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of that unit, subtract 1 from the Wound roll.",
+                    "hidden": false
+                  }
                 ]
               },
               {
@@ -3592,6 +3820,44 @@
                     "hidden": false,
                     "targetId": "666e-a57a-9fe0-65e6",
                     "type": "rule"
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Stratagem: Animus Curse (1CP)",
+                    "id": "nflb-strat-cdc6fcb6173c",
+                    "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has shot or fought.\n\n**TARGET:** One Cryptek model from your army that was destroyed by one of the attacking unit’s attacks. You can use this Stratagem on that model even though it was just destroyed.\n\n**EFFECT:** Until the end of the battle, each time a friendly ^^**NECRONS**^^ model makes an attack that targets the attacking unit, you can re-roll the Hit roll.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Microscarab Swarm (1CP)",
+                    "id": "nflb-strat-cd9c7dbd9699",
+                    "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Cryptek Infantry unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** If your unit has the Necron Warriors keyword, until the end of the phase, models in your unit have a 5+ invulnerable save. If your unit has the Immortals keyword, until the end of the phase, models in your unit have a 4+ invulnerable save.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Molecular Targeting (1CP)",
+                    "id": "nflb-strat-f81d653be7b3",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase.\n\n**TARGET:** One ^^**NECRONS**^^ unit from your army that has not been selected to shoot or fight this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack, you can ignore any or all modifiers to the following: that attack’s Ballistic Skill or Weapon Skill characteristic; the Hit roll. If your unit has the Cryptek keyword, you can also ignore any or all modifiers to the Wound roll.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Potentiality Syphon (1CP)",
+                    "id": "nflb-strat-1b7e3d6535be",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Command phase.\n\n**TARGET:** One ^^**NECRONS**^^ unit from your army within range of one or more objective markers.\n\n**EFFECT:** Your unit’s Reanimation Protocols activate. If it is a Cryptek unit, it reanimates an additional 1 wound.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Synergistic Empowerment (1CP)",
+                    "id": "nflb-strat-8600ae662a05",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Start of your Shooting phase.\n\n**TARGET:** One Cryptek unit from your army.\n\n**EFFECT:** Select one friendly ^^**NECRONS**^^ model (excluding Monsters and Vehicles) within 12\" of a ^^**CRYPTEK**^^ model in your unit. Until the end of the phase, that friendly ^^**NECRONS**^^ model has the ^^**CRYPTEK**^^ keyword.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Untapped Power (1CP)",
+                    "id": "nflb-strat-9ca8494bc826",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One Cryptek unit from your army that has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, each time your unit is selected to shoot, when selecting an ability for the Technosorcerous Augmentations Detachment Rule, you can select one additional ability from those available.",
+                    "hidden": false
                   }
                 ]
               },
@@ -3666,6 +3932,44 @@
                     "targetId": "6033-8abb-9299-a5dc",
                     "type": "rule"
                   }
+                ],
+                "rules": [
+                  {
+                    "name": "Stratagem: Driven to Butchery (1CP)",
+                    "id": "nflb-strat-1e0bd150cadd",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or your Charge phase.\n\n**TARGET:** One Destroyer Cult unit from your army.\n\n**EFFECT:** Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Advanced.\n\n**RESTRICTIONS:** You can only use this Stratagem once per turn.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Image of Death (1CP)",
+                    "id": "nflb-strat-cf30daad221e",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Destroyer Cult unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Methodical Murder (1CP)",
+                    "id": "nflb-strat-ac7d7f212051",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase.\n\n**TARGET:** One ^^**NECRONS**^^ unit (excluding Monsters and Vehicles) from your army that has not been selected to shoot or fight this phase.\n\n**EFFECT:** Until the end of the phase, weapons equipped by models in your unit have the [SUSTAINED HITS 1] ability.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Mortis Protocols (1CP)",
+                    "id": "nflb-strat-b7aeecb1923b",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase, just after the first time a Destroyer Cult unit from your army destroys an enemy unit this turn.\n\n**TARGET:** One friendly ^^**NECRONS**^^ unit (excluding Monsters and Vehicles) within 9\" of that ^^**DESTROYER CULT**^^ unit.\n\n**EFFECT:** The friendly unit’s Reanimation Protocols activate.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Spreading Madness (1CP)",
+                    "id": "nflb-strat-aac580359d72",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Charge phase.\n\n**TARGET:** One ^^**NECRONS**^^ unit (excluding Monsters and Vehicles) from your army that has not declared a charge this phase.\n\n**EFFECT:** Until the end of the phase, each time your unit declares a charge, if one or more targets of that charge are within Engagement Range of one or more friendly units, add 2 to the Charge roll.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Unnatural Aggression (2CP)",
+                    "id": "nflb-strat-028b0e1f641c",
+                    "description": "*Strategic Ploy Stratagem* (2CP)\n\n**WHEN:** End of your opponent’s Charge phase.\n\n**TARGET:** One ^^**NECRONS**^^ unit (excluding Monsters and Vehicles) from your army that is within 6\" of one or more enemy units and would be eligible to declare a charge against one or more of those enemy units if it were your Charge phase.\n\n**EFFECT:** Your unit now declares a charge that only targets one or more of those enemy units, and you resolve that charge.",
+                    "hidden": false
+                  }
                 ]
               },
               {
@@ -3738,6 +4042,44 @@
                     "hidden": false,
                     "targetId": "9f16-c77e-568e-a88a",
                     "type": "rule"
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Stratagem: Chronodistortion (1CP)",
+                    "id": "nflb-strat-0baa56972294",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One ^^**NECRONS**^^ unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 if the attacking unit is unravelling: on a 4+, do not remove the destroyed model from play; it can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Disharmonisation Cascade (1CP)",
+                    "id": "nflb-strat-0cef678d0bd8",
+                    "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Any phase, just after a Necrons Monster model from your army is destroyed, before making its Deadly Demise roll.\n\n**TARGET:** That ^^**NECRONS MONSTER**^^ model. You can use this Stratagem on that model even though it was just destroyed.\n\n**EFFECT:** Until the end of the phase, your model’s Deadly Demise ability inflicts mortal wounds on a D6 roll of 3+ instead of on a 6.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Entrophasic Aura Targeting (1CP)",
+                    "id": "nflb-strat-3172c1eaa30e",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase.\n\n**TARGET:** One ^^**NECRONS**^^ unit (excluding Monsters) from your army that has not been selected to shoot or fight this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack that targets an enemy unit, re-roll a Hit roll of 1. If the target of that attack is unravelling, re-roll a Wound roll of 1 as well.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Mass Transmogrification (1CP)",
+                    "id": "nflb-strat-69ab48458cc2",
+                    "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase, just after a Necrons Monster unit from your army destroys an enemy unit.\n\n**TARGET:** One friendly ^^**NECRONS**^^ unit (excluding Monsters) within 6\" of that ^^**MONSTER**^^ unit.\n\n**EFFECT:** If that enemy unit was unravelling at the start of the phase, your friendly unit’s Reanimation Protocols activate.\n\n**RESTRICTIONS:** You can only use this Stratagem once per turn.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Molecular Erosion (1CP)",
+                    "id": "nflb-strat-10b02ae175c0",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Command phase.\n\n**TARGET:** One Necrons Monster unit from your army.\n\n**EFFECT:** Select one unravelling enemy unit visible to your unit. That enemy unit must take a Battle-shock test. When doing so, subtract 1 from the result. If that test is failed, that enemy unit suffers D3+1 mortal wounds.\n\n**RESTRICTIONS:** You can only use this Stratagem once per battle round.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Phase Melding (1CP)",
+                    "id": "nflb-strat-854f91cb0081",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, when an unravelling enemy unit is selected to Fall Back.\n\n**TARGET:** One ^^**NECRONS**^^ unit from your army that is within Engagement Range of that enemy unit.\n\n**EFFECT:** When that enemy unit Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, subtract 1 from each of those tests.",
+                    "hidden": false
                   }
                 ]
               },
@@ -3817,6 +4159,24 @@
                     "id": "f76c-6a78-a77d-1988",
                     "description": "▪ Friendly IMMORTALS/NECRON WARRIORS units’ ranged attacks have [ASSAULT].\n▪ When a friendly ^^**IMMORTALS**^^/^^**NECRON WARRIORS**^^ unit is selected to make an **advance move**, that move does not prevent that unit from being **eligible to start an action**.\nThis **detachment** has the DYNASTY tag and cannot be taken with another ^^**DYNASTY**^^ **detachment**.",
                     "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Dominance Protocols (1CP)",
+                    "id": "nflb-strat-d25171bacb89",
+                    "description": "*Hand of the Dynasty Stratagem* (1CP)\n\n**WHEN:** Command phase.\n\n**TARGET:** One friendly IMMORTALS unit.\n\n**EFFECT:** Your unit has +1 **OC** until the end of the turn.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Nanosaturation (1CP)",
+                    "id": "nflb-strat-7d5eaa8aee1a",
+                    "description": "*Hand of the Dynasty Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, when an enemy unit that targeted a friendly IMMORTALS/NECRON WARRIORS unit has shot.\n\n**TARGET:** That ^^**IMMORTALS/NECRON WARRIORS**^^ unit.\n\n**EFFECT:** Your unit shoots using **snap shooting**, but while doing so your unit can only target that enemy unit.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Will of the Conqueror (1CP)",
+                    "id": "nflb-strat-dbb9b5246385",
+                    "description": "*Hand of the Dynasty Stratagem* (1CP)\n\n**WHEN:** End of your Movement phase.\n\n**TARGET:** One friendly IMMORTALS/NECRON WARRIORS unit.\n\n**EFFECT:** Select one **objective** your unit is controlling. That objective is **secured**.",
+                    "hidden": false
                   }
                 ]
               },
@@ -3888,6 +4248,24 @@
                     "name": "Transdimensional Deployment",
                     "id": "9e9a-de78-65c5-167a",
                     "description": "- Friendly TOMB BLADES units have Deep Strike. \n- When a friendly TOMB BLADES unit is selected to shoot, if that unit made an ingress move this turn, that unit’s ranged attacks have +1 to hit rolls. ",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Evasive Protocols (1CP)",
+                    "id": "nflb-strat-3ee3362f9683",
+                    "description": "*Skyshroud Spearhead Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, when an enemy unit targets a friendly NECRONS MOUNTED unit.\n\n**TARGET:** That ^^**NECRONS MOUNTED**^^ unit.\n\n**EFFECT:** Ranged attacks that target your unit with a **S** greater than your unit’s **T** have -1 to wound rolls.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Omnilocked Strafing (1CP)",
+                    "id": "nflb-strat-22d086997e16",
+                    "description": "*Skyshroud Spearhead Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, when a friendly NECRONS MOUNTED unit is selected to make a fall-back move.\n\n**TARGET:** That ^^**NECRONS MOUNTED**^^ unit.\n\n**EFFECT:** That move does not prevent your unit from being eligible to shoot.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Swift As Death (1CP)",
+                    "id": "nflb-strat-95c9f185ed7d",
+                    "description": "*Skyshroud Spearhead Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Movement phase, when an enemy unit ends a move within 8\" of a friendly unengaged NECRONS MOUNTED unit.\n\n**TARGET:** That ^^**NECRONS MOUNTED**^^ unit.\n\n**EFFECT:** Your unit can make a normal move of up to D3+3\".",
                     "hidden": false
                   }
                 ]
@@ -3967,6 +4345,24 @@
                     "name": "Empowered Engines",
                     "id": "3c88-d878-40a3-1493",
                     "description": "Friendly NECRONS TITANIC FLY units have +6\" **M**.\n\nThis detachment has the HYPERCRYPT tag and cannot be taken with another ^^**HYPERCRYPT**^^ detachment.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Cosmic Storm (1CP)",
+                    "id": "nflb-strat-c67f67473645",
+                    "description": "*The Phaeron's Armoury Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase, when a friendly OBELISK/TESSERACT VAULT unit is selected to shoot.\n\n**TARGET:** That ^^**OBELISK/TESSERACT VAULT**^^ unit.\n\n**EFFECT:** Your unit’s Tesla Sphere weapons have +1 **AP**.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Particle Pulse (1CP)",
+                    "id": "nflb-strat-023fcf6fe41a",
+                    "description": "*The Phaeron's Armoury Stratagem* (1CP)\n\n**WHEN:** Start of your Shooting phase.\n\n**TARGET:** One friendly NECRONS TITANIC FLY unit.\n\n**EFFECT:** Select one visible enemy unit within 12\" of your unit. That enemy unit has +3\" detection range.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Subsurface Quantumweave (1CP)",
+                    "id": "nflb-strat-676e38e1211c",
+                    "description": "*The Phaeron's Armoury Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly NECRONS TITANIC FLY unit.\n\n**TARGET:** That ^^**NECRONS TITANIC FLY**^^ unit.\n\n**EFFECT:** Attacks that target your unit have -1 **AP** until that enemy unit has attacked.",
                     "hidden": false
                   }
                 ]

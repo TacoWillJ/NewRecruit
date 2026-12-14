@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 20005,
+    "revision": 20006,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -25271,6 +25271,42 @@
                     "id": "e9d9-5b1a-3377-bf4f",
                     "description": "At the start of your Command phase, you can select one of the Mission Tactics listed below. Until the start of your next Command phase, that Mission Tactic is active and its effects apply to all DEATHwATCH units from your army. Each Mission Tactic can only be selected once per battle.Furor TacticsThe warriors of the Deathwatch are often sorely outnumbered by swarming foes, yet by striking for maximum indiscriminate carnage they soon even the odds.While this Mission Tactic is active, weapons equipped by DEATHWATCH units from your army have the [SUSTAINED HITS 1] ability.Malleus TacticsEven the largest behemoth has a weak point, and the Deathwatch find them all.While this Mission Tactic is active, weapons equipped by DEATHWATCH units from your army have the [LETHAL HITS] ability.Purgatus TacticsAdopting Purgatus tactics, the Deathwatch focus their ire upon the commanders of the enemy host.While this Mission Tactic is active, each time a DEATHWATCH model from your army makes an attack, on a Critical Wound, that attack has the [PRECISION] ability.",
                     "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Adaptive Tactics (1CP)",
+                    "id": "nflb-strat-6dcd26217e9a",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One DEATHwATCH unit from your army.\n\n**EFFECT:** Select the Furor Tactics, Malleus Tactics or Purgatus Tactics. Until the start of your next Command phase, that Deathwatch Mission Tactic is active for your unit instead of any other Deathwatch Mission Tactic that is active for your army, even if you have already selected that Deathwatch Mission Tactic this battle.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Armour of Contempt (1CP)",
+                    "id": "nflb-strat-084864ba35d3",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One DEATHwATCH unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Dragonfire Rounds (1CP)",
+                    "id": "nflb-strat-2b76c5c535b3",
+                    "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One DEATHwATCH INFANTRy unit from your army that has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, ranged weapons equipped by models in your unit have the [ASSAULT] and [IGNORES COVER] abilities.\n\n**RESTRICTIONS:** You cannot select any units that have already been targeted with either the Kraken Rounds or Hellfire Rounds Stratagems this phase.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Hellfire Rounds (1CP)",
+                    "id": "nflb-strat-d9bed8789fe7",
+                    "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One DEATHwATCH INFANTRy unit from your army that has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, ranged weapons (excluding Devastating Wounds weapons) equipped by models in your unit have the [ANTI-INFANTRY 2+] and [ANTI-MONSTER 5+] abilities.\n\n**RESTRICTIONS:** You cannot select any units that have already been targeted with either the Kraken Rounds or Dragonfire Rounds Stratagems this phase.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Kraken Rounds (1CP)",
+                    "id": "nflb-strat-7bfc663f5303",
+                    "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One DEATHwATCH INFANTRy unit from your army that has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, improve the Armour Penetration characteristic of ranged weapons equipped by models in your unit by 1 and improve the Range characteristic of those weapons by 6\".\n\n**RESTRICTIONS:** You cannot select any units that have already been targeted with either the Dragonfire Rounds or Hellfire Rounds Stratagems this phase.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Rapid Tactical Relocation (1CP)",
+                    "id": "nflb-strat-ea7c53a31c6a",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s Fight phase.\n\n**TARGET:** One INQUISITOR or DEATHwATCH INFANTRy unit from your army.\n\n**EFFECT:** Remove your unit from the battlefield. In the Reinforcements step of your next Movement phase, set your unit up anywhere on the battlefield that is more than 8\" horizontally away from all enemy models.\n\n**RESTRICTIONS:** You cannot select a unit that is within Engagement Range of one or more enemy units.",
+                    "hidden": false
                   }
                 ]
               },
@@ -25347,6 +25383,42 @@
                     "name": "Root Out Heresy",
                     "id": "9e60-00d6-ecf7-929f",
                     "description": "Ranged weapons equipped by ^^Adeptus Arbites, Inquisitor, Inquisitorial Agents^^ and ^^Ordo Hereticus^^ models from your army have the [IGNORES COVER] ability.\n\n\nEach time an ^^Adeptus Arbites, Inquisitor, Inquisitorial Agents^^ or ^^Ordo Hereticus^^ model from your army makes an attack that targets a ^^Chaos^^ unit containing 5 or more models, that attack has the [SUSTAINED HITS 1] ability.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Dispense Justice (1CP)",
+                    "id": "nflb-strat-539dea098603",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase.\n\n**TARGET:** One ADEpTUS ARbITES, INQUISITORIAl AGENTS or ORDO HERETICUS unit from your army that has not been selected to shoot or fight this phase.\n\n**EFFECT:** Until the end of the phase, weapons equipped by models in your unit have the [LETHAL HITS] ability.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Exact Punishment (1CP)",
+                    "id": "nflb-strat-2c47445b0678",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an AGENTS OF THE IMpERIUM unit from your army is destroyed as the result of an enemy unit's attacks.\n\n**TARGET:** One ADEpTUS ARbITES, INQUISITORIAl AGENTS or ORDO HERETICUS unit from your army that was within 6\" of the destroyed unit (you cannot target the destroyed unit with the Stratagem).\n\n**EFFECT:** After the attacking unit has shot, your unit can shoot as if it were your Shooting phase, but when resolving those attacks it can only target that enemy unit (and only if it is an eligible target).",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Execution Order (2CP)",
+                    "id": "nflb-strat-a77f4ce70750",
+                    "description": "*Epic Deed Stratagem* (2CP)\n\n**WHEN:** Your Command phase.\n\n**TARGET:** One ADEpTUS ARbITES, INQUISITORIAl AGENTS or ORDO HERETICUS INFANTRy unit from your army.\n\n**EFFECT:** Select one enemy ^^**CHARACTER**^^ unit on the battlefield. Until the start of your next Command phase, each time a model in your unit targets that ^^**CHARACTER**^^ unit, its weapons have the [PRECISION] ability.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Inviolate Jurisdiction (1CP)",
+                    "id": "nflb-strat-64e66d7010e0",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One ADEpTUS ARbITES, INQUISITORIAl AGENTS or ORDO HERETICUS INFANTRy unit from your army within range of an objective marker and that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, models in your unit have the Feel No Pain 5+ ability.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Line of Fire (1CP)",
+                    "id": "nflb-strat-180729ce16a9",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One ADEpTUS ARbITES, INQUISITORIAl AGENTS or ORDO HERETICUS unit from your army that has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, models in your unit can target enemy units that are within Engagement Range of one or more friendly units with ranged weapons (excluding Blast weapons), provided the target is within 12\".",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Stun Grenades (1CP)",
+                    "id": "nflb-strat-8bdffd08f519",
+                    "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Start of any phase (excluding the Command phase).\n\n**TARGET:** One ADEpTUS ARbITES, INQUISITORIAl AGENTS or ORDO HERETICUS GRENADES unit from your army that is not within Engagement Range of one or more enemy units.\n\n**EFFECT:** Select one enemy unit (excluding ^^**MONSTERS**^^ or ^^**VEHICLES**^^) within 8\" of and visible to your unit. That enemy unit must take a Battle-shock test and, until the end of the phase, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
                     "hidden": false
                   }
                 ]
@@ -25425,6 +25497,42 @@
                     "id": "e6e1-7189-70a5-f53b",
                     "description": "Each time an INqUISITOR, INqUISITORIAl AGENTS or ORDO MAllEUS model from your army makes an attack, re-roll a Hit roll of 1 and, if the target of that attack is a ^^**DAEMON**^^ unit, re-roll a Wound roll of 1 as well.",
                     "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Hexagrammic Wards (1CP)",
+                    "id": "nflb-strat-e1b699e69a36",
+                    "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One ORDO MAllEUS unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, all Psychic weapons equipped by models in the attacking unit have the [HAZARDOUS] ability.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Psybolt Ammunition (1CP)",
+                    "id": "nflb-strat-27452abebe1d",
+                    "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One GREy KNIGHTS TERMINATOR SQUAD unit from your army that has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, ranged weapons equipped by models in your unit have the [LETHAL HITS] and [PSYCHIC] abilities.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Rites of Exorcism (1CP)",
+                    "id": "nflb-strat-c972eacacd66",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase.\n\n**TARGET:** One INQUISITOR, INQUISITORIAl AGENTS or ORDO MAllEUS unit from your army.\n\n**EFFECT:** Select one enemy ^^**DAEMON**^^ unit within 12\" and visible to your unit. That unit must take a Battle-shock test. If that test is failed, then until the end of the phase, each time a friendly AGENTS OF THE IMpERIUM unit makes an attack that targets that ^^**DAEMON**^^ unit, that attack has the [DEVASTATING WOUNDS] ability.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Ritual of Warding (1CP)",
+                    "id": "nflb-strat-a0c60c4175f9",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Start of any Command phase.\n\n**TARGET:** One INQUISITOR, INQUISITORIAl AGENTS or ORDO MAllEUS unit from your army that is within range of an objective marker you control.\n\n**EFFECT:** That objective marker is said to be Warded and remains under your control, even if you have no models within range of it, until your opponent controls it at the start or end of any turn. While an objective marker is Warded and under your control, enemy ^^**DAEMON**^^ units cannot be set up on the battlefield within 6\" of it.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Steel Heart (1CP)",
+                    "id": "nflb-strat-587f899dfe90",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase, just after a GREy KNIGHTS TERMINATOR SQUAD unit from your army Falls Back.\n\n**TARGET:** That ^^**GREY KNIGHTS TERMINATOR SQUAD**^^ unit.\n\n**EFFECT:** Until the end of the turn, your unit is eligible to shoot and declare a charge in a turn in which it Fell Back.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Truesilver Armour (1CP)",
+                    "id": "nflb-strat-60f373c6b4b0",
+                    "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase orthe Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One GREy KNIGHTS TERMINATOR SQUAD unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1.",
+                    "hidden": false
                   }
                 ]
               },
@@ -25502,6 +25610,42 @@
                     "id": "dd5f-5aac-a976-1d59",
                     "description": "At the start of your Command phase, you can select one of the following to apply:\n\n\n**Eliminate At All Costs**\nSelect one enemy unit on the battlefield. Until the start of your next Command phase, each time an ^^Agents of the Imperium^^ model from your army makes an attack that targets that enemy unit, add 1 to the Hit roll.\n\n\n**Acquire At All Costs**\nSelect one objective marker on the battlefield. Until the start of your next Command phase, while an ^^Agents of the Imperium^^ unit from your army is within range of that objective marker, improve the Leadership and Objective Control characteristics of models in that unit by 1 and models in that unit have a 5+ invulnerable save.",
                     "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Close-Quarters Barrage (1CP)",
+                    "id": "nflb-strat-5cedfd6a6d85",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One VOIDFARERS unit from your army.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes a ranged attack that targets a unit within 12\", improve the Strength and Armour Penetration characteristics of that attack by 1.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Displacer Field (1CP)",
+                    "id": "nflb-strat-a98c03351141",
+                    "description": "*Wargear Stratagem* (1CP)\n\n**WHEN:** Your opponent's Shooting phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One AGENTS OF THE IMpERIUM CHARACTER unit from your army (excluding OFFICIO ASSASSINORUM units) that was selected as the target of one or more of the attacking unit's attacks.\n\n**EFFECT:** Until the end of the phase, models in your unit have a 4+ invulnerable save and, after the attacking unit has resolved its attacks, unless your unit is within Engagement Range of one or more enemy units, it can make a Normal move of up to 6\" (when doing so, models in this unit move as if they have the Fly keyword).",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Emperor’s Will (1CP)",
+                    "id": "nflb-strat-f10d5ba78cf5",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Movement phase.\n\n**TARGET:** One AGENTS OF THE IMpERIUM unit from your army.\n\n**EFFECT:** Until the end of the phase, your unit is eligible to shoot in a turn in which it Advanced or Fell Back.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Masters of the Void (1CP)",
+                    "id": "nflb-strat-910a58c6b01c",
+                    "description": "*Epic Deed Stratagem* (1CP)\n\nWHEN: Your Movement phase.\n\nTARGET: One VOIDFARERS CHARACTER unit from your army.\n\nEFFECT: Until the end of the phase, each AGENTS OF THE IMpERIUM unit from your army that is arriving from Strategic Reserves this turn can be set up within your opponent’s deployment zone (all other restrictions still apply).",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Selfless Bodyguard (1CP)",
+                    "id": "nflb-strat-a638af39f298",
+                    "description": "*Epic Deed Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One AGENTS OF THE IMpERIUM Attached unit that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, each time an attack with the [PRECISION] ability is allocated to a ^^**CHARACTER**^^ model in your unit, if there are one or more Bodyguard models in your unit, roll one D6: on a 2+, that attack is allocated to a Bodyguard model of your choice in your unit instead.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Violent Acquisition (2CP)",
+                    "id": "nflb-strat-73d64961cf87",
+                    "description": "*Strategic Ploy Stratagem* (2CP)\n\n**WHEN:** Your Shooting phase or the Fight phase.\n\n**TARGET:** One AGENTS OF THE IMpERIUM unit from your army.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack that targets an enemy unit within range of an objective marker, that attack has the [SUSTAINED HITS 1], [LANCE] and [IGNORES COVER] abilities.",
+                    "hidden": false
                   }
                 ]
               },
@@ -25578,6 +25722,42 @@
                     "name": "Extremis Sanction",
                     "id": "1da6-2e09-b9c2-9504",
                     "description": "Officio Assassinorum units from your army can use the Overkill, Soulless Horror and Shieldbreaker abilities twice per battle, instead of once per battle (but cannot use such an ability more than once in the same battle round).\n\nWhen mustering your army, each ^^**OFFICIO ASSASSINORUM**^^ unit from your army has the relevant Extremis ability shown on the right, and you must increase the points cost of each of those units by the amount shown. If this causes your army to exceed the points limit for the battle you are playing, you cannot include that unit in your army.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Blind Grenades (1CP)",
+                    "id": "nflb-strat-ba30765863aa",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Charge phase, just after an enemy unit has declared a charge.\n\n**TARGET:** One Agents of the Imperium Grenades or Vindicare Assassin unit from your army that was selected as one of the targets of that charge and is not within Engagement Range of one or more enemy units.\n\n**EFFECT:** Until the end of the phase, subtract 1 from Charge rolls made for that enemy unit, or, if your unit is a ^^**VINDICARE ASSASSIN**^^, subtract 2 from Charge rolls made for that enemy unit instead.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Ensnaring Trap (1CP)",
+                    "id": "nflb-strat-f8de1c7d9627",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** End of your opponent’s Charge phase.\n\n**TARGET:** One Agents of the Imperium Infantry unit from your army that is within 6\" of one or more enemy units and would be eligible to declare a charge against one or more of those enemy units.\n\n**EFFECT:** Your unit can declare a charge. When doing so, you must select one or more of those enemy units as the targets of that charge. In addition, if it is a CALLIDUS ASSASSIN unit and it makes a Charge move as a result of this Stratagem, until the end of the turn, each time a model in your unit makes a melee attack, add 1 to the Wound roll",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Hyperstimms (2CP)",
+                    "id": "nflb-strat-35422b8a28fa",
+                    "description": "*Battle Tactic Stratagem* (2CP)\n\n**WHEN:** Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Agents of the Imperium Character unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, add 1 to the Toughness characteristic of models in your unit. In addition, if it is an Eversor Assassin unit, until the end of the phase, it has the Feel No Pain 4+ ability.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Orbital Oversight (1CP)",
+                    "id": "nflb-strat-33d1018a3a78",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your opponent’s Shooting phase, just after an enemy unit has selected its targets.\n\n**TARGET:** One Agents of the Imperium Infantry unit from your army that was selected as the target of one or more of the attacking unit’s attacks.\n\n**EFFECT:** Until the end of the phase, your unit can only be selected as the target of a ranged attack if the attacking model is within 18\", or, if your unit has the Lone Operative ability, if the attacking model is within 6\".",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Prime Target (1CP)",
+                    "id": "nflb-strat-e1ed87ac5fdb",
+                    "description": "*Battle Tactic Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase or the Fight phase.\n\n**TARGET:** One Agents of the Imperium unit from your army that has not been selected to shoot or fight this phase.\n\n**EFFECT:** Until the end of the phase, each time a model in your unit makes an attack that targets a ^^**CHARACTER**^^ unit, re-roll a Wound roll of 1. If that attack is made by an Officio Assassinorum model and it targets the enemy ^^**WARLORD**^^, you can re-roll the Wound roll instead.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Stratagem: Will‑sapping Salvo (1CP)",
+                    "id": "nflb-strat-5fdf668a7004",
+                    "description": "*Strategic Ploy Stratagem* (1CP)\n\n**WHEN:** Your Shooting phase.\n\n**TARGET:** One Agents of the Imperium Infantry unit from your army that has not been selected to shoot this phase.\n\n**EFFECT:** Until the end of the phase, ranged weapons equipped by models in your unit have the [SUSTAINED HITS 1] ability. In addition, if it is a Culexus Assassin unit, until the end of the phase, change the Damage characteristic of ranged weapons equipped by models in your unit to 3.",
                     "hidden": false
                   }
                 ]

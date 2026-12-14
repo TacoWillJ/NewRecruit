@@ -33,6 +33,10 @@ Run everything from the repo root. Every script is a dry run unless you pass `--
 - `node tools/sync-rules-text.js . [--write]` updates detachment rules, enhancement text and army rules.
   It keeps "This detachment has the X tag" sentences and skips same-named enhancements it can't place.
   The report goes to `.wahapedia/rules-sync-report.txt`. A few entries always show (formatting noise).
+- `node tools/sync-stratagems.js . [--write]` puts each detachment's stratagems on the detachment as rules
+  ("Stratagem: Name (1CP)"), replacing its own earlier ones (ids `nflb-strat-`). Needs Stratagems.csv and
+  Detachments.csv in `.wahapedia/`. Report: `.wahapedia/stratagems-report.txt` ("UNUSED ... (4)" lines are
+  Boarding Actions / small detachments NR doesn't have; NFLB homebrew detachments are not touched).
 
 ## 4. Codexes (the slow part)
 - New units must be built: models, weapons, options, points, abilities (Wahapedia tables have all of them; verify in the app).
