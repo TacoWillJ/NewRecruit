@@ -7,7 +7,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 19021,
+    "revision": 19022,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -175015,7 +175015,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 415
+            "value": 430
           }
         ],
         "entryLinks": [
@@ -176314,7 +176314,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 235,
+            "value": 220,
             "conditions": [
               {
                 "childId": "model",
@@ -176421,7 +176421,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 110
           }
         ],
         "selectionEntries": [
@@ -177258,7 +177258,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 220
+            "value": 200
           }
         ],
         "entryLinks": [
@@ -177594,7 +177594,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 325
+            "value": 335
           }
         ],
         "entryLinks": [
@@ -177925,7 +177925,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 340
+            "value": 350
           }
         ],
         "entryLinks": [
@@ -179151,7 +179151,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 255,
+            "value": 240,
             "conditions": [
               {
                 "childId": "model",
@@ -179230,7 +179230,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 130
           }
         ],
         "selectionEntries": [
@@ -179494,7 +179494,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 300,
+            "value": 280,
             "conditions": [
               {
                 "childId": "model",
@@ -179573,7 +179573,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 165
+            "value": 155
           }
         ],
         "selectionEntries": [
@@ -179799,7 +179799,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 330,
+            "value": 300,
             "conditions": [
               {
                 "childId": "model",
@@ -179878,7 +179878,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 180
+            "value": 165
           }
         ],
         "selectionEntries": [
@@ -180426,7 +180426,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 315,
+            "value": 295,
             "conditions": [
               {
                 "childId": "model",
@@ -180505,7 +180505,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 155
+            "value": 145
           }
         ],
         "selectionEntries": [
@@ -180776,7 +180776,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 180,
+            "value": 170,
             "conditions": [
               {
                 "childId": "model",
@@ -180855,7 +180855,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           }
         ],
         "selectionEntries": [
@@ -182625,7 +182625,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 275,
+            "value": 260,
             "conditions": [
               {
                 "childId": "model",
@@ -182704,7 +182704,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 120
+            "value": 115
           }
         ],
         "selectionEntries": [
@@ -182975,7 +182975,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 180,
+            "value": 170,
             "conditions": [
               {
                 "childId": "model",
@@ -183054,7 +183054,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           }
         ],
         "selectionEntries": [
@@ -183407,7 +183407,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 385
+            "value": 400
           }
         ],
         "entryLinks": [
@@ -183729,7 +183729,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 395
+            "value": 410
           }
         ],
         "entryLinks": [
@@ -185285,7 +185285,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 90
           }
         ],
         "entryLinks": [
@@ -185410,7 +185410,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 200,
+            "value": 190,
             "conditions": [
               {
                 "childId": "model",
@@ -185475,7 +185475,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 105
           }
         ],
         "selectionEntries": [
@@ -185753,7 +185753,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 205,
+            "value": 185,
             "conditions": [
               {
                 "childId": "model",
@@ -185832,7 +185832,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           }
         ],
         "selectionEntries": [
@@ -186103,7 +186103,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 180,
+            "value": 170,
             "conditions": [
               {
                 "childId": "model",
@@ -186182,7 +186182,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           }
         ],
         "selectionEntries": [
@@ -186514,7 +186514,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 410
+            "value": 425
           }
         ],
         "entryLinks": [
@@ -187133,7 +187133,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 275,
+            "value": 260,
             "conditions": [
               {
                 "childId": "model",
@@ -187226,7 +187226,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 130
           }
         ],
         "selectionEntries": [
@@ -187463,7 +187463,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 225,
+            "value": 210,
             "conditions": [
               {
                 "childId": "model",
@@ -187528,7 +187528,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 110
           }
         ],
         "selectionEntries": [
@@ -188512,7 +188512,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 160,
+            "value": 150,
             "conditions": [
               {
                 "childId": "model",
@@ -188591,7 +188591,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 75
           }
         ],
         "selectionEntries": [
@@ -189399,7 +189399,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 180,
+            "value": 170,
             "conditions": [
               {
                 "childId": "model",
@@ -189478,7 +189478,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           }
         ],
         "selectionEntries": [
@@ -189782,7 +189782,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 390
+            "value": 405
           }
         ],
         "entryLinks": [
@@ -191691,7 +191691,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 350,
+            "value": 330,
             "conditions": [
               {
                 "childId": "model",
@@ -191770,7 +191770,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 175
+            "value": 165
           }
         ],
         "selectionEntries": [
@@ -192324,7 +192324,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 180,
+            "value": 170,
             "conditions": [
               {
                 "childId": "model",
@@ -192403,7 +192403,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           }
         ],
         "selectionEntries": [
@@ -192749,7 +192749,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 410
+            "value": 425
           }
         ],
         "entryLinks": [
@@ -193572,7 +193572,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 260,
+            "value": 235,
             "conditions": [
               {
                 "childId": "model",
@@ -193679,7 +193679,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 125
           }
         ],
         "selectionEntries": [
@@ -193995,7 +193995,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 190,
+            "value": 180,
             "conditions": [
               {
                 "childId": "model",
@@ -194088,7 +194088,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 105
+            "value": 100
           }
         ],
         "selectionEntries": [
@@ -194744,7 +194744,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 180,
+            "value": 170,
             "conditions": [
               {
                 "childId": "model",
@@ -194823,7 +194823,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           }
         ],
         "selectionEntries": [
@@ -195162,7 +195162,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 440
+            "value": 455
           }
         ],
         "entryLinks": [
@@ -196630,7 +196630,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 460,
+            "value": 420,
             "conditions": [
               {
                 "childId": "model",
@@ -196709,7 +196709,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 230
+            "value": 210
           }
         ],
         "selectionEntries": [
@@ -197039,7 +197039,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 180,
+            "value": 165,
             "conditions": [
               {
                 "childId": "model",
@@ -197104,7 +197104,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 80
           }
         ],
         "selectionEntries": [
@@ -197427,7 +197427,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 365,
+            "value": 330,
             "conditions": [
               {
                 "childId": "model",
@@ -197492,7 +197492,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 185
+            "value": 170
           }
         ],
         "selectionEntries": [
@@ -197670,7 +197670,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 185,
+            "value": 175,
             "conditions": [
               {
                 "childId": "model",
@@ -197735,7 +197735,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 105
           }
         ],
         "selectionEntries": [
@@ -197920,7 +197920,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 180,
+            "value": 170,
             "conditions": [
               {
                 "childId": "model",
@@ -197999,7 +197999,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           }
         ],
         "selectionEntries": [
@@ -198303,7 +198303,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 420
+            "value": 435
           }
         ],
         "entryLinks": [
@@ -200656,7 +200656,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 180,
+            "value": 170,
             "conditions": [
               {
                 "childId": "model",
@@ -200735,7 +200735,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           }
         ],
         "selectionEntries": [
@@ -201060,7 +201060,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 315
+            "value": 325
           }
         ],
         "entryLinks": [
@@ -201777,7 +201777,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 330
+            "value": 340
           }
         ],
         "entryLinks": [
@@ -201947,7 +201947,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 225,
+            "value": 210,
             "conditions": [
               {
                 "childId": "model",
@@ -202040,7 +202040,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 110
           }
         ],
         "selectionEntries": [
@@ -203468,7 +203468,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 415
+            "value": 430
           }
         ],
         "entryLinks": [
@@ -204070,7 +204070,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 275,
+            "value": 260,
             "conditions": [
               {
                 "childId": "model",
@@ -204149,7 +204149,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 130
           }
         ],
         "selectionEntries": [
@@ -204420,7 +204420,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 420,
+            "value": 395,
             "conditions": [
               {
                 "childId": "model",
@@ -204485,7 +204485,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 210
+            "value": 200
           }
         ],
         "selectionEntries": [
@@ -204808,7 +204808,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 440,
+            "value": 400,
             "conditions": [
               {
                 "childId": "model",
@@ -204887,7 +204887,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 220
+            "value": 200
           }
         ],
         "selectionEntries": [
@@ -205584,7 +205584,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 295,
+            "value": 280,
             "conditions": [
               {
                 "childId": "model",
@@ -205663,7 +205663,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 145
+            "value": 135
           }
         ],
         "selectionEntries": [
@@ -205848,7 +205848,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 180,
+            "value": 170,
             "conditions": [
               {
                 "childId": "model",
@@ -205927,7 +205927,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           }
         ],
         "selectionEntries": [
@@ -206280,7 +206280,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 375
+            "value": 390
           }
         ],
         "entryLinks": [
@@ -207792,7 +207792,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 150,
+            "value": 140,
             "conditions": [
               {
                 "childId": "model",
@@ -207885,7 +207885,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 75
+            "value": 70
           }
         ],
         "selectionEntries": [
@@ -209493,7 +209493,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 255,
+            "value": 240,
             "conditions": [
               {
                 "childId": "model",
@@ -209586,7 +209586,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 130
+            "value": 120
           }
         ],
         "selectionEntries": [
@@ -210102,7 +210102,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 145,
+            "value": 135,
             "conditions": [
               {
                 "childId": "model",
@@ -210181,7 +210181,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 80
+            "value": 75
           }
         ],
         "selectionEntries": [
@@ -210373,7 +210373,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 185,
+            "value": 175,
             "conditions": [
               {
                 "childId": "model",
@@ -210452,7 +210452,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           }
         ],
         "selectionEntries": [
@@ -210637,7 +210637,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 180,
+            "value": 170,
             "conditions": [
               {
                 "childId": "model",
@@ -210716,7 +210716,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           }
         ],
         "selectionEntries": [
@@ -211062,7 +211062,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 425
+            "value": 440
           }
         ],
         "entryLinks": [
@@ -211372,7 +211372,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 480
+            "value": 495
           }
         ],
         "entryLinks": [
@@ -211729,7 +211729,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 765
+            "value": 795
           }
         ],
         "entryLinks": [
@@ -213517,7 +213517,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 85
           }
         ],
         "entryLinks": [
@@ -213972,7 +213972,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 175,
+            "value": 165,
             "conditions": [
               {
                 "childId": "model",
@@ -214037,7 +214037,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 85
           }
         ],
         "selectionEntries": [
@@ -214381,7 +214381,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 215,
+            "value": 195,
             "conditions": [
               {
                 "childId": "model",
@@ -214446,7 +214446,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 110
+            "value": 100
           }
         ],
         "selectionEntries": [
@@ -214755,7 +214755,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 300,
+            "value": 280,
             "conditions": [
               {
                 "childId": "model",
@@ -214848,7 +214848,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 160
+            "value": 150
           }
         ],
         "selectionEntries": [
@@ -215059,7 +215059,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 180,
+            "value": 170,
             "conditions": [
               {
                 "childId": "model",
@@ -215138,7 +215138,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           }
         ],
         "selectionEntries": [
@@ -215491,7 +215491,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 405
+            "value": 420
           }
         ],
         "entryLinks": [
@@ -216658,7 +216658,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 460,
+            "value": 435,
             "conditions": [
               {
                 "childId": "model",
@@ -216765,7 +216765,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 235
+            "value": 220
           }
         ],
         "selectionEntries": [
@@ -216957,7 +216957,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 205,
+            "value": 185,
             "conditions": [
               {
                 "childId": "model",
@@ -217050,7 +217050,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 105
           }
         ],
         "selectionEntries": [
@@ -217766,7 +217766,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 160,
+            "value": 150,
             "conditions": [
               {
                 "childId": "model",
@@ -217845,7 +217845,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 90
+            "value": 85
           }
         ],
         "selectionEntries": [
@@ -218382,7 +218382,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 180,
+            "value": 170,
             "conditions": [
               {
                 "childId": "model",
@@ -218461,7 +218461,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           }
         ],
         "selectionEntries": [
@@ -218793,7 +218793,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 420
+            "value": 435
           }
         ],
         "entryLinks": [
@@ -219236,7 +219236,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 215,
+            "value": 200,
             "conditions": [
               {
                 "childId": "model",
@@ -219315,7 +219315,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 105
+            "value": 100
           }
         ],
         "selectionEntries": [
@@ -219729,7 +219729,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 530,
+            "value": 500,
             "conditions": [
               {
                 "childId": "model",
@@ -219808,7 +219808,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 265
+            "value": 250
           }
         ],
         "selectionEntries": [
@@ -219979,7 +219979,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 245,
+            "value": 230,
             "conditions": [
               {
                 "childId": "model",
@@ -220072,7 +220072,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 120
+            "value": 115
           }
         ],
         "selectionEntries": [
@@ -220283,7 +220283,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 180,
+            "value": 170,
             "conditions": [
               {
                 "childId": "model",
@@ -220348,7 +220348,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           }
         ],
         "selectionEntries": [
@@ -220659,7 +220659,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 395
+            "value": 410
           }
         ],
         "entryLinks": [
@@ -221102,7 +221102,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 190,
+            "value": 175,
             "conditions": [
               {
                 "childId": "model",
@@ -221181,7 +221181,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 85
           }
         ],
         "selectionEntries": [
@@ -221814,7 +221814,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 180,
+            "value": 170,
             "conditions": [
               {
                 "childId": "model",
@@ -221893,7 +221893,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           }
         ],
         "selectionEntries": [
@@ -222197,7 +222197,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 420
+            "value": 435
           }
         ],
         "entryLinks": [
@@ -224000,7 +224000,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 180,
+            "value": 170,
             "conditions": [
               {
                 "childId": "model",
@@ -224079,7 +224079,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           }
         ],
         "selectionEntries": [
@@ -224856,7 +224856,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 225,
+            "value": 210,
             "conditions": [
               {
                 "childId": "model",
@@ -224963,7 +224963,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 115
+            "value": 110
           }
         ],
         "selectionEntries": [
@@ -227399,7 +227399,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 100
+            "value": 105
           }
         ],
         "entryLinks": [
@@ -228607,7 +228607,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 190,
+            "value": 180,
             "conditions": [
               {
                 "childId": "model",
@@ -228714,7 +228714,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 95
+            "value": 90
           }
         ],
         "selectionEntries": [
@@ -229413,7 +229413,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 250,
+            "value": 235,
             "conditions": [
               {
                 "childId": "model",
@@ -229534,7 +229534,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 125
+            "value": 120
           }
         ],
         "selectionEntries": [
@@ -233626,7 +233626,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 105
+            "value": 115
           }
         ],
         "selectionEntries": [
@@ -239014,7 +239014,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 310,
+            "value": 350,
             "conditions": [
               {
                 "childId": "model",
@@ -239121,7 +239121,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 105
+            "value": 120
           }
         ],
         "selectionEntries": [
@@ -242472,7 +242472,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 170,
+            "value": 160,
             "conditions": [
               {
                 "childId": "model",
@@ -242565,7 +242565,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 85
+            "value": 80
           }
         ],
         "selectionEntries": [
@@ -245151,7 +245151,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 410,
+            "value": 460,
             "conditions": [
               {
                 "childId": "model",
@@ -245258,7 +245258,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 150
           }
         ],
         "selectionEntries": [
@@ -248190,7 +248190,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 255,
+            "value": 240,
             "conditions": [
               {
                 "childId": "model",
@@ -248283,7 +248283,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 140
+            "value": 130
           }
         ],
         "selectionEntries": [
@@ -249211,7 +249211,7 @@
           {
             "field": "51b2-306e-1021-d207",
             "type": "set",
-            "value": 270,
+            "value": 245,
             "conditions": [
               {
                 "childId": "model",
@@ -249304,7 +249304,7 @@
           {
             "name": "pts",
             "typeId": "51b2-306e-1021-d207",
-            "value": 135
+            "value": 125
           }
         ],
         "selectionEntries": [
