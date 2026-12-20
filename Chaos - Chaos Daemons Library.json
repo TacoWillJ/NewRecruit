@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 21006,
+    "revision": 21007,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -8500,7 +8500,7 @@
             ]
           },
           {
-            "name": "Scalding Roar",
+            "name": "Scalding roar",
             "id": "0cb2-1f91-0fc0-c69e",
             "hidden": false,
             "import": true,
@@ -8543,7 +8543,7 @@
             ],
             "profiles": [
               {
-                "name": "Scalding Roar",
+                "name": "Scalding roar",
                 "id": "9496-b906-c70e-d89d",
                 "hidden": false,
                 "typeId": "f77d-b953-8fa4-b762",
@@ -25490,7 +25490,7 @@
             ],
             "selectionEntries": [
               {
-                "name": "Coruscating Pink flames",
+                "name": "Coruscating pink flames",
                 "id": "b99-af3a-9728-26ad",
                 "collective": true,
                 "hidden": false,
@@ -25564,7 +25564,7 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Coruscating Pink flames",
+                    "name": "Coruscating pink flames",
                     "id": "bf45-1c5-2b95-395",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
@@ -26293,7 +26293,7 @@
             ],
             "selectionEntries": [
               {
-                "name": "Flickering Flames",
+                "name": "Flickering flames",
                 "id": "bebc-8637-c456-1c0f",
                 "collective": true,
                 "hidden": false,
@@ -26364,7 +26364,7 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Flickering Flames",
+                    "name": "Flickering flames",
                     "id": "d23f-b816-5298-c424",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
@@ -26618,7 +26618,7 @@
                 ]
               },
               {
-                "name": "Flickering Flames",
+                "name": "Flickering flames",
                 "id": "7472-d1a5-5fbe-4052",
                 "collective": true,
                 "hidden": false,
@@ -26706,7 +26706,7 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Flickering Flames",
+                    "name": "Flickering flames",
                     "id": "6e6c-e239-2fad-5030",
                     "hidden": false,
                     "typeId": "f77d-b953-8fa4-b762",
@@ -33089,7 +33089,7 @@
         ],
         "selectionEntries": [
           {
-            "name": "Balesword and nurgling attendants",
+            "name": "Balesword and Nurgling attendants",
             "id": "92f6-d41b-6c2a-d511",
             "collective": false,
             "hidden": false,
@@ -33137,7 +33137,7 @@
             ],
             "profiles": [
               {
-                "name": "Balesword and nurgling attendants",
+                "name": "Balesword and Nurgling attendants",
                 "id": "8cb7-cc2c-1c6b-e654",
                 "hidden": false,
                 "typeId": "8a40-4aaa-c780-9046",
@@ -47513,7 +47513,7 @@
             ],
             "selectionEntries": [
               {
-                "name": "Lashing tongues",
+                "name": "Lashing tongue",
                 "id": "fe6f-1d52-a95d-352e",
                 "collective": true,
                 "hidden": false,
@@ -47568,7 +47568,7 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Lashing tongues",
+                    "name": "Lashing tongue",
                     "id": "3f44-e2f-a843-6768",
                     "hidden": false,
                     "typeId": "8a40-4aaa-c780-9046",
@@ -47797,7 +47797,7 @@
             ],
             "selectionEntries": [
               {
-                "name": "Lashing tongues",
+                "name": "Lashing tongue",
                 "id": "5c8d-e51e-6479-da54",
                 "collective": true,
                 "hidden": false,
@@ -47862,7 +47862,7 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Lashing tongues",
+                    "name": "Lashing tongue",
                     "id": "0d2f-ea57-e348-b5cb",
                     "hidden": false,
                     "typeId": "8a40-4aaa-c780-9046",

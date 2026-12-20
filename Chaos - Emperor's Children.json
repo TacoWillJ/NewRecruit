@@ -7,7 +7,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 31,
     "library": false,
-    "revision": 14008,
+    "revision": 14009,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -22657,7 +22657,7 @@
             ],
             "selectionEntries": [
               {
-                "name": "Lashing tongues",
+                "name": "Lashing tongue",
                 "id": "1431-4781-774e-471c",
                 "collective": true,
                 "hidden": false,
@@ -22712,7 +22712,7 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Lashing tongues",
+                    "name": "Lashing tongue",
                     "id": "8cee-f834-d667-c6d5",
                     "hidden": false,
                     "typeId": "8a40-4aaa-c780-9046",
@@ -23041,7 +23041,7 @@
             ],
             "selectionEntries": [
               {
-                "name": "Lashing tongues",
+                "name": "Lashing tongue",
                 "id": "a978-14e3-350d-e1f4",
                 "collective": true,
                 "hidden": false,
@@ -23096,7 +23096,7 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Lashing tongues",
+                    "name": "Lashing tongue",
                     "id": "c736-8b19-e3fd-f804",
                     "hidden": false,
                     "typeId": "8a40-4aaa-c780-9046",
