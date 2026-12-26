@@ -134,7 +134,7 @@ for (const s of specs.filter(x => !only.length || only.includes(x.name))) {
   for (const k of Object.keys(e)) if (Array.isArray(e[k]) && !e[k].length) delete e[k];
 
   // replace earlier copy, link at root
-  const old = cat.sharedSelectionEntries.find(v => v.name === NAME);
+  const old = (cat.sharedSelectionEntries ||= []).find(v => v.name === NAME);
   if (old) { cat.sharedSelectionEntries = cat.sharedSelectionEntries.filter(v => v !== old); cat.entryLinks = (cat.entryLinks || []).filter(l => l.targetId !== old.id); }
   cat.sharedSelectionEntries.push(e);
   cat.entryLinks = cat.entryLinks || [];
