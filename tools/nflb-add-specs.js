@@ -689,6 +689,38 @@ module.exports = [
       keywords: 'Infantry &bull; Grenades &bull; Regiment &bull; Platoon &bull; Imperium &bull; Astra Militarum &bull; Elysian Special Weapons Squad',
       desc: 'Forge World Elysian special weapons team, dropped after 9e: 6 Guardsmen, up to 3 special weapons, Deep Strike.' },
   },
+  // ---- Aeldari (group 3, 2026-12-26) ----
+  {
+    name: 'Storm Serpent', file: 'Aeldari - Craftworlds.json', tab: 'Aeldari', row: 'Storm Serpent',
+    shell: { file: 'Aeldari - Aeldari Library.json', name: 'Lynx [Legends]' },
+    source: '8e Forge World playtest datasheet', pts: 230,
+    dropCategories: ['Lynx'],
+    keepAbilities: ['Damaged: 1-5 Wounds Remaining'],
+    stats: { M: '14"', T: 10, Sv: '3+', W: 20, LD: '6+', OC: 4, InSv: '5+' },
+    weapons: {
+      'Twin shuriken cannon': ['24"', 3, '3+', 6, -1, 2, 'Lethal Hits, Twin-linked'],
+      'Twin scatter laser': ['36"', 6, '3+', 5, 0, 1, 'Sustained Hits 1, Twin-linked'],
+      'Twin missile launcher - starshot': ['48"', 1, '3+', 10, -2, 'D6', 'Twin-linked'],
+      'Twin missile launcher - sunburst': ['48"', 'D6', '3+', 4, -1, 1, 'Blast, Twin-linked'],
+      'Twin starcannon': ['36"', 2, '3+', 8, -3, 2, 'Twin-linked'],
+      'Twin bright lance': ['36"', 1, '3+', 12, -3, 'D6+2', 'Twin-linked'],
+      'Shuriken cannon': ['24"', 3, '3+', 6, -1, 2, 'Sustained Hits 1'],
+      'Scatter laser': ['36"', 6, '3+', 5, 0, 1, ''],
+      'Wraithbone hull': ['Melee', 3, '4+', 6, 0, 1, ''],
+    },
+    models: [{ weapons: ['Wraithbone hull'], choices: [
+      { name: 'Turret weapon', min: 1, max: 1, options: ['Twin shuriken cannon', 'Twin scatter laser', { name: 'Twin missile launcher', weapons: ['Twin missile launcher - starshot', 'Twin missile launcher - sunburst'] }, 'Twin starcannon', 'Twin bright lance'] },
+      { name: 'Hull weapon', min: 1, max: 1, options: ['Shuriken cannon', 'Scatter laser'] }] }],
+    abilities: [
+      ['Distort Fields', 'Each time a ranged attack targets this model, if this model Advanced this turn or in your previous turn, it has a 4+ invulnerable save against that attack.'],
+      ['Webway Strike', 'At the end of your Movement phase, one friendly AELDARI INFANTRY unit that is in Reserves can arrive by setting it up wholly within 6" of this model and not within 9" of any enemy units. That unit counts as having arrived using the Deep Strike ability.'],
+    ],
+    note: 'The Storm Serpent was a Forge World super-heavy grav tank that only ever had a playtest datasheet (8th edition), and GW never brought it back. NFLB rebuilds it on the 11e Lynx (Battle Focus, Deadly Demise, Damaged): a heavier hull with the Wave Serpent\'s twin turret weapons, an Eldritch Aura 5+ invulnerable save that its distort fields raise to 4+ while it moves fast, and its Webway Strike portal for bringing infantry in from Reserves.',
+    card: { faction: 'Aeldari &bull; Craftworlds', subtitle: 'Forge World webway assault grav tank', tags: 'aeldari',
+      composition: '1 Storm Serpent. Equipped with: twin shuriken cannon, twin scatter laser, twin missile launcher, twin starcannon or twin bright lance; shuriken cannon or scatter laser; wraithbone hull.',
+      keywords: 'Vehicle &bull; Fly &bull; Aeldari &bull; Asuryani &bull; Storm Serpent',
+      desc: 'Forge World super-heavy grav tank, playtest-only in 8e: Lynx-class hull, Wave Serpent turret, Webway Strike portal.' },
+  },
 ];
 const RETURN = ' If GW ever brings it back, GW\'s datasheet replaces this NFLB version.';
 module.exports.forEach(s => { s.card.badge = 'NFLB Homebrew — no 11e datasheet'; s.note += ' Built from the ' + s.source + '.' + RETURN; });
