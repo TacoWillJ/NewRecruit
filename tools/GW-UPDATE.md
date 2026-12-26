@@ -42,6 +42,11 @@ Run everything from the repo root. Every script is a dry run unless you pass `--
 ## 4. Codexes (the slow part)
 - New units must be built: models, weapons, options, points, abilities (Wahapedia tables have all of them; verify in the app).
 - Recheck NFLB units, NFLB-L Legends copies and Combat Patrols for the faction.
+- **Legends cut:** a codex is when GW decides which of the faction's Legends survive. The GW app shows a faction's
+  Legends only once its 11e codex is out (its Reference search includes Legends), so check every `[Legends]` entry
+  of the faction in the app. Survivors: compare points + rules. Dropped ones: NFLB keeps them — convert the
+  leftover entry to `[NFLB]` in step with 11e like `tools/nflb-spartan.js` (private copies of shared weapons),
+  build the card, set the NFLB spreadsheet's 11th Ed column X → HB, add it to the site.
 
 ## 5. Release
 - Every changed catalogue needs `revision` +1 (the scripts do this).
