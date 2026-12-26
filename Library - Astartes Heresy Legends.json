@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 4002,
+    "revision": 4003,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "categoryEntries": [
@@ -18022,7 +18022,7 @@
         ]
       },
       {
-        "name": "Spartan [Legends]",
+        "name": "Spartan Assault Tank [NFLB]",
         "id": "7b3a-9a63-6200-ec7",
         "hidden": false,
         "import": true,
@@ -18051,6 +18051,12 @@
             "id": "f3f8-4e3b-c351-7a4e",
             "primary": false,
             "targetId": "d567-8f69-67c3-fd7f"
+          },
+          {
+            "name": "Frame",
+            "id": "nflb-spartan-frame",
+            "primary": false,
+            "targetId": "b927-8eeb-7cc3-8dec"
           }
         ],
         "costs": [
@@ -18087,13 +18093,6 @@
         ],
         "infoLinks": [
           {
-            "name": "Damaged: 1-6 wounds remaining",
-            "id": "4762-47eb-615-b538",
-            "hidden": false,
-            "targetId": "8edb-b088-4c26-2fef",
-            "type": "profile"
-          },
-          {
             "name": "Deadly Demise",
             "id": "a2e8-ec64-3e10-6715",
             "hidden": false,
@@ -18108,13 +18107,6 @@
             ]
           },
           {
-            "name": "Assault Ramp",
-            "id": "4e12-9921-d987-73e1",
-            "hidden": false,
-            "targetId": "b1c6-8391-4b18-5d57",
-            "type": "profile"
-          },
-          {
             "name": "Combat Doctrines",
             "id": "635e-e4e6-d4c9-2a9c",
             "hidden": false,
@@ -18123,24 +18115,6 @@
           }
         ],
         "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "a225-cb8b-eb24-8b",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          },
           {
             "field": "category",
             "type": "add",
@@ -18163,7 +18137,7 @@
         ],
         "profiles": [
           {
-            "name": "Spartan",
+            "name": "Spartan Assault Tank",
             "id": "a505-dd5a-c385-b98b",
             "hidden": false,
             "typeId": "c547-1836-d8a-ff4f",
@@ -18220,8 +18194,50 @@
             "characteristics": [
               {
                 "name": "Capacity",
-                "$text": "This model has a transport capacity of 28 <FACTION> INFANTRY models. Each JUMP PACK, WULFEN, GRAVIS, TERMINATOR or POSSESSED model takes up the space of 2 models and each CENTURION or OBLITERATOR model takes up the space of 3 models.",
+                "$text": "This model has a transport capacity of 28 Infantry models from your army's Faction. Each Jump Pack, Wulfen, Gravis, Terminator or Possessed model takes up the space of 2 models; each Centurion or Obliterator model takes up the space of 3 models.",
                 "typeId": "30f2-be70-861d-1b84"
+              }
+            ]
+          },
+          {
+            "name": "Damaged 6",
+            "id": "nflb-spartan-damaged",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "While this model has 6 or fewer wounds remaining, it is damaged: while a model is damaged, its attacks have -1 to hit rolls.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Assault Ramp",
+            "id": "nflb-spartan-ramp",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "In your Movement phase, when this unit ends a normal move, units embarked within this unit can make an assault disembark move.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-spartan-note",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped the Spartan from 11th edition Legends. NFLB keeps it: hull as the 11e Typhon/Cerberus Legends (same chassis), quad lascannons and laser destroyers as the 11e Falchion, other weapons as the 11e codex, Assault Ramp as the 11e Land Raider. Points stay on GW's last Legends cost.",
+                "typeId": "9b8f-694b-e5e-b573"
               }
             ]
           }
@@ -18234,12 +18250,89 @@
             "entryLinks": [
               {
                 "name": "Armoured tracks",
-                "id": "688c-1a78-a5d6-5894",
+                "id": "nflb-spartan-1",
                 "collective": false,
+                "comment": "S8",
                 "hidden": false,
                 "import": true,
-                "targetId": "3013-a16f-26c5-21fa",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "nflb-spartan-5",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "nflb-spartan-6",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "percentValue": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 0
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Armoured tracks",
+                    "id": "nflb-spartan-4",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "Melee",
+                        "typeId": "914c-b413-91e3-a132"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "6",
+                        "typeId": "2337-daa1-6682-b110"
+                      },
+                      {
+                        "name": "WS",
+                        "$text": "4+",
+                        "typeId": "95d1-95f-45b4-11d6"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "8",
+                        "typeId": "ab33-d393-96ce-ccba"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "0",
+                        "typeId": "41a0-1301-112a-e2f2"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "1",
+                        "typeId": "3254-9fe6-d824-513e"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "893f-9000-ccf7-648e",
+                        "$text": ""
+                      }
+                    ]
+                  }
+                ],
                 "entryLinks": [
                   {
                     "name": "Weapon Modifications",
@@ -18280,11 +18373,80 @@
                 "entryLinks": [
                   {
                     "name": "Twin heavy bolter",
-                    "id": "b4c7-c0c-ce4d-4ff4",
+                    "id": "nflb-spartan-7",
+                    "collective": false,
                     "hidden": false,
                     "import": true,
-                    "targetId": "f1a6-b394-5bc5-a3cb",
-                    "type": "selectionEntry",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 0
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Sustained Hits",
+                        "id": "nflb-spartan-8",
+                        "hidden": false,
+                        "targetId": "1897-c22c-9597-12b1",
+                        "type": "rule"
+                      },
+                      {
+                        "name": "Twin-linked",
+                        "id": "nflb-spartan-9",
+                        "hidden": false,
+                        "targetId": "cf93-ad4d-2f08-a79d",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Twin heavy bolter",
+                        "id": "nflb-spartan-10",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "36\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "3",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "2",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Rapid Fire 2, Sustained Hits 1, Twin-linked",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      }
+                    ],
                     "entryLinks": [
                       {
                         "name": "Weapon Modifications",
@@ -18299,11 +18461,96 @@
                   },
                   {
                     "name": "Twin heavy flamer",
-                    "id": "c29e-6b5a-edc3-fe67",
+                    "id": "nflb-spartan-11",
+                    "collective": false,
                     "hidden": false,
                     "import": true,
-                    "targetId": "28c2-3ff0-43c1-380d",
-                    "type": "selectionEntry",
+                    "type": "upgrade",
+                    "categoryLinks": [
+                      {
+                        "name": "Attacks Dx Weapon",
+                        "id": "nflb-spartan-12",
+                        "hidden": false,
+                        "primary": false,
+                        "targetId": "e993-e086-6de1-12af"
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 0
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Ignores Cover",
+                        "id": "nflb-spartan-13",
+                        "hidden": false,
+                        "targetId": "4640-43e7-30b-215a",
+                        "type": "rule"
+                      },
+                      {
+                        "name": "Torrent",
+                        "id": "nflb-spartan-14",
+                        "hidden": false,
+                        "targetId": "5edf-d619-23e0-9b56",
+                        "type": "rule"
+                      },
+                      {
+                        "name": "Twin-linked",
+                        "id": "nflb-spartan-15",
+                        "hidden": false,
+                        "targetId": "cf93-ad4d-2f08-a79d",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Twin heavy flamer",
+                        "id": "nflb-spartan-16",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "12\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "3",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "-",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Blast 2, Torrent, Twin-linked",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      }
+                    ],
                     "entryLinks": [
                       {
                         "name": "Weapon Modifications",
@@ -18335,11 +18582,73 @@
                 "entryLinks": [
                   {
                     "name": "Heavy bolter",
-                    "id": "249f-11e-4df6-628c",
+                    "id": "nflb-spartan-17",
+                    "collective": false,
                     "hidden": false,
                     "import": true,
-                    "targetId": "d243-77eb-2a1-ff34",
-                    "type": "selectionEntry",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 0
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Sustained Hits",
+                        "id": "nflb-spartan-18",
+                        "hidden": false,
+                        "targetId": "1897-c22c-9597-12b1",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Heavy bolter",
+                        "id": "nflb-spartan-19",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "36\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "3",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "2",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Rapid Fire 2, Sustained Hits 1",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      }
+                    ],
                     "entryLinks": [
                       {
                         "name": "Weapon Modifications",
@@ -18354,11 +18663,89 @@
                   },
                   {
                     "name": "Heavy flamer",
-                    "id": "5054-94ae-e11e-4f64",
+                    "id": "nflb-spartan-20",
+                    "collective": false,
                     "hidden": false,
                     "import": true,
-                    "targetId": "bcef-39ba-a990-5490",
-                    "type": "selectionEntry",
+                    "type": "upgrade",
+                    "categoryLinks": [
+                      {
+                        "name": "Attacks Dx Weapon",
+                        "id": "nflb-spartan-21",
+                        "hidden": false,
+                        "primary": false,
+                        "targetId": "e993-e086-6de1-12af"
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 0
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Ignores Cover",
+                        "id": "nflb-spartan-22",
+                        "hidden": false,
+                        "targetId": "4640-43e7-30b-215a",
+                        "type": "rule"
+                      },
+                      {
+                        "name": "Torrent",
+                        "id": "nflb-spartan-23",
+                        "hidden": false,
+                        "targetId": "5edf-d619-23e0-9b56",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Heavy flamer",
+                        "id": "nflb-spartan-24",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "12\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "3",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "-",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Blast 2, Torrent",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      }
+                    ],
                     "entryLinks": [
                       {
                         "name": "Weapon Modifications",
@@ -18373,11 +18760,82 @@
                   },
                   {
                     "name": "Multi-melta",
-                    "id": "f49c-ed4f-71c2-9368",
+                    "id": "nflb-spartan-25",
+                    "collective": false,
                     "hidden": false,
                     "import": true,
-                    "targetId": "91c8-b628-4d47-d01e",
-                    "type": "selectionEntry",
+                    "type": "upgrade",
+                    "categoryLinks": [
+                      {
+                        "name": "Damage Dx Weapon",
+                        "id": "nflb-spartan-26",
+                        "hidden": false,
+                        "primary": false,
+                        "targetId": "4986-bf86-beb4-13ac"
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 0
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Melta",
+                        "id": "nflb-spartan-27",
+                        "hidden": false,
+                        "targetId": "7cdb-fb99-44a9-8849",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Multi-melta",
+                        "id": "nflb-spartan-28",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "18\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "2",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "10",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-3",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "D3+2",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Melta 3",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      }
+                    ],
                     "entryLinks": [
                       {
                         "name": "Weapon Modifications",
@@ -18392,11 +18850,86 @@
                   },
                   {
                     "name": "Storm bolter",
-                    "id": "821-b17f-ee04-d1a1",
+                    "id": "nflb-spartan-29",
+                    "collective": false,
                     "hidden": false,
                     "import": true,
-                    "targetId": "7eb4-c21c-d0a2-39df",
-                    "type": "selectionEntry",
+                    "type": "upgrade",
+                    "constraints": [
+                      {
+                        "id": "nflb-spartan-33",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "percentValue": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 0
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Rapid Fire",
+                        "id": "nflb-spartan-31",
+                        "hidden": false,
+                        "targetId": "c5c8-8b58-b8b6-7786",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Storm bolter",
+                        "id": "nflb-spartan-32",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "24\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "2",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Rapid Fire 2",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      }
+                    ],
                     "entryLinks": [
                       {
                         "name": "Weapon Modifications",
@@ -18512,12 +19045,13 @@
                               },
                               {
                                 "name": "D",
-                                "$text": "D6+1",
+                                "$text": "D3+3",
                                 "typeId": "a354-c1c8-a745-f9e3"
                               },
                               {
                                 "name": "Keywords",
-                                "typeId": "7f1b-8591-2fcf-d01c"
+                                "typeId": "7f1b-8591-2fcf-d01c",
+                                "$text": ""
                               }
                             ]
                           }
@@ -18586,12 +19120,12 @@
                             "characteristics": [
                               {
                                 "name": "Range",
-                                "$text": "36\"",
+                                "$text": "72\"",
                                 "typeId": "9896-9419-16a1-92fc"
                               },
                               {
                                 "name": "A",
-                                "$text": "3",
+                                "$text": "2",
                                 "typeId": "3bb-c35f-f54-fb08"
                               },
                               {
@@ -18606,12 +19140,12 @@
                               },
                               {
                                 "name": "AP",
-                                "$text": "-4",
+                                "$text": "-3",
                                 "typeId": "9ead-8a10-520-de15"
                               },
                               {
                                 "name": "D",
-                                "$text": "D6+1",
+                                "$text": "D6+3",
                                 "typeId": "a354-c1c8-a745-f9e3"
                               },
                               {

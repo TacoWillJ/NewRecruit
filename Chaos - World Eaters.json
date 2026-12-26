@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 15010,
+    "revision": 15011,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -4777,7 +4777,7 @@
         ]
       },
       {
-        "name": "Spartan [Legends]",
+        "name": "Spartan Assault Tank [NFLB]",
         "id": "cd23-530a-922c-5821",
         "hidden": false,
         "import": true,
