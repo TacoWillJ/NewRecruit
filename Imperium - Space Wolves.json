@@ -7,7 +7,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 14007,
+    "revision": 14009,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -839,6 +839,11 @@
         "name": "Wulfen (While In Wulfen-Shape)",
         "id": "nflb-3ba34359846a",
         "hidden": false
+      },
+      {
+        "name": "Swiftclaws",
+        "id": "nflb-21b2eee27a2d",
+        "hidden": false
       }
     ],
     "entryLinks": [
@@ -1241,6 +1246,14 @@
         "hidden": false,
         "import": true,
         "targetId": "nflb-4b8c4a30fbdd",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Swiftclaws [NFLB]",
+        "id": "nflb-2676c0be4c39",
+        "hidden": false,
+        "import": true,
+        "targetId": "nflb-01294ed73152",
         "type": "selectionEntry"
       }
     ],
@@ -47898,6 +47911,1517 @@
             "hidden": false,
             "targetId": "be1e-ac8e-1e2c-3528",
             "type": "rule"
+          }
+        ]
+      },
+      {
+        "name": "Swiftclaws [NFLB]",
+        "id": "nflb-01294ed73152",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {
+            "name": "Mounted",
+            "id": "nflb-82b15b770cf8",
+            "primary": true,
+            "targetId": "14a0-40c9-2748-ae6e"
+          },
+          {
+            "name": "Imperium",
+            "id": "nflb-d2fea7026386",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "nflb-cacd131321ab",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
+          },
+          {
+            "name": "Explosives",
+            "id": "nflb-ba50b1b5905a",
+            "hidden": false,
+            "primary": false,
+            "targetId": "e33d-891d-33aa-e9bf"
+          },
+          {
+            "name": "Faction: Space Wolves",
+            "id": "nflb-9d0538bbbdfd",
+            "primary": false,
+            "targetId": "a0d9-c115-2a-8330"
+          },
+          {
+            "name": "Swiftclaws",
+            "id": "nflb-8b3503a88209",
+            "primary": false,
+            "targetId": "nflb-21b2eee27a2d"
+          }
+        ],
+        "constraints": [
+          {
+            "id": "nflb-26f2fff3cc67",
+            "field": "75bb-ded1-c86d-bdf0",
+            "includeChildSelections": false,
+            "scope": "self",
+            "shared": true,
+            "type": "max",
+            "value": 3
+          },
+          {
+            "id": "nflb-b63bf296923c",
+            "field": "716d-91b7-d55a-1022",
+            "includeChildSelections": true,
+            "scope": "self",
+            "shared": true,
+            "type": "max",
+            "value": 0
+          },
+          {
+            "id": "nflb-650d4009c7d3",
+            "field": "716d-91b7-d55a-1022",
+            "includeChildSelections": true,
+            "scope": "self",
+            "shared": true,
+            "type": "min",
+            "value": 0
+          },
+          {
+            "id": "nflb-f03f43c0f75e",
+            "field": "selections",
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 3
+          },
+          {
+            "id": "nflb-1281bd31eb97",
+            "childId": "any",
+            "field": "f759-1bc4-cb3a-f0d2",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "message": "An Attached Unit can only take 1 Enhancement.",
+            "scope": "root-entry",
+            "shared": true,
+            "traverseAssociationGroup": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "nflb-7c56e46dc4f9",
+            "childId": "1556-9b56-fba6-4370",
+            "childName": "Leader",
+            "field": "associations",
+            "scope": "self",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "nflb-1b00347c0445",
+            "childId": "7dcd-7f61-69a7-0294",
+            "childName": "Support",
+            "field": "associations",
+            "scope": "self",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 90
+          },
+          {
+            "name": "Crusade Points",
+            "typeId": "b03b-c239-15a5-da55",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Battle Honours",
+            "typeId": "75bb-ded1-c86d-bdf0",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Experience",
+            "typeId": "a623-fe74-1d33-cddf",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Weapon Modifications",
+            "typeId": "716d-91b7-d55a-1022",
+            "value": 0
+          },
+          {
+            "name": "Blackstone Fragments",
+            "typeId": "ac6b-ced3-9b5e-9a6e",
+            "value": 0
+          },
+          {
+            "name": "Detachment Points",
+            "typeId": "82ae-1066-5107-6ae0",
+            "value": 0
+          },
+          {
+            "name": "Enhancements",
+            "typeId": "f759-1bc4-cb3a-f0d2",
+            "value": 0
+          },
+          {
+            "name": "Honour Points",
+            "typeId": "8135-9a2f-6627-09e2",
+            "value": 0
+          },
+          {
+            "name": "Relic Fragments",
+            "typeId": "0ece-6541-4662-ece2",
+            "value": 0
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Crusade",
+            "id": "nflb-7a8ea2133f09",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "targetId": "9a99-f13c-a667-e698",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Enhancements",
+            "id": "nflb-29941e2178dd",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "9e5d-de4c-c5d1-1d3e",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Combat Doctrines",
+            "id": "nflb-a0e6390a0df7",
+            "hidden": false,
+            "targetId": "3b76-4053-ece9-6e7d",
+            "type": "rule"
+          },
+          {
+            "name": "Templar Vows",
+            "id": "nflb-be31f9db1e58",
+            "hidden": false,
+            "targetId": "f26c-4b28-aaea-40cf",
+            "type": "rule"
+          }
+        ],
+        "modifierGroups": [
+          {
+            "comment": "Crusade modifiers",
+            "type": "and",
+            "modifiers": [
+              {
+                "field": "df86-9d4d-30db-0c41",
+                "type": "set",
+                "value": 6,
+                "conditions": [
+                  {
+                    "childId": "1511-18fe-f51e-7b9d",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "0fa9-ed13-0c8d-de6a",
+                "type": "increment",
+                "value": 2,
+                "repeats": [
+                  {
+                    "childId": "d1a5-4297-168b-11cd",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "self",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "7948-9dba-07f9-65be",
+                "type": "increment",
+                "value": 2,
+                "repeats": [
+                  {
+                    "childId": "d1a5-4297-168b-11cd",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "self",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Battle-ready)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "atMost",
+                        "value": 5
+                      },
+                      {
+                        "childId": "cac3-71d1-ea4b-795d",
+                        "field": "forces",
+                        "includeChildForces": true,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Blooded)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 5
+                      },
+                      {
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "atMost",
+                        "value": 15
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Battle-hardened)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 15
+                      },
+                      {
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "atMost",
+                        "value": 30
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Heroic)",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "greaterThan",
+                        "value": 30
+                      },
+                      {
+                        "childId": "2dbf-4d49-5d74-85c9",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "self",
+                        "shared": true,
+                        "type": "atMost",
+                        "value": 50
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "name",
+                "type": "append",
+                "value": "(Legendary)",
+                "conditions": [
+                  {
+                    "childId": "2dbf-4d49-5d74-85c9",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "self",
+                    "shared": true,
+                    "type": "greaterThan",
+                    "value": 50
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "51b2-306e-1021-d207",
+            "type": "set",
+            "value": 180,
+            "conditions": [
+              {
+                "id": "nflb-30df8e6ee3fa",
+                "childId": "nflb-ec7d479b278b",
+                "field": "selections",
+                "scope": "nflb-01294ed73152",
+                "shared": true,
+                "type": "atLeast",
+                "value": 4
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "e9c7-1590-1bda-bf7f",
+            "conditions": [
+              {
+                "childId": "470a-6daa-9014-12df",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "primary-catalogue",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "field": "75db-f15d-00c7-d770",
+            "type": "set",
+            "value": 2,
+            "conditions": [
+              {
+                "childId": "d62d-db22-4893-4bc0",
+                "childName": "1. Incursion (1000 Point limit)",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "affects": "self.entries",
+            "field": "category",
+            "type": "set-primary",
+            "value": "e338-111e-d0c6-b687",
+            "conditions": [
+              {
+                "childId": "64a6-9332-de28-21a9",
+                "childName": "Darkflight Pursuit",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "75db-f15d-00c7-d770",
+            "type": "set",
+            "value": 6,
+            "conditions": [
+              {
+                "childId": "64a6-9332-de28-21a9",
+                "childName": "Darkflight Pursuit",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Berserk Charge",
+            "id": "nflb-a3a0f2802b37",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "When this unit is selected to make an advance move, that advance move does not prevent this unit from being eligible to declare a charge.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-d8d5515ef23b",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped the Swiftclaws (Blood Claws on bikes) after 8th edition. Their bike rules were the Space Marine Bike Squad's, so NFLB plays them as the 11e Outrider Squad, at Outrider points, with the 11e Blood Claws' Berserk Charge instead of Full-throttle Assault. Built from the 8e Codex Space Wolves datasheet. If GW ever brings it back, GW's datasheet replaces this NFLB version.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Outriders",
+            "id": "nflb-ec7d479b278b",
+            "defaultSelectionEntryId": "d210-e1d4-4d3-e692",
+            "hidden": false,
+            "sortIndex": 2,
+            "constraints": [
+              {
+                "id": "nflb-71c9a3c37207",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 3
+              },
+              {
+                "id": "nflb-0f00d95059b3",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 6
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Outrider",
+                "id": "nflb-4cbf5efe7686",
+                "hidden": false,
+                "import": true,
+                "type": "model",
+                "categoryLinks": [
+                  {
+                    "name": "Mounted",
+                    "id": "nflb-7b8081165958",
+                    "hidden": false,
+                    "primary": false,
+                    "targetId": "14a0-40c9-2748-ae6e"
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "nflb-e25644fc69cc",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 5
+                  },
+                  {
+                    "id": "nflb-108c5ee7b7ef",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Chainsword",
+                    "id": "nflb-83b92a1035ba",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "efcd-180-d07-b4d6",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "nflb-1d12177efcea",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "nflb-ffaa4c534a73",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Heavy Bolt Pistol",
+                    "id": "nflb-d0053d72b953",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "83a1-feb8-d495-aa28",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "nflb-69060af7077b",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "nflb-a03b01e60767",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Twin bolt rifle",
+                    "id": "nflb-swiftclaws-tbr-1",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "categoryLinks": [
+                      {
+                        "name": "Ranged Weapon",
+                        "id": "nflb-swiftclaws-tbr-2",
+                        "hidden": false,
+                        "primary": false,
+                        "targetId": "eeda-8544-a2f3-3fab"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Rapid Fire",
+                        "id": "nflb-swiftclaws-tbr-3",
+                        "hidden": false,
+                        "targetId": "c5c8-8b58-b8b6-7786",
+                        "type": "rule"
+                      },
+                      {
+                        "name": "Assault",
+                        "id": "nflb-swiftclaws-tbr-4",
+                        "hidden": false,
+                        "targetId": "fc8a-8c24-bae9-cc1c",
+                        "type": "rule"
+                      },
+                      {
+                        "name": "Twin-linked",
+                        "id": "nflb-swiftclaws-tbr-5",
+                        "hidden": false,
+                        "targetId": "cf93-ad4d-2f08-a79d",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Twin bolt rifle",
+                        "id": "nflb-swiftclaws-tbr-6",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "24\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "2",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Assault, Rapid Fire 2, Twin-linked",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "nflb-e01cd8c99661",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "nflb-561b5b2cf1dc",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Outrider Squad",
+                    "id": "nflb-107cc8fc04a9",
+                    "hidden": false,
+                    "typeId": "c547-1836-d8a-ff4f",
+                    "typeName": "Unit",
+                    "characteristics": [
+                      {
+                        "name": "M",
+                        "$text": "12\"",
+                        "typeId": "e703-ecb6-5ce7-aec1"
+                      },
+                      {
+                        "name": "T",
+                        "$text": "6",
+                        "typeId": "d29d-cf75-fc2d-34a4"
+                      },
+                      {
+                        "name": "Sv",
+                        "$text": "3+",
+                        "typeId": "450-a17e-9d5e-29da"
+                      },
+                      {
+                        "name": "W",
+                        "$text": "4",
+                        "typeId": "750a-a2ec-90d3-21fe"
+                      },
+                      {
+                        "name": "LD",
+                        "$text": "6+",
+                        "typeId": "58d2-b879-49c7-43bc"
+                      },
+                      {
+                        "name": "OC",
+                        "$text": "2",
+                        "typeId": "bef7-942a-1a23-59f8"
+                      },
+                      {
+                        "name": "InSv",
+                        "$text": "",
+                        "typeId": "55a7-5b54-c60d-11dc"
+                      },
+                      {
+                        "name": "Base",
+                        "$text": "90x52.5mm",
+                        "typeId": "nr-base-size"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Outrider Sergeant",
+                "id": "nflb-bc3794f5902d",
+                "hidden": false,
+                "import": true,
+                "type": "model",
+                "categoryLinks": [
+                  {
+                    "name": "Mounted",
+                    "id": "nflb-08dd58c614c7",
+                    "hidden": false,
+                    "primary": false,
+                    "targetId": "14a0-40c9-2748-ae6e"
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "nflb-2aa525e88b90",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "nflb-11824f32efff",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Twin bolt rifle",
+                    "id": "nflb-swiftclaws-tbr-7",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "categoryLinks": [
+                      {
+                        "name": "Ranged Weapon",
+                        "id": "nflb-swiftclaws-tbr-8",
+                        "hidden": false,
+                        "primary": false,
+                        "targetId": "eeda-8544-a2f3-3fab"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Rapid Fire",
+                        "id": "nflb-swiftclaws-tbr-9",
+                        "hidden": false,
+                        "targetId": "c5c8-8b58-b8b6-7786",
+                        "type": "rule"
+                      },
+                      {
+                        "name": "Assault",
+                        "id": "nflb-swiftclaws-tbr-10",
+                        "hidden": false,
+                        "targetId": "fc8a-8c24-bae9-cc1c",
+                        "type": "rule"
+                      },
+                      {
+                        "name": "Twin-linked",
+                        "id": "nflb-swiftclaws-tbr-11",
+                        "hidden": false,
+                        "targetId": "cf93-ad4d-2f08-a79d",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Twin bolt rifle",
+                        "id": "nflb-swiftclaws-tbr-12",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "24\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "2",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Assault, Rapid Fire 2, Twin-linked",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "nflb-e4b21665adcd",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "nflb-2897b558bfe5",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Terminator Honours upgrade",
+                    "id": "nflb-868888a1c45a",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "e7f9-66f5-9b9e-c587",
+                    "type": "selectionEntry"
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Outrider Sergeant",
+                    "id": "nflb-b17d85935a58",
+                    "hidden": false,
+                    "typeId": "c547-1836-d8a-ff4f",
+                    "typeName": "Unit",
+                    "characteristics": [
+                      {
+                        "name": "M",
+                        "$text": "12\"",
+                        "typeId": "e703-ecb6-5ce7-aec1"
+                      },
+                      {
+                        "name": "T",
+                        "$text": "6",
+                        "typeId": "d29d-cf75-fc2d-34a4"
+                      },
+                      {
+                        "name": "Sv",
+                        "$text": "3+",
+                        "typeId": "450-a17e-9d5e-29da"
+                      },
+                      {
+                        "name": "W",
+                        "$text": "4",
+                        "typeId": "750a-a2ec-90d3-21fe"
+                      },
+                      {
+                        "name": "LD",
+                        "$text": "6+",
+                        "typeId": "58d2-b879-49c7-43bc"
+                      },
+                      {
+                        "name": "OC",
+                        "$text": "2",
+                        "typeId": "bef7-942a-1a23-59f8"
+                      },
+                      {
+                        "name": "InSv",
+                        "$text": "",
+                        "typeId": "55a7-5b54-c60d-11dc"
+                      },
+                      {
+                        "name": "Base",
+                        "$text": "90x52.5mm",
+                        "typeId": "nr-base-size"
+                      }
+                    ]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "Melee",
+                    "id": "nflb-782625aa18ef",
+                    "hidden": false,
+                    "constraints": [
+                      {
+                        "id": "nflb-a37a2afd4dd0",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      },
+                      {
+                        "id": "nflb-00de5b6515e7",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Chainsword",
+                        "id": "nflb-9d620408a8db",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "efcd-180-d07-b4d6",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {
+                            "id": "nflb-1bd58a47e196",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ],
+                        "entryLinks": [
+                          {
+                            "name": "Weapon Modifications",
+                            "id": "nflb-9a0be43bf6b5",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "f9da-852a-d7f0-92e9",
+                            "type": "selectionEntryGroup"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Power weapon",
+                        "id": "nflb-77880cb9d269",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "a7b6-eeb7-d0e4-b84c",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {
+                            "id": "nflb-6fc7331faab1",
+                            "field": "selections",
+                            "includeChildSelections": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ],
+                        "entryLinks": [
+                          {
+                            "name": "Weapon Modifications",
+                            "id": "nflb-eefa64a24b0e",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "f9da-852a-d7f0-92e9",
+                            "type": "selectionEntryGroup"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Thunder Hammer",
+                        "id": "nflb-295fb2ef59d9",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "3acf-2a72-a5a2-84a2",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {
+                            "id": "nflb-d00f652b18d3",
+                            "field": "selections",
+                            "includeChildSelections": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ],
+                        "entryLinks": [
+                          {
+                            "name": "Weapon Modifications",
+                            "id": "nflb-2b56ee4fc867",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "f9da-852a-d7f0-92e9",
+                            "type": "selectionEntryGroup"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Pistol",
+                    "id": "nflb-6e3bd8fad501",
+                    "defaultSelectionEntryId": "85e6-4cf5-52c3-d04d",
+                    "hidden": false,
+                    "constraints": [
+                      {
+                        "id": "nflb-8918d6ccce0c",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      },
+                      {
+                        "id": "nflb-7437891a27f7",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      }
+                    ],
+                    "entryLinks": [
+                      {
+                        "name": "Heavy Bolt Pistol",
+                        "id": "nflb-aa5a56feb742",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "83a1-feb8-d495-aa28",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {
+                            "id": "nflb-d7890f1dacf2",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
+                          }
+                        ],
+                        "entryLinks": [
+                          {
+                            "name": "Weapon Modifications",
+                            "id": "nflb-788e73bbea9a",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "f9da-852a-d7f0-92e9",
+                            "type": "selectionEntryGroup"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "Plasma pistol",
+                        "id": "nflb-8dee803280ba",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "25c2-104f-fa0c-809e",
+                        "type": "selectionEntry",
+                        "modifiers": [
+                          {
+                            "affects": "self.entries",
+                            "field": "error",
+                            "type": "add",
+                            "value": "Max {this} per 3 models",
+                            "conditionGroups": [
+                              {
+                                "type": "or",
+                                "conditionGroups": [
+                                  {
+                                    "type": "and",
+                                    "conditions": [
+                                      {
+                                        "childId": "nflb-ec7d479b278b",
+                                        "childName": "Outriders",
+                                        "field": "selections",
+                                        "includeChildSelections": true,
+                                        "scope": "unit-self",
+                                        "shared": true,
+                                        "type": "lessThan",
+                                        "value": 6
+                                      },
+                                      {
+                                        "childId": "25c2-104f-fa0c-809e",
+                                        "childName": "Plasma pistol",
+                                        "field": "selections",
+                                        "includeChildSelections": true,
+                                        "scope": "nflb-01294ed73152",
+                                        "shared": true,
+                                        "type": "atLeast",
+                                        "value": 2
+                                      }
+                                    ]
+                                  }
+                                ],
+                                "conditions": [
+                                  {
+                                    "childId": "25c2-104f-fa0c-809e",
+                                    "childName": "Plasma pistol",
+                                    "field": "selections",
+                                    "includeChildForces": false,
+                                    "includeChildSelections": true,
+                                    "scope": "nflb-01294ed73152",
+                                    "shared": true,
+                                    "type": "greaterThan",
+                                    "value": 2
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Outrider w/ Plasma Pistol",
+                "id": "nflb-3863cd269654",
+                "hidden": false,
+                "import": true,
+                "type": "model",
+                "categoryLinks": [
+                  {
+                    "name": "Mounted",
+                    "id": "nflb-25a9b71a7482",
+                    "hidden": false,
+                    "primary": false,
+                    "targetId": "14a0-40c9-2748-ae6e"
+                  }
+                ],
+                "constraints": [
+                  {
+                    "id": "nflb-289ca3b126ff",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Chainsword",
+                    "id": "nflb-0007a1c789b0",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "efcd-180-d07-b4d6",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "nflb-b9c3e3a440b3",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "nflb-15f7068d2b55",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Twin bolt rifle",
+                    "id": "nflb-swiftclaws-tbr-13",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "categoryLinks": [
+                      {
+                        "name": "Ranged Weapon",
+                        "id": "nflb-swiftclaws-tbr-14",
+                        "hidden": false,
+                        "primary": false,
+                        "targetId": "eeda-8544-a2f3-3fab"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Rapid Fire",
+                        "id": "nflb-swiftclaws-tbr-15",
+                        "hidden": false,
+                        "targetId": "c5c8-8b58-b8b6-7786",
+                        "type": "rule"
+                      },
+                      {
+                        "name": "Assault",
+                        "id": "nflb-swiftclaws-tbr-16",
+                        "hidden": false,
+                        "targetId": "fc8a-8c24-bae9-cc1c",
+                        "type": "rule"
+                      },
+                      {
+                        "name": "Twin-linked",
+                        "id": "nflb-swiftclaws-tbr-17",
+                        "hidden": false,
+                        "targetId": "cf93-ad4d-2f08-a79d",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Twin bolt rifle",
+                        "id": "nflb-swiftclaws-tbr-18",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "24\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "2",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Assault, Rapid Fire 2, Twin-linked",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      }
+                    ],
+                    "constraints": [
+                      {
+                        "id": "nflb-6a2eb01cf831",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "nflb-ce0bee8178f2",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Plasma pistol",
+                    "id": "nflb-4b86b44d5c69",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "25c2-104f-fa0c-809e",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "nflb-e8aee3ff84da",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "nflb-a5264a4801b0",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "error",
+                        "type": "add",
+                        "value": "Max {this} per 3 models",
+                        "conditionGroups": [
+                          {
+                            "type": "and",
+                            "conditions": [
+                              {
+                                "childId": "nflb-ec7d479b278b",
+                                "childName": "Outriders",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "unit-self",
+                                "shared": true,
+                                "type": "lessThan",
+                                "value": 6
+                              },
+                              {
+                                "childId": "25c2-104f-fa0c-809e",
+                                "childName": "Plasma pistol",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "nflb-01294ed73152",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 2
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "ce83-700a-0db0-0d7e",
+                    "type": "increment",
+                    "value": 1,
+                    "conditions": [
+                      {
+                        "childId": "model",
+                        "childName": "model",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "nflb-ec7d479b278b",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 6
+                      }
+                    ]
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Outrider Squad",
+                    "id": "nflb-5fbe3189ed36",
+                    "hidden": false,
+                    "typeId": "c547-1836-d8a-ff4f",
+                    "typeName": "Unit",
+                    "characteristics": [
+                      {
+                        "name": "M",
+                        "$text": "12\"",
+                        "typeId": "e703-ecb6-5ce7-aec1"
+                      },
+                      {
+                        "name": "T",
+                        "$text": "6",
+                        "typeId": "d29d-cf75-fc2d-34a4"
+                      },
+                      {
+                        "name": "Sv",
+                        "$text": "3+",
+                        "typeId": "450-a17e-9d5e-29da"
+                      },
+                      {
+                        "name": "W",
+                        "$text": "4",
+                        "typeId": "750a-a2ec-90d3-21fe"
+                      },
+                      {
+                        "name": "LD",
+                        "$text": "6+",
+                        "typeId": "58d2-b879-49c7-43bc"
+                      },
+                      {
+                        "name": "OC",
+                        "$text": "2",
+                        "typeId": "bef7-942a-1a23-59f8"
+                      },
+                      {
+                        "name": "InSv",
+                        "$text": "",
+                        "typeId": "55a7-5b54-c60d-11dc"
+                      },
+                      {
+                        "name": "Base",
+                        "$text": "90x52.5mm",
+                        "typeId": "nr-base-size"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       }

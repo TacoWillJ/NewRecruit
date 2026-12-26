@@ -7,7 +7,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 19028,
+    "revision": 19030,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -2553,6 +2553,26 @@
       {
         "name": "Zhrukhal Androcles",
         "id": "nflb-eb59dc0d9763",
+        "hidden": false
+      },
+      {
+        "name": "Contemptor-Mortis Dreadnought",
+        "id": "nflb-56e02bedfc2f",
+        "hidden": false
+      },
+      {
+        "name": "Hyperios Air Defence Battery",
+        "id": "nflb-858cb1fb93ea",
+        "hidden": false
+      },
+      {
+        "name": "Bunker Annex",
+        "id": "nflb-79ad98638fcd",
+        "hidden": false
+      },
+      {
+        "name": "Tacticus Bunker",
+        "id": "nflb-32abeb40ca55",
         "hidden": false
       }
     ],
@@ -13590,6 +13610,38 @@
         "hidden": false,
         "import": true,
         "targetId": "nflb-15217dfa980f",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Contemptor-Mortis Dreadnought [NFLB]",
+        "id": "nflb-af6f25d055d7",
+        "hidden": false,
+        "import": true,
+        "targetId": "nflb-49d9eb0feba9",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Hyperios Air Defence Battery [NFLB]",
+        "id": "nflb-cb64c8ae0ec3",
+        "hidden": false,
+        "import": true,
+        "targetId": "nflb-c2967abb8a01",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Bunker Annex [NFLB]",
+        "id": "nflb-43f1050d7418",
+        "hidden": false,
+        "import": true,
+        "targetId": "nflb-cc2fccf89a2d",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Tacticus Bunker [NFLB]",
+        "id": "nflb-8fad39dea8ab",
+        "hidden": false,
+        "import": true,
+        "targetId": "nflb-52f2e52aa6a3",
         "type": "selectionEntry"
       }
     ],
@@ -55929,11 +55981,89 @@
                   },
                   {
                     "name": "Twin bolt rifle",
-                    "id": "95e7-5670-24c7-e191",
+                    "id": "nflb-outrider-tbr-1",
+                    "collective": true,
                     "hidden": false,
                     "import": true,
-                    "targetId": "3451-a59-ad9d-cc65",
-                    "type": "selectionEntry",
+                    "type": "upgrade",
+                    "categoryLinks": [
+                      {
+                        "name": "Ranged Weapon",
+                        "id": "nflb-outrider-tbr-2",
+                        "hidden": false,
+                        "primary": false,
+                        "targetId": "eeda-8544-a2f3-3fab"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Rapid Fire",
+                        "id": "nflb-outrider-tbr-3",
+                        "hidden": false,
+                        "targetId": "c5c8-8b58-b8b6-7786",
+                        "type": "rule"
+                      },
+                      {
+                        "name": "Assault",
+                        "id": "nflb-outrider-tbr-4",
+                        "hidden": false,
+                        "targetId": "fc8a-8c24-bae9-cc1c",
+                        "type": "rule"
+                      },
+                      {
+                        "name": "Twin-linked",
+                        "id": "nflb-outrider-tbr-5",
+                        "hidden": false,
+                        "targetId": "cf93-ad4d-2f08-a79d",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Twin bolt rifle",
+                        "id": "nflb-outrider-tbr-6",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "24\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "2",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Assault, Rapid Fire 2, Twin-linked",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      }
+                    ],
                     "constraints": [
                       {
                         "id": "db99-ddf5-8df7-2e1c",
@@ -56042,11 +56172,89 @@
                 "entryLinks": [
                   {
                     "name": "Twin bolt rifle",
-                    "id": "be97-c3f5-d00f-809c",
+                    "id": "nflb-outrider-tbr-7",
+                    "collective": true,
                     "hidden": false,
                     "import": true,
-                    "targetId": "3451-a59-ad9d-cc65",
-                    "type": "selectionEntry",
+                    "type": "upgrade",
+                    "categoryLinks": [
+                      {
+                        "name": "Ranged Weapon",
+                        "id": "nflb-outrider-tbr-8",
+                        "hidden": false,
+                        "primary": false,
+                        "targetId": "eeda-8544-a2f3-3fab"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Rapid Fire",
+                        "id": "nflb-outrider-tbr-9",
+                        "hidden": false,
+                        "targetId": "c5c8-8b58-b8b6-7786",
+                        "type": "rule"
+                      },
+                      {
+                        "name": "Assault",
+                        "id": "nflb-outrider-tbr-10",
+                        "hidden": false,
+                        "targetId": "fc8a-8c24-bae9-cc1c",
+                        "type": "rule"
+                      },
+                      {
+                        "name": "Twin-linked",
+                        "id": "nflb-outrider-tbr-11",
+                        "hidden": false,
+                        "targetId": "cf93-ad4d-2f08-a79d",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Twin bolt rifle",
+                        "id": "nflb-outrider-tbr-12",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "24\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "2",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Assault, Rapid Fire 2, Twin-linked",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      }
+                    ],
                     "constraints": [
                       {
                         "id": "db99-ddf5-8df7-2e1c",
@@ -56063,16 +56271,6 @@
                         "shared": true,
                         "type": "max",
                         "value": 1
-                      }
-                    ],
-                    "entryLinks": [
-                      {
-                        "name": "Weapon Modifications",
-                        "id": "ed23-b545-e98a-a5f3",
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "f9da-852a-d7f0-92e9",
-                        "type": "selectionEntryGroup"
                       }
                     ]
                   },
@@ -56423,11 +56621,89 @@
                   },
                   {
                     "name": "Twin bolt rifle",
-                    "id": "b73e-e110-73c5-90e5",
+                    "id": "nflb-outrider-tbr-13",
+                    "collective": true,
                     "hidden": false,
                     "import": true,
-                    "targetId": "3451-a59-ad9d-cc65",
-                    "type": "selectionEntry",
+                    "type": "upgrade",
+                    "categoryLinks": [
+                      {
+                        "name": "Ranged Weapon",
+                        "id": "nflb-outrider-tbr-14",
+                        "hidden": false,
+                        "primary": false,
+                        "targetId": "eeda-8544-a2f3-3fab"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Rapid Fire",
+                        "id": "nflb-outrider-tbr-15",
+                        "hidden": false,
+                        "targetId": "c5c8-8b58-b8b6-7786",
+                        "type": "rule"
+                      },
+                      {
+                        "name": "Assault",
+                        "id": "nflb-outrider-tbr-16",
+                        "hidden": false,
+                        "targetId": "fc8a-8c24-bae9-cc1c",
+                        "type": "rule"
+                      },
+                      {
+                        "name": "Twin-linked",
+                        "id": "nflb-outrider-tbr-17",
+                        "hidden": false,
+                        "targetId": "cf93-ad4d-2f08-a79d",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Twin bolt rifle",
+                        "id": "nflb-outrider-tbr-18",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "24\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "2",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Assault, Rapid Fire 2, Twin-linked",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      }
+                    ],
                     "constraints": [
                       {
                         "id": "dba1-1e27-bbf0-1e00",
@@ -276792,6 +277068,1930 @@
                 "name": "Keywords",
                 "typeId": "893f-9000-ccf7-648e",
                 "$text": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Contemptor-Mortis Dreadnought [NFLB]",
+        "id": "nflb-49d9eb0feba9",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {
+            "name": "Vehicle",
+            "id": "nflb-8155e72653a5",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Walker",
+            "id": "nflb-4046fa12f1dc",
+            "primary": false,
+            "targetId": "6dda-e157-334d-e93a"
+          },
+          {
+            "name": "Dreadnought",
+            "id": "nflb-2b9004169422",
+            "primary": false,
+            "targetId": "c97c-376-e2e0-1dd2"
+          },
+          {
+            "name": "Imperium",
+            "id": "nflb-f175f97b350a",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "nflb-a891a3aefca2",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
+          },
+          {
+            "name": "Contemptor-Mortis Dreadnought",
+            "id": "nflb-d61e2671b766",
+            "primary": false,
+            "targetId": "nflb-56e02bedfc2f"
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 150
+          },
+          {
+            "name": "Crusade Points",
+            "typeId": "b03b-c239-15a5-da55",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Battle Honours",
+            "typeId": "75bb-ded1-c86d-bdf0",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Experience",
+            "typeId": "a623-fe74-1d33-cddf",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Weapon Modifications",
+            "typeId": "716d-91b7-d55a-1022",
+            "value": 0
+          },
+          {
+            "name": "Blackstone Fragments",
+            "typeId": "ac6b-ced3-9b5e-9a6e",
+            "value": 0
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly Demise",
+            "id": "nflb-7c928cae1d22",
+            "hidden": false,
+            "targetId": "b68a-5ded-65ac-98c",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "join": " ",
+                "type": "append",
+                "value": "1"
+              }
+            ]
+          },
+          {
+            "name": "Combat Doctrines",
+            "id": "nflb-d8550c5ec8b5",
+            "hidden": false,
+            "targetId": "3b76-4053-ece9-6e7d",
+            "type": "rule"
+          },
+          {
+            "name": "Templar Vows",
+            "id": "nflb-df0c48e3c2fe",
+            "hidden": false,
+            "targetId": "f26c-4b28-aaea-40cf",
+            "type": "rule"
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Contemptor-Mortis Dreadnought",
+            "id": "nflb-a7aea64cc96a",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {
+                "name": "M",
+                "$text": "6\"",
+                "typeId": "e703-ecb6-5ce7-aec1"
+              },
+              {
+                "name": "T",
+                "$text": "9",
+                "typeId": "d29d-cf75-fc2d-34a4"
+              },
+              {
+                "name": "Sv",
+                "$text": "2+",
+                "typeId": "450-a17e-9d5e-29da"
+              },
+              {
+                "name": "W",
+                "$text": "10",
+                "typeId": "750a-a2ec-90d3-21fe"
+              },
+              {
+                "name": "LD",
+                "$text": "6+",
+                "typeId": "58d2-b879-49c7-43bc"
+              },
+              {
+                "name": "OC",
+                "$text": "3",
+                "typeId": "bef7-942a-1a23-59f8"
+              },
+              {
+                "name": "InSv",
+                "$text": "5+",
+                "typeId": "55a7-5b54-c60d-11dc"
+              }
+            ]
+          },
+          {
+            "name": "Mortis Strike",
+            "id": "nflb-90858c93735d",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Each time this model makes a ranged attack that targets a unit that is not Below Half-strength, you can re-roll the Hit roll.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Twin Mounts",
+            "id": "nflb-b393dec06f25",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "This model is equipped with two of its paired weapon: each pair counts as two weapons when it shoots.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-a205f12f3526",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped the Contemptor-Mortis after 9th edition. NFLB keeps it on the 11e Relic Contemptor chassis and codex weapon profiles, with the 11e Mortis Dreadnought's Mortis Strike for the twin-mount targeting array. Built from the 9e Codex Space Marines (Forge World) datasheet. If GW ever brings it back, GW's datasheet replaces this NFLB version.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Paired weapons",
+            "id": "nflb-9e022322456c",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "nflb-7809fa24894e",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "nflb-7e3981884244",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "2 twin heavy bolters",
+                "id": "nflb-e3c9a2e4db8f",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "nflb-f1b29fab1a87",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Twin heavy bolter",
+                    "id": "nflb-2e6a0e0ddacb",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "36\"",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "3",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "3+",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "5",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-1",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "2",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Rapid Fire 2, Sustained Hits 1, Twin-linked",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "2 twin autocannons",
+                "id": "nflb-930fe4d26804",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "nflb-b17cc9b9959c",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Twin autocannon",
+                    "id": "nflb-e6b7660b7afa",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "48\"",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "2",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "3+",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "9",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-1",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "3",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Twin-linked",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "2 twin lascannons",
+                "id": "nflb-75b88485e4f6",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "nflb-d1ccbfeb2daf",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Twin lascannon",
+                    "id": "nflb-c9d9e187dcf8",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "48\"",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "1",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "3+",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "12",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-3",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "D3+3",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Twin-linked",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "2 Kheres assault cannons",
+                "id": "nflb-b046026ea701",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "nflb-d5244db4464f",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Kheres assault cannon",
+                    "id": "nflb-ef02707c1f85",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "24\"",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "6",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "3+",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "7",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-1",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "1",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Devastating Wounds",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "2 multi-meltas",
+                "id": "nflb-c2fefec6ef1a",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "nflb-4d0fe246e464",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Multi-melta",
+                    "id": "nflb-26e18c8ad395",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "18\"",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "2",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "3+",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "10",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-3",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "D3+2",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Melta 3",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "2 heavy plasma cannons",
+                "id": "nflb-6966636b1075",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "nflb-7794411ab951",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Heavy plasma cannon - standard",
+                    "id": "nflb-2985566481e4",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "36\"",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "D3",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "3+",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "7",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-2",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "2",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Blast",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Heavy plasma cannon - supercharge",
+                    "id": "nflb-fce528393db5",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "36\"",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "D3",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "3+",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "8",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-3",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "3",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Blast, Hazardous",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Cyclone missile launcher",
+            "id": "nflb-f5c481ccdc24",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "nflb-a4db4b35b7a4",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Cyclone missile launcher",
+                "id": "nflb-557c1cd1426e",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "nflb-a529ed05d271",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Cyclone missile launcher - frag",
+                    "id": "nflb-233b960b0e21",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "36\"",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "8",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "3+",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "4",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-1",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "1",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Blast 2",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Cyclone missile launcher - krak",
+                    "id": "nflb-68b954f818bd",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "36\"",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "2",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "3+",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "10",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-2",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "D3+3",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Armoured feet",
+            "id": "nflb-e048b3a019ef",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "nflb-0989ef8fd807",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "nflb-91eace45dc99",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Armoured feet",
+                "id": "nflb-e2c1a39afc77",
+                "hidden": false,
+                "typeId": "8a40-4aaa-c780-9046",
+                "typeName": "Melee Weapons",
+                "characteristics": [
+                  {
+                    "name": "Range",
+                    "$text": "Melee",
+                    "typeId": "914c-b413-91e3-a132"
+                  },
+                  {
+                    "name": "A",
+                    "$text": "6",
+                    "typeId": "2337-daa1-6682-b110"
+                  },
+                  {
+                    "name": "WS",
+                    "$text": "3+",
+                    "typeId": "95d1-95f-45b4-11d6"
+                  },
+                  {
+                    "name": "S",
+                    "$text": "6",
+                    "typeId": "ab33-d393-96ce-ccba"
+                  },
+                  {
+                    "name": "AP",
+                    "$text": "0",
+                    "typeId": "41a0-1301-112a-e2f2"
+                  },
+                  {
+                    "name": "D",
+                    "$text": "1",
+                    "typeId": "3254-9fe6-d824-513e"
+                  },
+                  {
+                    "name": "Keywords",
+                    "$text": "",
+                    "typeId": "893f-9000-ccf7-648e"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hyperios Air Defence Battery [NFLB]",
+        "id": "nflb-c2967abb8a01",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {
+            "name": "Vehicle",
+            "id": "nflb-700a9170b7ae",
+            "primary": true,
+            "targetId": "dbd4-63-af05-998"
+          },
+          {
+            "name": "Artillery",
+            "id": "nflb-d96acabd59d1",
+            "primary": false,
+            "targetId": "8cab-448d-37b7-32bc"
+          },
+          {
+            "name": "Imperium",
+            "id": "nflb-de44731be8b0",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "nflb-a996ff08ef2f",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
+          },
+          {
+            "name": "Hyperios Air Defence Battery",
+            "id": "nflb-216d05a5b9c2",
+            "primary": false,
+            "targetId": "nflb-858cb1fb93ea"
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 80
+          },
+          {
+            "name": "Crusade Points",
+            "typeId": "b03b-c239-15a5-da55",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Battle Honours",
+            "typeId": "75bb-ded1-c86d-bdf0",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Experience",
+            "typeId": "a623-fe74-1d33-cddf",
+            "value": 0
+          },
+          {
+            "name": "Crusade: Weapon Modifications",
+            "typeId": "716d-91b7-d55a-1022",
+            "value": 0
+          },
+          {
+            "name": "Blackstone Fragments",
+            "typeId": "ac6b-ced3-9b5e-9a6e",
+            "value": 0
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Combat Doctrines",
+            "id": "nflb-f16a98634d04",
+            "hidden": false,
+            "targetId": "3b76-4053-ece9-6e7d",
+            "type": "rule"
+          },
+          {
+            "name": "Templar Vows",
+            "id": "nflb-f1dcab0d17be",
+            "hidden": false,
+            "targetId": "f26c-4b28-aaea-40cf",
+            "type": "rule"
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Hyperios Air Defence Battery",
+            "id": "nflb-eb453aca2692",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {
+                "name": "M",
+                "$text": "3\"",
+                "typeId": "e703-ecb6-5ce7-aec1"
+              },
+              {
+                "name": "T",
+                "$text": "6",
+                "typeId": "d29d-cf75-fc2d-34a4"
+              },
+              {
+                "name": "Sv",
+                "$text": "2+",
+                "typeId": "450-a17e-9d5e-29da"
+              },
+              {
+                "name": "W",
+                "$text": "6",
+                "typeId": "750a-a2ec-90d3-21fe"
+              },
+              {
+                "name": "LD",
+                "$text": "6+",
+                "typeId": "58d2-b879-49c7-43bc"
+              },
+              {
+                "name": "OC",
+                "$text": "1",
+                "typeId": "bef7-942a-1a23-59f8"
+              }
+            ]
+          },
+          {
+            "name": "Skyspear Targeting",
+            "id": "nflb-48cd0879b6e1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Each time this model makes a ranged attack that targets a unit that can FLY, you can re-roll the Hit roll.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Automated Artillery",
+            "id": "nflb-22677b014e41",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "This model has no crew. It cannot declare a charge and it cannot be selected to Fall Back.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-69987683bf95",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped the Hyperios Air Defence Battery after 7th edition. NFLB keeps it on the 11e Rapier Carrier chassis, with the Hyperios missile launcher of our NFLB Hyperios Missile Tank (11e). Built from the 7e Imperial Armour datasheet. If GW ever brings it back, GW's datasheet replaces this NFLB version.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Hyperios missile launcher",
+            "id": "nflb-ac4a77a1a9c2",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "nflb-7645cb2b9d76",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "nflb-60e5943edfb2",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Hyperios missile launcher",
+                "id": "nflb-eb5218e8b586",
+                "hidden": false,
+                "typeId": "f77d-b953-8fa4-b762",
+                "typeName": "Ranged Weapons",
+                "characteristics": [
+                  {
+                    "name": "Range",
+                    "$text": "60\"",
+                    "typeId": "9896-9419-16a1-92fc"
+                  },
+                  {
+                    "name": "A",
+                    "$text": "4",
+                    "typeId": "3bb-c35f-f54-fb08"
+                  },
+                  {
+                    "name": "BS",
+                    "$text": "3+",
+                    "typeId": "94d-8a98-cf90-183e"
+                  },
+                  {
+                    "name": "S",
+                    "$text": "8",
+                    "typeId": "2229-f494-25db-c5d3"
+                  },
+                  {
+                    "name": "AP",
+                    "$text": "-2",
+                    "typeId": "9ead-8a10-520-de15"
+                  },
+                  {
+                    "name": "D",
+                    "$text": "2",
+                    "typeId": "a354-c1c8-a745-f9e3"
+                  },
+                  {
+                    "name": "Keywords",
+                    "$text": "Anti-Fly 2+, Heavy",
+                    "typeId": "7f1b-8591-2fcf-d01c"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Armoured hull",
+            "id": "nflb-abb353b8df90",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "nflb-a4852b32c9e2",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "nflb-53a93c6e8f94",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Armoured hull",
+                "id": "nflb-efa4d59995a5",
+                "hidden": false,
+                "typeId": "8a40-4aaa-c780-9046",
+                "typeName": "Melee Weapons",
+                "characteristics": [
+                  {
+                    "name": "Range",
+                    "$text": "Melee",
+                    "typeId": "914c-b413-91e3-a132"
+                  },
+                  {
+                    "name": "A",
+                    "$text": "2",
+                    "typeId": "2337-daa1-6682-b110"
+                  },
+                  {
+                    "name": "WS",
+                    "$text": "3+",
+                    "typeId": "95d1-95f-45b4-11d6"
+                  },
+                  {
+                    "name": "S",
+                    "$text": "4",
+                    "typeId": "ab33-d393-96ce-ccba"
+                  },
+                  {
+                    "name": "AP",
+                    "$text": "0",
+                    "typeId": "41a0-1301-112a-e2f2"
+                  },
+                  {
+                    "name": "D",
+                    "$text": "1",
+                    "typeId": "3254-9fe6-d824-513e"
+                  },
+                  {
+                    "name": "Keywords",
+                    "$text": "",
+                    "typeId": "893f-9000-ccf7-648e"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bunker Annex [NFLB]",
+        "id": "nflb-cc2fccf89a2d",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {
+            "name": "Fortification",
+            "id": "nflb-15777499b186",
+            "primary": true,
+            "targetId": "19d7-9c74-2140-5851"
+          },
+          {
+            "name": "Transport",
+            "id": "nflb-48b66f8970c5",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
+            "name": "Imperium",
+            "id": "nflb-096c197a038b",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "nflb-5edd397d6bbd",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
+          },
+          {
+            "name": "Bunker Annex",
+            "id": "nflb-aaa6317e8471",
+            "primary": false,
+            "targetId": "nflb-79ad98638fcd"
+          }
+        ],
+        "constraints": [
+          {
+            "id": "nflb-915e87d1684e",
+            "field": "selections",
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 3
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 120
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly Demise",
+            "id": "nflb-cb2700adc10a",
+            "hidden": false,
+            "targetId": "b68a-5ded-65ac-98c",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "join": " ",
+                "type": "append",
+                "value": "D3"
+              }
+            ]
+          },
+          {
+            "name": "Damaged",
+            "id": "nflb-3e8449a24909",
+            "hidden": false,
+            "targetId": "c68c-a968-354f-bb99",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "join": " ",
+                "type": "append",
+                "value": "4"
+              }
+            ]
+          },
+          {
+            "name": "Firing Deck",
+            "id": "nflb-d6022ed346ab",
+            "hidden": false,
+            "targetId": "13b2-6518-dab3-7ea1",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "join": " ",
+                "type": "append",
+                "value": "6"
+              }
+            ]
+          },
+          {
+            "name": "Combat Doctrines",
+            "id": "nflb-041c3daa6a8e",
+            "hidden": false,
+            "targetId": "3b76-4053-ece9-6e7d",
+            "type": "rule"
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "f68f-a5a8-64d8-cbaf",
+            "type": "set",
+            "value": 2,
+            "conditions": [
+              {
+                "childId": "d62d-db22-4893-4bc0",
+                "childName": "1. Incursion (1000 Point limit)",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Bunker Annex",
+            "id": "nflb-1e2da0a70541",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {
+                "name": "M",
+                "$text": "-",
+                "typeId": "e703-ecb6-5ce7-aec1"
+              },
+              {
+                "name": "T",
+                "$text": "10",
+                "typeId": "d29d-cf75-fc2d-34a4"
+              },
+              {
+                "name": "Sv",
+                "$text": "3+",
+                "typeId": "450-a17e-9d5e-29da"
+              },
+              {
+                "name": "W",
+                "$text": "12",
+                "typeId": "750a-a2ec-90d3-21fe"
+              },
+              {
+                "name": "LD",
+                "$text": "6+",
+                "typeId": "58d2-b879-49c7-43bc"
+              },
+              {
+                "name": "OC",
+                "$text": "0",
+                "typeId": "bef7-942a-1a23-59f8"
+              }
+            ]
+          },
+          {
+            "name": "Fortification",
+            "id": "nflb-0defbcb27ca2",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "While an enemy unit is only within Engagement Range of one or more Fortifications from your army:\n■ That unit can still be selected as the target of ranged attacks, but each time such an attack is made, unless it is made with a Pistol, subtract 1 from the Hit roll.\n■ Models in that unit do not need to take Desperate Escape tests due to Falling Back while Battle-shocked, except for those that will move over enemy models when doing so.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Ceramite Cover",
+            "id": "nflb-b0c46faa052e",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Each time a ranged attack is allocated to a model, if that model is not fully visible to every model in the attacking unit because of this Fortification, that model has the Benefit of Cover against that attack.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-595aadc2e2d8",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped the Bunker Annex after 9th edition. NFLB keeps it on the 11e Hammerfall Bunker rules (Fortification, Ceramite Cover) at a smaller size: T10, 12 wounds, transport 12, with Firing Deck for its fire points and its anti-air missiles (the old +2 to hit against Aircraft becomes Anti-Fly 2+). Built from the 9e Imperial Armour datasheet. If GW ever brings it back, GW's datasheet replaces this NFLB version.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Bunker Annex",
+            "id": "nflb-f49ee37cae6c",
+            "hidden": false,
+            "typeId": "74f8-5443-9d6d-1f1e",
+            "typeName": "Transport",
+            "characteristics": [
+              {
+                "name": "Capacity",
+                "$text": "This model has a transport capacity of 12 ADEPTUS ASTARTES INFANTRY models. Each GRAVIS or TERMINATOR model takes up the space of 2 models. It cannot transport CENTURION models.",
+                "typeId": "30f2-be70-861d-1b84"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Castellum air defence missiles",
+            "id": "nflb-67565a54ed4d",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "nflb-81c7b696209d",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "nflb-ba711ff69d1e",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Castellum air defence missiles",
+                "id": "nflb-d902f9d2e9a6",
+                "hidden": false,
+                "typeId": "f77d-b953-8fa4-b762",
+                "typeName": "Ranged Weapons",
+                "characteristics": [
+                  {
+                    "name": "Range",
+                    "$text": "48\"",
+                    "typeId": "9896-9419-16a1-92fc"
+                  },
+                  {
+                    "name": "A",
+                    "$text": "D6",
+                    "typeId": "3bb-c35f-f54-fb08"
+                  },
+                  {
+                    "name": "BS",
+                    "$text": "4+",
+                    "typeId": "94d-8a98-cf90-183e"
+                  },
+                  {
+                    "name": "S",
+                    "$text": "8",
+                    "typeId": "2229-f494-25db-c5d3"
+                  },
+                  {
+                    "name": "AP",
+                    "$text": "-2",
+                    "typeId": "9ead-8a10-520-de15"
+                  },
+                  {
+                    "name": "D",
+                    "$text": "3",
+                    "typeId": "a354-c1c8-a745-f9e3"
+                  },
+                  {
+                    "name": "Keywords",
+                    "$text": "Anti-Fly 2+",
+                    "typeId": "7f1b-8591-2fcf-d01c"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tacticus Bunker [NFLB]",
+        "id": "nflb-52f2e52aa6a3",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "categoryLinks": [
+          {
+            "name": "Fortification",
+            "id": "nflb-a0bd8bb58032",
+            "primary": true,
+            "targetId": "19d7-9c74-2140-5851"
+          },
+          {
+            "name": "Transport",
+            "id": "nflb-225cb8dfc8a9",
+            "primary": false,
+            "targetId": "75e8-57c4-40e3-1817"
+          },
+          {
+            "name": "Imperium",
+            "id": "nflb-e42376bb85ac",
+            "primary": false,
+            "targetId": "aff3-d6a3-2a95-9dc"
+          },
+          {
+            "name": "Faction: Adeptus Astartes",
+            "id": "nflb-dfe665223a11",
+            "primary": false,
+            "targetId": "6e7-40c-58d9-e402"
+          },
+          {
+            "name": "Tacticus Bunker",
+            "id": "nflb-1b1569243e92",
+            "primary": false,
+            "targetId": "nflb-32abeb40ca55"
+          }
+        ],
+        "constraints": [
+          {
+            "id": "nflb-9c991026edbf",
+            "field": "selections",
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 3
+          }
+        ],
+        "costs": [
+          {
+            "name": "pts",
+            "typeId": "51b2-306e-1021-d207",
+            "value": 210
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "Deadly Demise",
+            "id": "nflb-380089def85c",
+            "hidden": false,
+            "targetId": "b68a-5ded-65ac-98c",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "join": " ",
+                "type": "append",
+                "value": "D6"
+              }
+            ]
+          },
+          {
+            "name": "Damaged",
+            "id": "nflb-ddb5d090ae01",
+            "hidden": false,
+            "targetId": "c68c-a968-354f-bb99",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "join": " ",
+                "type": "append",
+                "value": "7"
+              }
+            ]
+          },
+          {
+            "name": "Firing Deck",
+            "id": "nflb-aa140d49619e",
+            "hidden": false,
+            "targetId": "13b2-6518-dab3-7ea1",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "join": " ",
+                "type": "append",
+                "value": "10"
+              }
+            ]
+          },
+          {
+            "name": "Combat Doctrines",
+            "id": "nflb-6bf47241a600",
+            "hidden": false,
+            "targetId": "3b76-4053-ece9-6e7d",
+            "type": "rule"
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "f68f-a5a8-64d8-cbaf",
+            "type": "set",
+            "value": 2,
+            "conditions": [
+              {
+                "childId": "d62d-db22-4893-4bc0",
+                "childName": "1. Incursion (1000 Point limit)",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Tacticus Bunker",
+            "id": "nflb-197fb637e4b1",
+            "hidden": false,
+            "typeId": "c547-1836-d8a-ff4f",
+            "typeName": "Unit",
+            "characteristics": [
+              {
+                "name": "M",
+                "$text": "-",
+                "typeId": "e703-ecb6-5ce7-aec1"
+              },
+              {
+                "name": "T",
+                "$text": "12",
+                "typeId": "d29d-cf75-fc2d-34a4"
+              },
+              {
+                "name": "Sv",
+                "$text": "3+",
+                "typeId": "450-a17e-9d5e-29da"
+              },
+              {
+                "name": "W",
+                "$text": "20",
+                "typeId": "750a-a2ec-90d3-21fe"
+              },
+              {
+                "name": "LD",
+                "$text": "6+",
+                "typeId": "58d2-b879-49c7-43bc"
+              },
+              {
+                "name": "OC",
+                "$text": "0",
+                "typeId": "bef7-942a-1a23-59f8"
+              }
+            ]
+          },
+          {
+            "name": "Fortification",
+            "id": "nflb-0cbd62604d82",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "While an enemy unit is only within Engagement Range of one or more Fortifications from your army:\n■ That unit can still be selected as the target of ranged attacks, but each time such an attack is made, unless it is made with a Pistol, subtract 1 from the Hit roll.\n■ Models in that unit do not need to take Desperate Escape tests due to Falling Back while Battle-shocked, except for those that will move over enemy models when doing so.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Ceramite Cover",
+            "id": "nflb-695469246f46",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "Each time a ranged attack is allocated to a model, if that model is not fully visible to every model in the attacking unit because of this Fortification, that model has the Benefit of Cover against that attack.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Communication Relay",
+            "id": "nflb-fce65f85eab7",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "In your Command phase, if your WARLORD is embarked within this model, you gain 1CP.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-c5bf16a42882",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped the Tacticus Bunker after 9th edition. NFLB keeps it on the 11e Hammerfall Bunker rules (Fortification, Ceramite Cover) at a larger size: T12, 20 wounds, transport 30, Firing Deck 10, its anti-air missiles and turret in 11e profiles (+2 to hit against Aircraft becomes Anti-Fly 2+), and its Communication Relay. Built from the 9e Imperial Armour datasheet. If GW ever brings it back, GW's datasheet replaces this NFLB version.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Tacticus Bunker",
+            "id": "nflb-d3ae36c86de7",
+            "hidden": false,
+            "typeId": "74f8-5443-9d6d-1f1e",
+            "typeName": "Transport",
+            "characteristics": [
+              {
+                "name": "Capacity",
+                "$text": "This model has a transport capacity of 30 ADEPTUS ASTARTES INFANTRY models. Each GRAVIS or TERMINATOR model takes up the space of 2 models. It cannot transport CENTURION models.",
+                "typeId": "30f2-be70-861d-1b84"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Castellum air defence missiles",
+            "id": "nflb-4e41622aba38",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "nflb-43cb7a7477b0",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "nflb-e5082f8a2eb9",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Castellum air defence missiles",
+                "id": "nflb-387bc55ab8eb",
+                "hidden": false,
+                "typeId": "f77d-b953-8fa4-b762",
+                "typeName": "Ranged Weapons",
+                "characteristics": [
+                  {
+                    "name": "Range",
+                    "$text": "48\"",
+                    "typeId": "9896-9419-16a1-92fc"
+                  },
+                  {
+                    "name": "A",
+                    "$text": "D6",
+                    "typeId": "3bb-c35f-f54-fb08"
+                  },
+                  {
+                    "name": "BS",
+                    "$text": "4+",
+                    "typeId": "94d-8a98-cf90-183e"
+                  },
+                  {
+                    "name": "S",
+                    "$text": "8",
+                    "typeId": "2229-f494-25db-c5d3"
+                  },
+                  {
+                    "name": "AP",
+                    "$text": "-2",
+                    "typeId": "9ead-8a10-520-de15"
+                  },
+                  {
+                    "name": "D",
+                    "$text": "3",
+                    "typeId": "a354-c1c8-a745-f9e3"
+                  },
+                  {
+                    "name": "Keywords",
+                    "$text": "Anti-Fly 2+",
+                    "typeId": "7f1b-8591-2fcf-d01c"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Turret",
+            "id": "nflb-6b6ed696df38",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "nflb-a288094e779d",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "nflb-587afcdeba13",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Castellum battle cannon",
+                "id": "nflb-bdaeb49f742c",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "nflb-0ada427db4a8",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Castellum battle cannon",
+                    "id": "nflb-bd8d883c49b0",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "72\"",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "D6+3",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "4+",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "10",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-1",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "3",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Blast",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Castellum Icarus quad lascannon",
+                "id": "nflb-17bd20e67b64",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "nflb-f19f981fd7a0",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Castellum Icarus quad lascannon",
+                    "id": "nflb-f3de0299b143",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "96\"",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "4",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "4+",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "12",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-3",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "D6+1",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Anti-Fly 2+",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
