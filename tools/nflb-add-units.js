@@ -52,6 +52,12 @@ for (const s of specs.filter(x => !only.length || only.includes(x.name))) {
       const l = { name: n, id: nid(), hidden: false, targetId: t, type: 'rule' }; if (app) l.modifiers = [{ field: 'name', join: ' ', type: 'append', value: app }]; return l; });
   }
 
+  if (s.addRules || s.dropRules) {
+    const known = new Map(); walk([cat, shell], o => { if ((o.type === 'rule' || o.type === 'profile') && o.targetId && o.name && !known.has(o.name)) known.set(o.name, o.targetId); });
+    for (const r of gst.sharedRules || []) if (!known.has(r.name)) known.set(r.name, r.id);
+    e.infoLinks = (e.infoLinks || []).filter(l => !(s.dropRules || []).includes(l.name));
+    for (const [n, app] of s.addRules || []) { const t = known.get(n); if (!t) throw new Error(`${s.name}: rule ${n}?`); const l = { name: n, id: nid(), hidden: false, targetId: t, type: 'rule' }; if (app) l.modifiers = [{ field: 'name', join: ' ', type: 'append', value: app }]; e.infoLinks.push(l); }
+  }
   // profiles: unit + abilities
   const ch = (name, text, typeId) => ({ name, $text: String(text), typeId });
   const keepA = new Set(s.keepAbilities || []);
@@ -108,6 +114,22 @@ for (const s of specs.filter(x => !only.length || only.includes(x.name))) {
       e.selectionEntries.forEach(m => { m.categoryLinks = m.categoryLinks || []; });
       e.comment = `NFLB: ${minT}-${maxT} models`;
     }
+  }
+  // drop links the clone brought from another faction that this catalogue cannot reach
+  {
+    const ids = new Set(); const byName = {};
+    const coll = o => walk(o, n => { if (typeof n.id === 'string') ids.add(n.id); });
+    for (const f2 of fs.readdirSync('.').filter(f => f.endsWith('.json'))) { const d = f2 === s.file ? x.doc : (files[f2] ? files[f2].doc : JSON.parse(fs.readFileSync(f2, 'utf8'))); const c2 = d.catalogue || d.gameSystem; byName[c2.name] = c2; ids.add(c2.id); }
+    coll(gst); coll(cat); coll(e); for (const l of cat.catalogueLinks || []) if (byName[l.name]) coll(byName[l.name]);
+    const SPECIAL = new Set(['model', 'unit', 'upgrade', 'roster', 'parent', 'self', 'force', 'root-entry', 'unit-self', 'primary-catalogue', 'ancestor', 'any', 'primary-category']);
+    const ok = v => typeof v !== 'string' || SPECIAL.has(v) || ids.has(v);
+    const refs = o => [...JSON.stringify([o.conditions || [], o.conditionGroups || []]).matchAll(/"(?:childId|scope)":"([^"]+)"/g)].map(m => m[1]);
+    let dropped = 0;
+    walk(e, n => {
+      for (const k of ['entryLinks', 'infoLinks']) if (Array.isArray(n[k])) { const b = n[k].length; n[k] = n[k].filter(l => ok(l.targetId)); dropped += b - n[k].length; }
+      for (const k of ['modifiers', 'modifierGroups']) if (Array.isArray(n[k])) { const b = n[k].length; n[k] = n[k].filter(m => refs(m).every(ok)); dropped += b - n[k].length; }
+    });
+    if (dropped) console.log(`  ${s.name}: dropped ${dropped} link(s)/modifier(s) this catalogue cannot reach`);
   }
   for (const k of Object.keys(e)) if (Array.isArray(e[k]) && !e[k].length) delete e[k];
 
