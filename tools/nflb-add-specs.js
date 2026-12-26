@@ -368,6 +368,66 @@ module.exports = [
       keywords: 'Infantry &bull; Character &bull; Epic Hero &bull; Psyker &bull; Chaos &bull; Nurgle &bull; Death Guard &bull; Necrosius the Undying',
       desc: 'The Apostles of Contagion sorcerer, dropped after 9e: Plaguecaster rules, raises Poxwalkers, -1 Damage.' },
   },
+  {
+    name: 'Renegade Commander', file: 'Chaos - Chaos Space Marines.json', tab: 'Chaos Space Marines', row: 'Renegade Commander (Renegades, FW)', reRow: true,
+    shell: { file: 'Chaos - Chaos Space Marines.json', name: 'Traitor Enforcer' },
+    source: '8e Imperial Armour (Renegades and Heretics) datasheet', pts: 55,
+    addCategories: ['Infantry'],
+    stats: { M: '6"', T: 3, Sv: '5+', W: 4, LD: '7+', OC: 1, InSv: '5+' },
+    weapons: {
+      'Laspistol': ['12"', 1, '3+', 3, 0, 1, 'Pistol'], 'Bolt pistol': ['12"', 1, '3+', 4, 0, 1, 'Pistol'],
+      'Plasma pistol - standard': ['12"', 1, '3+', 7, -2, 1, 'Pistol'], 'Plasma pistol - supercharge': ['12"', 1, '3+', 8, -3, 2, 'Hazardous, Pistol'],
+      'Chainsword': ['Melee', 5, '3+', 3, 0, 1, ''], 'Power weapon': ['Melee', 4, '3+', 4, -2, 1, ''], 'Power fist': ['Melee', 3, '3+', 6, -2, 2, ''],
+    },
+    models: [{ weapons: [], choices: [
+      { name: 'Pistol', min: 1, max: 1, options: ['Laspistol', 'Bolt pistol', { name: 'Plasma pistol', weapons: ['Plasma pistol - standard', 'Plasma pistol - supercharge'] }] },
+      { name: 'Melee weapon', min: 1, max: 1, options: ['Chainsword', 'Power weapon', 'Power fist'] }] }],
+    abilities: [
+      ['Leader', 'This model can be attached to the following units: TRAITOR GUARDSMEN SQUAD, RENEGADE COMMAND SQUAD.'],
+      ['Arch-heretic', 'While this model is leading a unit, ranged weapons equipped by models in that unit have the [SUSTAINED HITS 1] ability.'],
+      ['Get Back in the Fight', 'While this model is leading a unit, that unit is eligible to shoot in a turn in which it Fell Back.'],
+    ],
+    note: 'GW dropped the Renegade Commander (the Renegades and Heretics arch-heretic, a corrupted Imperial Guard officer) after 8th edition. NFLB keeps him as the 11e Cadian Castellan turned traitor: same profile and wargear, Damned with Dark Pacts, leading Traitor Guardsmen. Guard Orders do not work in a Chaos army, so he keeps the Castellan\'s Senior Officer (as Arch-heretic) and Get Back in the Fight instead.',
+    card: { faction: 'Chaos Space Marines &bull; Renegades', subtitle: 'Traitor Guard officer', tags: 'chaos-space-marines',
+      composition: '1 Renegade Commander. Equipped with: laspistol, bolt pistol or plasma pistol; chainsword, power weapon or power fist.',
+      keywords: 'Infantry &bull; Character &bull; Chaos &bull; Heretic Astartes &bull; Damned &bull; Renegade Commander',
+      desc: 'The corrupted Guard officer of the Renegades, dropped after 8e: the 11e Cadian Castellan turned traitor, leads Traitor Guardsmen.' },
+  },
+  {
+    name: 'Renegade Command Squad', file: 'Chaos - Chaos Space Marines.json', tab: 'Chaos Space Marines', row: 'Renegade Command Squad (Renegades, FW)', reRow: true,
+    shell: { file: 'Chaos - Chaos Space Marines.json', name: 'Traitor Guardsmen Squad' },
+    source: '8e Imperial Armour (Renegades and Heretics) datasheet', pts: 60,
+    categories: ['Infantry', 'Chaos', 'Grenades', 'Damned', 'Faction: Heretic Astartes'],
+    stats: { M: '6"', T: 3, Sv: '5+', W: 1, LD: '7+', OC: 1 },
+    weapons: {
+      'Laspistol': ['12"', 1, '4+', 3, 0, 1, 'Pistol'], 'Bolt pistol': ['12"', 1, '4+', 4, 0, 1, 'Pistol'],
+      'Plasma pistol - standard': ['12"', 1, '4+', 7, -2, 1, 'Pistol'], 'Plasma pistol - supercharge': ['12"', 1, '4+', 8, -3, 2, 'Hazardous, Pistol'],
+      'Lasgun': ['24"', 1, '4+', 3, 0, 1, 'Rapid Fire 1'], 'Flamer': ['12"', 'D6', '-', 4, 0, 1, 'Ignores Cover, Torrent'],
+      'Grenade launcher - frag': ['24"', 'D3', '4+', 4, 0, 1, 'Blast'], 'Grenade launcher - krak': ['24"', 1, '4+', 9, -2, 'D3', ''],
+      'Meltagun': ['12"', 1, '4+', 9, -4, 'D6', 'Melta 2'],
+      'Plasma gun - standard': ['24"', 1, '4+', 7, -2, 1, 'Rapid Fire 1'], 'Plasma gun - supercharge': ['24"', 1, '4+', 8, -3, 2, 'Hazardous, Rapid Fire 1'],
+      'Chainsword': ['Melee', 4, '4+', 3, 0, 1, ''], 'Close combat weapon': ['Melee', 2, '4+', 3, 0, 1, ''],
+      'Power weapon': ['Melee', 3, '4+', 4, -2, 1, ''], 'Power fist': ['Melee', 3, '4+', 6, -2, 2, ''],
+    },
+    models: [
+      { name: 'Renegade Champion', min: 1, max: 1, stats: { W: 3 }, weapons: [], choices: [
+        { name: 'Pistol', min: 1, max: 1, options: ['Laspistol', 'Bolt pistol', { name: 'Plasma pistol', weapons: ['Plasma pistol - standard', 'Plasma pistol - supercharge'] }] },
+        { name: 'Melee weapon', min: 1, max: 1, options: ['Chainsword', 'Power weapon', 'Power fist'] }] },
+      { name: 'Renegade Veteran', min: 2, max: 4, weapons: ['Lasgun', 'Close combat weapon'] },
+      { name: 'Renegade Veteran w/ special weapon', min: 0, max: 2, weapons: ['Close combat weapon'], choices: [
+        { name: 'Special weapon', min: 1, max: 1, options: ['Flamer', { name: 'Grenade launcher', weapons: ['Grenade launcher - frag', 'Grenade launcher - krak'] }, 'Meltagun', { name: 'Plasma gun', weapons: ['Plasma gun - standard', 'Plasma gun - supercharge'] }] }] },
+    ],
+    abilities: [
+      ['Twisted Command', 'While this unit contains its Renegade Champion and is within range of an objective marker, you can re-roll Battle-shock tests taken for this unit.'],
+      ['Heretic Banner', 'Add 1 to the Objective Control characteristic of models in this unit.'],
+      ['Chirurgeon', 'At the start of your Command phase, if this unit is below its Starting Strength, you can return up to D3 destroyed models (excluding CHARACTER models) to this unit.'],
+    ],
+    note: 'GW dropped the Renegade Command Squad (the arch-heretic\'s retinue of corrupted Imperial Guard veterans) after 8th edition. NFLB keeps it as the 11e Cadian Command Squad turned traitor: same profiles and special weapons, Damned with Dark Pacts. Its standard and medic become Heretic Banner and Chirurgeon; Guard Orders do not work in a Chaos army. A Renegade Commander can lead it.',
+    card: { faction: 'Chaos Space Marines &bull; Renegades', subtitle: 'Traitor Guard command retinue', tags: 'chaos-space-marines',
+      composition: '1 Renegade Champion (W3; pistol and melee weapon) and 4 Renegade Veterans (W1; lasgun); up to 2 Veterans can take a flamer, grenade launcher, meltagun or plasma gun.',
+      keywords: 'Infantry &bull; Grenades &bull; Chaos &bull; Heretic Astartes &bull; Damned &bull; Renegade Command Squad',
+      desc: 'The arch-heretic\'s retinue of corrupted Guard veterans, dropped after 8e: the 11e Cadian Command Squad turned traitor.' },
+  },
 ];
 const RETURN = ' If GW ever brings it back, GW\'s datasheet replaces this NFLB version.';
 module.exports.forEach(s => { s.card.badge = 'NFLB Homebrew — no 11e datasheet'; s.note += ' Built from the ' + s.source + '.' + RETURN; });
