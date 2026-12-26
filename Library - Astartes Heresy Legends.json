@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 4003,
+    "revision": 4004,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "categoryEntries": [
@@ -26479,7 +26479,7 @@
                     ]
                   },
                   {
-                    "name": "Hellstrike missile array",
+                    "name": "Hellstrike missile battery",
                     "id": "1f9f-bcbe-c870-3b9c",
                     "hidden": false,
                     "import": true,
@@ -26506,7 +26506,7 @@
                     ],
                     "profiles": [
                       {
-                        "name": "Hellstrike missile array",
+                        "name": "Hellstrike missile battery",
                         "id": "caa1-c0fb-3d0b-4da7",
                         "hidden": false,
                         "typeId": "f77d-b953-8fa4-b762",
@@ -26544,7 +26544,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Anti-Fly 3+",
+                            "$text": "Anti-Fly 4+",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
