@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 4004,
+    "revision": 4005,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "categoryEntries": [
@@ -18236,7 +18236,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "GW dropped the Spartan from 11th edition Legends. NFLB keeps it: hull as the 11e Typhon/Cerberus Legends (same chassis), quad lascannons and laser destroyers as the 11e Falchion, other weapons as the 11e codex, Assault Ramp as the 11e Land Raider. Points stay on GW's last Legends cost.",
+                "$text": "GW dropped the Spartan from 11th edition Legends. NFLB keeps it: hull as the 11e Typhon/Cerberus Legends (same chassis), quad lascannons and laser destroyers as the 11e Falchion, other weapons as the 11e codex, Assault Ramp as the 11e Land Raider. Points stay on GW's last Legends cost. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -21643,7 +21643,7 @@
         ]
       },
       {
-        "name": "Sokar-pattern Stormbird [Legends]",
+        "name": "Sokar-pattern Stormbird [NFLB]",
         "id": "a80f-8343-85f3-716a",
         "hidden": false,
         "import": true,
@@ -21744,24 +21744,6 @@
         ],
         "modifiers": [
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "a225-cb8b-eb24-8b",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          },
-          {
             "field": "category",
             "type": "add",
             "value": "e9c7-1590-1bda-bf7f",
@@ -21799,20 +21781,6 @@
           }
         ],
         "profiles": [
-          {
-            "name": "Damaged: 1-13 wounds remaining",
-            "id": "c54c-1d21-f4bf-a9c7",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "While this model has 1-13 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
           {
             "name": "Sokar-pattern Stormbird",
             "id": "2e9c-ae7e-ac92-d5d6",
@@ -21863,20 +21831,6 @@
             ]
           },
           {
-            "name": "Aerial Assault",
-            "id": "d437-ac14-5e9-b201",
-            "hidden": false,
-            "typeId": "9cc3-6d83-4dd3-9b64",
-            "typeName": "Abilities",
-            "characteristics": [
-              {
-                "name": "Description",
-                "$text": "Each time a unit with the Deep Strike ability disembarks from this model after it has made a Normal move, that unit is still eligible to declare a charge this turn.",
-                "typeId": "9b8f-694b-e5e-b573"
-              }
-            ]
-          },
-          {
             "name": "Sokar-pattern Stormbird",
             "id": "2227-a175-e719-f0b6",
             "hidden": false,
@@ -21889,6 +21843,48 @@
                 "typeId": "30f2-be70-861d-1b84"
               }
             ]
+          },
+          {
+            "name": "Damaged 13",
+            "id": "nflb-sokar-pattern-stormbird-12",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "While this model has 13 or fewer wounds remaining, it is damaged: while a model is damaged, its attacks have -1 to hit rolls.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Aerial Assault",
+            "id": "nflb-sokar-pattern-stormbird-13",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "In your Movement phase, when this unit ends a normal move, units embarked within this unit can make an assault disembark move, provided every model in the embarked unit has Deep Strike.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-sokar-pattern-stormbird-14",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped the Sokar-pattern Stormbird from 11th edition Legends. NFLB keeps it in step with 11e: twin heavy bolters and twin lascannons on their 11e codex profiles, Hellstrike missile battery and Aerial Assault as the 11e Thunderhawk Gunship, Damaged 13 in 11e wording. Hull, transport and points stay as GW's last Legends datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -21899,14 +21895,83 @@
             "entryLinks": [
               {
                 "name": "Twin heavy bolter",
-                "id": "3c87-c276-d5e5-1e0e",
+                "id": "nflb-sokar-pattern-stormbird-1",
+                "collective": false,
                 "hidden": false,
                 "import": true,
-                "targetId": "f1a6-b394-5bc5-a3cb",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 0
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Sustained Hits",
+                    "id": "nflb-sokar-pattern-stormbird-2",
+                    "hidden": false,
+                    "targetId": "1897-c22c-9597-12b1",
+                    "type": "rule"
+                  },
+                  {
+                    "name": "Twin-linked",
+                    "id": "nflb-sokar-pattern-stormbird-3",
+                    "hidden": false,
+                    "targetId": "cf93-ad4d-2f08-a79d",
+                    "type": "rule"
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Twin heavy bolter",
+                    "id": "nflb-sokar-pattern-stormbird-4",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "36\"",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "3",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "3+",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "5",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-1",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "2",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Rapid Fire 2, Sustained Hits 1, Twin-linked",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ]
+                  }
+                ],
                 "constraints": [
                   {
-                    "id": "ef7c-7985-58a4-28a3",
+                    "id": "nflb-sokar-pattern-stormbird-5",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -21914,7 +21979,7 @@
                     "value": 3
                   },
                   {
-                    "id": "ef1e-2985-7274-1f12",
+                    "id": "nflb-sokar-pattern-stormbird-6",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -21936,14 +22001,76 @@
               },
               {
                 "name": "Twin lascannon",
-                "id": "dc3e-5712-15aa-786b",
+                "id": "nflb-sokar-pattern-stormbird-7",
+                "collective": false,
                 "hidden": false,
                 "import": true,
-                "targetId": "c36c-6247-f673-fe00",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 0
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Twin-linked",
+                    "id": "nflb-sokar-pattern-stormbird-8",
+                    "hidden": false,
+                    "targetId": "cf93-ad4d-2f08-a79d",
+                    "type": "rule"
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Twin lascannon",
+                    "id": "nflb-sokar-pattern-stormbird-9",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "48\"",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "1",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "3+",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "12",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-3",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "D3+3",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Twin-linked",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ]
+                  }
+                ],
                 "constraints": [
                   {
-                    "id": "ef7c-7985-58a4-28a3",
+                    "id": "nflb-sokar-pattern-stormbird-10",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -21951,7 +22078,7 @@
                     "value": 4
                   },
                   {
-                    "id": "ef1e-2985-7274-1f12",
+                    "id": "nflb-sokar-pattern-stormbird-11",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -22048,7 +22175,8 @@
                       },
                       {
                         "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e"
+                        "typeId": "893f-9000-ccf7-648e",
+                        "$text": ""
                       }
                     ]
                   }
@@ -22117,7 +22245,7 @@
                     "characteristics": [
                       {
                         "name": "Range",
-                        "$text": "48\"",
+                        "$text": "72\"",
                         "typeId": "9896-9419-16a1-92fc"
                       },
                       {
@@ -22132,22 +22260,22 @@
                       },
                       {
                         "name": "S",
-                        "$text": "10",
+                        "$text": "8",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
                         "name": "AP",
-                        "$text": "-3",
+                        "$text": "-2",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
                         "name": "D",
-                        "$text": "D6",
+                        "$text": "3",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Anti-Fly 3+",
+                        "$text": "Anti-Fly 4+",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]

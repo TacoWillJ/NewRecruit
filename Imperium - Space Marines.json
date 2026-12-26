@@ -7,7 +7,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 19026,
+    "revision": 19027,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -10732,7 +10732,7 @@
         ]
       },
       {
-        "name": "Sokar-pattern Stormbird [Legends]",
+        "name": "Sokar-pattern Stormbird [NFLB]",
         "id": "b9d-75b3-db8d-8cee",
         "hidden": false,
         "import": true,
@@ -11405,7 +11405,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Imperial Space Marine [Legends]",
+        "name": "Imperial Space Marine [NFLB]",
         "id": "f926-58fc-de94-89c2",
         "hidden": false,
         "import": true,
@@ -125459,7 +125459,7 @@
         ]
       },
       {
-        "name": "Imperial Space Marine [Legends]",
+        "name": "Imperial Space Marine [NFLB]",
         "id": "faa-3b84-1365-9c22",
         "hidden": false,
         "import": true,
@@ -125868,24 +125868,6 @@
         ],
         "modifiers": [
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "e3df-a249-ecdc-d48e",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          },
-          {
             "field": "7a28-55f6-e8fe-3417",
             "type": "set",
             "value": 2,
@@ -125905,7 +125887,7 @@
         ],
         "profiles": [
           {
-            "name": "Imperial Space Marine [Legends]",
+            "name": "Imperial Space Marine",
             "id": "4deb-e7e7-52ab-e90",
             "hidden": false,
             "typeId": "c547-1836-d8a-ff4f",
@@ -125918,7 +125900,7 @@
               },
               {
                 "name": "T",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "d29d-cf75-fc2d-34a4"
               },
               {
@@ -125983,14 +125965,28 @@
           },
           {
             "name": "Support",
-            "id": "893c-22fb-ecd5-1968",
+            "id": "nflb-imperial-space-marine-1",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
             "typeName": "Abilities",
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "This model can be attached to the following units: ASSAULT SQUAD, COMMAND SQUAD, DEVASTATOR SQUAD, TACTICAL SQUAD, VANGUARD VETERAN SQUAD",
+                "$text": "This model can be attached to the following units: ASSAULT INTERCESSOR SQUAD, INTERCESSOR SQUAD, ASSAULT SQUAD, COMMAND SQUAD, DEVASTATOR SQUAD, TACTICAL SQUAD, VANGUARD VETERAN SQUAD.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-imperial-space-marine-2",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped the Imperial Space Marine (the 2008 special-edition figure) from 11th edition Legends. NFLB keeps it: T5 like every 11e power-armoured Marine (Lieutenant, Legionnaires), and it can now also support the 11e Intercessor and Assault Intercessor Squads. Weapons and abilities stay as GW's last Legends datasheet; points stay on GW's last Legends cost. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]

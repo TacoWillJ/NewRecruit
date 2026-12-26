@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 19013,
+    "revision": 19014,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -6361,7 +6361,7 @@
         ]
       },
       {
-        "name": "Sokar-pattern Stormbird [Legends]",
+        "name": "Sokar-pattern Stormbird [NFLB]",
         "id": "c454-7590-c271-5827",
         "hidden": false,
         "import": true,
