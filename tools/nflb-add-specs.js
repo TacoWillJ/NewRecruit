@@ -721,6 +721,54 @@ module.exports = [
       keywords: 'Vehicle &bull; Fly &bull; Aeldari &bull; Asuryani &bull; Storm Serpent',
       desc: 'Forge World super-heavy grav tank, playtest-only in 8e: Lynx-class hull, Wave Serpent turret, Webway Strike portal.' },
   },
+  // ---- Orks (group 3, 2026-12-26) ----
+  {
+    name: 'Mek Boss Buzzgob', file: 'Orks.json', tab: 'Orks', row: 'Ork Mek Boss Buzzgob (FW)', alsoRows: ['Nitnuckle & Lunk (FW)'],
+    shell: { file: 'Orks.json', name: 'Big Mek' },
+    source: '9e Imperial Armour (Orks) datasheet', pts: 90, maxRoster: 1,
+    addCategories: ['Epic Hero'], dropCategories: ['Big Mek'],
+    keepAbilities: ['Leader'],
+    stats: { M: '5"', T: 5, Sv: '4+', W: 6, LD: '7+', OC: 1 },
+    weapons: {
+      'Slugga': ['12"', 1, '5+', 4, 0, 1, 'Pistol'],
+      'Big choppa': ['Melee', 4, '3+', 7, -1, 2, ''],
+      'Mek arms': ['Melee', 2, '4+', 8, 0, 2, 'Extra Attacks'],
+    },
+    models: [{ weapons: ['Slugga', 'Big choppa', 'Mek arms'] }],
+    abilities: [
+      ['Mekaniak Boss', 'At the end of your Movement phase, you can select one friendly ORKS VEHICLE model within 3" of this model. That model regains up to D3 lost wounds. Each model can only be repaired once per turn.'],
+      ['Buzzgob\'s Dredheadz', 'In your Command phase, you can select one friendly DEFF DREAD, KILLA KANS, GORKANAUT or MORKANAUT unit within 6" of this model. Until the start of your next Command phase, each time a model in that unit makes a melee attack, add 1 to the Hit roll.'],
+      ['Nitnuckle and Lunk', 'Twice per battle, when this model uses its Mekaniak Boss ability, its grot underlings can help: if they do, that VEHICLE model regains up to 3 lost wounds instead of D3.'],
+    ],
+    note: 'GW dropped Mek Boss Buzzgob (the Forge World Goff mek boss, with his grot oilers Nitnuckle and Lunk) after 9th edition. NFLB keeps him as an 11e Ork character (Leader, Waaagh!) who patches up vehicles and drives Dreads harder: big choppa, mek arms, Mekaniak Boss, Buzzgob\'s Dredheadz, and Nitnuckle and Lunk as two big repairs.',
+    card: { faction: 'Orks &bull; Goffs', subtitle: 'Forge World Goff mek boss', tags: 'orks',
+      composition: '1 Mek Boss Buzzgob (Epic Hero), with his grot oilers Nitnuckle and Lunk. Equipped with: slugga; big choppa; mek arms.',
+      keywords: 'Infantry &bull; Character &bull; Epic Hero &bull; Mek &bull; Orks &bull; Mek Boss Buzzgob',
+      desc: 'The Forge World Goff mek boss with grot oilers Nitnuckle and Lunk, dropped after 9e: repairs vehicles and drives Dreads.' },
+  },
+  {
+    name: 'Zhadsnark Da Ripper', file: 'Orks.json', tab: 'Orks', row: 'Zhadsnark Da Ripper (FW)',
+    shell: { file: 'Orks.json', name: 'Warboss on Warbike [Legends]' },
+    source: '9e Imperial Armour (Orks) Legends datasheet', pts: 95, maxRoster: 1,
+    addCategories: ['Epic Hero'],
+    keepAbilities: ['Leader', 'Get Back in Da Race'],
+    stats: { M: '14"', T: 6, Sv: '4+', W: 7, LD: '6+', OC: 2 },
+    weapons: {
+      'Slugga': ['12"', 1, '5+', 4, 0, 1, 'Pistol'],
+      'Big shoota': ['36"', 3, '5+', 5, 0, 1, 'Rapid Fire 2'],
+      'Da Pain Klaw': ['Melee', 6, '2+', 12, -3, 'D3', 'Devastating Wounds'],
+    },
+    models: [{ weapons: ['Slugga', 'Big shoota', 'Da Pain Klaw'] }],
+    abilities: [
+      ['Da Beast', 'Each time this model Advances, do not make an Advance roll for it. Instead, until the end of the phase, add 6" to the Move characteristic of this model.'],
+      ['SPEEDWAAAGH!', 'While this model is leading a unit, that unit is eligible to declare a charge in a turn in which it Advanced.'],
+    ],
+    note: 'GW dropped Zhadsnark Da Ripper (the Forge World Evil Sunz warboss on his bike, Da Beast) after 9th edition. NFLB keeps him as the 11e Warboss on Warbike (Leader, Da Boss, Waaagh!, Get Back in Da Race) with Da Pain Klaw, Da Beast\'s extra speed and his SPEEDWAAAGH! letting his mob Advance and still charge.',
+    card: { faction: 'Orks &bull; Evil Sunz', subtitle: 'Forge World Evil Sunz speed boss', tags: 'orks',
+      composition: '1 Zhadsnark Da Ripper (Epic Hero). Equipped with: slugga; big shoota; Da Pain Klaw.',
+      keywords: 'Mounted &bull; Character &bull; Epic Hero &bull; Speed Freeks &bull; Warboss &bull; Orks &bull; Zhadsnark Da Ripper',
+      desc: 'The Forge World Evil Sunz warboss on Da Beast, dropped after 9e: Warboss on Warbike with Da Pain Klaw and SPEEDWAAAGH!' },
+  },
 ];
 const RETURN = ' If GW ever brings it back, GW\'s datasheet replaces this NFLB version.';
 module.exports.forEach(s => { s.card.badge = 'NFLB Homebrew — no 11e datasheet'; s.note += ' Built from the ' + s.source + '.' + RETURN; });
