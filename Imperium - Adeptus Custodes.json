@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 19015,
+    "revision": 19016,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -10817,7 +10817,7 @@
             ]
           },
           {
-            "name": "Hero of Lion's Gate",
+            "name": "Hero of Lion's Gate (Once per battle, per unit)",
             "id": "f775-c5a7-e958-0496",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -10825,7 +10825,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "(Once per battle, per unit)\nAfter making a hit roll, wound roll or save roll for this model, you can change the result to an unmodified 6.",
+                "$text": "After making a hit roll, wound roll or save roll for this model, you can change the result to an unmodified 6.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -11525,7 +11525,7 @@
             ]
           },
           {
-            "name": "Unyielding Ancient",
+            "name": "Unyielding Ancient (Once per battle, per unit)",
             "id": "afc2-2959-a417-e071",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -11533,7 +11533,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "(Once per battle, per unit)\nAt the end of a phase in which this model is destroyed, roll one D6:\n- On a 2+, set this model back up on the battlefield as close as possible to where it was destroyed, unengaged and with 3 wounds remaining",
+                "$text": "At the end of a phase in which this model is destroyed, roll one D6:\n\n▪ On a 2+, set this model back up on the battlefield as close as possible to where it was destroyed, unengaged and with 3 wounds remaining.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -16253,7 +16253,7 @@
         ],
         "profiles": [
           {
-            "name": "Disintegration Beams",
+            "name": "Disintegration Beams (Once per battle, per unit)",
             "id": "85d7-f209-acae-3353",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -16261,7 +16261,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "(Once per battle, per unit)\nIn your Shooting phase, you can use this ability. If you do, this unit's ranged attacks have [DEVASTATING WOUNDS].",
+                "$text": "In your Shooting phase, you can use this ability. If you do, this unit’s ranged attacks have [DEVASTATING WOUNDS].",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -34820,7 +34820,7 @@
         ],
         "profiles": [
           {
-            "name": "No Foe Shall Stand",
+            "name": "No Foe Shall Stand (Once per battle, per unit)",
             "id": "7e04-d62e-bf1e-8abb",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -34828,7 +34828,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "(Once per battle, per unit)\nThis unit's ranged attacks have [LETHAL HITS] and [IGNORES COVER].",
+                "$text": "This unit’s ranged attacks have [LETHAL HITS] and [IGNORES COVER].",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]

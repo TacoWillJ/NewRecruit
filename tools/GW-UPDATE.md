@@ -52,3 +52,10 @@ Run everything from the repo root. Every script is a dry run unless you pass `--
 - Every changed catalogue needs `revision` +1 (the scripts do this).
 - Confirm every `*.json` parses, commit, push, then `bash tools/publish-release.sh release.json` (plain ASCII only).
 - New Recruit reads the latest GitHub release, not main.
+
+## Legends of codex-out factions (2026-12-26)
+GW updates a faction's Legends datasheets when its 11e codex lands; BSData may lag. After a sync, for each codex-out faction:
+- `node tools/sync-legends-weapons.js [--fac SM,AC,ORK] [--write]`: weapon profiles inside [Legends] entries → GW's 11e Legends values (Wahapedia). Edit its FILES list when a new faction's codex lands. The SM Termite drill is skipped (Wahapedia drops Anti-Vehicle 3+, the AdM drill keeps it: check the app).
+- `node tools/sync-legends-abilities.js [--write]`: ability text → GW's 11e wording, missing GW abilities added, RENAME list for replaced ones.
+- `node tools/fix-rapier-carrier.js [--write]`: Rapier Carrier [Legends] (Heresy Legends library) on its 11e profile.
+Factions whose codex is NOT out keep BSData's Legends (e.g. Aeldari twin shuriken AP -3 on Firestorm/Warp Hunter/Cloud Dancers is still to check in the app).

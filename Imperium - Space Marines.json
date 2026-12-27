@@ -7,7 +7,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 19031,
+    "revision": 19033,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -35040,7 +35040,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this unit ends a Charge move, until the end of the turn, melee weapons equipped by models in this unit have the [LETHAL HITS] ability.",
+                "$text": "If this unit made a charge move this turn, this unit’s melee attacks have [LETHAL HITS].",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -35096,7 +35096,7 @@
                 "characteristics": [
                   {
                     "name": "Description",
-                    "$text": "Each time this unit ends a Charge move, until the end of the turn, melee weapons equipped by models in this unit have the [LETHAL HITS] ability.",
+                    "$text": "If this unit made a charge move this turn, this unit’s melee attacks have [LETHAL HITS].",
                     "typeId": "9b8f-694b-e5e-b573"
                   }
                 ]
@@ -35234,7 +35234,7 @@
                           },
                           {
                             "name": "AP",
-                            "$text": "-1",
+                            "$text": "-2",
                             "typeId": "41a0-1301-112a-e2f2"
                           },
                           {
@@ -35334,7 +35334,7 @@
                             "characteristics": [
                               {
                                 "name": "Description",
-                                "$text": "The bearer has a 4+ invulnerable save",
+                                "$text": "This model has a 4+ InSv.",
                                 "typeId": "9b8f-694b-e5e-b573"
                               }
                             ]
@@ -35581,7 +35581,7 @@
                             "characteristics": [
                               {
                                 "name": "Description",
-                                "$text": "The bearer has a 4+ invulnerable save",
+                                "$text": "This model has a 4+ InSv.",
                                 "typeId": "9b8f-694b-e5e-b573"
                               }
                             ]
@@ -44082,7 +44082,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Melee weapons equipped by models in this unit have the [SUSTAINED HITS 2] ability when targeting Monster, Vehicle or Fortification units",
+                "$text": "This unit’s melee attacks that target a ^^**MONSTER**^^/^^**VEHICLE**^^/^^**FORTIFICATION**^^ unit have [SUSTAINED HITS 2].",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -44278,7 +44278,7 @@
                         ],
                         "profiles": [
                           {
-                            "name": "Centurion Assault Launchers",
+                            "name": "Centurion Assault Launcher",
                             "id": "8f13-1a35-b240-3db9",
                             "hidden": false,
                             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -44286,7 +44286,7 @@
                             "characteristics": [
                               {
                                 "name": "Description",
-                                "$text": "The bearer has the Grenades keyword.",
+                                "$text": "The bearer has the ^^**EXPLOSIVES**^^ keyword.",
                                 "typeId": "9b8f-694b-e5e-b573"
                               }
                             ]
@@ -44568,7 +44568,7 @@
                         ],
                         "profiles": [
                           {
-                            "name": "Centurion Assault Launchers",
+                            "name": "Centurion Assault Launcher",
                             "id": "8dda-803-a7c9-c538",
                             "hidden": false,
                             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -44576,7 +44576,7 @@
                             "characteristics": [
                               {
                                 "name": "Description",
-                                "$text": "The bearer has the Grenades keyword.",
+                                "$text": "The bearer has the ^^**EXPLOSIVES**^^ keyword.",
                                 "typeId": "9b8f-694b-e5e-b573"
                               }
                             ]
@@ -45150,7 +45150,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a model in this unit makes a ranged attack, re-roll a Hit roll of 1. If the target of that attack is an enemy unit within range of an objective marker, you can re-roll the Hit roll instead.",
+                "$text": "▪ This unit’s ranged attacks can re-roll hit rolls of 1.\n▪ Or:This unit’s ranged attacks that target an enemy unit within range of an objective can re-roll **hit rolls**.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -47422,7 +47422,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While a friendly Adeptus Astartes Infantry unit is within 6\" of this model, each time a model in that unit makes an attack, re-roll a Hit roll of 1.",
+                "$text": "While a friendly Adeptus Astartes Infantry unit is within 6\" of this model, that unit’s attacks can re-roll hit rolls of 1.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -59538,7 +59538,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When this unit arrives from Strategic Reserves, it can be set up within your opponent’s deployment zone (all other restrictions still apply).",
+                "$text": "When this unit makes an ingress move, it can be set up within your opponent’s deployment zone.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -59842,7 +59842,7 @@
                           },
                           {
                             "name": "AP",
-                            "$text": "0",
+                            "$text": "-1",
                             "typeId": "41a0-1301-112a-e2f2"
                           },
                           {
@@ -75712,7 +75712,7 @@
             ]
           },
           {
-            "name": "Pinning Bombardment",
+            "name": "Punishing Bombardment",
             "id": "d421-3784-532e-2834",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -75720,7 +75720,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, after this model has shot, if one or more of those attacks made with its Whirlwind vengeance launcher scored a hit against an enemy Infantry unit, that unit must take a Battle-shock test.",
+                "$text": "In your Shooting phase, when this unit has shot, select one enemy ^^**INFANTRY**^^ unit hit by Whirlwind Vengeance Launcher attacks. That enemy unit makes a battle-shock roll.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -75892,7 +75892,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "D6+3",
+                        "$text": "6",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
                       {
@@ -75917,7 +75917,7 @@
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Blast, Indirect Fire",
+                        "$text": "Indirect Fire, Blast 2",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
@@ -76387,7 +76387,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this model makes a ranged attack that targets an Infantry unit, improve the Armour Penetration characteristic of that attack by 1.",
+                "$text": "This unit’s ranged attacks that target an ^^**INFANTRY**^^ unit have +1 **AP**.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -77254,7 +77254,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a ranged attack made by this model is allocated to a Monster or Vehicle model, you can re‑roll the Damage roll",
+                "$text": "This unit’s ranged attacks that target a ^^**MONSTER**^^/^^**VEHICLE**^^ unit can re-roll damage rolls.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -77430,7 +77430,7 @@
                       },
                       {
                         "name": "D",
-                        "$text": "D6+1",
+                        "$text": "D3+3",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
@@ -77535,7 +77535,7 @@
                               },
                               {
                                 "name": "D",
-                                "$text": "D6+1",
+                                "$text": "D3+3",
                                 "typeId": "a354-c1c8-a745-f9e3"
                               },
                               {
@@ -80351,7 +80351,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When making ranged attacks with its demolisher cannon, this model can target enemy units within Engagement Range of it (provided no other friendly units are also within Engagement Range of that enemy unit). In addition, when making ranged attacks, this model does not suffer the penalty to its Hit rolls for being within Engagement Range of one or more enemy units.",
+                "$text": "In your Shooting phase, when this unit is **selected to shoot** using **close-quarters shooting**:\n\n▪ This unit’s attacks that target a unit **engaged** with this unit can ignore modifiers to:\n\n▪ **BS**.\n▪ **Hit rolls**.\n\n▪ For each of this unit’s [Blast] weapons, you can choose for that weapon to not have ^^**[BLAST]**^^:\n\n▪ If you do, that weapon can only target an enemy unit that is not **engaged** with another friendly unit.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -80525,7 +80525,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "D6+3",
+                        "$text": "D3+3",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
                       {
@@ -80545,12 +80545,12 @@
                       },
                       {
                         "name": "D",
-                        "$text": "D6",
+                        "$text": "4",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Blast",
+                        "$text": "Blast 1",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
@@ -86239,7 +86239,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, after this model has  shot, select one enemy unit it scored one or more hits against this phase. Until the end of the phase, each time a friendly model that disembarked from this Transport this turn makes an attack that targets that enemy unit, you can re-roll the Wound roll.",
+                "$text": "In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. Attacks that target that unit made by friendly ^^**ADEPTUS ASTARTES**^^ units that Disembarked from this ^^**TRANSPORT**^^ this turn can re-roll wound rolls.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -89024,7 +89024,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this model makes a ranged attack that targets a unit that can Fly, add 1 to the Hit roll",
+                "$text": "This unit’s ranged attacks that target a ^^**FLY**^^ unit have +1 to hit rolls.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -89843,7 +89843,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this model makes a ranged attack that targets a unit that cannot Fly, add 1 to the Hit roll.",
+                "$text": "This unit’s ranged attacks that target a non-^^**FLY**^^ unit have +1 to hit rolls.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -90084,7 +90084,7 @@
                           },
                           {
                             "name": "D",
-                            "$text": "D3",
+                            "$text": "2",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
@@ -90608,7 +90608,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time an attack is allocated to this model, subtract 1 from the Damage characteristic of that attack.",
+                "$text": "Attacks that target this unit have -1 **D**.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -90951,7 +90951,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D3",
+                            "$text": "3",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -90961,7 +90961,7 @@
                           },
                           {
                             "name": "S",
-                            "$text": "7",
+                            "$text": "9",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
@@ -90976,7 +90976,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Blast, Twin-linked",
+                            "$text": "Heavy, Blast 1, Twin-linked",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -90995,7 +90995,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D3",
+                            "$text": "3",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -91005,7 +91005,7 @@
                           },
                           {
                             "name": "S",
-                            "$text": "8",
+                            "$text": "10",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
@@ -91020,7 +91020,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Blast, Hazardous, Twin-linked",
+                            "$text": "Heavy, Twin-linked, Blast 1, Hazardous",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -91302,7 +91302,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While an enemy unit is only within Engagement Range of one or more Fortifications from your army:\n■ That unit can still be selected as the target of ranged attacks, but each time such an attack is made, unless it is made with a Pistol, subtract 1 from the Hit roll.\n■ Models in that unit do not need to take Desperate Escape tests due to Falling Back while Battle-shocked, except for those that will move over enemy models when doing so.",
+                "$text": "While an enemy unit is engaged with only ^^**FORTIFICATION**^^ units:\n\n▪ That enemy unit can be selected as a target of ranged attacks.\n▪ When shooting that enemy unit, those ranged attacks have -1 to hit rolls (excluding [CLOSE-QUARTERS] attacks).\n▪ When that enemy unit is selected to make a fall-back move, if that enemy unit is not battle-shocked, hazard rolls made for that enemy unit are automatically passed.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -91316,7 +91316,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time a ranged attack is allocated to a model, if that model is not fully visible to every model in the attacking unit because of this Fortification, that model has the Benefit of Cover against that attack.",
+                "$text": "When an attack targets a unit that is not fully visible to the attacking model because of this unit, the target has the benefit of cover against that attack.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -91371,7 +91371,7 @@
                   },
                   {
                     "name": "A",
-                    "$text": "2d6+2",
+                    "$text": "7",
                     "typeId": "3bb-c35f-f54-fb08"
                   },
                   {
@@ -91386,7 +91386,7 @@
                   },
                   {
                     "name": "AP",
-                    "$text": "0",
+                    "$text": "-1",
                     "typeId": "9ead-8a10-520-de15"
                   },
                   {
@@ -91396,7 +91396,7 @@
                   },
                   {
                     "name": "Keywords",
-                    "$text": "Blast",
+                    "$text": "Blast 1",
                     "typeId": "7f1b-8591-2fcf-d01c"
                   }
                 ]
@@ -91435,7 +91435,7 @@
                   },
                   {
                     "name": "D",
-                    "$text": "D6+1",
+                    "$text": "D3+3",
                     "typeId": "a354-c1c8-a745-f9e3"
                   },
                   {
@@ -91533,13 +91533,13 @@
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Defensive Array, Sustained Hits 1, Twin-linked",
+                        "$text": "Sustained Hits 1, Rapid Fire 2, Twin-linked",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
                   },
                   {
-                    "name": "Defensive Array",
+                    "name": "Defensive Array (Once per phase, per unit)",
                     "id": "5135-64df-1bca-487a",
                     "hidden": false,
                     "typeId": "9cc3-6d83-4dd3-9b64",
@@ -91547,7 +91547,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "You can target this Fortification with the Fire Overwatch Strategem for 0CP, and can do so even if you have already targeted another unit with that Stratagem this turn. This Fortification can only be targeted with that Stratagem once per turn.",
+                        "$text": "You can target this unit with the Fire Overwatch **stratagem** regardless of any other uses of that **stratagem** this phase. If you do, that use is -1 CP.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -91598,7 +91598,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "2D6",
+                        "$text": "6",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
                       {
@@ -91623,13 +91623,13 @@
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Defensive Array, Ignores Cover, Torrent, Twin-linked",
+                        "$text": "Twin-linked, Torrent, Blast 2",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
                   },
                   {
-                    "name": "Defensive Array",
+                    "name": "Defensive Array (Once per phase, per unit)",
                     "id": "3bbb-1703-fefa-e577",
                     "hidden": false,
                     "typeId": "9cc3-6d83-4dd3-9b64",
@@ -91637,7 +91637,7 @@
                     "characteristics": [
                       {
                         "name": "Description",
-                        "$text": "You can target this Fortification with the Fire Overwatch Strategem for 0CP, and can do so even if you have already targeted another unit with that Stratagem this turn. This Fortification can only be targeted with that Stratagem once per turn.",
+                        "$text": "You can target this unit with the Fire Overwatch **stratagem** regardless of any other uses of that **stratagem** this phase. If you do, that use is -1 CP.",
                         "typeId": "9b8f-694b-e5e-b573"
                       }
                     ]
@@ -123683,7 +123683,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While a friendly Adeptus Astartes Infantry unit is within 6\" of this model, each time a model in that unit makes an attack, re-roll a Hit roll of 1.",
+                "$text": "While a friendly Adeptus Astartes Infantry unit is within 6\" of this unit, this unit’s attacks can re-roll hit rolls of 1.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -124631,7 +124631,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "At the end of your Command phase, this model regains 1 lost wound.",
+                "$text": "In your Command phase, this unit heals 1 wound.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -124708,7 +124708,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "While a friendly Adeptus Astartes unit is within 6\" of the bearer, each time you target that unit with a Stratagem, roll one D6: on a 5+, you gain 1CP",
+                "$text": "While a friendly ^^**ADEPTUS ASTARTES**^^ unit is within 6\" of this unit, each time you target that unit with a stratagem roll 1D6:\n\n▪ On a 5+, you gain 1 CP.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -125471,6 +125471,20 @@
                 "name": "Description",
                 "$text": "5+",
                 "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "Rites of Battle",
+            "id": "nflb-lgab-c8e1-69a5-1121-6f79-1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "Once per battle round, one unit from your army with this ability can use it when it is targeted with a stratagem. If it does, reduce the cost of that **stratagem** by 1 CP."
               }
             ]
           }
@@ -127772,7 +127786,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "In your Shooting phase, after this model has  shot, select one enemy unit it scored one or more hits against this phase. Until the end of the phase, each time a friendly model that disembarked from this Transport this turn makes an attack that targets that enemy unit, you can re-roll the Wound roll.",
+                "$text": "In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. Attacks that target that unit made by friendly ^^**ADEPTUS ASTARTES**^^ units that Disembarked from this ^^**TRANSPORT**^^ this turn can re-roll wound rolls.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]

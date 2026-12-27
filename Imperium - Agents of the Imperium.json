@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 20006,
+    "revision": 20008,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -47780,6 +47780,20 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "CASSIUS",
+            "id": "nflb-lgab-88af-6e47-7162-b1be-1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "typeId": "9b8f-694b-e5e-b573",
+                "$text": "Your army cannot contain both Chaplain Cassius and ^^**KILL TEAM CASSIUS**^^."
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -49922,7 +49936,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "4",
+                        "$text": "2",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
                       {
@@ -49947,7 +49961,8 @@
                       },
                       {
                         "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c"
+                        "typeId": "7f1b-8591-2fcf-d01c",
+                        "$text": "Twin-linked"
                       }
                     ]
                   }

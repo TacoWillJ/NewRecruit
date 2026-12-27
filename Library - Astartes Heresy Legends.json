@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": true,
-    "revision": 4005,
+    "revision": 4008,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "categoryEntries": [
@@ -1708,7 +1708,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "When making ranged attacks, this model can target enemy units within Engagement Range of it with Blast weapons (provided no other friendly units are also within Engagement Range of that enemy unit). In addition, when making ranged attacks, this model does not suffer the penalty to its Hit rolls for being within Engagement Range of one or more enemy units.",
+                "$text": "In your Shooting phase, when this unit is selected to shoot using close-quarters shooting:\n\n▪ This unit’s attacks that target a unit engaged with this unit can ignore modifiers to:\n\n▪ **BS**.\n▪ Hit rolls.\n\n▪ For each of this unit’s [Blast] weapons, you can choose for that weapon to not have [Blast]:\n\n▪ If you do, that weapon can only target an enemy unit that is not engaged with another friendly unit.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -2381,17 +2381,17 @@
                           },
                           {
                             "name": "AP",
-                            "$text": "-4",
+                            "$text": "-3",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
                             "name": "D",
-                            "$text": "D6",
+                            "$text": "D3+2",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Melta 2",
+                            "$text": "Melta 3",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -2595,12 +2595,12 @@
                           },
                           {
                             "name": "S",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "0",
+                            "$text": "-1",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
@@ -2610,7 +2610,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Twin-linked",
+                            "$text": "Twin-linked, Rapid Fire 1",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -12886,7 +12886,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this model shoots in your Shooting phase, provided it Remained Stationary this turn, all [HEAVY] weapons equipped by models in this unit have the [LETHAL HITS] ability.",
+                "$text": "In a turn this unit remained stationary, ranged attacks that have [HEAVY] also have [LETHAL HITS].",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -12948,7 +12948,7 @@
                       },
                       {
                         "name": "A",
-                        "$text": "2",
+                        "$text": "1",
                         "typeId": "3bb-c35f-f54-fb08"
                       },
                       {
@@ -12958,12 +12958,12 @@
                       },
                       {
                         "name": "S",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
                         "name": "AP",
-                        "$text": "0",
+                        "$text": "-1",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
@@ -12973,14 +12973,15 @@
                       },
                       {
                         "name": "Keywords",
-                        "typeId": "7f1b-8591-2fcf-d01c"
+                        "typeId": "7f1b-8591-2fcf-d01c",
+                        "$text": "Rapid Fire 1"
                       }
                     ]
                   }
                 ]
               },
               {
-                "name": "Close combat weapon",
+                "name": "Armoured hull",
                 "id": "b87b-8c71-97f6-11c8",
                 "hidden": false,
                 "import": true,
@@ -13016,7 +13017,7 @@
                 ],
                 "profiles": [
                   {
-                    "name": "Close combat weapon",
+                    "name": "Armoured hull",
                     "id": "5c17-85c7-9350-32e5",
                     "hidden": false,
                     "typeId": "8a40-4aaa-c780-9046",
@@ -13054,7 +13055,8 @@
                       },
                       {
                         "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e"
+                        "typeId": "893f-9000-ccf7-648e",
+                        "$text": ""
                       }
                     ]
                   }
@@ -13150,7 +13152,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D6",
+                            "$text": "3",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -13175,7 +13177,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Anti-Vehicle 2+, Blast, Heavy",
+                            "$text": "Anti-Vehicle 2+, Blast 2, Heavy",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -13218,12 +13220,12 @@
                         "characteristics": [
                           {
                             "name": "Range",
-                            "$text": "36\"",
+                            "$text": "72\"",
                             "typeId": "9896-9419-16a1-92fc"
                           },
                           {
                             "name": "A",
-                            "$text": "3",
+                            "$text": "2",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -13238,12 +13240,12 @@
                           },
                           {
                             "name": "AP",
-                            "$text": "-4",
+                            "$text": "-3",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
                             "name": "D",
-                            "$text": "D6+1",
+                            "$text": "D6+3",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
@@ -13335,7 +13337,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Heavy, Twin-linked, Sustained Hits 1",
+                            "$text": "Heavy, Rapid Fire 2, Sustained Hits 1, Twin-linked",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -13451,7 +13453,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D6+4",
+                            "$text": "D3+6",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -13476,7 +13478,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Blast, Heavy, Indirect Fire",
+                            "$text": "Blast 1, Heavy, Indirect Fire",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -14602,7 +14604,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "This model must start the battle in Reserves, but neither it nor any units embarked within it are counted towards any limits placed on the maximum number of Reserves units you can start the battle with. This model can be set up in the Reinforcements step of your first, second or third Movement phase, regardless of any mission rules. Any units embarked within this model can disembark after it has been set up on the battlefield, and if they do they must be set up more than 9\" away from all enemy models.",
+                "$text": "▪ This unit must start the battle in strategic reserves.\n▪ In your first Movement phase, this unit can make an ingress move.\n▪ When this unit is set up, all units embarked within this unit must make a disembark/assault disembark move, and those units must be set up more than 8\" away from all enemy units.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -14802,12 +14804,12 @@
                       },
                       {
                         "name": "AP",
-                        "$text": "-4",
+                        "$text": "-3",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
                         "name": "D",
-                        "$text": "D6",
+                        "$text": "D3+2",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
@@ -17180,7 +17182,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this model makes an attack that targets a VEHICLE, improve the Strength and Damage characteristic of that attack by 1 (if that attack targets a FORTIFICATION unit, improve the Strength and Damage characteristics of that attack by 2 instead).",
+                "$text": "This unit’s ranged attacks that:\n\n▪ Target a ^^**VEHICLE**^^ unit have +1 **S** and **D**.\n▪ Target a ^^**FORTIFICATION**^^ unit have +2 **S** and **D**.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -17301,12 +17303,12 @@
                       },
                       {
                         "name": "D",
-                        "$text": "D6",
+                        "$text": "D3+3",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Blast",
+                        "$text": "Blast 1",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
@@ -17688,7 +17690,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this unit shoots its Cerberus neutron pulse array in your Shooting phase, provided it Remained Stationary this turn, that weapon has the [LETHAL HITS] ability.",
+                "$text": "In a turn this unit remained stationary, this unit’s Cerberus Neutron Pulse Array ranged attacks have [LETHAL HITS].",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -17796,12 +17798,12 @@
                       },
                       {
                         "name": "AP",
-                        "$text": "-4",
+                        "$text": "-3",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
                         "name": "D",
-                        "$text": "D6+3",
+                        "$text": "D3+6",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
@@ -20306,7 +20308,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time this model makes a ranged attack with its twin Falchion volcano cannon that targets a MONSTER or VEHICLE unit, that attack has the [DEVASTATING WOUNDS] ability.",
+                "$text": "This unit’s Twin Falchion Volcano Cannon ranged attacks that target a ^^**MONSTER**^^/^^**VEHICLE**^^ unit have [DEVASTATING WOUNDS].",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -20421,7 +20423,7 @@
                       },
                       {
                         "name": "AP",
-                        "$text": "-5",
+                        "$text": "-4",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
@@ -20431,7 +20433,7 @@
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Blast, Twin-linked",
+                        "$text": "Blast 1, Twin-linked",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
@@ -20698,7 +20700,7 @@
                               },
                               {
                                 "name": "D",
-                                "$text": "D6+1",
+                                "$text": "D3+3",
                                 "typeId": "a354-c1c8-a745-f9e3"
                               },
                               {
@@ -20772,12 +20774,12 @@
                             "characteristics": [
                               {
                                 "name": "Range",
-                                "$text": "36\"",
+                                "$text": "72\"",
                                 "typeId": "9896-9419-16a1-92fc"
                               },
                               {
                                 "name": "A",
-                                "$text": "3",
+                                "$text": "2",
                                 "typeId": "3bb-c35f-f54-fb08"
                               },
                               {
@@ -20792,12 +20794,12 @@
                               },
                               {
                                 "name": "AP",
-                                "$text": "-4",
+                                "$text": "-3",
                                 "typeId": "9ead-8a10-520-de15"
                               },
                               {
                                 "name": "D",
-                                "$text": "D6+1",
+                                "$text": "D6+3",
                                 "typeId": "a354-c1c8-a745-f9e3"
                               },
                               {
@@ -21022,7 +21024,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Once per battle round, when an attack is allocated to this model, you can change the Damage characteristic of that attack to 0.",
+                "$text": "Attacks allocated to this unit have -1 **D**.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -21147,22 +21149,22 @@
                       },
                       {
                         "name": "S",
-                        "$text": "9",
+                        "$text": "10",
                         "typeId": "2229-f494-25db-c5d3"
                       },
                       {
                         "name": "AP",
-                        "$text": "-4",
+                        "$text": "-3",
                         "typeId": "9ead-8a10-520-de15"
                       },
                       {
                         "name": "D",
-                        "$text": "D6",
+                        "$text": "D3+2",
                         "typeId": "a354-c1c8-a745-f9e3"
                       },
                       {
                         "name": "Keywords",
-                        "$text": "Melta 2",
+                        "$text": "Melta 3",
                         "typeId": "7f1b-8591-2fcf-d01c"
                       }
                     ]
@@ -22436,7 +22438,7 @@
             ]
           },
           {
-            "name": "Sentinel Protocols",
+            "name": "Sentinel Protocols (Once per phase, per unit)",
             "id": "2de0-4b8c-56c2-e909",
             "hidden": false,
             "typeId": "9cc3-6d83-4dd3-9b64",
@@ -22444,7 +22446,7 @@
             "characteristics": [
               {
                 "name": "Description",
-                "$text": "Each time you select this unit for the Fire Overwatch Stratagem, hits are scored on unmodified Hit rolls of 4+ when resolving that Stratagem.",
+                "$text": "When you target this unit with the Fire Overwatch **stratagem**, this unit’s snap shooting attacks hit on unmodified hit rolls of 4+ until that **stratagem** is resolved.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
