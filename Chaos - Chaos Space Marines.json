@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 26017,
+    "revision": 26018,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -3967,7 +3967,7 @@
         ]
       },
       {
-        "name": "Leviathan Dreadnought [Legends]",
+        "name": "Leviathan Dreadnought [NFLB]",
         "id": "7f8a-fc51-11c1-b45e",
         "collective": false,
         "hidden": false,
@@ -4537,7 +4537,7 @@
         ]
       },
       {
-        "name": "Land Raider Proteus [Legends]",
+        "name": "Land Raider Proteus [NFLB]",
         "id": "880d-2585-e32c-69c9",
         "collective": false,
         "hidden": false,
@@ -4822,7 +4822,7 @@
         ]
       },
       {
-        "name": "Land Raider Achilles [Legends]",
+        "name": "Land Raider Achilles [NFLB]",
         "id": "c04b-351c-91b6-250f",
         "collective": false,
         "hidden": false,
@@ -6247,7 +6247,7 @@
         ]
       },
       {
-        "name": "Whirlwind Scorpius [Legends]",
+        "name": "Whirlwind Scorpius [NFLB]",
         "id": "ae3c-cb36-e40b-ae15",
         "collective": false,
         "hidden": false,
@@ -6817,7 +6817,7 @@
         ]
       },
       {
-        "name": "Xiphon Interceptor [Legends]",
+        "name": "Xiphon Interceptor [NFLB]",
         "id": "2bfd-af9d-237-fccd",
         "collective": false,
         "hidden": false,
@@ -7102,7 +7102,7 @@
         ]
       },
       {
-        "name": "Storm Eagle Gunship [Legends]",
+        "name": "Storm Eagle Gunship [NFLB]",
         "id": "5a7d-3c49-87f-7a49",
         "collective": false,
         "hidden": false,
@@ -7387,7 +7387,7 @@
         ]
       },
       {
-        "name": "Fire Raptor Gunship [Legends]",
+        "name": "Fire Raptor Gunship [NFLB]",
         "id": "f575-6924-86cd-8634",
         "collective": false,
         "hidden": false,
@@ -8527,7 +8527,7 @@
         ]
       },
       {
-        "name": "Fellblade [Legends]",
+        "name": "Fellblade [NFLB]",
         "id": "8304-2a4b-1d7c-ddd3",
         "collective": false,
         "hidden": false,

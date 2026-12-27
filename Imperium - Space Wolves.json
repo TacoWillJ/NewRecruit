@@ -7,7 +7,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 14009,
+    "revision": 14011,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -904,7 +904,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Krom Dragongaze [Legends]",
+        "name": "Krom Dragongaze [NFLB]",
         "id": "67e8-1fd4-ceff-2375",
         "hidden": false,
         "import": true,
@@ -912,7 +912,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Harald Deathwolf [Legends]",
+        "name": "Harald Deathwolf [NFLB]",
         "id": "6c2c-f5a3-41d6-3b93",
         "hidden": false,
         "import": true,
@@ -920,7 +920,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Canis Wolfborn [Legends]",
+        "name": "Canis Wolfborn [NFLB]",
         "id": "5bd6-7d06-3210-f614",
         "hidden": false,
         "import": true,
@@ -928,7 +928,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Wolf Guard Battle Leader in Terminator Armour [Legends]",
+        "name": "Wolf Guard Battle Leader in Terminator Armour [NFLB]",
         "id": "a99b-7a34-a186-8320",
         "hidden": false,
         "import": true,
@@ -944,7 +944,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Wolf Guard Battle Leader on Thunderwolf [Legends]",
+        "name": "Wolf Guard Battle Leader on Thunderwolf [NFLB]",
         "id": "f673-43ae-9348-61fd",
         "hidden": false,
         "import": true,
@@ -968,7 +968,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Wolf Guard [Legends]",
+        "name": "Wolf Guard [NFLB]",
         "id": "c62b-1220-a7b0-5917",
         "hidden": false,
         "import": true,
@@ -976,7 +976,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Lukas the Trickster [Legends]",
+        "name": "Lukas the Trickster [NFLB]",
         "id": "ad91-10ab-6d45-ae4e",
         "hidden": false,
         "import": true,
@@ -992,7 +992,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Hounds of Morkai [Legends]",
+        "name": "Hounds of Morkai [NFLB]",
         "id": "5ee-f1ee-d24d-13ad",
         "hidden": false,
         "import": true,
@@ -1040,7 +1040,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Skyclaws [Legends]",
+        "name": "Skyclaws [NFLB]",
         "id": "915f-cecb-b52e-5fdb",
         "hidden": false,
         "import": true,
@@ -1048,7 +1048,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Long Fangs [Legends]",
+        "name": "Long Fangs [NFLB]",
         "id": "257a-e93f-b9f1-989a",
         "hidden": false,
         "import": true,
@@ -1056,7 +1056,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Stormfang Gunship [Legends]",
+        "name": "Stormfang Gunship [NFLB]",
         "id": "9a97-a630-1fc6-bccd",
         "hidden": false,
         "import": true,
@@ -1064,7 +1064,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Stormwolf [Legends]",
+        "name": "Stormwolf [NFLB]",
         "id": "891a-8f91-4e3-ceff",
         "hidden": false,
         "import": true,
@@ -1104,7 +1104,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Cyberwolf [Legends]",
+        "name": "Cyberwolf [NFLB]",
         "id": "3f15-36d4-1194-be99",
         "hidden": false,
         "import": true,
@@ -5378,7 +5378,7 @@
         ]
       },
       {
-        "name": "Krom Dragongaze [Legends]",
+        "name": "Krom Dragongaze [NFLB]",
         "id": "af71-2b1b-2eee-d2be",
         "hidden": false,
         "import": true,
@@ -5553,26 +5553,7 @@
             "type": "rule"
           }
         ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "7c83-67fe-593c-19d6",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          }
-        ],
+        "modifiers": [],
         "profiles": [
           {
             "name": "Leader",
@@ -5602,7 +5583,7 @@
               },
               {
                 "name": "T",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "d29d-cf75-fc2d-34a4"
               },
               {
@@ -5661,6 +5642,20 @@
               {
                 "name": "Description",
                 "$text": "In your Shooting phase, you can select one enemy INFANTRY unit within 12\" of and visible to this model. That enemy unit must take a Battle-shock test.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-krom-dragongaze-1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Krom Dragongaze from 11th edition Legends. Until GW brings it back, NFLB keeps it: T5 like every 11e power-armoured Marine, weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 65 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -5768,7 +5763,7 @@
         ]
       },
       {
-        "name": "Harald Deathwolf [Legends]",
+        "name": "Harald Deathwolf [NFLB]",
         "id": "7d72-63bf-a5f2-bb6c",
         "hidden": false,
         "import": true,
@@ -5925,26 +5920,7 @@
             "type": "rule"
           }
         ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "80a6-1f26-7e95-04ab",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          }
-        ],
+        "modifiers": [],
         "profiles": [
           {
             "name": "Leader",
@@ -6036,6 +6012,20 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-harald-deathwolf-1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Harald Deathwolf from 11th edition Legends. Until GW brings it back, NFLB keeps it: weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 85 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -6103,7 +6093,8 @@
                   },
                   {
                     "name": "Keywords",
-                    "typeId": "893f-9000-ccf7-648e"
+                    "typeId": "893f-9000-ccf7-648e",
+                    "$text": ""
                   }
                 ]
               }
@@ -6300,7 +6291,7 @@
         ]
       },
       {
-        "name": "Canis Wolfborn [Legends]",
+        "name": "Canis Wolfborn [NFLB]",
         "id": "d63f-bf2c-d38b-58c0",
         "hidden": false,
         "import": true,
@@ -6436,26 +6427,7 @@
             "type": "rule"
           }
         ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "6170-26a6-721c-4e9e",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          }
-        ],
+        "modifiers": [],
         "profiles": [
           {
             "name": "Leader",
@@ -6547,6 +6519,20 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-canis-wolfborn-1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Canis Wolfborn from 11th edition Legends. Until GW brings it back, NFLB keeps it: weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 75 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -6608,12 +6594,12 @@
                   },
                   {
                     "name": "S",
-                    "$text": "4",
+                    "$text": "5",
                     "typeId": "2229-f494-25db-c5d3"
                   },
                   {
                     "name": "AP",
-                    "$text": "0",
+                    "$text": "-1",
                     "typeId": "9ead-8a10-520-de15"
                   },
                   {
@@ -6623,7 +6609,7 @@
                   },
                   {
                     "name": "Keywords",
-                    "$text": "Pistol",
+                    "$text": "Close-Quarters",
                     "typeId": "7f1b-8591-2fcf-d01c"
                   }
                 ]
@@ -6731,7 +6717,7 @@
         ]
       },
       {
-        "name": "Wolf Guard Battle Leader in Terminator Armour [Legends]",
+        "name": "Wolf Guard Battle Leader in Terminator Armour [NFLB]",
         "id": "bcab-c09a-6584-3b26",
         "hidden": false,
         "import": true,
@@ -7125,26 +7111,7 @@
             ]
           }
         ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "4e07-f1af-33c4-40b5",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          }
-        ],
+        "modifiers": [],
         "profiles": [
           {
             "name": "Wolf Guard Battle Leader in Terminator Armour",
@@ -7160,7 +7127,7 @@
               },
               {
                 "name": "T",
-                "$text": "5",
+                "$text": "6",
                 "typeId": "d29d-cf75-fc2d-34a4"
               },
               {
@@ -7238,6 +7205,20 @@
               {
                 "name": "Description",
                 "$text": "While this model is attached to a unit that contains another CHARACTER model, all CHARACTER models in that unit have the Feel No Pain 4+ ability.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-wolf-guard-battle-leader-in-terminator-armour-13",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Wolf Guard Battle Leader in Terminator Armour from 11th edition Legends. Until GW brings it back, NFLB keeps it: T6 like every 11e Terminator, weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 75 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -7344,67 +7325,144 @@
                   },
                   {
                     "name": "Storm bolter",
-                    "id": "3132-81d1-8729-910e",
-                    "hidden": false,
+                    "id": "nflb-wolf-guard-battle-leader-in-terminator-armour-1",
+                    "collective": false,
+                    "comment": "BS 2+",
                     "import": true,
-                    "targetId": "5db8-b814-2e30-9d9c",
-                    "type": "selectionEntry",
-                    "selectionEntryGroups": [
+                    "type": "upgrade",
+                    "categoryLinks": [
                       {
-                        "name": "Weapon Upgrades",
-                        "id": "5b36-7e02-d4e6-2308",
-                        "flatten": true,
+                        "name": "Ranged Weapon",
+                        "id": "nflb-wolf-guard-battle-leader-in-terminator-armour-2",
                         "hidden": false,
-                        "entryLinks": [
+                        "primary": false,
+                        "targetId": "eeda-8544-a2f3-3fab"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Rapid Fire",
+                        "id": "nflb-wolf-guard-battle-leader-in-terminator-armour-3",
+                        "hidden": false,
+                        "targetId": "c5c8-8b58-b8b6-7786",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Storm bolter",
+                        "id": "nflb-wolf-guard-battle-leader-in-terminator-armour-4",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
                           {
-                            "name": "Weapon Modifications",
-                            "id": "c978-271a-6c62-171c",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "f9da-852a-d7f0-92e9",
-                            "type": "selectionEntryGroup"
+                            "name": "Range",
+                            "$text": "24\"",
+                            "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "name": "Crusade Relic Upgrades",
-                            "id": "8f27-0e0c-b73f-7e3d",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "b678-4a99-210e-931f",
-                            "type": "selectionEntryGroup"
+                            "name": "A",
+                            "$text": "2",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "2+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Rapid Fire 2",
+                            "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
                       }
-                    ]
+                    ],
+                    "hidden": false
                   },
                   {
                     "name": "Thunder hammer",
-                    "id": "537-6613-9634-80f7",
+                    "id": "nflb-wolf-guard-battle-leader-in-terminator-armour-5",
+                    "comment": "A4 WS 3+",
                     "hidden": false,
                     "import": true,
-                    "targetId": "ad5b-c310-db86-a58c",
-                    "type": "selectionEntry",
-                    "selectionEntryGroups": [
+                    "type": "upgrade",
+                    "categoryLinks": [
                       {
-                        "name": "Weapon Upgrades",
-                        "id": "ba31-af1a-17da-e2ac",
-                        "flatten": true,
+                        "name": "Melee Weapon",
+                        "id": "nflb-wolf-guard-battle-leader-in-terminator-armour-6",
                         "hidden": false,
-                        "entryLinks": [
+                        "primary": false,
+                        "targetId": "ccdd-3987-11ed-90cd"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Devastating Wounds",
+                        "id": "nflb-wolf-guard-battle-leader-in-terminator-armour-7",
+                        "hidden": false,
+                        "targetId": "be1e-ac8e-1e2c-3528",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Thunder hammer",
+                        "id": "nflb-wolf-guard-battle-leader-in-terminator-armour-8",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
                           {
-                            "name": "Weapon Modifications",
-                            "id": "7734-7465-89d7-7410",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "f9da-852a-d7f0-92e9",
-                            "type": "selectionEntryGroup"
+                            "name": "Range",
+                            "$text": "Melee",
+                            "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "name": "Crusade Relic Upgrades",
-                            "id": "c0da-e367-a0fd-7ce6",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "b678-4a99-210e-931f",
-                            "type": "selectionEntryGroup"
+                            "name": "A",
+                            "$text": "4",
+                            "typeId": "2337-daa1-6682-b110"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "3+",
+                            "typeId": "95d1-95f-45b4-11d6"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "8",
+                            "typeId": "ab33-d393-96ce-ccba"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2",
+                            "typeId": "41a0-1301-112a-e2f2"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "3",
+                            "typeId": "3254-9fe6-d824-513e"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Devastating Wounds",
+                            "typeId": "893f-9000-ccf7-648e"
                           }
                         ]
                       }
@@ -7639,33 +7697,71 @@
                   },
                   {
                     "name": "Thunder hammer",
-                    "id": "e98f-18d4-9222-1b6c",
+                    "id": "nflb-wolf-guard-battle-leader-in-terminator-armour-9",
+                    "comment": "A4 WS 3+",
                     "hidden": false,
                     "import": true,
-                    "targetId": "ad5b-c310-db86-a58c",
-                    "type": "selectionEntry",
-                    "selectionEntryGroups": [
+                    "type": "upgrade",
+                    "categoryLinks": [
                       {
-                        "name": "Weapon Upgrades",
-                        "id": "e599-e3cb-5887-818f",
-                        "flatten": true,
+                        "name": "Melee Weapon",
+                        "id": "nflb-wolf-guard-battle-leader-in-terminator-armour-10",
                         "hidden": false,
-                        "entryLinks": [
+                        "primary": false,
+                        "targetId": "ccdd-3987-11ed-90cd"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Devastating Wounds",
+                        "id": "nflb-wolf-guard-battle-leader-in-terminator-armour-11",
+                        "hidden": false,
+                        "targetId": "be1e-ac8e-1e2c-3528",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Thunder hammer",
+                        "id": "nflb-wolf-guard-battle-leader-in-terminator-armour-12",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
                           {
-                            "name": "Weapon Modifications",
-                            "id": "7558-55ca-0660-1649",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "f9da-852a-d7f0-92e9",
-                            "type": "selectionEntryGroup"
+                            "name": "Range",
+                            "$text": "Melee",
+                            "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "name": "Crusade Relic Upgrades",
-                            "id": "1c9a-74fd-e093-608e",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "b678-4a99-210e-931f",
-                            "type": "selectionEntryGroup"
+                            "name": "A",
+                            "$text": "4",
+                            "typeId": "2337-daa1-6682-b110"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "3+",
+                            "typeId": "95d1-95f-45b4-11d6"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "8",
+                            "typeId": "ab33-d393-96ce-ccba"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2",
+                            "typeId": "41a0-1301-112a-e2f2"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "3",
+                            "typeId": "3254-9fe6-d824-513e"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Devastating Wounds",
+                            "typeId": "893f-9000-ccf7-648e"
                           }
                         ]
                       }
@@ -7934,7 +8030,8 @@
                               },
                               {
                                 "name": "Keywords",
-                                "typeId": "893f-9000-ccf7-648e"
+                                "typeId": "893f-9000-ccf7-648e",
+                                "$text": ""
                               }
                             ]
                           }
@@ -9318,7 +9415,7 @@
         ]
       },
       {
-        "name": "Wolf Guard Battle Leader on Thunderwolf [Legends]",
+        "name": "Wolf Guard Battle Leader on Thunderwolf [NFLB]",
         "id": "6ec-fcf9-ebb6-7c55",
         "hidden": false,
         "import": true,
@@ -9687,26 +9784,7 @@
             ]
           }
         ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "006a-8f0e-1947-41ca",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          }
-        ],
+        "modifiers": [],
         "profiles": [
           {
             "name": "Leader",
@@ -9784,6 +9862,20 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-wolf-guard-battle-leader-on-thunderwolf-25",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Wolf Guard Battle Leader on Thunderwolf from 11th edition Legends. Until GW brings it back, NFLB keeps it: weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 80 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -9855,67 +9947,185 @@
                 "entryLinks": [
                   {
                     "name": "Relic weapon",
-                    "id": "28-917a-5833-3b0d",
-                    "hidden": false,
+                    "id": "nflb-wolf-guard-battle-leader-on-thunderwolf-1",
                     "import": true,
-                    "targetId": "b0a7-e6a6-cb42-ea66",
-                    "type": "selectionEntry",
-                    "selectionEntryGroups": [
+                    "type": "upgrade",
+                    "categoryLinks": [
                       {
-                        "name": "Weapon Upgrades",
-                        "id": "365c-d768-ed12-fe75",
-                        "flatten": true,
+                        "name": "Melee Weapon",
+                        "id": "nflb-wolf-guard-battle-leader-on-thunderwolf-2",
                         "hidden": false,
-                        "entryLinks": [
+                        "primary": false,
+                        "targetId": "ccdd-3987-11ed-90cd"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Relic weapon",
+                        "id": "nflb-wolf-guard-battle-leader-on-thunderwolf-3",
+                        "comment": "A5",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
                           {
-                            "name": "Weapon Modifications",
-                            "id": "470b-5b05-e6e0-5d41",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "f9da-852a-d7f0-92e9",
-                            "type": "selectionEntryGroup"
+                            "name": "Range",
+                            "$text": "Melee",
+                            "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "name": "Crusade Relic Upgrades",
-                            "id": "2f99-faf8-01e8-ac5d",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "b678-4a99-210e-931f",
-                            "type": "selectionEntryGroup"
+                            "name": "A",
+                            "$text": "5",
+                            "typeId": "2337-daa1-6682-b110"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "2+",
+                            "typeId": "95d1-95f-45b4-11d6"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "6",
+                            "typeId": "ab33-d393-96ce-ccba"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2",
+                            "typeId": "41a0-1301-112a-e2f2"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "2",
+                            "typeId": "3254-9fe6-d824-513e"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "893f-9000-ccf7-648e",
+                            "$text": ""
                           }
                         ]
                       }
-                    ]
+                    ],
+                    "hidden": false
                   },
                   {
                     "name": "Plasma pistol",
-                    "id": "4d71-bc53-5083-83b3",
+                    "id": "nflb-wolf-guard-battle-leader-on-thunderwolf-4",
+                    "comment": "WS 2+",
                     "hidden": false,
                     "import": true,
-                    "targetId": "a756-da05-4afd-b0d0",
-                    "type": "selectionEntry",
-                    "selectionEntryGroups": [
+                    "type": "upgrade",
+                    "categoryLinks": [
                       {
-                        "name": "Weapon Upgrades",
-                        "id": "b5f2-2e78-2288-05a7",
-                        "flatten": true,
+                        "name": "Ranged Weapon",
+                        "id": "nflb-wolf-guard-battle-leader-on-thunderwolf-5",
                         "hidden": false,
-                        "entryLinks": [
+                        "primary": false,
+                        "targetId": "eeda-8544-a2f3-3fab"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Hazardous",
+                        "id": "nflb-wolf-guard-battle-leader-on-thunderwolf-6",
+                        "hidden": false,
+                        "targetId": "8367-374c-f87-c627",
+                        "type": "rule"
+                      },
+                      {
+                        "name": "Pistol",
+                        "id": "nflb-wolf-guard-battle-leader-on-thunderwolf-7",
+                        "hidden": false,
+                        "targetId": "8bf7-8812-923d-29e4",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "➤ Plasma pistol - supercharge",
+                        "id": "nflb-wolf-guard-battle-leader-on-thunderwolf-8",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
                           {
-                            "name": "Weapon Modifications",
-                            "id": "006c-8091-a584-1990",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "f9da-852a-d7f0-92e9",
-                            "type": "selectionEntryGroup"
+                            "name": "Range",
+                            "$text": "12\"",
+                            "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "name": "Crusade Relic Upgrades",
-                            "id": "ccce-5b43-14e1-d81f",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "b678-4a99-210e-931f",
-                            "type": "selectionEntryGroup"
+                            "name": "A",
+                            "$text": "1",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "2+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "8",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-3",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "2",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Close-Quarters, Hazardous",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "➤ Plasma pistol - standard",
+                        "id": "nflb-wolf-guard-battle-leader-on-thunderwolf-9",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "12\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "1",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "2+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "7",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Close-Quarters",
+                            "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
                       }
@@ -9957,33 +10167,71 @@
                   },
                   {
                     "name": "Thunder hammer",
-                    "id": "29d2-1ac8-c50e-ebaa",
+                    "id": "nflb-wolf-guard-battle-leader-on-thunderwolf-10",
+                    "comment": "A4 WS 3+",
                     "hidden": false,
                     "import": true,
-                    "targetId": "ad5b-c310-db86-a58c",
-                    "type": "selectionEntry",
-                    "selectionEntryGroups": [
+                    "type": "upgrade",
+                    "categoryLinks": [
                       {
-                        "name": "Weapon Upgrades",
-                        "id": "9123-d7cf-7e3f-cedb",
-                        "flatten": true,
+                        "name": "Melee Weapon",
+                        "id": "nflb-wolf-guard-battle-leader-on-thunderwolf-11",
                         "hidden": false,
-                        "entryLinks": [
+                        "primary": false,
+                        "targetId": "ccdd-3987-11ed-90cd"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Devastating Wounds",
+                        "id": "nflb-wolf-guard-battle-leader-on-thunderwolf-12",
+                        "hidden": false,
+                        "targetId": "be1e-ac8e-1e2c-3528",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Thunder hammer",
+                        "id": "nflb-wolf-guard-battle-leader-on-thunderwolf-13",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
                           {
-                            "name": "Weapon Modifications",
-                            "id": "c682-b2f3-244f-d678",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "f9da-852a-d7f0-92e9",
-                            "type": "selectionEntryGroup"
+                            "name": "Range",
+                            "$text": "Melee",
+                            "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "name": "Crusade Relic Upgrades",
-                            "id": "7038-e79e-709a-783f",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "b678-4a99-210e-931f",
-                            "type": "selectionEntryGroup"
+                            "name": "A",
+                            "$text": "4",
+                            "typeId": "2337-daa1-6682-b110"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "3+",
+                            "typeId": "95d1-95f-45b4-11d6"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "8",
+                            "typeId": "ab33-d393-96ce-ccba"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2",
+                            "typeId": "41a0-1301-112a-e2f2"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "3",
+                            "typeId": "3254-9fe6-d824-513e"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Devastating Wounds",
+                            "typeId": "893f-9000-ccf7-648e"
                           }
                         ]
                       }
@@ -10130,7 +10378,8 @@
                               },
                               {
                                 "name": "Keywords",
-                                "typeId": "893f-9000-ccf7-648e"
+                                "typeId": "893f-9000-ccf7-648e",
+                                "$text": ""
                               }
                             ]
                           }
@@ -10294,37 +10543,76 @@
                   },
                   {
                     "name": "Storm bolter",
-                    "id": "d0d7-859a-831f-af9e",
-                    "hidden": false,
+                    "id": "nflb-wolf-guard-battle-leader-on-thunderwolf-14",
+                    "collective": false,
+                    "comment": "BS 2+",
                     "import": true,
-                    "targetId": "5db8-b814-2e30-9d9c",
-                    "type": "selectionEntry",
-                    "selectionEntryGroups": [
+                    "type": "upgrade",
+                    "categoryLinks": [
                       {
-                        "name": "Weapon Upgrades",
-                        "id": "7646-34e9-ebdc-30f8",
-                        "flatten": true,
+                        "name": "Ranged Weapon",
+                        "id": "nflb-wolf-guard-battle-leader-on-thunderwolf-15",
                         "hidden": false,
-                        "entryLinks": [
+                        "primary": false,
+                        "targetId": "eeda-8544-a2f3-3fab"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Rapid Fire",
+                        "id": "nflb-wolf-guard-battle-leader-on-thunderwolf-16",
+                        "hidden": false,
+                        "targetId": "c5c8-8b58-b8b6-7786",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Storm bolter",
+                        "id": "nflb-wolf-guard-battle-leader-on-thunderwolf-17",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
                           {
-                            "name": "Weapon Modifications",
-                            "id": "9666-bbe7-c27e-f424",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "f9da-852a-d7f0-92e9",
-                            "type": "selectionEntryGroup"
+                            "name": "Range",
+                            "$text": "24\"",
+                            "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "name": "Crusade Relic Upgrades",
-                            "id": "c73c-50a4-adfa-a67a",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "b678-4a99-210e-931f",
-                            "type": "selectionEntryGroup"
+                            "name": "A",
+                            "$text": "2",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "2+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Rapid Fire 2",
+                            "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
                       }
-                    ]
+                    ],
+                    "hidden": false
                   },
                   {
                     "name": "Power fist",
@@ -10362,67 +10650,134 @@
                   },
                   {
                     "name": "Relic weapon",
-                    "id": "c859-96ab-582c-2701",
-                    "hidden": false,
+                    "id": "nflb-wolf-guard-battle-leader-on-thunderwolf-18",
                     "import": true,
-                    "targetId": "b0a7-e6a6-cb42-ea66",
-                    "type": "selectionEntry",
-                    "selectionEntryGroups": [
+                    "type": "upgrade",
+                    "categoryLinks": [
                       {
-                        "name": "Weapon Upgrades",
-                        "id": "0f52-1410-8e8c-4085",
-                        "flatten": true,
+                        "name": "Melee Weapon",
+                        "id": "nflb-wolf-guard-battle-leader-on-thunderwolf-19",
                         "hidden": false,
-                        "entryLinks": [
+                        "primary": false,
+                        "targetId": "ccdd-3987-11ed-90cd"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Relic weapon",
+                        "id": "nflb-wolf-guard-battle-leader-on-thunderwolf-20",
+                        "comment": "A5",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
                           {
-                            "name": "Weapon Modifications",
-                            "id": "3a03-6e07-9319-dce7",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "f9da-852a-d7f0-92e9",
-                            "type": "selectionEntryGroup"
+                            "name": "Range",
+                            "$text": "Melee",
+                            "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "name": "Crusade Relic Upgrades",
-                            "id": "0c34-039f-c14c-b54c",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "b678-4a99-210e-931f",
-                            "type": "selectionEntryGroup"
+                            "name": "A",
+                            "$text": "5",
+                            "typeId": "2337-daa1-6682-b110"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "2+",
+                            "typeId": "95d1-95f-45b4-11d6"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "6",
+                            "typeId": "ab33-d393-96ce-ccba"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2",
+                            "typeId": "41a0-1301-112a-e2f2"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "2",
+                            "typeId": "3254-9fe6-d824-513e"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "893f-9000-ccf7-648e",
+                            "$text": ""
                           }
                         ]
                       }
-                    ]
+                    ],
+                    "hidden": false
                   },
                   {
                     "name": "Thunder hammer",
-                    "id": "3f27-ee6c-a2e8-19ed",
+                    "id": "nflb-wolf-guard-battle-leader-on-thunderwolf-21",
+                    "comment": "A4 WS 3+",
                     "hidden": false,
                     "import": true,
-                    "targetId": "ad5b-c310-db86-a58c",
-                    "type": "selectionEntry",
-                    "selectionEntryGroups": [
+                    "type": "upgrade",
+                    "categoryLinks": [
                       {
-                        "name": "Weapon Upgrades",
-                        "id": "ba46-61a1-8aef-9edd",
-                        "flatten": true,
+                        "name": "Melee Weapon",
+                        "id": "nflb-wolf-guard-battle-leader-on-thunderwolf-22",
                         "hidden": false,
-                        "entryLinks": [
+                        "primary": false,
+                        "targetId": "ccdd-3987-11ed-90cd"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Devastating Wounds",
+                        "id": "nflb-wolf-guard-battle-leader-on-thunderwolf-23",
+                        "hidden": false,
+                        "targetId": "be1e-ac8e-1e2c-3528",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Thunder hammer",
+                        "id": "nflb-wolf-guard-battle-leader-on-thunderwolf-24",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
                           {
-                            "name": "Weapon Modifications",
-                            "id": "239b-eab0-3c19-5c1e",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "f9da-852a-d7f0-92e9",
-                            "type": "selectionEntryGroup"
+                            "name": "Range",
+                            "$text": "Melee",
+                            "typeId": "914c-b413-91e3-a132"
                           },
                           {
-                            "name": "Crusade Relic Upgrades",
-                            "id": "1c88-b404-d179-e4bc",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "b678-4a99-210e-931f",
-                            "type": "selectionEntryGroup"
+                            "name": "A",
+                            "$text": "4",
+                            "typeId": "2337-daa1-6682-b110"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "3+",
+                            "typeId": "95d1-95f-45b4-11d6"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "8",
+                            "typeId": "ab33-d393-96ce-ccba"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2",
+                            "typeId": "41a0-1301-112a-e2f2"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "3",
+                            "typeId": "3254-9fe6-d824-513e"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Devastating Wounds",
+                            "typeId": "893f-9000-ccf7-648e"
                           }
                         ]
                       }
@@ -13015,7 +13370,7 @@
         ]
       },
       {
-        "name": "Wolf Guard [Legends]",
+        "name": "Wolf Guard [NFLB]",
         "id": "8486-fe44-efc3-e51b",
         "hidden": false,
         "import": true,
@@ -13357,24 +13712,6 @@
             ]
           },
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "6517-b8c1-c5ab-788f",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          },
-          {
             "field": "8d6b-0556-6d7c-3be5",
             "type": "set",
             "value": 2,
@@ -13417,6 +13754,20 @@
               {
                 "name": "Description",
                 "$text": "If a CHARACTER unit from your army with the Leader ability can be attached to an STERNGUARD VETERAN SQUAD or VANGUARD VETERAN SQUAD, it can instead be attached to this unit.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-wolf-guard-51",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Wolf Guard from 11th edition Legends. Until GW brings it back, NFLB keeps it: T5 like every 11e power-armoured Marine, weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 85 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -13467,14 +13818,77 @@
                 "entryLinks": [
                   {
                     "name": "Boltgun",
-                    "id": "7287-1261-d621-c58b",
+                    "id": "nflb-wolf-guard-1",
+                    "collective": true,
+                    "comment": "S4",
                     "hidden": false,
                     "import": true,
-                    "targetId": "beac-9df8-7247-c8ab",
-                    "type": "selectionEntry",
+                    "type": "upgrade",
+                    "categoryLinks": [
+                      {
+                        "name": "Ranged Weapon",
+                        "id": "nflb-wolf-guard-2",
+                        "hidden": false,
+                        "primary": false,
+                        "targetId": "eeda-8544-a2f3-3fab"
+                      },
+                      {
+                        "name": "Bolt Weapon",
+                        "id": "nflb-wolf-guard-3",
+                        "hidden": false,
+                        "primary": false,
+                        "targetId": "1c08-e7e4-55b9-8e30"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Boltgun",
+                        "id": "nflb-wolf-guard-4",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "24\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "1",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "7f1b-8591-2fcf-d01c",
+                            "$text": "Rapid Fire 1"
+                          }
+                        ]
+                      }
+                    ],
                     "constraints": [
                       {
-                        "id": "462-1453-9c35-e276-min",
+                        "id": "nflb-wolf-guard-5",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -13482,7 +13896,7 @@
                         "value": 1
                       },
                       {
-                        "id": "462-1453-9c35-e276-max",
+                        "id": "nflb-wolf-guard-6",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -13503,11 +13917,75 @@
                   },
                   {
                     "name": "Heirloom weapon",
-                    "id": "4724-c327-1dfc-8684",
+                    "id": "nflb-wolf-guard-7",
+                    "collective": true,
                     "hidden": false,
                     "import": true,
-                    "targetId": "d40e-e25e-d3c2-679c",
-                    "type": "selectionEntry",
+                    "type": "upgrade",
+                    "constraints": [
+                      {
+                        "id": "nflb-wolf-guard-11",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "nflb-wolf-guard-12",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Heirloom weapon",
+                        "id": "nflb-wolf-guard-10",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "Melee",
+                            "typeId": "914c-b413-91e3-a132"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "4",
+                            "typeId": "2337-daa1-6682-b110"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "3+",
+                            "typeId": "95d1-95f-45b4-11d6"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5",
+                            "typeId": "ab33-d393-96ce-ccba"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2",
+                            "typeId": "41a0-1301-112a-e2f2"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
+                            "typeId": "3254-9fe6-d824-513e"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "893f-9000-ccf7-648e",
+                            "$text": ""
+                          }
+                        ]
+                      }
+                    ],
                     "entryLinks": [
                       {
                         "name": "Weapon Modifications",
@@ -13543,7 +14021,7 @@
                       },
                       {
                         "name": "T",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "d29d-cf75-fc2d-34a4"
                       },
                       {
@@ -13635,11 +14113,75 @@
                   },
                   {
                     "name": "Heirloom weapon",
-                    "id": "5344-72b1-7dae-2a1b",
+                    "id": "nflb-wolf-guard-13",
+                    "collective": true,
                     "hidden": false,
                     "import": true,
-                    "targetId": "d40e-e25e-d3c2-679c",
-                    "type": "selectionEntry",
+                    "type": "upgrade",
+                    "constraints": [
+                      {
+                        "id": "nflb-wolf-guard-17",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "nflb-wolf-guard-18",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Heirloom weapon",
+                        "id": "nflb-wolf-guard-16",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "Melee",
+                            "typeId": "914c-b413-91e3-a132"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "4",
+                            "typeId": "2337-daa1-6682-b110"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "3+",
+                            "typeId": "95d1-95f-45b4-11d6"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5",
+                            "typeId": "ab33-d393-96ce-ccba"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2",
+                            "typeId": "41a0-1301-112a-e2f2"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
+                            "typeId": "3254-9fe6-d824-513e"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "893f-9000-ccf7-648e",
+                            "$text": ""
+                          }
+                        ]
+                      }
+                    ],
                     "entryLinks": [
                       {
                         "name": "Weapon Modifications",
@@ -13675,7 +14217,7 @@
                       },
                       {
                         "name": "T",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "d29d-cf75-fc2d-34a4"
                       },
                       {
@@ -13731,14 +14273,130 @@
                 "entryLinks": [
                   {
                     "name": "Plasma pistol",
-                    "id": "a7a4-4ffa-f999-66bc",
+                    "id": "nflb-wolf-guard-19",
+                    "collective": true,
+                    "comment": "WS 3+",
                     "hidden": false,
                     "import": true,
-                    "targetId": "7b6b-13c7-2973-44c0",
-                    "type": "selectionEntry",
+                    "type": "upgrade",
+                    "categoryLinks": [
+                      {
+                        "name": "Ranged Weapon",
+                        "id": "nflb-wolf-guard-20",
+                        "hidden": false,
+                        "primary": false,
+                        "targetId": "eeda-8544-a2f3-3fab"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Hazardous",
+                        "id": "nflb-wolf-guard-21",
+                        "hidden": false,
+                        "targetId": "8367-374c-f87-c627",
+                        "type": "rule"
+                      },
+                      {
+                        "name": "Pistol",
+                        "id": "nflb-wolf-guard-22",
+                        "hidden": false,
+                        "targetId": "8bf7-8812-923d-29e4",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "➤ Plasma pistol - supercharge",
+                        "id": "nflb-wolf-guard-23",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "12\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "1",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "8",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-3",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "2",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Close-Quarters, Hazardous",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "➤ Plasma pistol - standard",
+                        "id": "nflb-wolf-guard-24",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "12\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "1",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "7",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Close-Quarters",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      }
+                    ],
                     "constraints": [
                       {
-                        "id": "3df8-67fa-4d02-61e5-min",
+                        "id": "nflb-wolf-guard-25",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -13746,7 +14404,7 @@
                         "value": 1
                       },
                       {
-                        "id": "3df8-67fa-4d02-61e5-max",
+                        "id": "nflb-wolf-guard-26",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -13767,11 +14425,75 @@
                   },
                   {
                     "name": "Heirloom weapon",
-                    "id": "c14c-49d3-ec4d-89e",
+                    "id": "nflb-wolf-guard-27",
+                    "collective": true,
                     "hidden": false,
                     "import": true,
-                    "targetId": "d40e-e25e-d3c2-679c",
-                    "type": "selectionEntry",
+                    "type": "upgrade",
+                    "constraints": [
+                      {
+                        "id": "nflb-wolf-guard-31",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "nflb-wolf-guard-32",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Heirloom weapon",
+                        "id": "nflb-wolf-guard-30",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "Melee",
+                            "typeId": "914c-b413-91e3-a132"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "4",
+                            "typeId": "2337-daa1-6682-b110"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "3+",
+                            "typeId": "95d1-95f-45b4-11d6"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5",
+                            "typeId": "ab33-d393-96ce-ccba"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2",
+                            "typeId": "41a0-1301-112a-e2f2"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
+                            "typeId": "3254-9fe6-d824-513e"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "893f-9000-ccf7-648e",
+                            "$text": ""
+                          }
+                        ]
+                      }
+                    ],
                     "entryLinks": [
                       {
                         "name": "Weapon Modifications",
@@ -13807,7 +14529,7 @@
                       },
                       {
                         "name": "T",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "d29d-cf75-fc2d-34a4"
                       },
                       {
@@ -13901,11 +14623,75 @@
                   },
                   {
                     "name": "Heirloom weapon",
-                    "id": "4bc8-8987-4a88-e587",
+                    "id": "nflb-wolf-guard-33",
+                    "collective": true,
                     "hidden": false,
                     "import": true,
-                    "targetId": "d40e-e25e-d3c2-679c",
-                    "type": "selectionEntry",
+                    "type": "upgrade",
+                    "constraints": [
+                      {
+                        "id": "nflb-wolf-guard-37",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "nflb-wolf-guard-38",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Heirloom weapon",
+                        "id": "nflb-wolf-guard-36",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "Melee",
+                            "typeId": "914c-b413-91e3-a132"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "4",
+                            "typeId": "2337-daa1-6682-b110"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "3+",
+                            "typeId": "95d1-95f-45b4-11d6"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5",
+                            "typeId": "ab33-d393-96ce-ccba"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2",
+                            "typeId": "41a0-1301-112a-e2f2"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
+                            "typeId": "3254-9fe6-d824-513e"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "893f-9000-ccf7-648e",
+                            "$text": ""
+                          }
+                        ]
+                      }
+                    ],
                     "entryLinks": [
                       {
                         "name": "Weapon Modifications",
@@ -13941,7 +14727,7 @@
                       },
                       {
                         "name": "T",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "d29d-cf75-fc2d-34a4"
                       },
                       {
@@ -13997,11 +14783,75 @@
                 "entryLinks": [
                   {
                     "name": "Heirloom weapon",
-                    "id": "29d3-e4fb-7123-8df6",
+                    "id": "nflb-wolf-guard-39",
+                    "collective": true,
                     "hidden": false,
                     "import": true,
-                    "targetId": "d40e-e25e-d3c2-679c",
-                    "type": "selectionEntry"
+                    "type": "upgrade",
+                    "constraints": [
+                      {
+                        "id": "nflb-wolf-guard-43",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "nflb-wolf-guard-44",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Heirloom weapon",
+                        "id": "nflb-wolf-guard-42",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "Melee",
+                            "typeId": "914c-b413-91e3-a132"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "4",
+                            "typeId": "2337-daa1-6682-b110"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "3+",
+                            "typeId": "95d1-95f-45b4-11d6"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5",
+                            "typeId": "ab33-d393-96ce-ccba"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2",
+                            "typeId": "41a0-1301-112a-e2f2"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
+                            "typeId": "3254-9fe6-d824-513e"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "893f-9000-ccf7-648e",
+                            "$text": ""
+                          }
+                        ]
+                      }
+                    ]
                   },
                   {
                     "name": "Terminator Honours upgrade",
@@ -14027,7 +14877,7 @@
                       },
                       {
                         "name": "T",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "d29d-cf75-fc2d-34a4"
                       },
                       {
@@ -14163,11 +15013,75 @@
                   },
                   {
                     "name": "Heirloom weapon",
-                    "id": "287d-842c-20cc-9514",
+                    "id": "nflb-wolf-guard-45",
+                    "collective": true,
                     "hidden": false,
                     "import": true,
-                    "targetId": "d40e-e25e-d3c2-679c",
-                    "type": "selectionEntry",
+                    "type": "upgrade",
+                    "constraints": [
+                      {
+                        "id": "nflb-wolf-guard-49",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 1
+                      },
+                      {
+                        "id": "nflb-wolf-guard-50",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 1
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Heirloom weapon",
+                        "id": "nflb-wolf-guard-48",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "Melee",
+                            "typeId": "914c-b413-91e3-a132"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "4",
+                            "typeId": "2337-daa1-6682-b110"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "3+",
+                            "typeId": "95d1-95f-45b4-11d6"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5",
+                            "typeId": "ab33-d393-96ce-ccba"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2",
+                            "typeId": "41a0-1301-112a-e2f2"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
+                            "typeId": "3254-9fe6-d824-513e"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "893f-9000-ccf7-648e",
+                            "$text": ""
+                          }
+                        ]
+                      }
+                    ],
                     "entryLinks": [
                       {
                         "name": "Weapon Modifications",
@@ -14203,7 +15117,7 @@
                       },
                       {
                         "name": "T",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "d29d-cf75-fc2d-34a4"
                       },
                       {
@@ -14517,7 +15431,7 @@
         ]
       },
       {
-        "name": "Lukas the Trickster [Legends]",
+        "name": "Lukas the Trickster [NFLB]",
         "id": "6044-a19c-fd13-fdb8",
         "hidden": false,
         "import": true,
@@ -14619,14 +15533,130 @@
         "entryLinks": [
           {
             "name": "Plasma pistol",
-            "id": "4b30-8351-7b89-3be8",
+            "id": "nflb-lukas-the-trickster-1",
+            "collective": true,
+            "comment": "WS 3+",
             "hidden": false,
             "import": true,
-            "targetId": "7b6b-13c7-2973-44c0",
-            "type": "selectionEntry",
+            "type": "upgrade",
+            "categoryLinks": [
+              {
+                "name": "Ranged Weapon",
+                "id": "nflb-lukas-the-trickster-2",
+                "hidden": false,
+                "primary": false,
+                "targetId": "eeda-8544-a2f3-3fab"
+              }
+            ],
+            "infoLinks": [
+              {
+                "name": "Hazardous",
+                "id": "nflb-lukas-the-trickster-3",
+                "hidden": false,
+                "targetId": "8367-374c-f87-c627",
+                "type": "rule"
+              },
+              {
+                "name": "Pistol",
+                "id": "nflb-lukas-the-trickster-4",
+                "hidden": false,
+                "targetId": "8bf7-8812-923d-29e4",
+                "type": "rule"
+              }
+            ],
+            "profiles": [
+              {
+                "name": "➤ Plasma pistol - supercharge",
+                "id": "nflb-lukas-the-trickster-5",
+                "hidden": false,
+                "typeId": "f77d-b953-8fa4-b762",
+                "typeName": "Ranged Weapons",
+                "characteristics": [
+                  {
+                    "name": "Range",
+                    "$text": "12\"",
+                    "typeId": "9896-9419-16a1-92fc"
+                  },
+                  {
+                    "name": "A",
+                    "$text": "1",
+                    "typeId": "3bb-c35f-f54-fb08"
+                  },
+                  {
+                    "name": "BS",
+                    "$text": "3+",
+                    "typeId": "94d-8a98-cf90-183e"
+                  },
+                  {
+                    "name": "S",
+                    "$text": "8",
+                    "typeId": "2229-f494-25db-c5d3"
+                  },
+                  {
+                    "name": "AP",
+                    "$text": "-3",
+                    "typeId": "9ead-8a10-520-de15"
+                  },
+                  {
+                    "name": "D",
+                    "$text": "2",
+                    "typeId": "a354-c1c8-a745-f9e3"
+                  },
+                  {
+                    "name": "Keywords",
+                    "$text": "Close-Quarters, Hazardous",
+                    "typeId": "7f1b-8591-2fcf-d01c"
+                  }
+                ]
+              },
+              {
+                "name": "➤ Plasma pistol - standard",
+                "id": "nflb-lukas-the-trickster-6",
+                "hidden": false,
+                "typeId": "f77d-b953-8fa4-b762",
+                "typeName": "Ranged Weapons",
+                "characteristics": [
+                  {
+                    "name": "Range",
+                    "$text": "12\"",
+                    "typeId": "9896-9419-16a1-92fc"
+                  },
+                  {
+                    "name": "A",
+                    "$text": "1",
+                    "typeId": "3bb-c35f-f54-fb08"
+                  },
+                  {
+                    "name": "BS",
+                    "$text": "3+",
+                    "typeId": "94d-8a98-cf90-183e"
+                  },
+                  {
+                    "name": "S",
+                    "$text": "7",
+                    "typeId": "2229-f494-25db-c5d3"
+                  },
+                  {
+                    "name": "AP",
+                    "$text": "-2",
+                    "typeId": "9ead-8a10-520-de15"
+                  },
+                  {
+                    "name": "D",
+                    "$text": "1",
+                    "typeId": "a354-c1c8-a745-f9e3"
+                  },
+                  {
+                    "name": "Keywords",
+                    "$text": "Close-Quarters",
+                    "typeId": "7f1b-8591-2fcf-d01c"
+                  }
+                ]
+              }
+            ],
             "constraints": [
               {
-                "id": "798-7421-d20b-f415",
+                "id": "nflb-lukas-the-trickster-7",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -14634,7 +15664,7 @@
                 "value": 1
               },
               {
-                "id": "722e-54fa-4e57-6ca1",
+                "id": "nflb-lukas-the-trickster-8",
                 "field": "selections",
                 "scope": "parent",
                 "shared": true,
@@ -14660,26 +15690,7 @@
             "type": "rule"
           }
         ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "ea3b-cbe5-b616-5d3d",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          }
-        ],
+        "modifiers": [],
         "profiles": [
           {
             "name": "Lukas the Trickster",
@@ -14695,7 +15706,7 @@
               },
               {
                 "name": "T",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "d29d-cf75-fc2d-34a4"
               },
               {
@@ -14785,6 +15796,20 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-lukas-the-trickster-9",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Lukas the Trickster from 11th edition Legends. Until GW brings it back, NFLB keeps it: T5 like every 11e power-armoured Marine, weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 50 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -14852,7 +15877,8 @@
                   },
                   {
                     "name": "Keywords",
-                    "typeId": "893f-9000-ccf7-648e"
+                    "typeId": "893f-9000-ccf7-648e",
+                    "$text": ""
                   }
                 ]
               }
@@ -16617,7 +17643,7 @@
         ]
       },
       {
-        "name": "Hounds of Morkai [Legends]",
+        "name": "Hounds of Morkai [NFLB]",
         "id": "f37d-87d6-e14c-e697",
         "hidden": false,
         "import": true,
@@ -16999,24 +18025,6 @@
                 "value": 6
               }
             ]
-          },
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "083c-6622-3f56-67d1",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
           }
         ],
         "profiles": [
@@ -17058,6 +18066,20 @@
               {
                 "name": "Description",
                 "$text": "If a CHARACTER unit from your army with the Leader ability can be attached to a REIVER SQUAD, it can instead be attached to this unit.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-hounds-of-morkai-1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Hounds of Morkai from 11th edition Legends. Until GW brings it back, NFLB keeps it: T5 like every 11e power-armoured Marine, weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 95 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -17119,7 +18141,7 @@
                       },
                       {
                         "name": "T",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "d29d-cf75-fc2d-34a4"
                       },
                       {
@@ -21002,7 +22024,7 @@
         ]
       },
       {
-        "name": "Skyclaws [Legends]",
+        "name": "Skyclaws [NFLB]",
         "id": "b556-b0e1-3b4e-597a",
         "hidden": false,
         "import": true,
@@ -21349,24 +22371,6 @@
                 "value": 11
               }
             ]
-          },
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "3139-6e8e-3b14-9ad7",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
           }
         ],
         "profiles": [
@@ -21394,6 +22398,20 @@
               {
                 "name": "Description",
                 "$text": "If a CHARACTER unit from your army with the Leader ability can be attached to an ASSAULT INTERCESSOR SQUAD WITH JUMP PACKS or ASSAULT SQUAD WITH JUMP PACKS, it can instead be attached to this unit.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-skyclaws-15",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Skyclaws from 11th edition Legends. Until GW brings it back, NFLB keeps it: T5 like every 11e power-armoured Marine, weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 90 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -21450,7 +22468,7 @@
                   },
                   {
                     "name": "T",
-                    "$text": "4",
+                    "$text": "5",
                     "typeId": "d29d-cf75-fc2d-34a4"
                   },
                   {
@@ -21743,7 +22761,7 @@
                       },
                       {
                         "name": "T",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "d29d-cf75-fc2d-34a4"
                       },
                       {
@@ -21834,14 +22852,130 @@
                       },
                       {
                         "name": "Plasma pistol",
-                        "id": "f70d-3575-b325-3faa",
+                        "id": "nflb-skyclaws-1",
+                        "collective": true,
+                        "comment": "WS 3+",
                         "hidden": false,
                         "import": true,
-                        "targetId": "7b6b-13c7-2973-44c0",
-                        "type": "selectionEntry",
+                        "type": "upgrade",
+                        "categoryLinks": [
+                          {
+                            "name": "Ranged Weapon",
+                            "id": "nflb-skyclaws-2",
+                            "hidden": false,
+                            "primary": false,
+                            "targetId": "eeda-8544-a2f3-3fab"
+                          }
+                        ],
+                        "infoLinks": [
+                          {
+                            "name": "Hazardous",
+                            "id": "nflb-skyclaws-3",
+                            "hidden": false,
+                            "targetId": "8367-374c-f87-c627",
+                            "type": "rule"
+                          },
+                          {
+                            "name": "Pistol",
+                            "id": "nflb-skyclaws-4",
+                            "hidden": false,
+                            "targetId": "8bf7-8812-923d-29e4",
+                            "type": "rule"
+                          }
+                        ],
+                        "profiles": [
+                          {
+                            "name": "➤ Plasma pistol - supercharge",
+                            "id": "nflb-skyclaws-5",
+                            "hidden": false,
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "characteristics": [
+                              {
+                                "name": "Range",
+                                "$text": "12\"",
+                                "typeId": "9896-9419-16a1-92fc"
+                              },
+                              {
+                                "name": "A",
+                                "$text": "1",
+                                "typeId": "3bb-c35f-f54-fb08"
+                              },
+                              {
+                                "name": "BS",
+                                "$text": "3+",
+                                "typeId": "94d-8a98-cf90-183e"
+                              },
+                              {
+                                "name": "S",
+                                "$text": "8",
+                                "typeId": "2229-f494-25db-c5d3"
+                              },
+                              {
+                                "name": "AP",
+                                "$text": "-3",
+                                "typeId": "9ead-8a10-520-de15"
+                              },
+                              {
+                                "name": "D",
+                                "$text": "2",
+                                "typeId": "a354-c1c8-a745-f9e3"
+                              },
+                              {
+                                "name": "Keywords",
+                                "$text": "Close-Quarters, Hazardous",
+                                "typeId": "7f1b-8591-2fcf-d01c"
+                              }
+                            ]
+                          },
+                          {
+                            "name": "➤ Plasma pistol - standard",
+                            "id": "nflb-skyclaws-6",
+                            "hidden": false,
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "characteristics": [
+                              {
+                                "name": "Range",
+                                "$text": "12\"",
+                                "typeId": "9896-9419-16a1-92fc"
+                              },
+                              {
+                                "name": "A",
+                                "$text": "1",
+                                "typeId": "3bb-c35f-f54-fb08"
+                              },
+                              {
+                                "name": "BS",
+                                "$text": "3+",
+                                "typeId": "94d-8a98-cf90-183e"
+                              },
+                              {
+                                "name": "S",
+                                "$text": "7",
+                                "typeId": "2229-f494-25db-c5d3"
+                              },
+                              {
+                                "name": "AP",
+                                "$text": "-2",
+                                "typeId": "9ead-8a10-520-de15"
+                              },
+                              {
+                                "name": "D",
+                                "$text": "1",
+                                "typeId": "a354-c1c8-a745-f9e3"
+                              },
+                              {
+                                "name": "Keywords",
+                                "$text": "Close-Quarters",
+                                "typeId": "7f1b-8591-2fcf-d01c"
+                              }
+                            ]
+                          }
+                        ],
                         "constraints": [
                           {
-                            "id": "e54f-1ca1-fe29-c5d0",
+                            "id": "nflb-skyclaws-7",
                             "field": "selections",
                             "scope": "parent",
                             "shared": true,
@@ -21849,7 +22983,7 @@
                             "value": 1
                           },
                           {
-                            "id": "dd00-a14d-7d3d-7ca3",
+                            "id": "nflb-skyclaws-8",
                             "field": "selections",
                             "scope": "parent",
                             "shared": true,
@@ -21874,7 +23008,7 @@
                           },
                           {
                             "name": "T",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "d29d-cf75-fc2d-34a4"
                           },
                           {
@@ -21960,7 +23094,7 @@
                           },
                           {
                             "name": "T",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "d29d-cf75-fc2d-34a4"
                           },
                           {
@@ -22046,7 +23180,7 @@
                           },
                           {
                             "name": "T",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "d29d-cf75-fc2d-34a4"
                           },
                           {
@@ -22132,7 +23266,7 @@
                           },
                           {
                             "name": "T",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "d29d-cf75-fc2d-34a4"
                           },
                           {
@@ -22196,15 +23330,77 @@
                       },
                       {
                         "name": "Meltagun",
-                        "id": "eaba-a794-a7c7-4888",
-                        "collective": true,
+                        "id": "nflb-skyclaws-9",
                         "hidden": false,
                         "import": true,
-                        "targetId": "958-24c7-8843-459f",
-                        "type": "selectionEntry",
+                        "type": "upgrade",
+                        "categoryLinks": [
+                          {
+                            "name": "Damage Dx Weapon",
+                            "id": "nflb-skyclaws-10",
+                            "hidden": false,
+                            "primary": false,
+                            "targetId": "4986-bf86-beb4-13ac"
+                          }
+                        ],
+                        "infoLinks": [
+                          {
+                            "name": "Melta",
+                            "id": "nflb-skyclaws-11",
+                            "hidden": false,
+                            "targetId": "7cdb-fb99-44a9-8849",
+                            "type": "rule"
+                          }
+                        ],
+                        "profiles": [
+                          {
+                            "name": "Meltagun",
+                            "id": "nflb-skyclaws-12",
+                            "hidden": false,
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "characteristics": [
+                              {
+                                "name": "Range",
+                                "$text": "12\"",
+                                "typeId": "9896-9419-16a1-92fc"
+                              },
+                              {
+                                "name": "A",
+                                "$text": "1",
+                                "typeId": "3bb-c35f-f54-fb08"
+                              },
+                              {
+                                "name": "BS",
+                                "$text": "3+",
+                                "typeId": "94d-8a98-cf90-183e"
+                              },
+                              {
+                                "name": "S",
+                                "$text": "9",
+                                "typeId": "2229-f494-25db-c5d3"
+                              },
+                              {
+                                "name": "AP",
+                                "$text": "-3",
+                                "typeId": "9ead-8a10-520-de15"
+                              },
+                              {
+                                "name": "D",
+                                "$text": "D3+2",
+                                "typeId": "a354-c1c8-a745-f9e3"
+                              },
+                              {
+                                "name": "Keywords",
+                                "$text": "Ignores Cover, Melta 2",
+                                "typeId": "7f1b-8591-2fcf-d01c"
+                              }
+                            ]
+                          }
+                        ],
                         "constraints": [
                           {
-                            "id": "ce83-8ce9-4446-f604",
+                            "id": "nflb-skyclaws-13",
                             "field": "selections",
                             "scope": "parent",
                             "shared": true,
@@ -22212,7 +23408,7 @@
                             "value": 1
                           },
                           {
-                            "id": "a2b2-d12a-cdfe-865b",
+                            "id": "nflb-skyclaws-14",
                             "field": "selections",
                             "scope": "parent",
                             "shared": true,
@@ -22237,7 +23433,7 @@
                           },
                           {
                             "name": "T",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "d29d-cf75-fc2d-34a4"
                           },
                           {
@@ -22281,7 +23477,7 @@
         ]
       },
       {
-        "name": "Long Fangs [Legends]",
+        "name": "Long Fangs [NFLB]",
         "id": "47fa-f42-bb06-77d2",
         "hidden": false,
         "import": true,
@@ -22612,24 +23808,6 @@
                 "value": 6
               }
             ]
-          },
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "0e88-379e-475a-e837",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
           }
         ],
         "profiles": [
@@ -22671,6 +23849,20 @@
               {
                 "name": "Description",
                 "$text": "Once per battle, after making a Hit roll for a model in this unit, you can change that roll to an unmodified 6.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-long-fangs-27",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Long Fangs from 11th edition Legends. Until GW brings it back, NFLB keeps it: T5 like every 11e power-armoured Marine, weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 120 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -22763,7 +23955,7 @@
                   },
                   {
                     "name": "T",
-                    "$text": "4",
+                    "$text": "5",
                     "typeId": "d29d-cf75-fc2d-34a4"
                   },
                   {
@@ -22826,11 +24018,74 @@
                 "entryLinks": [
                   {
                     "name": "Boltgun",
-                    "id": "9b8d-ab37-7f4c-a026",
+                    "id": "nflb-long-fangs-1",
+                    "collective": true,
+                    "comment": "S4",
                     "hidden": false,
                     "import": true,
-                    "targetId": "beac-9df8-7247-c8ab",
-                    "type": "selectionEntry",
+                    "type": "upgrade",
+                    "categoryLinks": [
+                      {
+                        "name": "Ranged Weapon",
+                        "id": "nflb-long-fangs-2",
+                        "hidden": false,
+                        "primary": false,
+                        "targetId": "eeda-8544-a2f3-3fab"
+                      },
+                      {
+                        "name": "Bolt Weapon",
+                        "id": "nflb-long-fangs-3",
+                        "hidden": false,
+                        "primary": false,
+                        "targetId": "1c08-e7e4-55b9-8e30"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Boltgun",
+                        "id": "nflb-long-fangs-4",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "24\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "1",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "7f1b-8591-2fcf-d01c",
+                            "$text": "Rapid Fire 1"
+                          }
+                        ]
+                      }
+                    ],
                     "entryLinks": [
                       {
                         "name": "Weapon Modifications",
@@ -22898,11 +24153,74 @@
                   },
                   {
                     "name": "Meltagun",
-                    "id": "fc77-53f1-deb7-dc70",
+                    "id": "nflb-long-fangs-5",
                     "hidden": false,
                     "import": true,
-                    "targetId": "958-24c7-8843-459f",
-                    "type": "selectionEntry",
+                    "type": "upgrade",
+                    "categoryLinks": [
+                      {
+                        "name": "Damage Dx Weapon",
+                        "id": "nflb-long-fangs-6",
+                        "hidden": false,
+                        "primary": false,
+                        "targetId": "4986-bf86-beb4-13ac"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Melta",
+                        "id": "nflb-long-fangs-7",
+                        "hidden": false,
+                        "targetId": "7cdb-fb99-44a9-8849",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Meltagun",
+                        "id": "nflb-long-fangs-8",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "12\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "1",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "9",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-3",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "D3+2",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Ignores Cover, Melta 2",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      }
+                    ],
                     "entryLinks": [
                       {
                         "name": "Weapon Modifications",
@@ -22916,11 +24234,127 @@
                   },
                   {
                     "name": "Plasma pistol",
-                    "id": "82d7-3f8f-8628-b29e",
+                    "id": "nflb-long-fangs-9",
+                    "collective": true,
+                    "comment": "WS 3+",
                     "hidden": false,
                     "import": true,
-                    "targetId": "7b6b-13c7-2973-44c0",
-                    "type": "selectionEntry",
+                    "type": "upgrade",
+                    "categoryLinks": [
+                      {
+                        "name": "Ranged Weapon",
+                        "id": "nflb-long-fangs-10",
+                        "hidden": false,
+                        "primary": false,
+                        "targetId": "eeda-8544-a2f3-3fab"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Hazardous",
+                        "id": "nflb-long-fangs-11",
+                        "hidden": false,
+                        "targetId": "8367-374c-f87-c627",
+                        "type": "rule"
+                      },
+                      {
+                        "name": "Pistol",
+                        "id": "nflb-long-fangs-12",
+                        "hidden": false,
+                        "targetId": "8bf7-8812-923d-29e4",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "➤ Plasma pistol - supercharge",
+                        "id": "nflb-long-fangs-13",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "12\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "1",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "8",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-3",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "2",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Close-Quarters, Hazardous",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      },
+                      {
+                        "name": "➤ Plasma pistol - standard",
+                        "id": "nflb-long-fangs-14",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "12\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "1",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "7",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Close-Quarters",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      }
+                    ],
                     "entryLinks": [
                       {
                         "name": "Weapon Modifications",
@@ -23088,7 +24522,8 @@
                           },
                           {
                             "name": "Keywords",
-                            "typeId": "893f-9000-ccf7-648e"
+                            "typeId": "893f-9000-ccf7-648e",
+                            "$text": ""
                           }
                         ]
                       }
@@ -23152,14 +24587,77 @@
                   },
                   {
                     "name": "Boltgun",
-                    "id": "92e5-8a0e-e728-f6eb",
+                    "id": "nflb-long-fangs-15",
+                    "collective": true,
+                    "comment": "S4",
                     "hidden": false,
                     "import": true,
-                    "targetId": "beac-9df8-7247-c8ab",
-                    "type": "selectionEntry",
+                    "type": "upgrade",
+                    "categoryLinks": [
+                      {
+                        "name": "Ranged Weapon",
+                        "id": "nflb-long-fangs-16",
+                        "hidden": false,
+                        "primary": false,
+                        "targetId": "eeda-8544-a2f3-3fab"
+                      },
+                      {
+                        "name": "Bolt Weapon",
+                        "id": "nflb-long-fangs-17",
+                        "hidden": false,
+                        "primary": false,
+                        "targetId": "1c08-e7e4-55b9-8e30"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Boltgun",
+                        "id": "nflb-long-fangs-18",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "24\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "1",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "7f1b-8591-2fcf-d01c",
+                            "$text": "Rapid Fire 1"
+                          }
+                        ]
+                      }
+                    ],
                     "constraints": [
                       {
-                        "id": "166a-cc36-1e9-32f6",
+                        "id": "nflb-long-fangs-19",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -23167,7 +24665,7 @@
                         "value": 1
                       },
                       {
-                        "id": "d4d1-9b58-2b45-8b76",
+                        "id": "nflb-long-fangs-20",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -23218,7 +24716,7 @@
                       },
                       {
                         "name": "T",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "d29d-cf75-fc2d-34a4"
                       },
                       {
@@ -23322,7 +24820,7 @@
                       },
                       {
                         "name": "T",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "d29d-cf75-fc2d-34a4"
                       },
                       {
@@ -23428,12 +24926,12 @@
                           },
                           {
                             "name": "D",
-                            "$text": "D6+1",
+                            "$text": "D3+3",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Heavy",
+                            "$text": "",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -23509,7 +25007,7 @@
                       },
                       {
                         "name": "T",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "d29d-cf75-fc2d-34a4"
                       },
                       {
@@ -23627,7 +25125,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Heavy, Sustained Hits 1",
+                            "$text": "Rapid Fire 2, Sustained Hits 1",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -23703,7 +25201,7 @@
                       },
                       {
                         "name": "T",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "d29d-cf75-fc2d-34a4"
                       },
                       {
@@ -23821,7 +25319,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Anti-VEHICLE 2+, Heavy",
+                            "$text": "Anti-VEHICLE 2+",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -23897,7 +25395,7 @@
                       },
                       {
                         "name": "T",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "d29d-cf75-fc2d-34a4"
                       },
                       {
@@ -23990,7 +25488,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D6",
+                            "$text": "4",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -24005,7 +25503,7 @@
                           },
                           {
                             "name": "AP",
-                            "$text": "0",
+                            "$text": "-1",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
@@ -24015,7 +25513,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Blast, Heavy",
+                            "$text": "Blast 1, Heavy",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -24044,7 +25542,7 @@
                           },
                           {
                             "name": "S",
-                            "$text": "9",
+                            "$text": "10",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
@@ -24054,12 +25552,12 @@
                           },
                           {
                             "name": "D",
-                            "$text": "D6",
+                            "$text": "D3+3",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Heavy",
+                            "$text": "",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -24135,7 +25633,7 @@
                       },
                       {
                         "name": "T",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "d29d-cf75-fc2d-34a4"
                       },
                       {
@@ -24235,7 +25733,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D3",
+                            "$text": "3",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -24255,12 +25753,12 @@
                           },
                           {
                             "name": "D",
-                            "$text": "1",
+                            "$text": "2",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Blast, Heavy",
+                            "$text": "Blast 1",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -24279,7 +25777,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D3",
+                            "$text": "3",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -24299,12 +25797,12 @@
                           },
                           {
                             "name": "D",
-                            "$text": "2",
+                            "$text": "3",
                             "typeId": "a354-c1c8-a745-f9e3"
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Blast, Hazardous, Heavy",
+                            "$text": "Hazardous, Blast 1",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -24366,14 +25864,76 @@
                   },
                   {
                     "name": "Multi-melta",
-                    "id": "5b96-ac9d-37cf-588a",
+                    "id": "nflb-long-fangs-21",
+                    "comment": "Heavy",
                     "hidden": false,
                     "import": true,
-                    "targetId": "59c-91b5-f87b-1395",
-                    "type": "selectionEntry",
+                    "type": "upgrade",
+                    "infoLinks": [
+                      {
+                        "name": "Heavy",
+                        "id": "nflb-long-fangs-22",
+                        "hidden": false,
+                        "targetId": "1202-10a8-78e9-4c67",
+                        "type": "rule"
+                      },
+                      {
+                        "name": "Melta",
+                        "id": "nflb-long-fangs-23",
+                        "hidden": false,
+                        "targetId": "7cdb-fb99-44a9-8849",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Multi-melta",
+                        "id": "nflb-long-fangs-24",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "18\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "2",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "4+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "10",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-3",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "D3+2",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Melta 3",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      }
+                    ],
                     "constraints": [
                       {
-                        "id": "9fdd-3b4d-a8dc-0c8e",
+                        "id": "nflb-long-fangs-25",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -24381,7 +25941,7 @@
                         "value": 1
                       },
                       {
-                        "id": "c548-9083-ee1f-fdf8",
+                        "id": "nflb-long-fangs-26",
                         "field": "selections",
                         "scope": "parent",
                         "shared": true,
@@ -24406,7 +25966,7 @@
                       },
                       {
                         "name": "T",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "d29d-cf75-fc2d-34a4"
                       },
                       {
@@ -24510,7 +26070,7 @@
                       },
                       {
                         "name": "T",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "d29d-cf75-fc2d-34a4"
                       },
                       {
@@ -24619,7 +26179,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "D6",
+                            "$text": "3",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -24644,7 +26204,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Heavy, Ignores Cover, Torrent",
+                            "$text": "Torrent, Blast 2",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -24658,7 +26218,7 @@
         ]
       },
       {
-        "name": "Stormfang Gunship [Legends]",
+        "name": "Stormfang Gunship [NFLB]",
         "id": "3b8b-19bb-1855-98c5",
         "hidden": false,
         "import": true,
@@ -24992,26 +26552,7 @@
             ]
           }
         ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "2c60-f8b0-4e78-65c7",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          }
-        ],
+        "modifiers": [],
         "profiles": [
           {
             "name": "Stormfang Gunship",
@@ -25087,6 +26628,20 @@
                 "name": "Capacity",
                 "$text": "This model has a transport capacity of 6 ADEPTUS ASTARTES INFANTRY models. Each JUMP PACK, WULFEN, GRAVIS or TERMINATOR model takes up the space of 2 models and each CENTURION model takes up the space of 3 models.",
                 "typeId": "30f2-be70-861d-1b84"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-stormfang-gunship-23",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Stormfang Gunship from 11th edition Legends. Until GW brings it back, NFLB keeps it: weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 300 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
+                "typeId": "9b8f-694b-e5e-b573"
               }
             ]
           }
@@ -25306,11 +26861,73 @@
                 "entryLinks": [
                   {
                     "name": "Twin lascannon",
-                    "id": "2fd4-7850-7f8f-1683",
+                    "id": "nflb-stormfang-gunship-1",
+                    "collective": false,
                     "hidden": false,
                     "import": true,
-                    "targetId": "c36c-6247-f673-fe00",
-                    "type": "selectionEntry",
+                    "type": "upgrade",
+                    "costs": [
+                      {
+                        "name": "pts",
+                        "typeId": "51b2-306e-1021-d207",
+                        "value": 0
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Twin-linked",
+                        "id": "nflb-stormfang-gunship-2",
+                        "hidden": false,
+                        "targetId": "cf93-ad4d-2f08-a79d",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Twin lascannon",
+                        "id": "nflb-stormfang-gunship-3",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "48\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "1",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "12",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-3",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "D3+3",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Twin-linked",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      }
+                    ],
                     "entryLinks": [
                       {
                         "name": "Weapon Modifications",
@@ -25422,14 +27039,77 @@
                     "entryLinks": [
                       {
                         "name": "Skyhammer Missile Launcher",
-                        "id": "9eb7-365c-ff60-2f69",
+                        "id": "nflb-stormfang-gunship-4",
                         "hidden": false,
                         "import": true,
-                        "targetId": "beea-63c9-1c06-76f9",
-                        "type": "selectionEntry",
+                        "type": "upgrade",
+                        "categoryLinks": [
+                          {
+                            "name": "Damage Dx Weapon",
+                            "id": "nflb-stormfang-gunship-5",
+                            "hidden": false,
+                            "primary": false,
+                            "targetId": "4986-bf86-beb4-13ac"
+                          }
+                        ],
+                        "infoLinks": [
+                          {
+                            "name": "Anti",
+                            "id": "nflb-stormfang-gunship-6",
+                            "hidden": false,
+                            "targetId": "4111-82e3-9444-e942",
+                            "type": "rule"
+                          }
+                        ],
+                        "profiles": [
+                          {
+                            "name": "Skyhammer Missile Launcher",
+                            "id": "nflb-stormfang-gunship-7",
+                            "hidden": false,
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "characteristics": [
+                              {
+                                "name": "Range",
+                                "$text": "48\"",
+                                "typeId": "9896-9419-16a1-92fc"
+                              },
+                              {
+                                "name": "A",
+                                "$text": "3",
+                                "typeId": "3bb-c35f-f54-fb08"
+                              },
+                              {
+                                "name": "BS",
+                                "$text": "3+",
+                                "typeId": "94d-8a98-cf90-183e"
+                              },
+                              {
+                                "name": "S",
+                                "$text": "8",
+                                "typeId": "2229-f494-25db-c5d3"
+                              },
+                              {
+                                "name": "AP",
+                                "$text": "-1",
+                                "typeId": "9ead-8a10-520-de15"
+                              },
+                              {
+                                "name": "D",
+                                "$text": "2",
+                                "typeId": "a354-c1c8-a745-f9e3"
+                              },
+                              {
+                                "name": "Keywords",
+                                "$text": "Anti-Fly 2+",
+                                "typeId": "7f1b-8591-2fcf-d01c"
+                              }
+                            ]
+                          }
+                        ],
                         "constraints": [
                           {
-                            "id": "0ec4-f1b3-1d06-bd22",
+                            "id": "nflb-stormfang-gunship-8",
                             "field": "selections",
                             "scope": "parent",
                             "shared": true,
@@ -25437,7 +27117,7 @@
                             "value": 2
                           },
                           {
-                            "id": "c0d9-68c2-1892-8e74",
+                            "id": "nflb-stormfang-gunship-9",
                             "field": "selections",
                             "scope": "parent",
                             "shared": true,
@@ -25467,14 +27147,84 @@
                     "entryLinks": [
                       {
                         "name": "Twin multi-melta",
-                        "id": "5086-23f8-5dd4-ad09",
+                        "id": "nflb-stormfang-gunship-10",
                         "hidden": false,
                         "import": true,
-                        "targetId": "6fad-2d0d-8ff9-5f8f",
-                        "type": "selectionEntry",
+                        "type": "upgrade",
+                        "categoryLinks": [
+                          {
+                            "name": "Damage Dx Weapon",
+                            "id": "nflb-stormfang-gunship-11",
+                            "hidden": false,
+                            "primary": false,
+                            "targetId": "4986-bf86-beb4-13ac"
+                          }
+                        ],
+                        "infoLinks": [
+                          {
+                            "name": "Twin-linked",
+                            "id": "nflb-stormfang-gunship-12",
+                            "hidden": false,
+                            "targetId": "cf93-ad4d-2f08-a79d",
+                            "type": "rule"
+                          },
+                          {
+                            "name": "Melta",
+                            "id": "nflb-stormfang-gunship-13",
+                            "hidden": false,
+                            "targetId": "7cdb-fb99-44a9-8849",
+                            "type": "rule"
+                          }
+                        ],
+                        "profiles": [
+                          {
+                            "name": "Twin multi-melta",
+                            "id": "nflb-stormfang-gunship-14",
+                            "hidden": false,
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "characteristics": [
+                              {
+                                "name": "Range",
+                                "$text": "18\"",
+                                "typeId": "9896-9419-16a1-92fc"
+                              },
+                              {
+                                "name": "A",
+                                "$text": "2",
+                                "typeId": "3bb-c35f-f54-fb08"
+                              },
+                              {
+                                "name": "BS",
+                                "$text": "3+",
+                                "typeId": "94d-8a98-cf90-183e"
+                              },
+                              {
+                                "name": "S",
+                                "$text": "10",
+                                "typeId": "2229-f494-25db-c5d3"
+                              },
+                              {
+                                "name": "AP",
+                                "$text": "-3",
+                                "typeId": "9ead-8a10-520-de15"
+                              },
+                              {
+                                "name": "D",
+                                "$text": "D3+2",
+                                "typeId": "a354-c1c8-a745-f9e3"
+                              },
+                              {
+                                "name": "Keywords",
+                                "$text": "Twin-linked, Melta 3",
+                                "typeId": "7f1b-8591-2fcf-d01c"
+                              }
+                            ]
+                          }
+                        ],
                         "constraints": [
                           {
-                            "id": "f764-2e74-4eab-abcf",
+                            "id": "nflb-stormfang-gunship-15",
                             "field": "selections",
                             "scope": "parent",
                             "shared": true,
@@ -25482,7 +27232,7 @@
                             "value": 2
                           },
                           {
-                            "id": "5968-bba0-7cba-8c8e",
+                            "id": "nflb-stormfang-gunship-16",
                             "field": "selections",
                             "scope": "parent",
                             "shared": true,
@@ -25512,14 +27262,83 @@
                     "entryLinks": [
                       {
                         "name": "Twin heavy bolter",
-                        "id": "ad56-235e-3068-8d4b",
+                        "id": "nflb-stormfang-gunship-17",
+                        "collective": false,
                         "hidden": false,
                         "import": true,
-                        "targetId": "f1a6-b394-5bc5-a3cb",
-                        "type": "selectionEntry",
+                        "type": "upgrade",
+                        "costs": [
+                          {
+                            "name": "pts",
+                            "typeId": "51b2-306e-1021-d207",
+                            "value": 0
+                          }
+                        ],
+                        "infoLinks": [
+                          {
+                            "name": "Sustained Hits",
+                            "id": "nflb-stormfang-gunship-18",
+                            "hidden": false,
+                            "targetId": "1897-c22c-9597-12b1",
+                            "type": "rule"
+                          },
+                          {
+                            "name": "Twin-linked",
+                            "id": "nflb-stormfang-gunship-19",
+                            "hidden": false,
+                            "targetId": "cf93-ad4d-2f08-a79d",
+                            "type": "rule"
+                          }
+                        ],
+                        "profiles": [
+                          {
+                            "name": "Twin heavy bolter",
+                            "id": "nflb-stormfang-gunship-20",
+                            "hidden": false,
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "characteristics": [
+                              {
+                                "name": "Range",
+                                "$text": "36\"",
+                                "typeId": "9896-9419-16a1-92fc"
+                              },
+                              {
+                                "name": "A",
+                                "$text": "3",
+                                "typeId": "3bb-c35f-f54-fb08"
+                              },
+                              {
+                                "name": "BS",
+                                "$text": "3+",
+                                "typeId": "94d-8a98-cf90-183e"
+                              },
+                              {
+                                "name": "S",
+                                "$text": "5",
+                                "typeId": "2229-f494-25db-c5d3"
+                              },
+                              {
+                                "name": "AP",
+                                "$text": "-1",
+                                "typeId": "9ead-8a10-520-de15"
+                              },
+                              {
+                                "name": "D",
+                                "$text": "2",
+                                "typeId": "a354-c1c8-a745-f9e3"
+                              },
+                              {
+                                "name": "Keywords",
+                                "$text": "Twin-linked, Sustained Hits 1, Rapid Fire 2",
+                                "typeId": "7f1b-8591-2fcf-d01c"
+                              }
+                            ]
+                          }
+                        ],
                         "constraints": [
                           {
-                            "id": "42e0-77f8-7436-e754",
+                            "id": "nflb-stormfang-gunship-21",
                             "field": "selections",
                             "scope": "parent",
                             "shared": true,
@@ -25527,7 +27346,7 @@
                             "value": 2
                           },
                           {
-                            "id": "01d5-0bfa-5058-27a7",
+                            "id": "nflb-stormfang-gunship-22",
                             "field": "selections",
                             "scope": "parent",
                             "shared": true,
@@ -25555,7 +27374,7 @@
         ]
       },
       {
-        "name": "Stormwolf [Legends]",
+        "name": "Stormwolf [NFLB]",
         "id": "b85d-d565-d3a4-8f8b",
         "hidden": false,
         "import": true,
@@ -25889,26 +27708,7 @@
             ]
           }
         ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "73a9-ed08-33e6-e8fe",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          }
-        ],
+        "modifiers": [],
         "profiles": [
           {
             "name": "Into the Foe",
@@ -25986,6 +27786,20 @@
                 "typeId": "30f2-be70-861d-1b84"
               }
             ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-stormwolf-25",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Stormwolf from 11th edition Legends. Until GW brings it back, NFLB keeps it: weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 250 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -26015,14 +27829,76 @@
               },
               {
                 "name": "Twin lascannon",
-                "id": "7d89-a417-546f-ef",
+                "id": "nflb-stormwolf-1",
+                "collective": false,
                 "hidden": false,
                 "import": true,
-                "targetId": "c36c-6247-f673-fe00",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "costs": [
+                  {
+                    "name": "pts",
+                    "typeId": "51b2-306e-1021-d207",
+                    "value": 0
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Twin-linked",
+                    "id": "nflb-stormwolf-2",
+                    "hidden": false,
+                    "targetId": "cf93-ad4d-2f08-a79d",
+                    "type": "rule"
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Twin lascannon",
+                    "id": "nflb-stormwolf-3",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "48\"",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "1",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "3+",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "12",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-3",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "D3+3",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Twin-linked",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ]
+                  }
+                ],
                 "constraints": [
                   {
-                    "id": "85cd-bb69-1b46-94ad",
+                    "id": "nflb-stormwolf-4",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -26030,7 +27906,7 @@
                     "value": 1
                   },
                   {
-                    "id": "823d-a7b9-802d-6fff",
+                    "id": "nflb-stormwolf-5",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -26246,14 +28122,77 @@
                     "entryLinks": [
                       {
                         "name": "Skyhammer Missile Launcher",
-                        "id": "327e-93fa-444e-110a",
+                        "id": "nflb-stormwolf-6",
                         "hidden": false,
                         "import": true,
-                        "targetId": "beea-63c9-1c06-76f9",
-                        "type": "selectionEntry",
+                        "type": "upgrade",
+                        "categoryLinks": [
+                          {
+                            "name": "Damage Dx Weapon",
+                            "id": "nflb-stormwolf-7",
+                            "hidden": false,
+                            "primary": false,
+                            "targetId": "4986-bf86-beb4-13ac"
+                          }
+                        ],
+                        "infoLinks": [
+                          {
+                            "name": "Anti",
+                            "id": "nflb-stormwolf-8",
+                            "hidden": false,
+                            "targetId": "4111-82e3-9444-e942",
+                            "type": "rule"
+                          }
+                        ],
+                        "profiles": [
+                          {
+                            "name": "Skyhammer Missile Launcher",
+                            "id": "nflb-stormwolf-9",
+                            "hidden": false,
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "characteristics": [
+                              {
+                                "name": "Range",
+                                "$text": "48\"",
+                                "typeId": "9896-9419-16a1-92fc"
+                              },
+                              {
+                                "name": "A",
+                                "$text": "3",
+                                "typeId": "3bb-c35f-f54-fb08"
+                              },
+                              {
+                                "name": "BS",
+                                "$text": "3+",
+                                "typeId": "94d-8a98-cf90-183e"
+                              },
+                              {
+                                "name": "S",
+                                "$text": "8",
+                                "typeId": "2229-f494-25db-c5d3"
+                              },
+                              {
+                                "name": "AP",
+                                "$text": "-1",
+                                "typeId": "9ead-8a10-520-de15"
+                              },
+                              {
+                                "name": "D",
+                                "$text": "2",
+                                "typeId": "a354-c1c8-a745-f9e3"
+                              },
+                              {
+                                "name": "Keywords",
+                                "$text": "Anti-Fly 2+",
+                                "typeId": "7f1b-8591-2fcf-d01c"
+                              }
+                            ]
+                          }
+                        ],
                         "constraints": [
                           {
-                            "id": "cc12-9f7d-de66-effb",
+                            "id": "nflb-stormwolf-10",
                             "field": "selections",
                             "scope": "parent",
                             "shared": true,
@@ -26261,7 +28200,7 @@
                             "value": 2
                           },
                           {
-                            "id": "10e1-c587-e3bb-fbfe",
+                            "id": "nflb-stormwolf-11",
                             "field": "selections",
                             "scope": "parent",
                             "shared": true,
@@ -26291,14 +28230,84 @@
                     "entryLinks": [
                       {
                         "name": "Twin multi-melta",
-                        "id": "2634-144-7b79-8217",
+                        "id": "nflb-stormwolf-12",
                         "hidden": false,
                         "import": true,
-                        "targetId": "6fad-2d0d-8ff9-5f8f",
-                        "type": "selectionEntry",
+                        "type": "upgrade",
+                        "categoryLinks": [
+                          {
+                            "name": "Damage Dx Weapon",
+                            "id": "nflb-stormwolf-13",
+                            "hidden": false,
+                            "primary": false,
+                            "targetId": "4986-bf86-beb4-13ac"
+                          }
+                        ],
+                        "infoLinks": [
+                          {
+                            "name": "Twin-linked",
+                            "id": "nflb-stormwolf-14",
+                            "hidden": false,
+                            "targetId": "cf93-ad4d-2f08-a79d",
+                            "type": "rule"
+                          },
+                          {
+                            "name": "Melta",
+                            "id": "nflb-stormwolf-15",
+                            "hidden": false,
+                            "targetId": "7cdb-fb99-44a9-8849",
+                            "type": "rule"
+                          }
+                        ],
+                        "profiles": [
+                          {
+                            "name": "Twin multi-melta",
+                            "id": "nflb-stormwolf-16",
+                            "hidden": false,
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "characteristics": [
+                              {
+                                "name": "Range",
+                                "$text": "18\"",
+                                "typeId": "9896-9419-16a1-92fc"
+                              },
+                              {
+                                "name": "A",
+                                "$text": "2",
+                                "typeId": "3bb-c35f-f54-fb08"
+                              },
+                              {
+                                "name": "BS",
+                                "$text": "3+",
+                                "typeId": "94d-8a98-cf90-183e"
+                              },
+                              {
+                                "name": "S",
+                                "$text": "10",
+                                "typeId": "2229-f494-25db-c5d3"
+                              },
+                              {
+                                "name": "AP",
+                                "$text": "-3",
+                                "typeId": "9ead-8a10-520-de15"
+                              },
+                              {
+                                "name": "D",
+                                "$text": "D3+2",
+                                "typeId": "a354-c1c8-a745-f9e3"
+                              },
+                              {
+                                "name": "Keywords",
+                                "$text": "Twin-linked, Melta 3",
+                                "typeId": "7f1b-8591-2fcf-d01c"
+                              }
+                            ]
+                          }
+                        ],
                         "constraints": [
                           {
-                            "id": "cc12-9f7d-de66-effb",
+                            "id": "nflb-stormwolf-17",
                             "field": "selections",
                             "scope": "parent",
                             "shared": true,
@@ -26306,7 +28315,7 @@
                             "value": 2
                           },
                           {
-                            "id": "10e1-c587-e3bb-fbfe",
+                            "id": "nflb-stormwolf-18",
                             "field": "selections",
                             "scope": "parent",
                             "shared": true,
@@ -26336,14 +28345,83 @@
                     "entryLinks": [
                       {
                         "name": "Twin heavy bolter",
-                        "id": "e388-4996-b47b-57ab",
+                        "id": "nflb-stormwolf-19",
+                        "collective": false,
                         "hidden": false,
                         "import": true,
-                        "targetId": "f1a6-b394-5bc5-a3cb",
-                        "type": "selectionEntry",
+                        "type": "upgrade",
+                        "costs": [
+                          {
+                            "name": "pts",
+                            "typeId": "51b2-306e-1021-d207",
+                            "value": 0
+                          }
+                        ],
+                        "infoLinks": [
+                          {
+                            "name": "Sustained Hits",
+                            "id": "nflb-stormwolf-20",
+                            "hidden": false,
+                            "targetId": "1897-c22c-9597-12b1",
+                            "type": "rule"
+                          },
+                          {
+                            "name": "Twin-linked",
+                            "id": "nflb-stormwolf-21",
+                            "hidden": false,
+                            "targetId": "cf93-ad4d-2f08-a79d",
+                            "type": "rule"
+                          }
+                        ],
+                        "profiles": [
+                          {
+                            "name": "Twin heavy bolter",
+                            "id": "nflb-stormwolf-22",
+                            "hidden": false,
+                            "typeId": "f77d-b953-8fa4-b762",
+                            "typeName": "Ranged Weapons",
+                            "characteristics": [
+                              {
+                                "name": "Range",
+                                "$text": "36\"",
+                                "typeId": "9896-9419-16a1-92fc"
+                              },
+                              {
+                                "name": "A",
+                                "$text": "3",
+                                "typeId": "3bb-c35f-f54-fb08"
+                              },
+                              {
+                                "name": "BS",
+                                "$text": "3+",
+                                "typeId": "94d-8a98-cf90-183e"
+                              },
+                              {
+                                "name": "S",
+                                "$text": "5",
+                                "typeId": "2229-f494-25db-c5d3"
+                              },
+                              {
+                                "name": "AP",
+                                "$text": "-1",
+                                "typeId": "9ead-8a10-520-de15"
+                              },
+                              {
+                                "name": "D",
+                                "$text": "2",
+                                "typeId": "a354-c1c8-a745-f9e3"
+                              },
+                              {
+                                "name": "Keywords",
+                                "$text": "Twin-linked, Sustained Hits 1, Rapid Fire 2",
+                                "typeId": "7f1b-8591-2fcf-d01c"
+                              }
+                            ]
+                          }
+                        ],
                         "constraints": [
                           {
-                            "id": "cc12-9f7d-de66-effb",
+                            "id": "nflb-stormwolf-23",
                             "field": "selections",
                             "scope": "parent",
                             "shared": true,
@@ -26351,7 +28429,7 @@
                             "value": 2
                           },
                           {
-                            "id": "10e1-c587-e3bb-fbfe",
+                            "id": "nflb-stormwolf-24",
                             "field": "selections",
                             "scope": "parent",
                             "shared": true,
@@ -26381,7 +28459,7 @@
       {
         "name": "Wolf Guard Pack Leader [Legends]",
         "id": "5d99-8592-a934-48d9",
-        "hidden": false,
+        "hidden": true,
         "import": true,
         "type": "model",
         "associations": [
@@ -27522,7 +29600,7 @@
       {
         "name": "Wolf Guard Pack Leader with Jump Pack [Legends]",
         "id": "a60f-7d3a-d2f8-60cd",
-        "hidden": false,
+        "hidden": true,
         "import": true,
         "type": "model",
         "associations": [
@@ -28709,7 +30787,7 @@
       {
         "name": "Wolf Guard Pack Leader in Terminator Armour [Legends]",
         "id": "a341-f355-7305-58bb",
-        "hidden": false,
+        "hidden": true,
         "import": true,
         "type": "model",
         "associations": [
@@ -31043,9 +33121,9 @@
         ]
       },
       {
-        "name": "Cyberwolf [Legends]",
+        "name": "Cyberwolf [NFLB]",
         "id": "6a06-e50c-2c7d-3ec3",
-        "hidden": true,
+        "hidden": false,
         "import": true,
         "type": "model",
         "associations": [
@@ -31381,26 +33459,7 @@
             ]
           }
         ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "543a-f6f9-8e5e-fe24",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          }
-        ],
+        "modifiers": [],
         "profiles": [
           {
             "name": "Cyberwolf",
@@ -31506,6 +33565,20 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-cyberwolf-1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Cyberwolf from 11th edition Legends (BSData keeps it hidden). Until GW brings it back, NFLB keeps it: weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 20 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -31589,7 +33662,8 @@
                       },
                       {
                         "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e"
+                        "typeId": "893f-9000-ccf7-648e",
+                        "$text": ""
                       }
                     ]
                   }

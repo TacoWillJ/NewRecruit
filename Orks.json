@@ -8,7 +8,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 8013,
+    "revision": 8014,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1053,7 +1053,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Grotmas Gitz [Legends]",
+        "name": "Grotmas Gitz [NFLB]",
         "id": "e760-b949-e4ca-ef85",
         "hidden": false,
         "import": true,
@@ -1126,7 +1126,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Da Red Gobbo's A-bomb-inable Snowman [Legends]",
+        "name": "Da Red Gobbo's A-bomb-inable Snowman [NFLB]",
         "id": "b7bb-3da3-d2f2-ed0f",
         "hidden": false,
         "import": true,
@@ -1134,7 +1134,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Da Red Gobbo's Tinboy [Legends]",
+        "name": "Da Red Gobbo's Tinboy [NFLB]",
         "id": "654e-3175-0294-7507",
         "hidden": false,
         "import": true,
@@ -55897,7 +55897,7 @@
         ]
       },
       {
-        "name": "Grotmas Gitz [Legends]",
+        "name": "Grotmas Gitz [NFLB]",
         "id": "3e53-68fa-a7b4-d6c6",
         "hidden": false,
         "import": true,
@@ -56043,23 +56043,6 @@
         ],
         "modifiers": [
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          },
-          {
             "field": "category",
             "type": "add",
             "value": "e338-111e-d0c6-b687",
@@ -56078,7 +56061,7 @@
         ],
         "profiles": [
           {
-            "name": "Grotmas Gitz [Legends]",
+            "name": "Grotmas Gitz",
             "id": "4977-e61b-30b4-6715",
             "hidden": false,
             "typeId": "c547-1836-d8a-ff4f",
@@ -56150,6 +56133,20 @@
               {
                 "name": "Description",
                 "$text": "While a GRETCHIN unit is within 6\" of this model, that unit’s Thievin’ Scavengers ability is successful on D6 rolls of 2+, instead of rolls of 4+.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-grotmas-gitz-1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Grotmas Gitz from 11th edition Legends. Until GW brings it back, NFLB keeps it: weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 40 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -61269,7 +61266,7 @@
         ]
       },
       {
-        "name": "Da Red Gobbo's A-bomb-inable Snowman [Legends]",
+        "name": "Da Red Gobbo's A-bomb-inable Snowman [NFLB]",
         "id": "6610-3cb7-dc72-8852",
         "hidden": false,
         "import": true,
@@ -61417,25 +61414,7 @@
             ]
           }
         ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          }
-        ],
+        "modifiers": [],
         "profiles": [
           {
             "name": "Da Red Gobbo",
@@ -61510,6 +61489,20 @@
               {
                 "name": "Description",
                 "$text": "When this model is destroyed, its Deadly Demise ability inflicts mortal wounds on a D6 roll of 2+ instead of on a 6.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-da-red-gobbo-s-a-bomb-inable-snowman-1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Da Red Gobbo's A-bomb-inable Snowman from 11th edition Legends. Until GW brings it back, NFLB keeps it: weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 40 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -61589,7 +61582,7 @@
                   },
                   {
                     "name": "Keywords",
-                    "$text": "Pistol",
+                    "$text": "Close-Quarters, Lethal Hits: non-MONSTER/VEHICLE",
                     "typeId": "7f1b-8591-2fcf-d01c"
                   }
                 ]
@@ -61818,7 +61811,7 @@
         ]
       },
       {
-        "name": "Da Red Gobbo's Tinboy [Legends]",
+        "name": "Da Red Gobbo's Tinboy [NFLB]",
         "id": "070f-5f7f-2cab-6ee6",
         "hidden": false,
         "import": true,
@@ -61991,25 +61984,7 @@
             ]
           }
         ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          }
-        ],
+        "modifiers": [],
         "profiles": [
           {
             "name": "Da Red Gobbo's Tinboy",
@@ -62070,6 +62045,20 @@
               {
                 "name": "Description",
                 "$text": "Once in each of your Shooting phases, you can target this unit with the Grenade Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-da-red-gobbo-s-tinboy-1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Da Red Gobbo's Tinboy from 11th edition Legends. Until GW brings it back, NFLB keeps it: weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 45 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]

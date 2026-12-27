@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 17013,
+    "revision": 17014,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -1906,7 +1906,7 @@
         ]
       },
       {
-        "name": "Leviathan Dreadnought [Legends]",
+        "name": "Leviathan Dreadnought [NFLB]",
         "id": "c0d7-3b1b-480a-3692",
         "hidden": false,
         "import": true,
@@ -2169,7 +2169,7 @@
         ]
       },
       {
-        "name": "Land Raider Proteus [Legends]",
+        "name": "Land Raider Proteus [NFLB]",
         "id": "ca3f-6404-8f96-c869",
         "hidden": false,
         "import": true,
@@ -2432,7 +2432,7 @@
         ]
       },
       {
-        "name": "Land Raider Achilles [Legends]",
+        "name": "Land Raider Achilles [NFLB]",
         "id": "8468-f7fa-78b-466e",
         "hidden": false,
         "import": true,
@@ -3747,7 +3747,7 @@
         ]
       },
       {
-        "name": "Whirlwind Scorpius [Legends]",
+        "name": "Whirlwind Scorpius [NFLB]",
         "id": "3d73-b555-e3e8-8100",
         "hidden": false,
         "import": true,
@@ -4010,7 +4010,7 @@
         ]
       },
       {
-        "name": "Xiphon Interceptor [Legends]",
+        "name": "Xiphon Interceptor [NFLB]",
         "id": "cb23-5079-6be1-c843",
         "hidden": false,
         "import": true,
@@ -4273,7 +4273,7 @@
         ]
       },
       {
-        "name": "Storm Eagle Gunship [Legends]",
+        "name": "Storm Eagle Gunship [NFLB]",
         "id": "a198-c51c-c245-aebe",
         "hidden": false,
         "import": true,
@@ -4536,7 +4536,7 @@
         ]
       },
       {
-        "name": "Fire Raptor Gunship [Legends]",
+        "name": "Fire Raptor Gunship [NFLB]",
         "id": "3082-c9fe-b2b6-2594",
         "hidden": false,
         "import": true,
@@ -5325,7 +5325,7 @@
         ]
       },
       {
-        "name": "Fellblade [Legends]",
+        "name": "Fellblade [NFLB]",
         "id": "bdb1-c3b2-7bcf-1b17",
         "hidden": false,
         "import": true,

@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 7005,
+    "revision": 7007,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -213,7 +213,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Sergeant Chronus [Legends]",
+        "name": "Sergeant Chronus [NFLB]",
         "id": "64be-7146-5008-3e1d",
         "hidden": false,
         "import": true,
@@ -221,7 +221,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Sergeant Telion [Legends]",
+        "name": "Sergeant Telion [NFLB]",
         "id": "e77f-29fb-5f25-9bed",
         "hidden": false,
         "import": true,
@@ -229,7 +229,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Tyrannic War Veterans [Legends]",
+        "name": "Tyrannic War Veterans [NFLB]",
         "id": "8561-6da9-fb56-15f",
         "hidden": false,
         "import": true,
@@ -245,7 +245,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Ultramarines Honour Guard [Legends]",
+        "name": "Ultramarines Honour Guard [NFLB]",
         "id": "35b8-60b6-a5ab-9318",
         "hidden": false,
         "import": true,
@@ -2924,9 +2924,9 @@
         ]
       },
       {
-        "name": "Sergeant Chronus [Legends]",
+        "name": "Sergeant Chronus [NFLB]",
         "id": "2263-82ee-3db6-8be9",
-        "hidden": true,
+        "hidden": false,
         "import": true,
         "type": "model",
         "categoryLinks": [
@@ -3036,26 +3036,7 @@
             "type": "rule"
           }
         ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "dd69-917-1d97-cbac",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          }
-        ],
+        "modifiers": [],
         "profiles": [
           {
             "name": "Sergeant Chronus",
@@ -3071,7 +3052,7 @@
               },
               {
                 "name": "T",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "d29d-cf75-fc2d-34a4"
               },
               {
@@ -3130,6 +3111,20 @@
               {
                 "name": "Description",
                 "$text": "When this model disembarks from a Vehicle model it was commanding, it has the Lone Operative ability until the end of the battle.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-sergeant-chronus-1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Sergeant Chronus from 11th edition Legends (BSData keeps it hidden). Until GW brings it back, NFLB keeps it: T5 like every 11e power-armoured Marine, weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 75 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -3200,7 +3195,8 @@
                   },
                   {
                     "name": "Keywords",
-                    "typeId": "893f-9000-ccf7-648e"
+                    "typeId": "893f-9000-ccf7-648e",
+                    "$text": ""
                   }
                 ]
               }
@@ -3227,9 +3223,9 @@
         ]
       },
       {
-        "name": "Sergeant Telion [Legends]",
+        "name": "Sergeant Telion [NFLB]",
         "id": "696a-899e-514b-4a04",
-        "hidden": true,
+        "hidden": false,
         "import": true,
         "type": "model",
         "associations": [
@@ -3420,26 +3416,7 @@
             "type": "rule"
           }
         ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "f53c-b3fb-f46-c186",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          }
-        ],
+        "modifiers": [],
         "profiles": [
           {
             "name": "Sergeant Telion",
@@ -3531,6 +3508,20 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-sergeant-telion-1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Sergeant Telion from 11th edition Legends (BSData keeps it hidden). Until GW brings it back, NFLB keeps it: weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 70 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
           }
         ],
         "selectionEntries": [
@@ -3588,7 +3579,7 @@
                   },
                   {
                     "name": "AP",
-                    "$text": "0",
+                    "$text": "-1",
                     "typeId": "41a0-1301-112a-e2f2"
                   },
                   {
@@ -3598,7 +3589,8 @@
                   },
                   {
                     "name": "Keywords",
-                    "typeId": "893f-9000-ccf7-648e"
+                    "typeId": "893f-9000-ccf7-648e",
+                    "$text": ""
                   }
                 ]
               }
@@ -3705,9 +3697,9 @@
         ]
       },
       {
-        "name": "Tyrannic War Veterans [Legends]",
+        "name": "Tyrannic War Veterans [NFLB]",
         "id": "8770-b0eb-f430-1dda",
-        "hidden": true,
+        "hidden": false,
         "import": true,
         "type": "unit",
         "categoryLinks": [
@@ -4010,24 +4002,6 @@
         ],
         "modifiers": [
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "de50-775f-1159-d5b4",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          },
-          {
             "field": "e08e-240d-9b61-9d8f",
             "type": "set",
             "value": 2,
@@ -4056,6 +4030,20 @@
               {
                 "name": "Description",
                 "$text": "Weapons equipped by models in this unit have the [DEVASTATING WOUNDS] ability when targeting Tyranids units.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-tyrannic-war-veterans-1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Tyrannic War Veterans from 11th edition Legends (BSData keeps it hidden). Until GW brings it back, NFLB keeps it: T5 like every 11e power-armoured Marine, weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 85 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -4118,7 +4106,7 @@
                       },
                       {
                         "name": "T",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "d29d-cf75-fc2d-34a4"
                       },
                       {
@@ -4221,12 +4209,12 @@
                           },
                           {
                             "name": "S",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "0",
+                            "$text": "-1",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
@@ -4236,7 +4224,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Anti-Tyranids 4+, Pistol",
+                            "$text": "Anti-Tyranids 4+, Close-quarters",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -4292,7 +4280,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "2",
+                            "$text": "1",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -4302,12 +4290,12 @@
                           },
                           {
                             "name": "S",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "0",
+                            "$text": "-1",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
@@ -4317,7 +4305,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Anti-Tyranids 4+",
+                            "$text": "Anti-Tyranids 4+, Rapid Fire 1",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -4456,7 +4444,7 @@
                       },
                       {
                         "name": "T",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "d29d-cf75-fc2d-34a4"
                       },
                       {
@@ -4643,7 +4631,7 @@
                           },
                           {
                             "name": "A",
-                            "$text": "2",
+                            "$text": "1",
                             "typeId": "3bb-c35f-f54-fb08"
                           },
                           {
@@ -4653,12 +4641,12 @@
                           },
                           {
                             "name": "S",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "0",
+                            "$text": "-1",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
@@ -4668,7 +4656,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Anti-Tyranids 4+",
+                            "$text": "Anti-Tyranids 4+, Rapid Fire 1",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -4751,12 +4739,12 @@
                           },
                           {
                             "name": "S",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "0",
+                            "$text": "-1",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
@@ -4766,7 +4754,7 @@
                           },
                           {
                             "name": "Keywords",
-                            "$text": "Anti-Tyranids 4+, Pistol",
+                            "$text": "Anti-Tyranids 4+, Close-quarters",
                             "typeId": "7f1b-8591-2fcf-d01c"
                           }
                         ]
@@ -5346,9 +5334,9 @@
         ]
       },
       {
-        "name": "Ultramarines Honour Guard [Legends]",
+        "name": "Ultramarines Honour Guard [NFLB]",
         "id": "f4a3-1616-2f8e-59a3",
-        "hidden": true,
+        "hidden": false,
         "import": true,
         "type": "unit",
         "categoryLinks": [
@@ -5651,24 +5639,6 @@
         ],
         "modifiers": [
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "6513-71ed-c0b9-5991",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          },
-          {
             "field": "0126-1e53-ee8d-4d5f",
             "type": "set",
             "value": 2,
@@ -5711,6 +5681,20 @@
               {
                 "name": "Description",
                 "$text": "MARNEUS CALGAR can be attached to this unit. If a CAPTAIN model from your army with the Leader ability can be attached to a COMMAND SQUAD, it can be attached to this unit instead.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-ultramarines-honour-guard-37",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Ultramarines Honour Guard from 11th edition Legends (BSData keeps it hidden). Until GW brings it back, NFLB keeps it: T5 like every 11e power-armoured Marine, weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 155 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -5781,14 +5765,77 @@
               },
               {
                 "name": "Boltgun",
-                "id": "52af-351e-6564-9f7e",
+                "id": "nflb-ultramarines-honour-guard-1",
+                "collective": true,
+                "comment": "S4",
                 "hidden": false,
                 "import": true,
-                "targetId": "beac-9df8-7247-c8ab",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "categoryLinks": [
+                  {
+                    "name": "Ranged Weapon",
+                    "id": "nflb-ultramarines-honour-guard-2",
+                    "hidden": false,
+                    "primary": false,
+                    "targetId": "eeda-8544-a2f3-3fab"
+                  },
+                  {
+                    "name": "Bolt Weapon",
+                    "id": "nflb-ultramarines-honour-guard-3",
+                    "hidden": false,
+                    "primary": false,
+                    "targetId": "1c08-e7e4-55b9-8e30"
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Boltgun",
+                    "id": "nflb-ultramarines-honour-guard-4",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "24\"",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "1",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "3+",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "5",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-1",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "1",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c",
+                        "$text": "Rapid Fire 1"
+                      }
+                    ]
+                  }
+                ],
                 "constraints": [
                   {
-                    "id": "4007-c7bf-5a58-d0e4-min",
+                    "id": "nflb-ultramarines-honour-guard-5",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -5796,7 +5843,7 @@
                     "value": 1
                   },
                   {
-                    "id": "4007-c7bf-5a58-d0e4-max",
+                    "id": "nflb-ultramarines-honour-guard-6",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -5825,14 +5872,76 @@
               },
               {
                 "name": "Power weapon",
-                "id": "f89c-3c0d-94b2-30e7",
+                "id": "nflb-ultramarines-honour-guard-7",
+                "comment": "A3 WS3+ D2",
                 "hidden": false,
                 "import": true,
-                "targetId": "92a8-df9c-f586-b3ce",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "categoryLinks": [
+                  {
+                    "name": "Power Weapon",
+                    "id": "nflb-ultramarines-honour-guard-8",
+                    "hidden": false,
+                    "primary": false,
+                    "targetId": "72a2-ff76-451c-9d12"
+                  },
+                  {
+                    "name": "Melee Weapon",
+                    "id": "nflb-ultramarines-honour-guard-9",
+                    "hidden": false,
+                    "primary": false,
+                    "targetId": "ccdd-3987-11ed-90cd"
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Power weapon",
+                    "id": "nflb-ultramarines-honour-guard-10",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "Melee",
+                        "typeId": "914c-b413-91e3-a132"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "3",
+                        "typeId": "2337-daa1-6682-b110"
+                      },
+                      {
+                        "name": "WS",
+                        "$text": "3+",
+                        "typeId": "95d1-95f-45b4-11d6"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "5",
+                        "typeId": "ab33-d393-96ce-ccba"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-2",
+                        "typeId": "41a0-1301-112a-e2f2"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "1",
+                        "typeId": "3254-9fe6-d824-513e"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "893f-9000-ccf7-648e",
+                        "$text": ""
+                      }
+                    ]
+                  }
+                ],
                 "constraints": [
                   {
-                    "id": "764a-154f-4e8f-8df7",
+                    "id": "nflb-ultramarines-honour-guard-11",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -5840,7 +5949,7 @@
                     "value": 1
                   },
                   {
-                    "id": "3b66-59f9-fc2c-6cf5",
+                    "id": "nflb-ultramarines-honour-guard-12",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -5889,7 +5998,7 @@
                   },
                   {
                     "name": "T",
-                    "$text": "4",
+                    "$text": "5",
                     "typeId": "d29d-cf75-fc2d-34a4"
                   },
                   {
@@ -5990,14 +6099,77 @@
               },
               {
                 "name": "Boltgun",
-                "id": "645d-b26a-60a-5b83",
+                "id": "nflb-ultramarines-honour-guard-13",
+                "collective": true,
+                "comment": "S4",
                 "hidden": false,
                 "import": true,
-                "targetId": "beac-9df8-7247-c8ab",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "categoryLinks": [
+                  {
+                    "name": "Ranged Weapon",
+                    "id": "nflb-ultramarines-honour-guard-14",
+                    "hidden": false,
+                    "primary": false,
+                    "targetId": "eeda-8544-a2f3-3fab"
+                  },
+                  {
+                    "name": "Bolt Weapon",
+                    "id": "nflb-ultramarines-honour-guard-15",
+                    "hidden": false,
+                    "primary": false,
+                    "targetId": "1c08-e7e4-55b9-8e30"
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Boltgun",
+                    "id": "nflb-ultramarines-honour-guard-16",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "24\"",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "1",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "3+",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "5",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-1",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "1",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c",
+                        "$text": "Rapid Fire 1"
+                      }
+                    ]
+                  }
+                ],
                 "constraints": [
                   {
-                    "id": "e6bd-7c5b-a5d6-a836-min",
+                    "id": "nflb-ultramarines-honour-guard-17",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -6005,7 +6177,7 @@
                     "value": 1
                   },
                   {
-                    "id": "e6bd-7c5b-a5d6-a836-max",
+                    "id": "nflb-ultramarines-honour-guard-18",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -6034,14 +6206,76 @@
               },
               {
                 "name": "Power weapon",
-                "id": "d38f-d3bc-0ce0-203b",
+                "id": "nflb-ultramarines-honour-guard-19",
+                "comment": "A3 WS3+ D2",
                 "hidden": false,
                 "import": true,
-                "targetId": "92a8-df9c-f586-b3ce",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "categoryLinks": [
+                  {
+                    "name": "Power Weapon",
+                    "id": "nflb-ultramarines-honour-guard-20",
+                    "hidden": false,
+                    "primary": false,
+                    "targetId": "72a2-ff76-451c-9d12"
+                  },
+                  {
+                    "name": "Melee Weapon",
+                    "id": "nflb-ultramarines-honour-guard-21",
+                    "hidden": false,
+                    "primary": false,
+                    "targetId": "ccdd-3987-11ed-90cd"
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Power weapon",
+                    "id": "nflb-ultramarines-honour-guard-22",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "Melee",
+                        "typeId": "914c-b413-91e3-a132"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "3",
+                        "typeId": "2337-daa1-6682-b110"
+                      },
+                      {
+                        "name": "WS",
+                        "$text": "3+",
+                        "typeId": "95d1-95f-45b4-11d6"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "5",
+                        "typeId": "ab33-d393-96ce-ccba"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-2",
+                        "typeId": "41a0-1301-112a-e2f2"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "1",
+                        "typeId": "3254-9fe6-d824-513e"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "893f-9000-ccf7-648e",
+                        "$text": ""
+                      }
+                    ]
+                  }
+                ],
                 "constraints": [
                   {
-                    "id": "06de-500a-81df-35a1",
+                    "id": "nflb-ultramarines-honour-guard-23",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -6049,7 +6283,7 @@
                     "value": 1
                   },
                   {
-                    "id": "2dec-6abc-ae6c-7f83",
+                    "id": "nflb-ultramarines-honour-guard-24",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -6098,7 +6332,7 @@
                   },
                   {
                     "name": "T",
-                    "$text": "4",
+                    "$text": "5",
                     "typeId": "d29d-cf75-fc2d-34a4"
                   },
                   {
@@ -6199,14 +6433,77 @@
               },
               {
                 "name": "Boltgun",
-                "id": "d69-e0fb-9b8d-535b",
+                "id": "nflb-ultramarines-honour-guard-25",
+                "collective": true,
+                "comment": "S4",
                 "hidden": false,
                 "import": true,
-                "targetId": "beac-9df8-7247-c8ab",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "categoryLinks": [
+                  {
+                    "name": "Ranged Weapon",
+                    "id": "nflb-ultramarines-honour-guard-26",
+                    "hidden": false,
+                    "primary": false,
+                    "targetId": "eeda-8544-a2f3-3fab"
+                  },
+                  {
+                    "name": "Bolt Weapon",
+                    "id": "nflb-ultramarines-honour-guard-27",
+                    "hidden": false,
+                    "primary": false,
+                    "targetId": "1c08-e7e4-55b9-8e30"
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Boltgun",
+                    "id": "nflb-ultramarines-honour-guard-28",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "24\"",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "1",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "3+",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "5",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-1",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "1",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "7f1b-8591-2fcf-d01c",
+                        "$text": "Rapid Fire 1"
+                      }
+                    ]
+                  }
+                ],
                 "constraints": [
                   {
-                    "id": "74e4-3f7b-772c-7a57-min",
+                    "id": "nflb-ultramarines-honour-guard-29",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -6214,7 +6511,7 @@
                     "value": 1
                   },
                   {
-                    "id": "74e4-3f7b-772c-7a57-max",
+                    "id": "nflb-ultramarines-honour-guard-30",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -6243,14 +6540,76 @@
               },
               {
                 "name": "Power weapon",
-                "id": "659a-5b9f-f9dc-9d01",
+                "id": "nflb-ultramarines-honour-guard-31",
+                "comment": "A3 WS3+ D2",
                 "hidden": false,
                 "import": true,
-                "targetId": "92a8-df9c-f586-b3ce",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "categoryLinks": [
+                  {
+                    "name": "Power Weapon",
+                    "id": "nflb-ultramarines-honour-guard-32",
+                    "hidden": false,
+                    "primary": false,
+                    "targetId": "72a2-ff76-451c-9d12"
+                  },
+                  {
+                    "name": "Melee Weapon",
+                    "id": "nflb-ultramarines-honour-guard-33",
+                    "hidden": false,
+                    "primary": false,
+                    "targetId": "ccdd-3987-11ed-90cd"
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Power weapon",
+                    "id": "nflb-ultramarines-honour-guard-34",
+                    "hidden": false,
+                    "typeId": "8a40-4aaa-c780-9046",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "Melee",
+                        "typeId": "914c-b413-91e3-a132"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "3",
+                        "typeId": "2337-daa1-6682-b110"
+                      },
+                      {
+                        "name": "WS",
+                        "$text": "3+",
+                        "typeId": "95d1-95f-45b4-11d6"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "5",
+                        "typeId": "ab33-d393-96ce-ccba"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-2",
+                        "typeId": "41a0-1301-112a-e2f2"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "1",
+                        "typeId": "3254-9fe6-d824-513e"
+                      },
+                      {
+                        "name": "Keywords",
+                        "typeId": "893f-9000-ccf7-648e",
+                        "$text": ""
+                      }
+                    ]
+                  }
+                ],
                 "constraints": [
                   {
-                    "id": "175-60b3-63d4-d50d-min",
+                    "id": "nflb-ultramarines-honour-guard-35",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -6258,7 +6617,7 @@
                     "value": 1
                   },
                   {
-                    "id": "175-60b3-63d4-d50d-max",
+                    "id": "nflb-ultramarines-honour-guard-36",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -6293,7 +6652,7 @@
                   },
                   {
                     "name": "T",
-                    "$text": "4",
+                    "$text": "5",
                     "typeId": "d29d-cf75-fc2d-34a4"
                   },
                   {

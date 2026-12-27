@@ -6,7 +6,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 15013,
+    "revision": 15014,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -2971,7 +2971,7 @@
         ]
       },
       {
-        "name": "Whirlwind Scorpius [Legends]",
+        "name": "Whirlwind Scorpius [NFLB]",
         "id": "b65-c988-9c88-4d4a",
         "hidden": false,
         "import": true,
@@ -3272,7 +3272,7 @@
         ]
       },
       {
-        "name": "Xiphon Interceptor [Legends]",
+        "name": "Xiphon Interceptor [NFLB]",
         "id": "4c50-4f0e-eddf-e5aa",
         "hidden": false,
         "import": true,
@@ -3874,7 +3874,7 @@
         ]
       },
       {
-        "name": "Storm Eagle Gunship [Legends]",
+        "name": "Storm Eagle Gunship [NFLB]",
         "id": "d13d-e898-e857-1d02",
         "hidden": false,
         "import": true,
@@ -4175,7 +4175,7 @@
         ]
       },
       {
-        "name": "Fire Raptor Gunship [Legends]",
+        "name": "Fire Raptor Gunship [NFLB]",
         "id": "306-db45-d47c-f0e9",
         "hidden": false,
         "import": true,
@@ -5078,7 +5078,7 @@
         ]
       },
       {
-        "name": "Fellblade [Legends]",
+        "name": "Fellblade [NFLB]",
         "id": "46f-4b79-2b39-41ac",
         "hidden": false,
         "import": true,
@@ -7155,7 +7155,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Land Raider Achilles [Legends]",
+        "name": "Land Raider Achilles [NFLB]",
         "id": "1e2d-1a05-ec5-9cbd",
         "hidden": false,
         "import": true,
@@ -7447,7 +7447,7 @@
         ]
       },
       {
-        "name": "Land Raider Proteus [Legends]",
+        "name": "Land Raider Proteus [NFLB]",
         "id": "4ee3-6d48-2502-12ba",
         "hidden": false,
         "import": true,
@@ -7739,7 +7739,7 @@
         ]
       },
       {
-        "name": "Leviathan Dreadnought [Legends]",
+        "name": "Leviathan Dreadnought [NFLB]",
         "id": "4436-ca5-9f90-df10",
         "hidden": false,
         "import": true,

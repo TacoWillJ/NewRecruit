@@ -7,7 +7,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 7008,
+    "revision": 7010,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -161,7 +161,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Brother Corbulo [Legends]",
+        "name": "Brother Corbulo [NFLB]",
         "id": "4abd-de59-2daa-fe2e",
         "hidden": false,
         "import": true,
@@ -169,7 +169,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Captain Tycho [Legends]",
+        "name": "Captain Tycho [NFLB]",
         "id": "22a0-b94-dd32-bcd3",
         "hidden": false,
         "import": true,
@@ -193,7 +193,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Death Company Dreadnought with Magna-Grapple [Legends]",
+        "name": "Death Company Dreadnought with Magna-Grapple [NFLB]",
         "id": "4369-60d9-853-801",
         "hidden": false,
         "import": true,
@@ -201,7 +201,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Furioso Dreadnought [Legends]",
+        "name": "Furioso Dreadnought [NFLB]",
         "id": "e2d6-f4d8-8388-2312",
         "hidden": false,
         "import": true,
@@ -209,7 +209,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Gabriel Seth [Legends]",
+        "name": "Gabriel Seth [NFLB]",
         "id": "36e-e56f-90cc-8981",
         "hidden": false,
         "import": true,
@@ -225,7 +225,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Librarian Dreadnought [Legends]",
+        "name": "Librarian Dreadnought [NFLB]",
         "id": "273-d9f3-a459-c5a3",
         "hidden": false,
         "import": true,
@@ -249,7 +249,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Tycho the Lost [Legends]",
+        "name": "Tycho the Lost [NFLB]",
         "id": "5772-efa1-a8a2-a2e4",
         "hidden": false,
         "import": true,
@@ -265,7 +265,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Sanguinary Priest with Jump Pack [Legends]",
+        "name": "Sanguinary Priest with Jump Pack [NFLB]",
         "id": "518c-6b44-f47b-225",
         "hidden": false,
         "import": true,
@@ -289,7 +289,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Sanguinary Priest on Bike [Legends]",
+        "name": "Sanguinary Priest on Bike [NFLB]",
         "id": "7b49-f741-1011-5f29",
         "hidden": false,
         "import": true,
@@ -1936,7 +1936,7 @@
         ]
       },
       {
-        "name": "Brother Corbulo [Legends]",
+        "name": "Brother Corbulo [NFLB]",
         "id": "8d87-ee8a-6af4-3715",
         "hidden": false,
         "import": true,
@@ -2189,24 +2189,6 @@
                 "value": 1
               }
             ]
-          },
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "4d19-d380-2bab-d656",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
           }
         ],
         "profiles": [
@@ -2224,7 +2206,7 @@
               },
               {
                 "name": "T",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "d29d-cf75-fc2d-34a4"
               },
               {
@@ -2297,6 +2279,20 @@
               {
                 "name": "Description",
                 "$text": "This model can be attached to the following units:\n\n■ Assault Squad\n■ Assault Intercessor Squad\n■ Sternguard Veteran Squad\n■ Devastator Squad\n■ Tactical Squad\n■ Vanguard Veteran Squad",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-brother-corbulo-1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Brother Corbulo from 11th edition Legends. Until GW brings it back, NFLB keeps it: T5 like every 11e power-armoured Marine, weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 75 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -2443,12 +2439,12 @@
                   },
                   {
                     "name": "S",
-                    "$text": "4",
+                    "$text": "5",
                     "typeId": "2229-f494-25db-c5d3"
                   },
                   {
                     "name": "AP",
-                    "$text": "0",
+                    "$text": "-1",
                     "typeId": "9ead-8a10-520-de15"
                   },
                   {
@@ -2486,7 +2482,7 @@
         ]
       },
       {
-        "name": "Captain Tycho [Legends]",
+        "name": "Captain Tycho [NFLB]",
         "id": "ae0a-e23c-2184-7c65",
         "hidden": false,
         "import": true,
@@ -2753,24 +2749,6 @@
                 "value": 1
               }
             ]
-          },
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "4528-8260-7345-c022",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
           }
         ],
         "profiles": [
@@ -2788,7 +2766,7 @@
               },
               {
                 "name": "T",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "d29d-cf75-fc2d-34a4"
               },
               {
@@ -2875,6 +2853,20 @@
               {
                 "name": "Description",
                 "$text": "Your army cannot contain both Captain Tycho and Tycho the Lost.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-captain-tycho-1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Captain Tycho from 11th edition Legends. Until GW brings it back, NFLB keeps it: T5 like every 11e power-armoured Marine, weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 75 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -3039,7 +3031,8 @@
                   },
                   {
                     "name": "Keywords",
-                    "typeId": "893f-9000-ccf7-648e"
+                    "typeId": "893f-9000-ccf7-648e",
+                    "$text": ""
                   }
                 ]
               }
@@ -3066,7 +3059,7 @@
         ]
       },
       {
-        "name": "Tycho the Lost [Legends]",
+        "name": "Tycho the Lost [NFLB]",
         "id": "8577-8a5d-75f6-a630",
         "hidden": false,
         "import": true,
@@ -3285,24 +3278,6 @@
                 "value": 1
               }
             ]
-          },
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "3b71-86a2-c4f9-d916",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
           }
         ],
         "profiles": [
@@ -3320,7 +3295,7 @@
               },
               {
                 "name": "T",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "d29d-cf75-fc2d-34a4"
               },
               {
@@ -3407,6 +3382,20 @@
               {
                 "name": "Description",
                 "$text": "This model can be attached to the following unit:\n\n■ Death Company Marines",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-tycho-the-lost-1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Tycho the Lost from 11th edition Legends. Until GW brings it back, NFLB keeps it: T5 like every 11e power-armoured Marine, weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 90 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -4655,7 +4644,7 @@
         ]
       },
       {
-        "name": "Death Company Dreadnought with Magna-Grapple [Legends]",
+        "name": "Death Company Dreadnought with Magna-Grapple [NFLB]",
         "id": "e7ee-e70-bd87-7c5c",
         "hidden": false,
         "import": true,
@@ -5008,24 +4997,6 @@
         ],
         "modifiers": [
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "260c-36e2-be4d-b0f2",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          },
-          {
             "field": "00e4-c751-e93b-5758",
             "type": "set",
             "value": 2,
@@ -5138,6 +5109,20 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-death-company-dreadnought-with-magna-grapple-9",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Death Company Dreadnought with Magna-Grapple from 11th edition Legends. Until GW brings it back, NFLB keeps it: weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 145 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -5202,11 +5187,75 @@
                 "entryLinks": [
                   {
                     "name": "Blood Talons",
-                    "id": "a911-6335-9592-e597",
+                    "id": "nflb-death-company-dreadnought-with-magna-grapple-1",
                     "hidden": false,
                     "import": true,
-                    "targetId": "2fdd-d483-e57c-c85c",
-                    "type": "selectionEntry"
+                    "type": "upgrade",
+                    "entryLinks": [
+                      {
+                        "name": "Weapon Modifications",
+                        "id": "nflb-death-company-dreadnought-with-magna-grapple-2",
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "f9da-852a-d7f0-92e9",
+                        "type": "selectionEntryGroup"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Twin-linked",
+                        "id": "nflb-death-company-dreadnought-with-magna-grapple-3",
+                        "hidden": false,
+                        "targetId": "cf93-ad4d-2f08-a79d",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Blood Talons",
+                        "id": "nflb-death-company-dreadnought-with-magna-grapple-4",
+                        "hidden": false,
+                        "typeId": "8a40-4aaa-c780-9046",
+                        "typeName": "Melee Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "Melee",
+                            "typeId": "914c-b413-91e3-a132"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "7",
+                            "typeId": "2337-daa1-6682-b110"
+                          },
+                          {
+                            "name": "WS",
+                            "$text": "3+",
+                            "typeId": "95d1-95f-45b4-11d6"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "10",
+                            "typeId": "ab33-d393-96ce-ccba"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-2",
+                            "typeId": "41a0-1301-112a-e2f2"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "2",
+                            "typeId": "3254-9fe6-d824-513e"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Cleave 2, Twin-linked, Sustained Hits 1: non-MONSTER/VEHICLE",
+                            "typeId": "893f-9000-ccf7-648e"
+                          }
+                        ]
+                      }
+                    ]
                   },
                   {
                     "name": "Twin Furioso Fists",
@@ -5292,12 +5341,12 @@
                           },
                           {
                             "name": "S",
-                            "$text": "4",
+                            "$text": "5",
                             "typeId": "2229-f494-25db-c5d3"
                           },
                           {
                             "name": "AP",
-                            "$text": "0",
+                            "$text": "-1",
                             "typeId": "9ead-8a10-520-de15"
                           },
                           {
@@ -5342,11 +5391,74 @@
                 "entryLinks": [
                   {
                     "name": "Meltagun",
-                    "id": "2a75-2b92-1185-d20b",
+                    "id": "nflb-death-company-dreadnought-with-magna-grapple-5",
                     "hidden": false,
                     "import": true,
-                    "targetId": "958-24c7-8843-459f",
-                    "type": "selectionEntry"
+                    "type": "upgrade",
+                    "categoryLinks": [
+                      {
+                        "name": "Damage Dx Weapon",
+                        "id": "nflb-death-company-dreadnought-with-magna-grapple-6",
+                        "hidden": false,
+                        "primary": false,
+                        "targetId": "4986-bf86-beb4-13ac"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Melta",
+                        "id": "nflb-death-company-dreadnought-with-magna-grapple-7",
+                        "hidden": false,
+                        "targetId": "7cdb-fb99-44a9-8849",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Meltagun",
+                        "id": "nflb-death-company-dreadnought-with-magna-grapple-8",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "12\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "1",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "9",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-3",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "D3+2",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Ignores Cover, Melta 2",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      }
+                    ]
                   },
                   {
                     "name": "Heavy Flamer",
@@ -6696,7 +6808,7 @@
       {
         "name": "Death Company Marines with Boltguns [Legends]",
         "id": "6562-9dcd-afea-d4ae",
-        "hidden": false,
+        "hidden": true,
         "import": true,
         "type": "unit",
         "categoryLinks": [
@@ -8492,7 +8604,7 @@
         ]
       },
       {
-        "name": "Furioso Dreadnought [Legends]",
+        "name": "Furioso Dreadnought [NFLB]",
         "id": "c954-8157-25fd-5f99",
         "hidden": false,
         "import": true,
@@ -8840,24 +8952,6 @@
             ]
           },
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "cf89-a015-258d-018f",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          },
-          {
             "field": "fb82-b0d5-7027-8f8c",
             "type": "set",
             "value": 2,
@@ -8935,6 +9029,20 @@
               {
                 "name": "Description",
                 "$text": "Each time this model is selected to fight, you can select one enemy unit within Engagement Range  of it and roll one D6, adding 2 to the result if this model made a Charge move this turn: on a 4-5, that enemy unit suffers D3 mortal wounds; on a 6+, that enemy unit suffers 3 mortal wounds.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-furioso-dreadnought-36",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Furioso Dreadnought from 11th edition Legends. Until GW brings it back, NFLB keeps it: weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 150 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -9177,7 +9285,8 @@
                               },
                               {
                                 "name": "Keywords",
-                                "typeId": "893f-9000-ccf7-648e"
+                                "typeId": "893f-9000-ccf7-648e",
+                                "$text": ""
                               }
                             ]
                           }
@@ -9229,11 +9338,89 @@
                           },
                           {
                             "name": "Heavy flamer",
-                            "id": "a330-87be-2b4e-dc31",
+                            "id": "nflb-furioso-dreadnought-1",
+                            "collective": false,
                             "hidden": false,
                             "import": true,
-                            "targetId": "bcef-39ba-a990-5490",
-                            "type": "selectionEntry",
+                            "type": "upgrade",
+                            "categoryLinks": [
+                              {
+                                "name": "Attacks Dx Weapon",
+                                "id": "nflb-furioso-dreadnought-2",
+                                "hidden": false,
+                                "primary": false,
+                                "targetId": "e993-e086-6de1-12af"
+                              }
+                            ],
+                            "costs": [
+                              {
+                                "name": "pts",
+                                "typeId": "51b2-306e-1021-d207",
+                                "value": 0
+                              }
+                            ],
+                            "infoLinks": [
+                              {
+                                "name": "Ignores Cover",
+                                "id": "nflb-furioso-dreadnought-3",
+                                "hidden": false,
+                                "targetId": "4640-43e7-30b-215a",
+                                "type": "rule"
+                              },
+                              {
+                                "name": "Torrent",
+                                "id": "nflb-furioso-dreadnought-4",
+                                "hidden": false,
+                                "targetId": "5edf-d619-23e0-9b56",
+                                "type": "rule"
+                              }
+                            ],
+                            "profiles": [
+                              {
+                                "name": "Heavy flamer",
+                                "id": "nflb-furioso-dreadnought-5",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {
+                                    "name": "Range",
+                                    "$text": "12\"",
+                                    "typeId": "9896-9419-16a1-92fc"
+                                  },
+                                  {
+                                    "name": "A",
+                                    "$text": "3",
+                                    "typeId": "3bb-c35f-f54-fb08"
+                                  },
+                                  {
+                                    "name": "BS",
+                                    "$text": "N/A",
+                                    "typeId": "94d-8a98-cf90-183e"
+                                  },
+                                  {
+                                    "name": "S",
+                                    "$text": "5",
+                                    "typeId": "2229-f494-25db-c5d3"
+                                  },
+                                  {
+                                    "name": "AP",
+                                    "$text": "-1",
+                                    "typeId": "9ead-8a10-520-de15"
+                                  },
+                                  {
+                                    "name": "D",
+                                    "$text": "1",
+                                    "typeId": "a354-c1c8-a745-f9e3"
+                                  },
+                                  {
+                                    "name": "Keywords",
+                                    "$text": "Torrent, Blast 2",
+                                    "typeId": "7f1b-8591-2fcf-d01c"
+                                  }
+                                ]
+                              }
+                            ],
                             "entryLinks": [
                               {
                                 "name": "Weapon Modifications",
@@ -9258,30 +9445,19 @@
                     "entryLinks": [
                       {
                         "name": "Blood Talons",
-                        "id": "238d-40ef-d5f7-3d0f",
+                        "id": "nflb-furioso-dreadnought-6",
                         "hidden": false,
                         "import": true,
-                        "targetId": "2fdd-d483-e57c-c85c",
-                        "type": "selectionEntry",
-                        "constraints": [
-                          {
-                            "id": "749d-1374-2c1a-4c78",
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "min",
-                            "value": 1
-                          },
-                          {
-                            "id": "7e26-9432-87bc-d43a",
-                            "field": "selections",
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "max",
-                            "value": 1
-                          }
-                        ],
+                        "type": "upgrade",
                         "entryLinks": [
+                          {
+                            "name": "Weapon Modifications",
+                            "id": "nflb-furioso-dreadnought-7",
+                            "hidden": false,
+                            "import": true,
+                            "targetId": "f9da-852a-d7f0-92e9",
+                            "type": "selectionEntryGroup"
+                          },
                           {
                             "name": "Weapon Modifications",
                             "id": "82c8-5175-4e61-f295",
@@ -9289,6 +9465,79 @@
                             "import": true,
                             "targetId": "f9da-852a-d7f0-92e9",
                             "type": "selectionEntryGroup"
+                          }
+                        ],
+                        "infoLinks": [
+                          {
+                            "name": "Twin-linked",
+                            "id": "nflb-furioso-dreadnought-8",
+                            "hidden": false,
+                            "targetId": "cf93-ad4d-2f08-a79d",
+                            "type": "rule"
+                          }
+                        ],
+                        "profiles": [
+                          {
+                            "name": "Blood Talons",
+                            "id": "nflb-furioso-dreadnought-9",
+                            "hidden": false,
+                            "typeId": "8a40-4aaa-c780-9046",
+                            "typeName": "Melee Weapons",
+                            "characteristics": [
+                              {
+                                "name": "Range",
+                                "$text": "Melee",
+                                "typeId": "914c-b413-91e3-a132"
+                              },
+                              {
+                                "name": "A",
+                                "$text": "7",
+                                "typeId": "2337-daa1-6682-b110"
+                              },
+                              {
+                                "name": "WS",
+                                "$text": "3+",
+                                "typeId": "95d1-95f-45b4-11d6"
+                              },
+                              {
+                                "name": "S",
+                                "$text": "10",
+                                "typeId": "ab33-d393-96ce-ccba"
+                              },
+                              {
+                                "name": "AP",
+                                "$text": "-2",
+                                "typeId": "41a0-1301-112a-e2f2"
+                              },
+                              {
+                                "name": "D",
+                                "$text": "2",
+                                "typeId": "3254-9fe6-d824-513e"
+                              },
+                              {
+                                "name": "Keywords",
+                                "$text": "Cleave 2, Twin-linked, Sustained Hits 1: non-MONSTER/VEHICLE",
+                                "typeId": "893f-9000-ccf7-648e"
+                              }
+                            ]
+                          }
+                        ],
+                        "constraints": [
+                          {
+                            "id": "nflb-furioso-dreadnought-10",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 1
+                          },
+                          {
+                            "id": "nflb-furioso-dreadnought-11",
+                            "field": "selections",
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "max",
+                            "value": 1
                           }
                         ]
                       }
@@ -9363,14 +9612,92 @@
                           },
                           {
                             "name": "Heavy flamer",
-                            "id": "ed1d-60bf-ee8e-f5e6",
+                            "id": "nflb-furioso-dreadnought-12",
+                            "collective": false,
                             "hidden": false,
                             "import": true,
-                            "targetId": "bcef-39ba-a990-5490",
-                            "type": "selectionEntry",
+                            "type": "upgrade",
+                            "categoryLinks": [
+                              {
+                                "name": "Attacks Dx Weapon",
+                                "id": "nflb-furioso-dreadnought-13",
+                                "hidden": false,
+                                "primary": false,
+                                "targetId": "e993-e086-6de1-12af"
+                              }
+                            ],
+                            "costs": [
+                              {
+                                "name": "pts",
+                                "typeId": "51b2-306e-1021-d207",
+                                "value": 0
+                              }
+                            ],
+                            "infoLinks": [
+                              {
+                                "name": "Ignores Cover",
+                                "id": "nflb-furioso-dreadnought-14",
+                                "hidden": false,
+                                "targetId": "4640-43e7-30b-215a",
+                                "type": "rule"
+                              },
+                              {
+                                "name": "Torrent",
+                                "id": "nflb-furioso-dreadnought-15",
+                                "hidden": false,
+                                "targetId": "5edf-d619-23e0-9b56",
+                                "type": "rule"
+                              }
+                            ],
+                            "profiles": [
+                              {
+                                "name": "Heavy flamer",
+                                "id": "nflb-furioso-dreadnought-16",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {
+                                    "name": "Range",
+                                    "$text": "12\"",
+                                    "typeId": "9896-9419-16a1-92fc"
+                                  },
+                                  {
+                                    "name": "A",
+                                    "$text": "3",
+                                    "typeId": "3bb-c35f-f54-fb08"
+                                  },
+                                  {
+                                    "name": "BS",
+                                    "$text": "N/A",
+                                    "typeId": "94d-8a98-cf90-183e"
+                                  },
+                                  {
+                                    "name": "S",
+                                    "$text": "5",
+                                    "typeId": "2229-f494-25db-c5d3"
+                                  },
+                                  {
+                                    "name": "AP",
+                                    "$text": "-1",
+                                    "typeId": "9ead-8a10-520-de15"
+                                  },
+                                  {
+                                    "name": "D",
+                                    "$text": "1",
+                                    "typeId": "a354-c1c8-a745-f9e3"
+                                  },
+                                  {
+                                    "name": "Keywords",
+                                    "$text": "Torrent, Blast 2",
+                                    "typeId": "7f1b-8591-2fcf-d01c"
+                                  }
+                                ]
+                              }
+                            ],
                             "constraints": [
                               {
-                                "id": "35b6-8f04-e053-5dc5",
+                                "id": "nflb-furioso-dreadnought-17",
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
@@ -9391,14 +9718,77 @@
                           },
                           {
                             "name": "Meltagun",
-                            "id": "63b8-2670-2ea8-fcb3",
+                            "id": "nflb-furioso-dreadnought-18",
                             "hidden": false,
                             "import": true,
-                            "targetId": "958-24c7-8843-459f",
-                            "type": "selectionEntry",
+                            "type": "upgrade",
+                            "categoryLinks": [
+                              {
+                                "name": "Damage Dx Weapon",
+                                "id": "nflb-furioso-dreadnought-19",
+                                "hidden": false,
+                                "primary": false,
+                                "targetId": "4986-bf86-beb4-13ac"
+                              }
+                            ],
+                            "infoLinks": [
+                              {
+                                "name": "Melta",
+                                "id": "nflb-furioso-dreadnought-20",
+                                "hidden": false,
+                                "targetId": "7cdb-fb99-44a9-8849",
+                                "type": "rule"
+                              }
+                            ],
+                            "profiles": [
+                              {
+                                "name": "Meltagun",
+                                "id": "nflb-furioso-dreadnought-21",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {
+                                    "name": "Range",
+                                    "$text": "12\"",
+                                    "typeId": "9896-9419-16a1-92fc"
+                                  },
+                                  {
+                                    "name": "A",
+                                    "$text": "1",
+                                    "typeId": "3bb-c35f-f54-fb08"
+                                  },
+                                  {
+                                    "name": "BS",
+                                    "$text": "3+",
+                                    "typeId": "94d-8a98-cf90-183e"
+                                  },
+                                  {
+                                    "name": "S",
+                                    "$text": "9",
+                                    "typeId": "2229-f494-25db-c5d3"
+                                  },
+                                  {
+                                    "name": "AP",
+                                    "$text": "-3",
+                                    "typeId": "9ead-8a10-520-de15"
+                                  },
+                                  {
+                                    "name": "D",
+                                    "$text": "D3+2",
+                                    "typeId": "a354-c1c8-a745-f9e3"
+                                  },
+                                  {
+                                    "name": "Keywords",
+                                    "$text": "Ignores Cover, Melta 2",
+                                    "typeId": "7f1b-8591-2fcf-d01c"
+                                  }
+                                ]
+                              }
+                            ],
                             "constraints": [
                               {
-                                "id": "f1bf-2f4f-e20c-f32",
+                                "id": "nflb-furioso-dreadnought-22",
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
@@ -9406,12 +9796,19 @@
                                 "value": 1
                               },
                               {
-                                "id": "d264-51c3-b63f-1df8",
+                                "id": "nflb-furioso-dreadnought-23",
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
                                 "type": "min",
                                 "value": 1
+                              }
+                            ],
+                            "modifiers": [
+                              {
+                                "field": "d264-51c3-b63f-1df8",
+                                "type": "set",
+                                "value": 0
                               }
                             ],
                             "entryLinks": [
@@ -9422,13 +9819,6 @@
                                 "import": true,
                                 "targetId": "f9da-852a-d7f0-92e9",
                                 "type": "selectionEntryGroup"
-                              }
-                            ],
-                            "modifiers": [
-                              {
-                                "field": "d264-51c3-b63f-1df8",
-                                "type": "set",
-                                "value": 0
                               }
                             ]
                           }
@@ -9550,14 +9940,92 @@
                           },
                           {
                             "name": "Heavy flamer",
-                            "id": "6c6d-591d-bd33-fbec",
+                            "id": "nflb-furioso-dreadnought-24",
+                            "collective": false,
                             "hidden": false,
                             "import": true,
-                            "targetId": "bcef-39ba-a990-5490",
-                            "type": "selectionEntry",
+                            "type": "upgrade",
+                            "categoryLinks": [
+                              {
+                                "name": "Attacks Dx Weapon",
+                                "id": "nflb-furioso-dreadnought-25",
+                                "hidden": false,
+                                "primary": false,
+                                "targetId": "e993-e086-6de1-12af"
+                              }
+                            ],
+                            "costs": [
+                              {
+                                "name": "pts",
+                                "typeId": "51b2-306e-1021-d207",
+                                "value": 0
+                              }
+                            ],
+                            "infoLinks": [
+                              {
+                                "name": "Ignores Cover",
+                                "id": "nflb-furioso-dreadnought-26",
+                                "hidden": false,
+                                "targetId": "4640-43e7-30b-215a",
+                                "type": "rule"
+                              },
+                              {
+                                "name": "Torrent",
+                                "id": "nflb-furioso-dreadnought-27",
+                                "hidden": false,
+                                "targetId": "5edf-d619-23e0-9b56",
+                                "type": "rule"
+                              }
+                            ],
+                            "profiles": [
+                              {
+                                "name": "Heavy flamer",
+                                "id": "nflb-furioso-dreadnought-28",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {
+                                    "name": "Range",
+                                    "$text": "12\"",
+                                    "typeId": "9896-9419-16a1-92fc"
+                                  },
+                                  {
+                                    "name": "A",
+                                    "$text": "3",
+                                    "typeId": "3bb-c35f-f54-fb08"
+                                  },
+                                  {
+                                    "name": "BS",
+                                    "$text": "N/A",
+                                    "typeId": "94d-8a98-cf90-183e"
+                                  },
+                                  {
+                                    "name": "S",
+                                    "$text": "5",
+                                    "typeId": "2229-f494-25db-c5d3"
+                                  },
+                                  {
+                                    "name": "AP",
+                                    "$text": "-1",
+                                    "typeId": "9ead-8a10-520-de15"
+                                  },
+                                  {
+                                    "name": "D",
+                                    "$text": "1",
+                                    "typeId": "a354-c1c8-a745-f9e3"
+                                  },
+                                  {
+                                    "name": "Keywords",
+                                    "$text": "Torrent, Blast 2",
+                                    "typeId": "7f1b-8591-2fcf-d01c"
+                                  }
+                                ]
+                              }
+                            ],
                             "constraints": [
                               {
-                                "id": "35b6-8f04-e053-5dc5",
+                                "id": "nflb-furioso-dreadnought-29",
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
@@ -9578,14 +10046,77 @@
                           },
                           {
                             "name": "Meltagun",
-                            "id": "9108-e325-d982-a7e9",
+                            "id": "nflb-furioso-dreadnought-30",
                             "hidden": false,
                             "import": true,
-                            "targetId": "958-24c7-8843-459f",
-                            "type": "selectionEntry",
+                            "type": "upgrade",
+                            "categoryLinks": [
+                              {
+                                "name": "Damage Dx Weapon",
+                                "id": "nflb-furioso-dreadnought-31",
+                                "hidden": false,
+                                "primary": false,
+                                "targetId": "4986-bf86-beb4-13ac"
+                              }
+                            ],
+                            "infoLinks": [
+                              {
+                                "name": "Melta",
+                                "id": "nflb-furioso-dreadnought-32",
+                                "hidden": false,
+                                "targetId": "7cdb-fb99-44a9-8849",
+                                "type": "rule"
+                              }
+                            ],
+                            "profiles": [
+                              {
+                                "name": "Meltagun",
+                                "id": "nflb-furioso-dreadnought-33",
+                                "hidden": false,
+                                "typeId": "f77d-b953-8fa4-b762",
+                                "typeName": "Ranged Weapons",
+                                "characteristics": [
+                                  {
+                                    "name": "Range",
+                                    "$text": "12\"",
+                                    "typeId": "9896-9419-16a1-92fc"
+                                  },
+                                  {
+                                    "name": "A",
+                                    "$text": "1",
+                                    "typeId": "3bb-c35f-f54-fb08"
+                                  },
+                                  {
+                                    "name": "BS",
+                                    "$text": "3+",
+                                    "typeId": "94d-8a98-cf90-183e"
+                                  },
+                                  {
+                                    "name": "S",
+                                    "$text": "9",
+                                    "typeId": "2229-f494-25db-c5d3"
+                                  },
+                                  {
+                                    "name": "AP",
+                                    "$text": "-3",
+                                    "typeId": "9ead-8a10-520-de15"
+                                  },
+                                  {
+                                    "name": "D",
+                                    "$text": "D3+2",
+                                    "typeId": "a354-c1c8-a745-f9e3"
+                                  },
+                                  {
+                                    "name": "Keywords",
+                                    "$text": "Ignores Cover, Melta 2",
+                                    "typeId": "7f1b-8591-2fcf-d01c"
+                                  }
+                                ]
+                              }
+                            ],
                             "constraints": [
                               {
-                                "id": "f1bf-2f4f-e20c-f32",
+                                "id": "nflb-furioso-dreadnought-34",
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
@@ -9593,12 +10124,19 @@
                                 "value": 1
                               },
                               {
-                                "id": "d264-51c3-b63f-1df8",
+                                "id": "nflb-furioso-dreadnought-35",
                                 "field": "selections",
                                 "scope": "parent",
                                 "shared": true,
                                 "type": "min",
                                 "value": 1
+                              }
+                            ],
+                            "modifiers": [
+                              {
+                                "field": "d264-51c3-b63f-1df8",
+                                "type": "set",
+                                "value": 0
                               }
                             ],
                             "entryLinks": [
@@ -9609,13 +10147,6 @@
                                 "import": true,
                                 "targetId": "f9da-852a-d7f0-92e9",
                                 "type": "selectionEntryGroup"
-                              }
-                            ],
-                            "modifiers": [
-                              {
-                                "field": "d264-51c3-b63f-1df8",
-                                "type": "set",
-                                "value": 0
                               }
                             ]
                           }
@@ -9807,7 +10338,7 @@
         ]
       },
       {
-        "name": "Gabriel Seth [Legends]",
+        "name": "Gabriel Seth [NFLB]",
         "id": "462-f17c-3bb-16a",
         "hidden": false,
         "import": true,
@@ -10113,24 +10644,6 @@
                 ]
               }
             ]
-          },
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "c0fd-faf6-f6f1-6c2a",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
           }
         ],
         "profiles": [
@@ -10148,7 +10661,7 @@
               },
               {
                 "name": "T",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "d29d-cf75-fc2d-34a4"
               },
               {
@@ -10221,6 +10734,20 @@
               {
                 "name": "Description",
                 "$text": "This model can be attached to the following units:\n\n■ Assault Squad\n■ Command Squad\n■ Tactical Squad\n■ Vanguard Veteran Squad\n■ Assault Intercessor Squad\n■ Company Heroes\n■ Sternguard Veteran Squad\n■ Bladeguard Veteran Squad",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-gabriel-seth-1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Gabriel Seth from 11th edition Legends. Until GW brings it back, NFLB keeps it: T5 like every 11e power-armoured Marine, weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 90 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -10886,7 +11413,7 @@
         ]
       },
       {
-        "name": "Librarian Dreadnought [Legends]",
+        "name": "Librarian Dreadnought [NFLB]",
         "id": "b6e0-b465-801c-24c8",
         "hidden": false,
         "import": true,
@@ -11224,24 +11751,6 @@
         ],
         "modifiers": [
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "035d-0ce5-d412-7901",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          },
-          {
             "field": "8b90-34a1-e6d6-ba99",
             "type": "set",
             "value": 2,
@@ -11333,6 +11842,20 @@
               {
                 "name": "Description",
                 "$text": "Once per turn, at the end of your Movement phase, one Psyker from your army with this ability can use it. If it does, roll one D6: on a 1, that Psyker suffers D3 mortal wounds; on a 2+, select one friendly Adeptus Astartes Infantry unit within 12\" of that Psyker and remove the selected unit from the battlefield, then set it up again anywhere on the battlefield that is more than 9\"\nhorizontally away from all enemy models.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-librarian-dreadnought-5",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Librarian Dreadnought from 11th edition Legends. Until GW brings it back, NFLB keeps it: weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 170 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -11595,7 +12118,8 @@
                       },
                       {
                         "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e"
+                        "typeId": "893f-9000-ccf7-648e",
+                        "$text": ""
                       }
                     ]
                   }
@@ -11771,11 +12295,74 @@
                   },
                   {
                     "name": "Meltagun",
-                    "id": "f669-1322-c0e8-9c3d",
+                    "id": "nflb-librarian-dreadnought-1",
                     "hidden": false,
                     "import": true,
-                    "targetId": "958-24c7-8843-459f",
-                    "type": "selectionEntry",
+                    "type": "upgrade",
+                    "categoryLinks": [
+                      {
+                        "name": "Damage Dx Weapon",
+                        "id": "nflb-librarian-dreadnought-2",
+                        "hidden": false,
+                        "primary": false,
+                        "targetId": "4986-bf86-beb4-13ac"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Melta",
+                        "id": "nflb-librarian-dreadnought-3",
+                        "hidden": false,
+                        "targetId": "7cdb-fb99-44a9-8849",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Meltagun",
+                        "id": "nflb-librarian-dreadnought-4",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {
+                            "name": "Range",
+                            "$text": "12\"",
+                            "typeId": "9896-9419-16a1-92fc"
+                          },
+                          {
+                            "name": "A",
+                            "$text": "1",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "9",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-3",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "D3+2",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Ignores Cover, Melta 2",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ]
+                      }
+                    ],
                     "entryLinks": [
                       {
                         "name": "Weapon Modifications",
@@ -13843,7 +14430,7 @@
         ]
       },
       {
-        "name": "Sanguinary Priest with Jump Pack [Legends]",
+        "name": "Sanguinary Priest with Jump Pack [NFLB]",
         "id": "fa13-ba8a-8711-87b6",
         "hidden": false,
         "import": true,
@@ -14260,24 +14847,6 @@
         ],
         "modifiers": [
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "fab4-9f56-3f0e-4506",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          },
-          {
             "field": "af4d-42aa-5317-8d52",
             "type": "set",
             "value": 2,
@@ -14310,7 +14879,7 @@
               },
               {
                 "name": "T",
-                "$text": "4",
+                "$text": "5",
                 "typeId": "d29d-cf75-fc2d-34a4"
               },
               {
@@ -14383,6 +14952,20 @@
               {
                 "name": "Description",
                 "$text": "This model can be attached to the following units:\n\n■ Assault Squad with Jump Packs\n■ Vanguard Veteran Squad with Jump packs\n■ Assault Intercessors with Jump Packs\n",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-sanguinary-priest-with-jump-pack-1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Sanguinary Priest with Jump Pack from 11th edition Legends. Until GW brings it back, NFLB keeps it: T5 like every 11e power-armoured Marine, weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 100 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
@@ -14522,7 +15105,8 @@
                       },
                       {
                         "name": "Keywords",
-                        "typeId": "893f-9000-ccf7-648e"
+                        "typeId": "893f-9000-ccf7-648e",
+                        "$text": ""
                       }
                     ]
                   }
@@ -14559,9 +15143,9 @@
         ]
       },
       {
-        "name": "Sanguinary Priest on Bike [Legends]",
+        "name": "Sanguinary Priest on Bike [NFLB]",
         "id": "3621-b460-722-8954",
-        "hidden": true,
+        "hidden": false,
         "import": true,
         "type": "model",
         "categoryLinks": [
@@ -14895,24 +15479,6 @@
         ],
         "modifiers": [
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "id": "cde3-3920-60fa-3295",
-                "childId": "9ed-cbf4-bfe5-90bf",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          },
-          {
             "field": "385b-9da6-af8c-4f35",
             "type": "set",
             "value": 2,
@@ -14987,7 +15553,7 @@
               },
               {
                 "name": "T",
-                "$text": "5",
+                "$text": "6",
                 "typeId": "d29d-cf75-fc2d-34a4"
               },
               {
@@ -15021,6 +15587,20 @@
                 "typeId": "nr-base-size"
               }
             ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-sanguinary-priest-on-bike-17",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW dropped Sanguinary Priest on Bike from 11th edition Legends (BSData keeps it hidden). Until GW brings it back, NFLB keeps it: T6 like every 11e Marine bike, weapons on their 11e profiles where an 11e datasheet has the same weapon; everything else (abilities, wargear options, 135 pts) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -15032,14 +15612,78 @@
             "entryLinks": [
               {
                 "name": "Twin boltgun",
-                "id": "d938-6400-16f6-6778",
+                "id": "nflb-sanguinary-priest-on-bike-1",
+                "collective": true,
                 "hidden": false,
                 "import": true,
-                "targetId": "a578-8e45-2a54-509d",
-                "type": "selectionEntry",
+                "type": "upgrade",
+                "categoryLinks": [
+                  {
+                    "name": "Ranged Weapon",
+                    "id": "nflb-sanguinary-priest-on-bike-2",
+                    "hidden": false,
+                    "primary": false,
+                    "targetId": "eeda-8544-a2f3-3fab"
+                  }
+                ],
+                "infoLinks": [
+                  {
+                    "name": "Twin-linked",
+                    "id": "nflb-sanguinary-priest-on-bike-3",
+                    "hidden": false,
+                    "targetId": "cf93-ad4d-2f08-a79d",
+                    "type": "rule"
+                  }
+                ],
+                "profiles": [
+                  {
+                    "name": "Twin boltgun",
+                    "id": "nflb-sanguinary-priest-on-bike-4",
+                    "hidden": false,
+                    "typeId": "f77d-b953-8fa4-b762",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {
+                        "name": "Range",
+                        "$text": "24\"",
+                        "typeId": "9896-9419-16a1-92fc"
+                      },
+                      {
+                        "name": "A",
+                        "$text": "2",
+                        "typeId": "3bb-c35f-f54-fb08"
+                      },
+                      {
+                        "name": "BS",
+                        "$text": "3+",
+                        "typeId": "94d-8a98-cf90-183e"
+                      },
+                      {
+                        "name": "S",
+                        "$text": "5",
+                        "typeId": "2229-f494-25db-c5d3"
+                      },
+                      {
+                        "name": "AP",
+                        "$text": "-1",
+                        "typeId": "9ead-8a10-520-de15"
+                      },
+                      {
+                        "name": "D",
+                        "$text": "1",
+                        "typeId": "a354-c1c8-a745-f9e3"
+                      },
+                      {
+                        "name": "Keywords",
+                        "$text": "Rapid Fire 1, Twin-linked",
+                        "typeId": "7f1b-8591-2fcf-d01c"
+                      }
+                    ]
+                  }
+                ],
                 "constraints": [
                   {
-                    "id": "33db-e687-ee6c-2d27",
+                    "id": "nflb-sanguinary-priest-on-bike-5",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
@@ -15047,38 +15691,12 @@
                     "value": 1
                   },
                   {
-                    "id": "27e8-e984-16c3-bd4a",
+                    "id": "nflb-sanguinary-priest-on-bike-6",
                     "field": "selections",
                     "scope": "parent",
                     "shared": true,
                     "type": "max",
                     "value": 1
-                  }
-                ],
-                "selectionEntryGroups": [
-                  {
-                    "name": "Weapon Upgrades",
-                    "id": "cdd1-6884-e606-2409",
-                    "flatten": true,
-                    "hidden": false,
-                    "entryLinks": [
-                      {
-                        "name": "Weapon Modifications",
-                        "id": "09e5-88fb-9332-96a4",
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "f9da-852a-d7f0-92e9",
-                        "type": "selectionEntryGroup"
-                      },
-                      {
-                        "name": "Crusade Relic Upgrades",
-                        "id": "8d21-922b-6828-7172",
-                        "hidden": false,
-                        "import": true,
-                        "targetId": "b678-4a99-210e-931f",
-                        "type": "selectionEntryGroup"
-                      }
-                    ]
                   }
                 ]
               }
@@ -15109,33 +15727,70 @@
                 "entryLinks": [
                   {
                     "name": "Boltgun",
-                    "id": "ed04-a23e-7ede-8e02",
+                    "id": "nflb-sanguinary-priest-on-bike-7",
+                    "collective": true,
+                    "comment": "S4",
                     "hidden": false,
                     "import": true,
-                    "targetId": "beac-9df8-7247-c8ab",
-                    "type": "selectionEntry",
-                    "selectionEntryGroups": [
+                    "type": "upgrade",
+                    "categoryLinks": [
                       {
-                        "name": "Weapon Upgrades",
-                        "id": "8bda-add8-63d2-1847",
-                        "flatten": true,
+                        "name": "Ranged Weapon",
+                        "id": "nflb-sanguinary-priest-on-bike-8",
                         "hidden": false,
-                        "entryLinks": [
+                        "primary": false,
+                        "targetId": "eeda-8544-a2f3-3fab"
+                      },
+                      {
+                        "name": "Bolt Weapon",
+                        "id": "nflb-sanguinary-priest-on-bike-9",
+                        "hidden": false,
+                        "primary": false,
+                        "targetId": "1c08-e7e4-55b9-8e30"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Boltgun",
+                        "id": "nflb-sanguinary-priest-on-bike-10",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
                           {
-                            "name": "Weapon Modifications",
-                            "id": "c4af-ce2f-80f3-7f7b",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "f9da-852a-d7f0-92e9",
-                            "type": "selectionEntryGroup"
+                            "name": "Range",
+                            "$text": "24\"",
+                            "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "name": "Crusade Relic Upgrades",
-                            "id": "f273-c3ee-1fec-0bad",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "b678-4a99-210e-931f",
-                            "type": "selectionEntryGroup"
+                            "name": "A",
+                            "$text": "1",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "5",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "1",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "typeId": "7f1b-8591-2fcf-d01c",
+                            "$text": "Rapid Fire 1"
                           }
                         ]
                       }
@@ -15246,33 +15901,115 @@
                   },
                   {
                     "name": "Grav-pistol",
-                    "id": "2508-246b-9d1e-d76e",
+                    "id": "nflb-sanguinary-priest-on-bike-11",
+                    "comment": "BS3+ D2",
                     "hidden": false,
                     "import": true,
-                    "targetId": "1f74-a1b-2835-ccdd",
-                    "type": "selectionEntry",
-                    "selectionEntryGroups": [
+                    "type": "upgrade",
+                    "categoryLinks": [
                       {
-                        "name": "Weapon Upgrades",
-                        "id": "3b5a-888e-333b-cf49",
-                        "flatten": true,
+                        "name": "Ranged Weapon",
+                        "id": "nflb-sanguinary-priest-on-bike-12",
                         "hidden": false,
-                        "entryLinks": [
+                        "primary": false,
+                        "targetId": "eeda-8544-a2f3-3fab"
+                      },
+                      {
+                        "name": "Pistol Weapon",
+                        "id": "nflb-sanguinary-priest-on-bike-13",
+                        "hidden": false,
+                        "primary": false,
+                        "targetId": "1db0-c6b5-19db-8d0c"
+                      }
+                    ],
+                    "infoLinks": [
+                      {
+                        "name": "Pistol",
+                        "id": "nflb-sanguinary-priest-on-bike-14",
+                        "hidden": false,
+                        "targetId": "8bf7-8812-923d-29e4",
+                        "type": "rule"
+                      },
+                      {
+                        "name": "Anti",
+                        "id": "nflb-sanguinary-priest-on-bike-15",
+                        "hidden": false,
+                        "targetId": "4111-82e3-9444-e942",
+                        "type": "rule"
+                      }
+                    ],
+                    "profiles": [
+                      {
+                        "name": "Grav-pistol",
+                        "id": "nflb-sanguinary-priest-on-bike-16",
+                        "hidden": false,
+                        "typeId": "f77d-b953-8fa4-b762",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
                           {
-                            "name": "Weapon Modifications",
-                            "id": "0859-acaf-2e8d-abb1",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "f9da-852a-d7f0-92e9",
-                            "type": "selectionEntryGroup"
+                            "name": "Range",
+                            "$text": "12\"",
+                            "typeId": "9896-9419-16a1-92fc"
                           },
                           {
-                            "name": "Crusade Relic Upgrades",
-                            "id": "f316-7ef7-a9fb-b672",
-                            "hidden": false,
-                            "import": true,
-                            "targetId": "b678-4a99-210e-931f",
-                            "type": "selectionEntryGroup"
+                            "name": "A",
+                            "$text": "2",
+                            "typeId": "3bb-c35f-f54-fb08"
+                          },
+                          {
+                            "name": "BS",
+                            "$text": "3+",
+                            "typeId": "94d-8a98-cf90-183e"
+                          },
+                          {
+                            "name": "S",
+                            "$text": "2",
+                            "typeId": "2229-f494-25db-c5d3"
+                          },
+                          {
+                            "name": "AP",
+                            "$text": "-1",
+                            "typeId": "9ead-8a10-520-de15"
+                          },
+                          {
+                            "name": "D",
+                            "$text": "3",
+                            "typeId": "a354-c1c8-a745-f9e3"
+                          },
+                          {
+                            "name": "Keywords",
+                            "$text": "Anti-vehicle 2+, Close-Quarters",
+                            "typeId": "7f1b-8591-2fcf-d01c"
+                          }
+                        ],
+                        "modifiers": [
+                          {
+                            "field": "94d-8a98-cf90-183e",
+                            "type": "set",
+                            "value": "2+",
+                            "conditionGroups": [
+                              {
+                                "type": "or",
+                                "conditions": [
+                                  {
+                                    "childId": "2d7f-1892-2fd0-e29c",
+                                    "field": "selections",
+                                    "scope": "ancestor",
+                                    "shared": true,
+                                    "type": "instanceOf",
+                                    "value": 1
+                                  },
+                                  {
+                                    "childId": "b957-d9cd-ee81-560",
+                                    "field": "selections",
+                                    "scope": "ancestor",
+                                    "shared": true,
+                                    "type": "instanceOf",
+                                    "value": 1
+                                  }
+                                ]
+                              }
+                            ]
                           }
                         ]
                       }
@@ -15565,7 +16302,8 @@
                           },
                           {
                             "name": "Keywords",
-                            "typeId": "893f-9000-ccf7-648e"
+                            "typeId": "893f-9000-ccf7-648e",
+                            "$text": ""
                           }
                         ]
                       }
@@ -22139,7 +22877,7 @@
       {
         "name": "Death Company Marines with Boltguns and Jump Packs [Legends]",
         "id": "bcfe-f4fb-5c44-652d",
-        "hidden": false,
+        "hidden": true,
         "import": true,
         "type": "unit",
         "categoryLinks": [
