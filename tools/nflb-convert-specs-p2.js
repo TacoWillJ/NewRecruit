@@ -327,7 +327,7 @@ const specs = [
    "faction": "Adeptus Astartes",
    "subtitle": "Dropped from 11e Legends &mdash; interim NFLB",
    "pdfDir": "11th Edition",
-   "composition": "1-3 Attack Bikes. Equipped with: bolt pistol; heavy bolter; twin boltgun; close combat weapon.",
+   "composition": "1-3 Attack Bikes. Equipped with: bolt pistol; heavy bolter; twin boltgun; close combat weapon. 55 pts per Attack Bike.",
    "keywords": "Mounted &bull; Grenades &bull; Imperium &bull; Attack Bike Squad",
    "tags": "space-marines",
    "desc": "Interim NFLB: Attack Bike Squad, dropped from 11e Legends until GW brings it back. T6, 11e weapon profiles, otherwise GW's last datasheet."
@@ -459,7 +459,7 @@ const specs = [
    "faction": "Adeptus Astartes",
    "subtitle": "Dropped from 11e Legends &mdash; interim NFLB",
    "pdfDir": "11th Edition",
-   "composition": "1 Land Speeder Storm. This model is equipped with: Cerberus launcher; heavy bolter; close combat weapon.",
+   "composition": "1 Land Speeder Storm. This model is equipped with: Cerberus launcher; heavy bolter; close combat weapon. 70 pts (BSData had no points; GW’s last cost).",
    "keywords": "Vehicle &bull; Fly &bull; Dedicated Transport &bull; Transport &bull; Imperium &bull; Land Speeder Storm",
    "tags": "space-marines",
    "desc": "Interim NFLB: Land Speeder Storm, dropped from 11e Legends until GW brings it back. 11e weapon profiles, otherwise GW's last datasheet."
@@ -957,7 +957,7 @@ const specs = [
    "faction": "Adeptus Astartes &bull; Space Wolves",
    "subtitle": "Dropped from 11e Legends &mdash; interim NFLB",
    "pdfDir": "11th Edition",
-   "composition": "1 Wolf Guard Battle Leader on Thunderworlf. This model is equipped with: bolt pistol; crushing teeth and claws; relic weapon. 80 pts.",
+   "composition": "1 Wolf Guard Battle Leader on Thunderwolf. This model is equipped with: bolt pistol; crushing teeth and claws; relic weapon. 80 pts.",
    "keywords": "Mounted &bull; Character &bull; Grenades &bull; Imperium &bull; Wolf Guard Battle Leader on Thunderwolf &bull; Leader",
    "tags": "space-marines",
    "desc": "Interim NFLB: Wolf Guard Battle Leader on Thunderwolf, dropped from 11e Legends until GW brings it back. 11e weapon profiles, otherwise GW's last datasheet."
@@ -1416,7 +1416,7 @@ const specs = [
    "faction": "Orks",
    "subtitle": "Dropped from 11e Legends &mdash; interim NFLB",
    "pdfDir": "11th Edition",
-   "composition": "40 pts.",
+   "composition": "1 Grotmas Gitz &ndash; EPIC HERO. This model is equipped with: bludgeoning bag of gifts; massive gift-filled gob. 40 pts.",
    "keywords": "Epic Hero &bull; Character &bull; Mounted &bull; Gretchin &bull; Fly &bull; Grotmas Gitz",
    "tags": "orks",
    "desc": "Interim NFLB: Grotmas Gitz, dropped from 11e Legends until GW brings it back. 11e weapon profiles, otherwise GW's last datasheet."
@@ -1433,7 +1433,7 @@ const specs = [
    "faction": "Orks",
    "subtitle": "Dropped from 11e Legends &mdash; interim NFLB",
    "pdfDir": "11th Edition",
-   "composition": "40 pts.",
+   "composition": "1 Da Red Gobbo&rsquo;s A-bomb-inable Snowman &ndash; EPIC HERO (Da Red Gobbo riding his snowman). This model is equipped with: kustom grot blasta; close combat weapon. 40 pts.",
    "keywords": "Epic Hero &bull; Character &bull; Infantry &bull; Da Red Gobbo A-bomb-inable Snowman",
    "tags": "orks",
    "desc": "Interim NFLB: Da Red Gobbo's A-bomb-inable Snowman, dropped from 11e Legends until GW brings it back. 11e weapon profiles, otherwise GW's last datasheet."

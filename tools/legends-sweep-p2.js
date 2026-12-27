@@ -57,6 +57,10 @@ const pts = +csv('Datasheets_models_cost.csv').find(r => r[0] === ds[0] && /^\d+
   if (e) walk(e, n => { const v = /Weapons$/.test(n.typeName || '') && P[norm(n.name)]; if (!v) return;
     for (const ch of n.characteristics) if (ch.name in v && ch.$text !== v[ch.name]) { x.log.push(`TWV ${n.name} ${ch.name}: ${ch.$text} → ${v[ch.name]}`); ch.$text = v[ch.name]; } }); }
 
+// 1c. Land Speeder Storm [NFLB]: BSData gave it no points at all; GW's last (10e Legends) cost was 70
+{ const x = load('Imperium - Space Marines.json'); const e = x.doc.catalogue.sharedSelectionEntries.find(v => v.name === 'Land Speeder Storm [NFLB]');
+  if (e && !(e.costs || []).some(k => k.typeId === '51b2-306e-1021-d207' && +k.value)) { e.costs = [...(e.costs || []).filter(k => k.typeId !== '51b2-306e-1021-d207'), { name: 'pts', typeId: '51b2-306e-1021-d207', value: 70 }]; x.log.push('Land Speeder Storm [NFLB]: 0 → 70 pts (GW\'s last cost)'); } }
+
 // 2. Tarantula spelling (entry + every link)
 { const OLD = 'Tarantula Air Defense Battery [Legends]', NEW = 'Tarantula Air Defence Battery [Legends]';
   const x = load('Imperium - Space Marines.json'); const e = x.doc.catalogue.sharedSelectionEntries.find(v => v.name === OLD);
