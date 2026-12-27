@@ -7,7 +7,7 @@
     "gameSystemId": "sys-352e-adc2-7639-d610",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 19030,
+    "revision": 19031,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -3477,7 +3477,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Tactical Squad",
+        "name": "Tactical Squad [NFLB]",
         "id": "453-8d3-1fbd-293e",
         "hidden": false,
         "import": true,
@@ -11297,7 +11297,7 @@
         "type": "selectionEntry"
       },
       {
-        "name": "Devastator Squad",
+        "name": "Devastator Squad [NFLB]",
         "id": "35c-409a-cf8e-870a",
         "hidden": false,
         "import": true,
@@ -26698,9 +26698,9 @@
         ]
       },
       {
-        "name": "Tactical Squad",
+        "name": "Tactical Squad [NFLB]",
         "id": "c09a-6504-d25f-477",
-        "hidden": true,
+        "hidden": false,
         "import": true,
         "type": "unit",
         "categoryLinks": [
@@ -27089,6 +27089,20 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-tactical-squad-1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW left the Tactical Squad out of the 11th edition Space Marines codex and Legends (BSData keeps it hidden), but has said it is coming back. Until it does, NFLB keeps it: T5 like every 11e power-armoured Marine, everything else (weapons, Combat Squads, points) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -27236,7 +27250,7 @@
                       },
                       {
                         "name": "T",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "d29d-cf75-fc2d-34a4"
                       },
                       {
@@ -27386,7 +27400,7 @@
                       },
                       {
                         "name": "T",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "d29d-cf75-fc2d-34a4"
                       },
                       {
@@ -27886,7 +27900,7 @@
                       },
                       {
                         "name": "T",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "d29d-cf75-fc2d-34a4"
                       },
                       {
@@ -28067,7 +28081,7 @@
                       },
                       {
                         "name": "T",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "d29d-cf75-fc2d-34a4"
                       },
                       {
@@ -69511,9 +69525,9 @@
         ]
       },
       {
-        "name": "Devastator Squad",
+        "name": "Devastator Squad [NFLB]",
         "id": "3f4c-1e67-66dc-ffa5",
-        "hidden": true,
+        "hidden": false,
         "import": true,
         "type": "unit",
         "categoryLinks": [
@@ -69927,6 +69941,20 @@
                 "typeId": "9b8f-694b-e5e-b573"
               }
             ]
+          },
+          {
+            "name": "NFLB Homebrew",
+            "id": "nflb-devastator-squad-1",
+            "hidden": false,
+            "typeId": "9cc3-6d83-4dd3-9b64",
+            "typeName": "Abilities",
+            "characteristics": [
+              {
+                "name": "Description",
+                "$text": "GW left the Devastator Squad out of the 11th edition Space Marines codex and Legends (BSData keeps it hidden), but has said it is coming back. Until it does, NFLB keeps it: T5 like every 11e power-armoured Marine, everything else (heavy weapons, Signum, Armorium Cherub, points) as GW's last datasheet. GW has said some removed Legends will come back: if this one returns to the GW app, GW's datasheet replaces this NFLB version.",
+                "typeId": "9b8f-694b-e5e-b573"
+              }
+            ]
           }
         ],
         "selectionEntryGroups": [
@@ -70066,7 +70094,7 @@
                       },
                       {
                         "name": "T",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "d29d-cf75-fc2d-34a4"
                       },
                       {
@@ -70188,7 +70216,7 @@
                       },
                       {
                         "name": "T",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "d29d-cf75-fc2d-34a4"
                       },
                       {
@@ -70357,7 +70385,7 @@
                       },
                       {
                         "name": "T",
-                        "$text": "4",
+                        "$text": "5",
                         "typeId": "d29d-cf75-fc2d-34a4"
                       },
                       {

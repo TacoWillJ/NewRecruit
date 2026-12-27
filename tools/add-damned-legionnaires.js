@@ -30,7 +30,7 @@ const W = {
   centuriusBlade: b.weapon('Blazing Blade', ['Melee', 5, '3+', 6, -3, 2], { keywords: '' }),
 };
 
-const tac = cat.sharedSelectionEntries.find(e => e.name === 'Tactical Squad');
+const tac = cat.sharedSelectionEntries.find(e => /^Tactical Squad( \[NFLB\])?$/.test(e.name));
 const doctrines = tac.infoLinks.find(l => l.name === 'Combat Doctrines');
 const vows = tac.infoLinks.find(l => l.name === 'Templar Vows');
 const ruleId = n => b.rule(n).id;

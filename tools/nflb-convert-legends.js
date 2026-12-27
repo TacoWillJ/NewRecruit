@@ -29,6 +29,7 @@ for (const s of specs.filter(x => !only.length || only.includes(x.name))) {
   const n0 = (e.modifiers || []).length;
   e.modifiers = (e.modifiers || []).filter(m => !JSON.stringify(m.conditions || []).includes(SHOW_LEGENDS));
   if (e.modifiers.length < n0) log.push('always visible (no Show Legends gate)');
+  if (s.unhide && e.hidden) { e.hidden = false; log.push('unhidden (BSData kept it hidden)'); }
   for (const k of s.addCategories || []) { const c = gstCat(k); if (c && !e.categoryLinks.some(l => l.targetId === c.id)) { e.categoryLinks.push({ name: k, id: nid(), primary: false, targetId: c.id }); log.push(`+ ${k.toUpperCase()} keyword`); } }
 
   // private copies of shared weapon entries named in s.weapons

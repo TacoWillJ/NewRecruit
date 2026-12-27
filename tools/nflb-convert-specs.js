@@ -26,6 +26,18 @@ module.exports = [
     ],
     note: 'GW dropped the Sokar-pattern Stormbird from 11th edition Legends. NFLB keeps it in step with 11e: twin heavy bolters and twin lascannons on their 11e codex profiles, Hellstrike missile battery and Aerial Assault as the 11e Thunderhawk Gunship, Damaged 13 in 11e wording. Hull, transport and points stay as GW\'s last Legends datasheet.',
   },
+  {
+    name: 'Tactical Squad', legend: 'Tactical Squad', file: 'Imperium - Space Marines.json', unhide: true,
+    confirmed: 'GW app (Space Marines codex out, Legends shown): not there, 2026-12-26 (user: GW said it is coming back)',
+    stats: { T: 5 },
+    note: 'GW left the Tactical Squad out of the 11th edition Space Marines codex and Legends (BSData keeps it hidden), but has said it is coming back. Until it does, NFLB keeps it: T5 like every 11e power-armoured Marine, everything else (weapons, Combat Squads, points) as GW\'s last datasheet.',
+  },
+  {
+    name: 'Devastator Squad', legend: 'Devastator Squad', file: 'Imperium - Space Marines.json', unhide: true,
+    confirmed: 'GW app (Space Marines codex out, Legends shown): not there, 2026-12-26 (user: GW said it is coming back)',
+    stats: { T: 5 },
+    note: 'GW left the Devastator Squad out of the 11th edition Space Marines codex and Legends (BSData keeps it hidden), but has said it is coming back. Until it does, NFLB keeps it: T5 like every 11e power-armoured Marine, everything else (heavy weapons, Signum, Armorium Cherub, points) as GW\'s last datasheet.',
+  },
 ];
 
 // card text for the Primarch Project generator (Workspace\generate_nflb_legends_cards.js)
@@ -38,6 +50,14 @@ const CARD = {
     composition: '1 Sokar-pattern Stormbird. Equipped with: Hellstrike missile battery; 3 twin heavy bolters; 4 twin lascannons; armoured hull.',
     keywords: 'Vehicle &bull; Titanic &bull; Aircraft &bull; Fly &bull; Transport &bull; Imperium &bull; Adeptus Astartes &bull; Sokar-pattern Stormbird', tags: 'space-marines chaos-space-marines',
     desc: 'The Legion super-heavy lander, dropped from 11e Legends: carries 55 and a Rhino, codex twin bolters and lascannons, Thunderhawk Hellstrikes. Heretic Astartes can take it too.' },
+  'Tactical Squad': { faction: 'Adeptus Astartes', subtitle: 'Classic Codex Astartes battleline squad', pdfDir: '11th Edition',
+    composition: '1 Tactical Marine Sergeant and 9 Tactical Marines (boltgun, bolt pistol, close combat weapon). 1 Marine can take a special weapon (flamer, meltagun, plasma gun, grav-gun) and 1 a special or heavy weapon (heavy bolter, multi-melta, lascannon, missile launcher, plasma cannon, grav-cannon). 140 pts.',
+    keywords: 'Infantry &bull; Battleline &bull; Grenades &bull; Imperium &bull; Adeptus Astartes &bull; Tactical Squad', tags: 'space-marines',
+    desc: 'Interim NFLB: the classic Tactical Squad, left out of the 11e codex until GW brings it back. T5, otherwise GW\'s last datasheet.' },
+  'Devastator Squad': { faction: 'Adeptus Astartes', subtitle: 'Classic Codex Astartes heavy support squad', pdfDir: '11th Edition',
+    composition: '1 Devastator Sergeant and 4-9 Devastator Marines (boltgun, bolt pistol, close combat weapon). Up to 4 Marines take a heavy bolter, lascannon, grav-cannon, multi-melta, plasma cannon or missile launcher. 120 pts for 5 models, 200 pts for 6+.',
+    keywords: 'Infantry &bull; Grenades &bull; Imperium &bull; Adeptus Astartes &bull; Devastator Squad', tags: 'space-marines',
+    desc: 'Interim NFLB: the classic Devastator Squad, left out of the 11e codex until GW brings it back. T5, otherwise GW\'s last datasheet.' },
 };
 // every NFLB-for-dropped-Legends unit is interim: GW has said some removed Legends will come back
 const RETURN = ' GW has said some removed Legends will come back: if this one returns to the GW app, GW\'s datasheet replaces this NFLB version.';
