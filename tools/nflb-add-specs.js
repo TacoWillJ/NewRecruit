@@ -769,6 +769,57 @@ module.exports = [
       keywords: 'Mounted &bull; Character &bull; Epic Hero &bull; Speed Freeks &bull; Warboss &bull; Orks &bull; Zhadsnark Da Ripper',
       desc: 'The Forge World Evil Sunz warboss on Da Beast, dropped after 9e: Warboss on Warbike with Da Pain Klaw and SPEEDWAAAGH!' },
   },
+  {
+    name: 'DX-4 Technical Drones', file: "T'au Empire.json", tab: "T'au Empire", row: 'DX-4 Technical Drones (FW)',
+    shell: { file: "T'au Empire.json", name: 'Heavy Gun Drones [Legends]' },
+    source: '9e Imperial Armour (T\'au) Legends datasheet', pts: 30, tiers: [[4, 60]],
+    dropCategories: ['Heavy Gun Drones'],
+    stats: { M: '8"', T: 4, Sv: '4+', W: 2, LD: '8+', OC: 0 },
+    weapons: {
+      'Defensive charge': ['12"', 1, '5+', 5, 0, 1, ''],
+      'Close combat weapon': ['Melee', 1, '5+', 3, 0, 1, ''],
+    },
+    models: [{ name: 'DX-4 Technical Drone', min: 2, max: 4, weapons: ['Defensive charge', 'Close combat weapon'] }],
+    abilities: [
+      ['Multi-function Surveyor', 'In your Command phase, select one of the following protocols for this unit:\n- Repair Protocol: Select one friendly T\'AU EMPIRE BATTLESUIT or VEHICLE model within 3" of this unit. That model regains up to D3 lost wounds. Each model can only be repaired once per turn.\n- Surveillance Protocol: Select one enemy unit within 12" of and visible to this unit. Until the end of the turn, that enemy unit cannot have the Benefit of Cover against attacks made by T\'AU EMPIRE models.'],
+    ],
+    note: 'GW dropped the DX-4 Technical Drones (Forge World repair and surveillance drones) after 9th edition, when most T\'au drones stopped being units. NFLB keeps them as a small drone unit built on the 11e drone profile, with their old Multi-function Surveyor (repair a battlesuit or vehicle, or strip an enemy\'s cover).',
+    card: { faction: 'T\'au Empire', subtitle: 'Forge World repair &amp; surveillance drones', tags: 'tau',
+      composition: '2-4 DX-4 Technical Drones (30 pts for 2-3 models, 60 pts for 4). Each is equipped with: defensive charge; close combat weapon.',
+      keywords: 'Vehicle &bull; Fly &bull; T\'au Empire &bull; DX-4 Technical Drones',
+      desc: 'Forge World T\'au repair drones, dropped after 9e: fix a battlesuit or vehicle, or strip an enemy unit\'s cover.' },
+  },
+  {
+    name: 'Frateris Militia', file: 'Imperium - Adepta Sororitas.json', tab: 'Adepta Sororitas', row: 'Frateris Militia',
+    shell: { file: 'Imperium - Adepta Sororitas.json', name: 'Sisters Novitiate Squad' },
+    source: '2nd edition Sisters of Battle / 3e Witch Hunters (Chapter Approved) Frateris Militia', pts: 60, tiers: [[11, 115]],
+    dropCategories: ['Sisters Novitiate Squad'], dropRules: ['Infiltrators'],
+    stats: { M: '6"', T: 3, Sv: '6+', W: 1, LD: '7+', OC: 2 },
+    weapons: {
+      'Autogun': ['24"', 1, '4+', 3, 0, 1, 'Rapid Fire 1'], 'Lasgun': ['24"', 1, '4+', 3, 0, 1, 'Rapid Fire 1'],
+      'Laspistol': ['12"', 1, '4+', 3, 0, 1, 'Pistol'], 'Bolt pistol': ['12"', 1, '4+', 4, 0, 1, 'Pistol'],
+      'Flamer': ['12"', 'D6', '-', 4, 0, 1, 'Ignores Cover, Torrent'],
+      'Mob weapons': ['Melee', 2, '4+', 3, 0, 1, ''],
+      'Chainsword': ['Melee', 3, '4+', 3, 0, 1, ''], 'Power weapon': ['Melee', 3, '4+', 4, -2, 1, ''],
+    },
+    models: [
+      { name: 'Demagogue', min: 1, max: 1, stats: { W: 2 }, weapons: [], choices: [
+        { name: 'Pistol', min: 1, max: 1, options: ['Laspistol', 'Bolt pistol'] },
+        { name: 'Melee weapon', min: 1, max: 1, options: ['Chainsword', 'Power weapon'] }] },
+      { name: 'Zealot', min: 9, max: 19, weapons: ['Mob weapons'], choices: [
+        { name: 'Gun', min: 1, max: 1, options: ['Autogun', 'Lasgun', 'Laspistol'] }] },
+      { name: 'Zealot w/ flamer', min: 0, max: 2, weapons: ['Flamer', 'Mob weapons'] },
+    ],
+    abilities: [
+      ['Here Comes the Pain', 'Each time this unit takes a Battle-shock test, ignore any modifiers to that test and add 1 to the result.'],
+      ['Fervent Mob', 'Each time this unit makes a Charge move, until the end of the turn, add 1 to the Attacks characteristic of mob weapons equipped by models in this unit.'],
+    ],
+    note: 'GW dropped the Frateris Militia (the Ecclesiarchy\'s fanatical civilian mobs, led by a Demagogue) after the 3rd edition Witch Hunters list. NFLB keeps them as a cheap, poorly armoured zealot mob for Adepta Sororitas armies, with Acts of Faith, their old Here Comes the Pain (harder to break the more they are hurt) and a charging mob bonus.',
+    card: { faction: 'Adepta Sororitas &bull; Ecclesiarchy', subtitle: 'Fanatical Ecclesiarchy mob', tags: 'adepta-sororitas',
+      composition: '1 Demagogue (laspistol or bolt pistol; chainsword or power weapon) and 9-19 Zealots (autogun, lasgun or laspistol; mob weapons). Up to 2 Zealots can take a flamer. The Demagogue has W2; Zealots have W1. 60 pts for 10 models, 115 pts for 11+.',
+      keywords: 'Infantry &bull; Grenades &bull; Imperium &bull; Adepta Sororitas &bull; Frateris Militia',
+      desc: 'The old 2nd/3rd edition Ecclesiarchy zealot mobs: cheap, fearless civilian fanatics led by a Demagogue.' },
+  },
 ];
 const RETURN = ' If GW ever brings it back, GW\'s datasheet replaces this NFLB version.';
 module.exports.forEach(s => { s.card.badge = 'NFLB Homebrew — no 11e datasheet'; s.note += ' Built from the ' + s.source + '.' + RETURN; });
